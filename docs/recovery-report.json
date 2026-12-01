@@ -1,13 +1,15 @@
 {
   "source": "https://fda7e1fb.islamglobal.pages.dev",
-  "checks": {
+  "scope": "Public HTML, CSS, JS and JSON recovery; original Cloudflare Worker sources and deployment history are not recovered.",
+  "counts": {
     "areas": 44,
     "topics": 418,
     "surahs": 114,
-    "ayahs": 6236,
-    "days": 365,
-    "dayAyahs": 6236,
-    "faith": 30
+    "verses": 6236,
+    "reading_days": 365,
+    "marifetullah_studies": 30
   },
-  "scope": "public JSON snapshot; source Worker not recovered"
+  "analytics_removed": true,
+  "external_dependencies": "Legacy language guides and binary assets may still link to live site. Full localization, mobile apps and standalone deployment are not complete.",
+  "failed": []
 }

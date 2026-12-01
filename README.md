@@ -1,15 +1,21 @@
 # ISLAMGLOBAL
 
-Ücretsiz, reklamsız, kaynaklı eğitim portalı.
+Ücretsiz, reklamsız, kaynak odaklı İslam eğitim portalı.
 
-Canlı site: https://islamglobal.pages.dev/
+- Canlı site: https://islamglobal.pages.dev/
+- Kurtarılan yayın: https://fda7e1fb.islamglobal.pages.dev/
+- 44 ana alan, 418 konu başlığı; 114 sûre, 6.236 ayetin 365 günlük okuma dağılımı; 30 Mârifetullah çalışması.
 
-Bu depo mevcut Cloudflare yayınının halka açık içerik ve istemci dosyalarının kurtarma yedeğidir; özgün Worker geçmişinin birebir kopyası değildir. Üretim yayını henüz GitHub'a bağlanmamıştır.
+## Depo kapsamı
+Bu depo mevcut halka açık Cloudflare Pages yayınının HTML, CSS, JavaScript ve JSON dosyalarından yeniden oluşturulan kaynak yedeğidir. Özgün Worker kaynakları ve eski Git geçmişinin birebir kopyası değildir. Analitik kodu depodan çıkarıldı. Bazı dil girişleri, görseller ve haricî kaynaklar canlı siteye bağlıdır. Canlı site değiştirilmedi.
 
-## İçerik
-44 alan, 418 konu başlığı; 114 sûre fihristi; 6.236 ayetin 365 günlük okuma planı; 30 başlangıç Mârifetullah çalışması. Bunlar tam ders veya uzman onaylı tefsir değildir. 2000 alt konu, 365 Mârifetullah dersi ve tam tercümeler geliştirme hedefidir.
+## Yerel önizleme ve yapısal kontrol
+Python 3.10+: `python3 scripts/serve.py` → http://127.0.0.1:8000/.
 
-## Kontrol
-`python3 scripts/check_content.py` (Python 3.10+). Yapısal kontrol ilmî doğrulama değildir.
+`python3 scripts/check_content.py` ile konu sayıları ve ayet dağılımı kontrol edilir. Bu kontroller ilmî uzman onayı anlamına gelmez.
 
-Gizli anahtarlar depoya eklenmez. Dinî metin, meal ve yorum ayrımı korunur; içerik ve harici medya lisansları ayrıca değerlendirilir. Canlı yayın değiştirilmemiştir.
+## Yayın
+Cloudflare Pages statik çıktı dizini: `site`. Mevcut canlı Pages projesi henüz GitHub ile otomatik dağıtıma bağlı değildir. Bağımsız önizleme ve işlevsellik testinden önce üretim projesi üzerine dağıtım yapılmamalıdır.
+
+## Eksikler
+2.000 alt konu, 365 Mârifetullah dersi, tam çeviriler, uzman denetimi, sesli meal lisans/cihaz testi, bağımsız veri tabanı ve yönetim paneli, Android/iOS, kapsamlı testler. Kaynakların kullanım hakları ayrıca incelenir. Gizli anahtarlar depoya eklenmez.
