@@ -1,0 +1,686 @@
+[
+  {
+    "number": 1,
+    "name": "Fâtiha",
+    "verses": 7,
+    "url": "https://quran.com/1"
+  },
+  {
+    "number": 2,
+    "name": "Bakara",
+    "verses": 286,
+    "url": "https://quran.com/2"
+  },
+  {
+    "number": 3,
+    "name": "Âl-i İmrân",
+    "verses": 200,
+    "url": "https://quran.com/3"
+  },
+  {
+    "number": 4,
+    "name": "Nisâ",
+    "verses": 176,
+    "url": "https://quran.com/4"
+  },
+  {
+    "number": 5,
+    "name": "Mâide",
+    "verses": 120,
+    "url": "https://quran.com/5"
+  },
+  {
+    "number": 6,
+    "name": "En‘âm",
+    "verses": 165,
+    "url": "https://quran.com/6"
+  },
+  {
+    "number": 7,
+    "name": "A‘râf",
+    "verses": 206,
+    "url": "https://quran.com/7"
+  },
+  {
+    "number": 8,
+    "name": "Enfâl",
+    "verses": 75,
+    "url": "https://quran.com/8"
+  },
+  {
+    "number": 9,
+    "name": "Tevbe",
+    "verses": 129,
+    "url": "https://quran.com/9"
+  },
+  {
+    "number": 10,
+    "name": "Yûnus",
+    "verses": 109,
+    "url": "https://quran.com/10"
+  },
+  {
+    "number": 11,
+    "name": "Hûd",
+    "verses": 123,
+    "url": "https://quran.com/11"
+  },
+  {
+    "number": 12,
+    "name": "Yûsuf",
+    "verses": 111,
+    "url": "https://quran.com/12"
+  },
+  {
+    "number": 13,
+    "name": "Ra‘d",
+    "verses": 43,
+    "url": "https://quran.com/13"
+  },
+  {
+    "number": 14,
+    "name": "İbrâhîm",
+    "verses": 52,
+    "url": "https://quran.com/14"
+  },
+  {
+    "number": 15,
+    "name": "Hicr",
+    "verses": 99,
+    "url": "https://quran.com/15"
+  },
+  {
+    "number": 16,
+    "name": "Nahl",
+    "verses": 128,
+    "url": "https://quran.com/16"
+  },
+  {
+    "number": 17,
+    "name": "İsrâ",
+    "verses": 111,
+    "url": "https://quran.com/17"
+  },
+  {
+    "number": 18,
+    "name": "Kehf",
+    "verses": 110,
+    "url": "https://quran.com/18"
+  },
+  {
+    "number": 19,
+    "name": "Meryem",
+    "verses": 98,
+    "url": "https://quran.com/19"
+  },
+  {
+    "number": 20,
+    "name": "Tâhâ",
+    "verses": 135,
+    "url": "https://quran.com/20"
+  },
+  {
+    "number": 21,
+    "name": "Enbiyâ",
+    "verses": 112,
+    "url": "https://quran.com/21"
+  },
+  {
+    "number": 22,
+    "name": "Hac",
+    "verses": 78,
+    "url": "https://quran.com/22"
+  },
+  {
+    "number": 23,
+    "name": "Mü’minûn",
+    "verses": 118,
+    "url": "https://quran.com/23"
+  },
+  {
+    "number": 24,
+    "name": "Nûr",
+    "verses": 64,
+    "url": "https://quran.com/24"
+  },
+  {
+    "number": 25,
+    "name": "Furkân",
+    "verses": 77,
+    "url": "https://quran.com/25"
+  },
+  {
+    "number": 26,
+    "name": "Şuarâ",
+    "verses": 227,
+    "url": "https://quran.com/26"
+  },
+  {
+    "number": 27,
+    "name": "Neml",
+    "verses": 93,
+    "url": "https://quran.com/27"
+  },
+  {
+    "number": 28,
+    "name": "Kasas",
+    "verses": 88,
+    "url": "https://quran.com/28"
+  },
+  {
+    "number": 29,
+    "name": "Ankebût",
+    "verses": 69,
+    "url": "https://quran.com/29"
+  },
+  {
+    "number": 30,
+    "name": "Rûm",
+    "verses": 60,
+    "url": "https://quran.com/30"
+  },
+  {
+    "number": 31,
+    "name": "Lokmân",
+    "verses": 34,
+    "url": "https://quran.com/31"
+  },
+  {
+    "number": 32,
+    "name": "Secde",
+    "verses": 30,
+    "url": "https://quran.com/32"
+  },
+  {
+    "number": 33,
+    "name": "Ahzâb",
+    "verses": 73,
+    "url": "https://quran.com/33"
+  },
+  {
+    "number": 34,
+    "name": "Sebe’",
+    "verses": 54,
+    "url": "https://quran.com/34"
+  },
+  {
+    "number": 35,
+    "name": "Fâtır",
+    "verses": 45,
+    "url": "https://quran.com/35"
+  },
+  {
+    "number": 36,
+    "name": "Yâsîn",
+    "verses": 83,
+    "url": "https://quran.com/36"
+  },
+  {
+    "number": 37,
+    "name": "Sâffât",
+    "verses": 182,
+    "url": "https://quran.com/37"
+  },
+  {
+    "number": 38,
+    "name": "Sâd",
+    "verses": 88,
+    "url": "https://quran.com/38"
+  },
+  {
+    "number": 39,
+    "name": "Zümer",
+    "verses": 75,
+    "url": "https://quran.com/39"
+  },
+  {
+    "number": 40,
+    "name": "Mü’min (Gâfir)",
+    "verses": 85,
+    "url": "https://quran.com/40"
+  },
+  {
+    "number": 41,
+    "name": "Fussilet",
+    "verses": 54,
+    "url": "https://quran.com/41"
+  },
+  {
+    "number": 42,
+    "name": "Şûrâ",
+    "verses": 53,
+    "url": "https://quran.com/42"
+  },
+  {
+    "number": 43,
+    "name": "Zuhruf",
+    "verses": 89,
+    "url": "https://quran.com/43"
+  },
+  {
+    "number": 44,
+    "name": "Duhân",
+    "verses": 59,
+    "url": "https://quran.com/44"
+  },
+  {
+    "number": 45,
+    "name": "Câsiye",
+    "verses": 37,
+    "url": "https://quran.com/45"
+  },
+  {
+    "number": 46,
+    "name": "Ahkâf",
+    "verses": 35,
+    "url": "https://quran.com/46"
+  },
+  {
+    "number": 47,
+    "name": "Muhammed",
+    "verses": 38,
+    "url": "https://quran.com/47"
+  },
+  {
+    "number": 48,
+    "name": "Fetih",
+    "verses": 29,
+    "url": "https://quran.com/48"
+  },
+  {
+    "number": 49,
+    "name": "Hucurât",
+    "verses": 18,
+    "url": "https://quran.com/49"
+  },
+  {
+    "number": 50,
+    "name": "Kâf",
+    "verses": 45,
+    "url": "https://quran.com/50"
+  },
+  {
+    "number": 51,
+    "name": "Zâriyât",
+    "verses": 60,
+    "url": "https://quran.com/51"
+  },
+  {
+    "number": 52,
+    "name": "Tûr",
+    "verses": 49,
+    "url": "https://quran.com/52"
+  },
+  {
+    "number": 53,
+    "name": "Necm",
+    "verses": 62,
+    "url": "https://quran.com/53"
+  },
+  {
+    "number": 54,
+    "name": "Kamer",
+    "verses": 55,
+    "url": "https://quran.com/54"
+  },
+  {
+    "number": 55,
+    "name": "Rahmân",
+    "verses": 78,
+    "url": "https://quran.com/55"
+  },
+  {
+    "number": 56,
+    "name": "Vâkıa",
+    "verses": 96,
+    "url": "https://quran.com/56"
+  },
+  {
+    "number": 57,
+    "name": "Hadîd",
+    "verses": 29,
+    "url": "https://quran.com/57"
+  },
+  {
+    "number": 58,
+    "name": "Mücâdele",
+    "verses": 22,
+    "url": "https://quran.com/58"
+  },
+  {
+    "number": 59,
+    "name": "Haşr",
+    "verses": 24,
+    "url": "https://quran.com/59"
+  },
+  {
+    "number": 60,
+    "name": "Mümtehine",
+    "verses": 13,
+    "url": "https://quran.com/60"
+  },
+  {
+    "number": 61,
+    "name": "Saf",
+    "verses": 14,
+    "url": "https://quran.com/61"
+  },
+  {
+    "number": 62,
+    "name": "Cum‘a",
+    "verses": 11,
+    "url": "https://quran.com/62"
+  },
+  {
+    "number": 63,
+    "name": "Münâfikûn",
+    "verses": 11,
+    "url": "https://quran.com/63"
+  },
+  {
+    "number": 64,
+    "name": "Tegâbün",
+    "verses": 18,
+    "url": "https://quran.com/64"
+  },
+  {
+    "number": 65,
+    "name": "Talâk",
+    "verses": 12,
+    "url": "https://quran.com/65"
+  },
+  {
+    "number": 66,
+    "name": "Tahrîm",
+    "verses": 12,
+    "url": "https://quran.com/66"
+  },
+  {
+    "number": 67,
+    "name": "Mülk",
+    "verses": 30,
+    "url": "https://quran.com/67"
+  },
+  {
+    "number": 68,
+    "name": "Kalem",
+    "verses": 52,
+    "url": "https://quran.com/68"
+  },
+  {
+    "number": 69,
+    "name": "Hâkka",
+    "verses": 52,
+    "url": "https://quran.com/69"
+  },
+  {
+    "number": 70,
+    "name": "Meâric",
+    "verses": 44,
+    "url": "https://quran.com/70"
+  },
+  {
+    "number": 71,
+    "name": "Nûh",
+    "verses": 28,
+    "url": "https://quran.com/71"
+  },
+  {
+    "number": 72,
+    "name": "Cin",
+    "verses": 28,
+    "url": "https://quran.com/72"
+  },
+  {
+    "number": 73,
+    "name": "Müzzemmil",
+    "verses": 20,
+    "url": "https://quran.com/73"
+  },
+  {
+    "number": 74,
+    "name": "Müddessir",
+    "verses": 56,
+    "url": "https://quran.com/74"
+  },
+  {
+    "number": 75,
+    "name": "Kıyâmet",
+    "verses": 40,
+    "url": "https://quran.com/75"
+  },
+  {
+    "number": 76,
+    "name": "İnsân",
+    "verses": 31,
+    "url": "https://quran.com/76"
+  },
+  {
+    "number": 77,
+    "name": "Mürselât",
+    "verses": 50,
+    "url": "https://quran.com/77"
+  },
+  {
+    "number": 78,
+    "name": "Nebe’",
+    "verses": 40,
+    "url": "https://quran.com/78"
+  },
+  {
+    "number": 79,
+    "name": "Nâziât",
+    "verses": 46,
+    "url": "https://quran.com/79"
+  },
+  {
+    "number": 80,
+    "name": "Abese",
+    "verses": 42,
+    "url": "https://quran.com/80"
+  },
+  {
+    "number": 81,
+    "name": "Tekvîr",
+    "verses": 29,
+    "url": "https://quran.com/81"
+  },
+  {
+    "number": 82,
+    "name": "İnfitâr",
+    "verses": 19,
+    "url": "https://quran.com/82"
+  },
+  {
+    "number": 83,
+    "name": "Mutaffifîn",
+    "verses": 36,
+    "url": "https://quran.com/83"
+  },
+  {
+    "number": 84,
+    "name": "İnşikâk",
+    "verses": 25,
+    "url": "https://quran.com/84"
+  },
+  {
+    "number": 85,
+    "name": "Bürûc",
+    "verses": 22,
+    "url": "https://quran.com/85"
+  },
+  {
+    "number": 86,
+    "name": "Târık",
+    "verses": 17,
+    "url": "https://quran.com/86"
+  },
+  {
+    "number": 87,
+    "name": "A‘lâ",
+    "verses": 19,
+    "url": "https://quran.com/87"
+  },
+  {
+    "number": 88,
+    "name": "Gâşiye",
+    "verses": 26,
+    "url": "https://quran.com/88"
+  },
+  {
+    "number": 89,
+    "name": "Fecr",
+    "verses": 30,
+    "url": "https://quran.com/89"
+  },
+  {
+    "number": 90,
+    "name": "Beled",
+    "verses": 20,
+    "url": "https://quran.com/90"
+  },
+  {
+    "number": 91,
+    "name": "Şems",
+    "verses": 15,
+    "url": "https://quran.com/91"
+  },
+  {
+    "number": 92,
+    "name": "Leyl",
+    "verses": 21,
+    "url": "https://quran.com/92"
+  },
+  {
+    "number": 93,
+    "name": "Duhâ",
+    "verses": 11,
+    "url": "https://quran.com/93"
+  },
+  {
+    "number": 94,
+    "name": "İnşirâh",
+    "verses": 8,
+    "url": "https://quran.com/94"
+  },
+  {
+    "number": 95,
+    "name": "Tîn",
+    "verses": 8,
+    "url": "https://quran.com/95"
+  },
+  {
+    "number": 96,
+    "name": "Alak",
+    "verses": 19,
+    "url": "https://quran.com/96"
+  },
+  {
+    "number": 97,
+    "name": "Kadir",
+    "verses": 5,
+    "url": "https://quran.com/97"
+  },
+  {
+    "number": 98,
+    "name": "Beyyine",
+    "verses": 8,
+    "url": "https://quran.com/98"
+  },
+  {
+    "number": 99,
+    "name": "Zilzâl",
+    "verses": 8,
+    "url": "https://quran.com/99"
+  },
+  {
+    "number": 100,
+    "name": "Âdiyât",
+    "verses": 11,
+    "url": "https://quran.com/100"
+  },
+  {
+    "number": 101,
+    "name": "Kâria",
+    "verses": 11,
+    "url": "https://quran.com/101"
+  },
+  {
+    "number": 102,
+    "name": "Tekâsür",
+    "verses": 8,
+    "url": "https://quran.com/102"
+  },
+  {
+    "number": 103,
+    "name": "Asr",
+    "verses": 3,
+    "url": "https://quran.com/103"
+  },
+  {
+    "number": 104,
+    "name": "Hümeze",
+    "verses": 9,
+    "url": "https://quran.com/104"
+  },
+  {
+    "number": 105,
+    "name": "Fîl",
+    "verses": 5,
+    "url": "https://quran.com/105"
+  },
+  {
+    "number": 106,
+    "name": "Kureyş",
+    "verses": 4,
+    "url": "https://quran.com/106"
+  },
+  {
+    "number": 107,
+    "name": "Mâûn",
+    "verses": 7,
+    "url": "https://quran.com/107"
+  },
+  {
+    "number": 108,
+    "name": "Kevser",
+    "verses": 3,
+    "url": "https://quran.com/108"
+  },
+  {
+    "number": 109,
+    "name": "Kâfirûn",
+    "verses": 6,
+    "url": "https://quran.com/109"
+  },
+  {
+    "number": 110,
+    "name": "Nasr",
+    "verses": 3,
+    "url": "https://quran.com/110"
+  },
+  {
+    "number": 111,
+    "name": "Tebbet (Mesed)",
+    "verses": 5,
+    "url": "https://quran.com/111"
+  },
+  {
+    "number": 112,
+    "name": "İhlâs",
+    "verses": 4,
+    "url": "https://quran.com/112"
+  },
+  {
+    "number": 113,
+    "name": "Felak",
+    "verses": 5,
+    "url": "https://quran.com/113"
+  },
+  {
+    "number": 114,
+    "name": "Nâs",
+    "verses": 6,
+    "url": "https://quran.com/114"
+  }
+]

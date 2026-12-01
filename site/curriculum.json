@@ -1,0 +1,747 @@
+{
+  "status": {
+    "release": "academy-2026-12",
+    "areas": 44,
+    "topic_titles": 418,
+    "lesson_target": 365,
+    "subtopic_target": 2000,
+    "full_lessons": false,
+    "full_translations": false,
+    "expert_review": false,
+    "external_audio_editions": 11,
+    "arabic_source": "https://quran.com/",
+    "turkish_audio_source": "https://www.diyanet.gov.tr/icerik/885",
+    "video_policy": "Only Hayalhanem official channel",
+    "stats": "Cloudflare Web Analytics beacon on new pages; verified visitor metrics pending",
+    "legacy": "https://a4ede886.islamglobal.pages.dev",
+    "originals_preview": "https://9675189a.islamglobal.pages.dev"
+  },
+  "areas": [
+    {
+      "id": 1,
+      "group": "İnanç ve ilim",
+      "title": "Mârifetullah",
+      "topics": [
+        "Allah’ı tanımak",
+        "Yaratılışın gayesi",
+        "Allah sevgisi",
+        "Havf ve recâ",
+        "İhsan",
+        "Murakabe",
+        "Allah’a yakınlık",
+        "Kulluk bilinci"
+      ]
+    },
+    {
+      "id": 2,
+      "group": "İnanç ve ilim",
+      "title": "Tevhid",
+      "topics": [
+        "Rubûbiyet ve ulûhiyet",
+        "İbadette ihlas",
+        "Şirk kavramı",
+        "Riya",
+        "Tevekkül",
+        "Allah’ın isimleri ve sıfatları",
+        "Tenzih",
+        "Tevhidin günlük hayata etkisi"
+      ]
+    },
+    {
+      "id": 3,
+      "group": "İnanç ve ilim",
+      "title": "Akaid ve kelâm",
+      "topics": [
+        "İman esasları",
+        "Melekler",
+        "İlahi kitaplar",
+        "Peygamberlere iman",
+        "Ahirete iman",
+        "Kader ve irade",
+        "İman amel ilişkisi",
+        "Kelâm ekolleri",
+        "Gayb bilgisi"
+      ]
+    },
+    {
+      "id": 4,
+      "group": "İnanç ve ilim",
+      "title": "Esmâ-i Hüsnâ",
+      "topics": [
+        "İsimlerin Kur’an ve sünnetteki delilleri",
+        "İsim ve sıfatların anlaşılması",
+        "Dua ile bağlantısı",
+        "Rahmet ve adalet",
+        "İsimlerin sayısı hakkındaki rivayetler",
+        "İhtilaflı isim listeleri"
+      ]
+    },
+    {
+      "id": 5,
+      "group": "Kur’an ve sünnet",
+      "title": "Kur’ân-ı Kerîm",
+      "topics": [
+        "114 sûre",
+        "Ayet ve cüz fihristi",
+        "Arapça mushaf",
+        "Meal ve tercüme",
+        "Kur’an kıssaları",
+        "Tilavet",
+        "Ezber",
+        "Kur’an ahlakı",
+        "Hatim ve mukabele"
+      ]
+    },
+    {
+      "id": 6,
+      "group": "Kur’an ve sünnet",
+      "title": "Kur’an ilimleri ve tefsir",
+      "topics": [
+        "Vahiy ve nüzul",
+        "Mushaf tarihi",
+        "Mekkî ve Medenî sûreler",
+        "Esbâb-ı nüzûl",
+        "Muhkem ve müteşâbih",
+        "Nesih tartışmaları",
+        "Tefsir usulü",
+        "Rivayet ve dirayet tefsiri",
+        "İsrailiyat",
+        "Tefsir kaynakları"
+      ]
+    },
+    {
+      "id": 7,
+      "group": "Kur’an ve sünnet",
+      "title": "Tecvid ve kıraat",
+      "topics": [
+        "Harflerin mahreçleri",
+        "Harf sıfatları",
+        "Medler",
+        "İdgam",
+        "İhfa",
+        "İzhar",
+        "Vakf ve ibtidâ",
+        "Kıraatler ve rivayetler",
+        "Öğretmenle uygulama"
+      ]
+    },
+    {
+      "id": 8,
+      "group": "Kur’an ve sünnet",
+      "title": "Hadis külliyatı",
+      "topics": [
+        "Sahîh-i Buhârî",
+        "Sahîh-i Müslim",
+        "Sünen-i Ebû Dâvûd",
+        "Tirmizî",
+        "Nesâî",
+        "İbn Mâce",
+        "Muvatta",
+        "Müsned",
+        "Hadis şerhleri"
+      ]
+    },
+    {
+      "id": 9,
+      "group": "Kur’an ve sünnet",
+      "title": "Hadis usulü",
+      "topics": [
+        "İsnad ve metin",
+        "Cerh ve ta‘dîl",
+        "Sahih ve hasen",
+        "Zayıf ve mevzû",
+        "Mütevatir ve âhâd",
+        "Merfû mevkuf maktû",
+        "Hadis tahrici",
+        "İlletler",
+        "Rivayet farklılıkları"
+      ]
+    },
+    {
+      "id": 10,
+      "group": "Kur’an ve sünnet",
+      "title": "Sünnet",
+      "topics": [
+        "Sünnetin delil değeri",
+        "Söz fiil takrir",
+        "İbadette sünnet",
+        "Günlük hayat sünnetleri",
+        "Şemâil",
+        "Sünnetin bağlamı",
+        "Sünnet ile örf ayrımı",
+        "Salavat"
+      ]
+    },
+    {
+      "id": 11,
+      "group": "Kur’an ve sünnet",
+      "title": "Arapça ve İslamî terminoloji",
+      "topics": [
+        "Arap alfabesi",
+        "Sarf",
+        "Nahiv",
+        "Belâgat",
+        "Kur’an sözlüğü",
+        "Hadis terminolojisi",
+        "Klasik metin okuma",
+        "Tercümede anlam kaybı"
+      ]
+    },
+    {
+      "id": 12,
+      "group": "İbadet ve ahlak",
+      "title": "Fıkıh ve fıkıh usulü",
+      "topics": [
+        "Kur’an ve sünnetten hüküm",
+        "İcmâ",
+        "Kıyas",
+        "İstihsan ve maslahat",
+        "Örf",
+        "Makâsıd",
+        "Mezhep metodolojileri",
+        "Fetva adabı",
+        "İctihad ve taklit",
+        "Hüküm ve görüş ayrımı"
+      ]
+    },
+    {
+      "id": 13,
+      "group": "İbadet ve ahlak",
+      "title": "Mezhepler ve ilmî ihtilaf",
+      "topics": [
+        "Hanefî",
+        "Şâfiî",
+        "Mâlikî",
+        "Hanbelî",
+        "Caferî fıkhına giriş",
+        "İtikad ekolleri",
+        "İhtilaf adabı",
+        "Farklı görüşlerin delilleri"
+      ]
+    },
+    {
+      "id": 14,
+      "group": "İbadet ve ahlak",
+      "title": "Taharet ve namaz",
+      "topics": [
+        "Abdest",
+        "Gusül",
+        "Teyemmüm",
+        "Necaset",
+        "Namaz vakitleri",
+        "Farz namazlar",
+        "Cemaat",
+        "Cuma",
+        "Bayram",
+        "Sefer ve hastalık",
+        "Kaza",
+        "Sehiv",
+        "Cenaze namazı",
+        "Engellilikte kolaylıklar"
+      ]
+    },
+    {
+      "id": 15,
+      "group": "İbadet ve ahlak",
+      "title": "Oruç ve Ramazan",
+      "topics": [
+        "Oruç şartları",
+        "Sahur ve iftar",
+        "Orucu bozan durumlar",
+        "Kaza ve kefaret",
+        "Fidye",
+        "Teravih",
+        "İtikâf",
+        "Kadir gecesi",
+        "Hastalık ve sefer"
+      ]
+    },
+    {
+      "id": 16,
+      "group": "İbadet ve ahlak",
+      "title": "Zekât sadaka ve vakıf",
+      "topics": [
+        "Zekât şartları",
+        "Nisap",
+        "Zekât malları",
+        "Zekâtın verileceği gruplar",
+        "Fitre",
+        "Sadaka",
+        "Vakıf hukuku",
+        "İnfak",
+        "Hesaplamada mezhep farkları"
+      ]
+    },
+    {
+      "id": 17,
+      "group": "İbadet ve ahlak",
+      "title": "Hac umre ve kurban",
+      "topics": [
+        "İhram",
+        "Tavaf",
+        "Sa‘y",
+        "Arafat",
+        "Hac türleri",
+        "Umre",
+        "Kurban",
+        "Vekâlet",
+        "Sağlık ve yolculuk",
+        "Menâsik kaynakları"
+      ]
+    },
+    {
+      "id": 18,
+      "group": "İbadet ve ahlak",
+      "title": "Dua ve zikir",
+      "topics": [
+        "Kur’an duaları",
+        "Sahih hadis duaları",
+        "Sabah akşam zikirleri",
+        "İstiğfar",
+        "Tesbih",
+        "Tehlil",
+        "Tahmid",
+        "Tekbir",
+        "Dua adabı",
+        "Rukye ve sınırları"
+      ]
+    },
+    {
+      "id": 19,
+      "group": "İbadet ve ahlak",
+      "title": "Kalp nefis ve tezkiye",
+      "topics": [
+        "Niyet",
+        "İhlas",
+        "Tevbe",
+        "Nefis muhasebesi",
+        "Sabır",
+        "Şükür",
+        "Haset",
+        "Kibir",
+        "Riya",
+        "Ümitsizlik",
+        "Tasavvuf geleneği",
+        "Manevi rehberlik ve istismar"
+      ]
+    },
+    {
+      "id": 20,
+      "group": "İbadet ve ahlak",
+      "title": "İslam ahlakı ve adab",
+      "topics": [
+        "Doğruluk",
+        "Emanet",
+        "Adalet",
+        "Merhamet",
+        "Haya",
+        "Affetmek",
+        "Gıybet ve iftira",
+        "İsraf",
+        "Komşuluk",
+        "Misafirlik",
+        "Dil ahlakı",
+        "Dijital adab"
+      ]
+    },
+    {
+      "id": 21,
+      "group": "Tarih ve kültür",
+      "title": "Peygamberler tarihi",
+      "topics": [
+        "Hz. Âdem",
+        "Hz. Nuh",
+        "Hz. İbrahim",
+        "Hz. Yusuf",
+        "Hz. Musa",
+        "Hz. İsa",
+        "Kur’an’da adı geçen diğer peygamberler",
+        "Kavimler",
+        "Kıssaların kaynak değerlendirmesi"
+      ]
+    },
+    {
+      "id": 22,
+      "group": "Tarih ve kültür",
+      "title": "Siyer ve şemâil",
+      "topics": [
+        "Peygamberlik öncesi",
+        "İlk vahiy",
+        "Mekke dönemi",
+        "Hicret",
+        "Medine toplumu",
+        "Aile hayatı",
+        "Tebliğ",
+        "Antlaşmalar",
+        "Veda haccı",
+        "Vefat",
+        "Siyer kaynaklarının değerlendirilmesi"
+      ]
+    },
+    {
+      "id": 23,
+      "group": "Tarih ve kültür",
+      "title": "Sahâbe ve Ehl-i beyt",
+      "topics": [
+        "Muhacir ve ensar",
+        "Dört halife",
+        "Peygamberimizin ailesi",
+        "Kadın sahâbîler",
+        "Hadis râvileri",
+        "Sahâbe ihtilaflarının tarihi",
+        "Tâbiîn",
+        "Sahâbe rivayetlerinin sıhhati"
+      ]
+    },
+    {
+      "id": 24,
+      "group": "Tarih ve kültür",
+      "title": "İslam âlimleri ve eserleri",
+      "topics": [
+        "Tefsir âlimleri",
+        "Hadis âlimleri",
+        "Fıkıh âlimleri",
+        "Kelâm âlimleri",
+        "Tasavvuf âlimleri",
+        "İslam düşünürleri",
+        "Bilim insanları",
+        "Klasik eserler",
+        "Çağdaş araştırma"
+      ]
+    },
+    {
+      "id": 25,
+      "group": "Tarih ve kültür",
+      "title": "İslam tarihi ve medeniyet",
+      "topics": [
+        "İlk İslam toplumu",
+        "Emevîler",
+        "Abbasîler",
+        "Endülüs",
+        "Selçuklular",
+        "Osmanlı",
+        "Afrika ve Asya’da İslam",
+        "Bilim ve eğitim kurumları",
+        "Mimari",
+        "Tarih yazıcılığı"
+      ]
+    },
+    {
+      "id": 26,
+      "group": "İnsan ve hayat",
+      "title": "Aile ve evlilik",
+      "topics": [
+        "Eş seçimi",
+        "Nikâh",
+        "Mehir",
+        "Eşlerin hak ve sorumlulukları",
+        "Aile içi iletişim",
+        "Boşanma",
+        "İddet",
+        "Velayet",
+        "Aile içi şiddetten korunma",
+        "Hukuki başvuru"
+      ]
+    },
+    {
+      "id": 27,
+      "group": "İnsan ve hayat",
+      "title": "Çocuk ve gençlik",
+      "topics": [
+        "Yaşa uygun iman eğitimi",
+        "Oyunla öğrenme",
+        "Ergenlik",
+        "Çocuk hakları",
+        "Ebeveyn sorumluluğu",
+        "Akran ilişkileri",
+        "Dijital güvenlik",
+        "Çocuk istismarından korunma",
+        "Gençlikte hayat amacı"
+      ]
+    },
+    {
+      "id": 28,
+      "group": "İnsan ve hayat",
+      "title": "İnsan beyni ve psikoloji",
+      "topics": [
+        "Sinir sistemi",
+        "Hafıza",
+        "Dikkat",
+        "Duygular",
+        "Bilişsel süreçler",
+        "Vesvese ve OKB ayrımı",
+        "Kaygı",
+        "Depresyon",
+        "Psikolojik dayanıklılık",
+        "Kanıta dayalı yardım"
+      ]
+    },
+    {
+      "id": 29,
+      "group": "İnsan ve hayat",
+      "title": "Sağlık ve beden",
+      "topics": [
+        "Anatomi",
+        "Fizyoloji",
+        "Uyku",
+        "Egzersiz",
+        "Bağışıklık",
+        "Koruyucu sağlık",
+        "İlk yardım",
+        "Kronik hastalıklar",
+        "Engellilik",
+        "Tıbbi etik",
+        "Yaşlanma"
+      ]
+    },
+    {
+      "id": 30,
+      "group": "İnsan ve hayat",
+      "title": "Beslenme ve helal gıda",
+      "topics": [
+        "Dengeli beslenme",
+        "Gıda güvenliği",
+        "Helal kesim",
+        "Gıda katkıları",
+        "İçki ve sarhoş ediciler",
+        "İsrafı önleme",
+        "Beslenme iddialarının denetimi",
+        "Gıda sertifikaları"
+      ]
+    },
+    {
+      "id": 31,
+      "group": "İnsan ve hayat",
+      "title": "Eğitim ve hayat yönetimi",
+      "topics": [
+        "Öğrenme yöntemleri",
+        "Eleştirel düşünme",
+        "Hafıza teknikleri",
+        "Dil öğrenme",
+        "Zaman yönetimi",
+        "Alışkanlıklar",
+        "Karar verme",
+        "İrade",
+        "Meslek ahlakı",
+        "Ömür boyu öğrenme"
+      ]
+    },
+    {
+      "id": 32,
+      "group": "Toplum ve sorumluluk",
+      "title": "Rızık ve helal ekonomi",
+      "topics": [
+        "Rızık ve bereket",
+        "Helal kazanç",
+        "Faiz",
+        "Garar",
+        "Meysir",
+        "Ticaret ahlakı",
+        "Ortaklık",
+        "İslami finans",
+        "Yatırım",
+        "Borç",
+        "İşçi hakları",
+        "Dijital varlıkların fıkhı"
+      ]
+    },
+    {
+      "id": 33,
+      "group": "Toplum ve sorumluluk",
+      "title": "Muamelat miras ve hukuk",
+      "topics": [
+        "Sözleşmeler",
+        "Alım satım",
+        "Kira",
+        "Vekâlet",
+        "Kefalet",
+        "Miras",
+        "Vasiyet",
+        "Hibe",
+        "Kul hakları",
+        "Uyuşmazlık çözümü",
+        "Ülke hukuku ile fıkıh ayrımı"
+      ]
+    },
+    {
+      "id": 34,
+      "group": "Toplum ve sorumluluk",
+      "title": "Toplum ve insan hakları",
+      "topics": [
+        "Adalet",
+        "Kadın ve erkek hakları",
+        "Anne baba hakları",
+        "Yoksulluk",
+        "Yetim hakları",
+        "Komşuluk",
+        "Engelli hakları",
+        "Azınlıklarla birlikte yaşam",
+        "Barış",
+        "Toplumsal sorumluluk"
+      ]
+    },
+    {
+      "id": 35,
+      "group": "Toplum ve sorumluluk",
+      "title": "Davet ve dinler",
+      "topics": [
+        "Davet adabı",
+        "Din özgürlüğü",
+        "Dinler tarihi",
+        "Yahudilik",
+        "Hristiyanlık",
+        "Diğer inanç gelenekleri",
+        "Ateizm",
+        "Deizm",
+        "İnanç soruları",
+        "Yeni Müslüman rehberi"
+      ]
+    },
+    {
+      "id": 36,
+      "group": "Bilim ve düşünce",
+      "title": "Doğa ve çevre",
+      "topics": [
+        "Bitkiler",
+        "Hayvanlar",
+        "Ekosistemler",
+        "Su",
+        "Toprak",
+        "Biyoçeşitlilik",
+        "Genetik",
+        "İklim",
+        "Çevre ahlakı",
+        "Hayvan refahı"
+      ]
+    },
+    {
+      "id": 37,
+      "group": "Bilim ve düşünce",
+      "title": "Evren ve yaratılış",
+      "topics": [
+        "Kozmoloji",
+        "Galaksiler",
+        "Yıldızlar",
+        "Güneş sistemi",
+        "Dünya",
+        "Uzay zaman",
+        "Bilimsel modeller",
+        "Metafizik ile bilim ayrımı"
+      ]
+    },
+    {
+      "id": 38,
+      "group": "Bilim ve düşünce",
+      "title": "Bilim ve mantık",
+      "topics": [
+        "Bilimsel yöntem",
+        "Fizik",
+        "Kimya",
+        "Biyoloji",
+        "Matematik",
+        "Mantık",
+        "Deney ve gözlem",
+        "Korelasyon ve nedensellik",
+        "Bilimsel yanılgılar",
+        "Kanıt düzeyi"
+      ]
+    },
+    {
+      "id": 39,
+      "group": "Bilim ve düşünce",
+      "title": "Teknoloji ve dijital dünya",
+      "topics": [
+        "Yapay zekâ",
+        "İnternet",
+        "Siber güvenlik",
+        "Blockchain",
+        "Dijital ekonomi",
+        "Dijital bağımlılık",
+        "Mahremiyet",
+        "Teknoloji etiği"
+      ]
+    },
+    {
+      "id": 40,
+      "group": "Bilim ve düşünce",
+      "title": "Felsefe ve bilgi güvenliği",
+      "topics": [
+        "Epistemoloji",
+        "Etik",
+        "Varlık ve bilgi",
+        "Mantık hataları",
+        "İslam düşüncesi",
+        "Bilgi kaynakları",
+        "Yanlış bilgi",
+        "Propaganda",
+        "İddiaların kaynak denetimi"
+      ]
+    },
+    {
+      "id": 41,
+      "group": "Ömür ve ahiret",
+      "title": "Doğumdan yaşlılığa",
+      "topics": [
+        "Doğum",
+        "Çocukluk",
+        "Gençlik",
+        "Yetişkinlik",
+        "Aile ve iş",
+        "Hastalık",
+        "Bakım sorumluluğu",
+        "Emeklilik",
+        "Yaşlılık",
+        "Hayat muhasebesi"
+      ]
+    },
+    {
+      "id": 42,
+      "group": "Ömür ve ahiret",
+      "title": "Ölüm ve cenaze",
+      "topics": [
+        "Ölüme hazırlık",
+        "Vasiyet",
+        "Hasta ziyareti",
+        "Cenaze işlemleri",
+        "Defin",
+        "Taziye",
+        "Yas ve destek",
+        "Ölenler için dua"
+      ]
+    },
+    {
+      "id": 43,
+      "group": "Ömür ve ahiret",
+      "title": "Ahiret ve gayb",
+      "topics": [
+        "Berzah",
+        "Kıyamet",
+        "Diriliş",
+        "Mahşer",
+        "Hesap",
+        "Mizan",
+        "Cennet",
+        "Cehennem",
+        "Gayb rivayetlerinin sıhhati",
+        "Kıyamet tarihi iddialarından sakınma"
+      ]
+    },
+    {
+      "id": 44,
+      "group": "Ömür ve ahiret",
+      "title": "Çağdaş fıkıh ve hayat meseleleri",
+      "topics": [
+        "Organ nakli",
+        "Tüp bebek",
+        "Tıbbi kararlar",
+        "Çalışma hayatı",
+        "Göç ve sefer",
+        "Azınlık fıkhı",
+        "Çevrimiçi ibadet araçları",
+        "Yeni finans ürünleri",
+        "Kişisel veriler",
+        "Uzman fetvasına başvuru"
+      ]
+    }
+  ]
+}

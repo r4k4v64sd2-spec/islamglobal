@@ -1,0 +1,13 @@
+{
+  "source": "https://fda7e1fb.islamglobal.pages.dev",
+  "checks": {
+    "areas": 44,
+    "topics": 418,
+    "surahs": 114,
+    "ayahs": 6236,
+    "days": 365,
+    "dayAyahs": 6236,
+    "faith": 30
+  },
+  "scope": "public JSON snapshot; source Worker not recovered"
+}

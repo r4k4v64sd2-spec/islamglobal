@@ -1,0 +1,18 @@
+{
+  "release": "academy-study-2026-12",
+  "areas": 44,
+  "topic_titles": 418,
+  "subtopic_target": 2000,
+  "full_lessons": false,
+  "full_translations": false,
+  "expert_review": false,
+  "quran_index": 114,
+  "quran_numbered_verses": 6236,
+  "quran_reading_plan_days": 365,
+  "marifetullah_study_tasks": 30,
+  "marifetullah_lesson_target": 365,
+  "external_audio_editions": 11,
+  "video_policy": "Hayalhanem official channel only",
+  "stats": "Existing Cloudflare Web Analytics integration; actual numbers not verified",
+  "prior_release": "https://e5c1ecdf.islamglobal.pages.dev"
+}
