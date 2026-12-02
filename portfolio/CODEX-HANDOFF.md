@@ -35,3 +35,6 @@ Existing hourly ChatGPT scheduled task is the fallback monitor until Codex is ac
 
 ## Next actions
 Inspect current PRs #3/#21/#22/#23 and their acceptance gates. Obtain needed qualified reviews. Investigate source access without bypassing restrictions, improve identity evidence in priority order, and continue safety/curriculum work on independent slices. Follow portfolio/work-queue.json rather than hard-coded task counts. Do not block all knowledge improvements on external data access if the content slice can be reviewed independently.
+
+## IslamGlobal flagship — binding mission
+Read portfolio/ISLAMGLOBAL-MISSION.md before any IslamGlobal change. It defines the permanent goal of one accessible source-backed Islamic knowledge center, source hierarchy, user-submitted information intake, curriculum mapping and review, ongoing audit, and priority. Keep queue evidence and no unreviewed production publication; preserve other projects. This is a mission, not a claim of completeness.
