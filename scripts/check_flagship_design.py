@@ -36,3 +36,17 @@ assert 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيم�
 assert 'noindex,follow' in home and 'noindex,follow' in academy
 assert '.ig-home .hero' in css and '.ig-academy .toolbar' in css
 print('Flagship design structure passed; browser layout and interactions require separate testing.')
+
+# Reading navigation must preserve source entries and plan days.
+for name, count in [('kuran.html',114),('marifetullah.html',30),('365-okuma.html',365)]:
+    body=(site/name).read_text(encoding='utf-8'); p=Page(body)
+    assert len(p.ids)==len(set(p.ids)), name
+    assert len(re.findall(r'<article class="card[^"]*"',body))==count, name
+    assert len(re.findall(r'<a lang="[^"]+"',body))==33, name
+    assert 'id="theme"' in body and 'aria-current="page"' in body
+plan=(site/'365-okuma.html').read_text(encoding='utf-8')
+assert list(map(int,re.findall(r'data-day="(\d+)"',plan)))==list(range(1,366))
+assert 'id="reading-meter"' in plan and 'id="reading-next"' in plan
+assert 'id="filter-status"' in (site/'kuran.html').read_text(encoding='utf-8')
+assert 'id="edition"' in (site/'dinle.html').read_text(encoding='utf-8')
+print('Reading interface structure passed; no playback or browser certification.')
