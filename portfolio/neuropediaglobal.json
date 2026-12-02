@@ -2,7 +2,7 @@
   "id": "neuropediaglobal",
   "display_name": "NeuroPediaGlobal",
   "kind": "neuroscience_education",
-  "status": "deployment_in_progress",
+  "status": "live_educational_preview",
   "registered_at": "2026-12-02",
   "source": {
     "repo": "r4k4v64sd2-spec/islamglobal",
@@ -11,7 +11,7 @@
     "pull_request": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/24"
   },
   "task_queue": "projects/neuropediaglobal/work-queue.json",
-  "live_url": null,
+  "live_url": "https://neuropediaglobal.onrender.com",
   "clinical_review": "pending",
   "authentication": {
     "google": "not_configured",
@@ -30,8 +30,16 @@
     "deploy_id": "dep-dc82gdom7kps73ff9b0g",
     "source_commit": "fc1884288896265e7e461c87e5e7b82aabc9fe96c901c94c87286e7bbdbf762f",
     "auto_deploy": false,
-    "verified": false,
+    "verified": true,
     "checked_at": "2026-12-02",
-    "scope": "educational noindex preview, guest only"
+    "scope": "educational noindex preview, guest only",
+    "status": "live",
+    "finished_at": "2026-12-02T14:16:49.138914Z",
+    "verification": [
+      "Render deployment live",
+      "Build command includes static audit and JavaScript syntax check",
+      "Public HTML, CSS and JS fetched successfully"
+    ],
+    "browser_interaction_tests": "pending"
   }
 }
