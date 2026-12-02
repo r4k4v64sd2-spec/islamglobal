@@ -27,19 +27,41 @@
   "deployment": {
     "url": "https://neuropediaglobal.onrender.com",
     "service_id": "srv-dc82gd8m7kps73ff992g",
-    "deploy_id": "dep-dc82gdom7kps73ff9b0g",
-    "source_commit": "fc1884288896265e7e461c87e5e7b82aabc9fe96c901c94c87286e7bbdbf762f",
+    "deploy_id": "dep-dc82jrbrjlhs73dgb8ug",
+    "source_commit": "58371b88cc3d3bf94a1f9a0e707041f74f5232306bf00c9f552fc7da96ceb1f4",
     "auto_deploy": false,
-    "verified": true,
+    "verified": false,
     "checked_at": "2026-12-02",
     "scope": "educational noindex preview, guest only",
     "status": "live",
-    "finished_at": "2026-12-02T14:16:49.138914Z",
+    "finished_at": "2026-12-02T14:24:02.33449Z",
     "verification": [
-      "Render deployment live",
-      "Build command includes static audit and JavaScript syntax check",
-      "Public HTML, CSS and JS fetched successfully"
+      "Render live, build gate successful",
+      "External fetch timeout; prior v1 public verification remains separate",
+      "Interaction tests pending"
     ],
     "browser_interaction_tests": "pending"
+  },
+  "version": "1.1",
+  "content_scope": {
+    "structures": 9,
+    "signaling_terms": 20,
+    "condition_guides": 22,
+    "topic_specific_source_links": 16,
+    "source_collection_links": 6,
+    "learning_prompts": 12,
+    "book_entries": 12
+  },
+  "promotion": {
+    "status": "share_ready",
+    "channels": [
+      "WhatsApp",
+      "LinkedIn",
+      "X",
+      "native share",
+      "clipboard"
+    ],
+    "external_posts": "not_sent",
+    "search_indexing": "noindex pending review"
   }
 }
