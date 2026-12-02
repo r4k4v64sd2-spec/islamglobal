@@ -50,3 +50,16 @@ assert 'id="reading-meter"' in plan and 'id="reading-next"' in plan
 assert 'id="filter-status"' in (site/'kuran.html').read_text(encoding='utf-8')
 assert 'id="edition"' in (site/'dinle.html').read_text(encoding='utf-8')
 print('Reading interface structure passed; no playback or browser certification.')
+
+# Persistent navigation and topic-level search — no new religious content.
+for page in ('index.html','akademi.html','kuran.html','dinle.html','marifetullah.html','365-okuma.html'):
+    body=(site/page).read_text(encoding='utf-8'); parsed=Page(body)
+    assert len(parsed.ids)==len(set(parsed.ids)), page
+    assert len(re.findall(r'<a lang="[^"]+"',body))==33, page
+    nav=re.search(r'<nav class="ig-mobile-nav"[^>]*>(.*?)</nav>',body)
+    assert nav and len(re.findall(r'<a href=',nav.group(1)))==5,page
+    assert 'viewport-fit=cover' in body,page
+assert 'ig-clear-search' in academy and 'ig-clear-search' in js
+assert 'el.hidden=!match' in js and 'topics+=count' in js
+assert 'safe-area-inset-bottom' in css and 'safe-area-inset-bottom' in (site/'study.css').read_text(encoding='utf-8')
+print('Persistent mobile navigation and topic filtering structural checks passed.')
