@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "priority": "islamglobal",
   "reference": "vaultaglobal",
   "locales": [
@@ -611,5 +611,6 @@
     "privacy_safe_analytics",
     "production_and_rollback"
   ],
-  "full_target_list_status": "not_recovered"
+  "full_target_list_status": "recovered_from_user_message",
+  "target_manifest": "portfolio/target-sites.json"
 }
