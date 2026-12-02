@@ -13,7 +13,9 @@ class Audit(HTMLParser):
             assert a['id'] not in self.ids, 'Duplicate ID'; self.ids.add(a['id'])
         if tag=='a' and a.get('href','').startswith('#'): self.refs.append(a['href'][1:])
         if tag in ('script','link') and ('src' in a or 'href' in a):
-            ref=a.get('src',a.get('href')); assert ref in ('app.js','style.css'), 'External dependency'
+            ref=a.get('src',a.get('href'))
+            if tag=='link' and a.get('rel')=='canonical': assert ref=='https://neuropediaglobal.onrender.com/'
+            else: assert ref in ('app.js','style.css'), 'External dependency'
         if tag=='button' and 'disabled' in a:self.buttons+=1
 html=(p/'public/index.html').read_text()
 a=Audit();a.feed(html)
@@ -33,3 +35,8 @@ assert all(v not in js for v in ('localStorage','sessionStorage','indexedDB','in
 import re
 assert set(re.findall(r"\$\('([^']+)'\)",js))<=a.ids, 'JS references missing HTML element'
 print('PASS: static structure, catalog counts, internal anchors, security and privacy gates; browser interaction testing is separate.')
+
+assert len(d['condition_guides'])==22 and len(d['academy_modules'])==12
+assert sum(x['topic_specific'] for x in d['condition_guides'])==16
+assert 'id="share-copy"' in html and 'id="academy"' in html
+assert 'navigator.share' in js
