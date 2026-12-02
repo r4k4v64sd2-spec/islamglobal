@@ -444,31 +444,31 @@
     },
     {
       "topic": "Multiple sclerosis",
-      "url": "https://www.ninds.nih.gov/publications?page=3",
-      "organization": "NINDS",
-      "learning_prompt_en": "Find the multiple sclerosis patient publication in this collection.",
-      "learning_prompt_tr": "Bu koleksiyonda multipl skleroz hasta rehberini bulun.",
-      "topic_specific": false,
+      "url": "https://medlineplus.gov/multiplesclerosis.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Explore multiple sclerosis and its effects on the central nervous system.",
+      "learning_prompt_tr": "Multipl sklerozu ve merkezi sinir sistemi üzerindeki etkilerini araştırın.",
+      "topic_specific": true,
       "checked_at": "2026-12-02",
       "clinical_review": "pending"
     },
     {
       "topic": "Migraine",
-      "url": "https://www.ninds.nih.gov/health-information/patient-caregiver-education",
-      "organization": "NINDS",
-      "learning_prompt_en": "Explore headache and migraine resources; headache types differ.",
-      "learning_prompt_tr": "Baş ağrısı ve migren kaynaklarını araştırın; baş ağrısı türleri farklıdır.",
-      "topic_specific": false,
+      "url": "https://medlineplus.gov/migraine.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Explore migraine symptoms, including attacks without headache.",
+      "learning_prompt_tr": "Baş ağrısı olmadan da görülebilen migren belirtilerini araştırın.",
+      "topic_specific": true,
       "checked_at": "2026-12-02",
       "clinical_review": "pending"
     },
     {
       "topic": "Substance use disorders",
-      "url": "https://www.nimh.nih.gov/health/topics/",
-      "organization": "NIMH",
-      "learning_prompt_en": "Find resources on substance use and co-occurring mental health conditions.",
-      "learning_prompt_tr": "Madde kullanımı ve eşlik eden ruh sağlığı sorunlarına ilişkin kaynakları bulun.",
-      "topic_specific": false,
+      "url": "https://www.medlineplus.gov/ency/article/001522.htm",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn about substance use disorders and professional support.",
+      "learning_prompt_tr": "Madde kullanım bozukluklarını ve uzman desteğini öğrenin.",
+      "topic_specific": true,
       "checked_at": "2026-12-02",
       "clinical_review": "pending"
     },
@@ -544,11 +544,11 @@
     },
     {
       "topic": "Dyslexia",
-      "url": "https://www.ninds.nih.gov/health-information/patient-caregiver-education",
-      "organization": "NINDS",
-      "learning_prompt_en": "Explore developmental learning resources; this topic needs a dedicated reference.",
-      "learning_prompt_tr": "Gelişimsel öğrenme kaynaklarını araştırın; bu konuya özel kaynak incelemesi bekliyor.",
-      "topic_specific": false,
+      "url": "https://www.medlineplus.gov/ency/article/001406.htm",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn about dyslexia and developmental reading difficulties.",
+      "learning_prompt_tr": "Disleksi ve gelişimsel okuma güçlüklerini öğrenin.",
+      "topic_specific": true,
       "checked_at": "2026-12-02",
       "clinical_review": "pending"
     },
@@ -564,11 +564,11 @@
     },
     {
       "topic": "Huntington's disease",
-      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics",
-      "organization": "NINDS",
-      "learning_prompt_en": "Explore inherited neurological conditions; a dedicated article is pending.",
-      "learning_prompt_tr": "Kalıtsal nörolojik durumları araştırın; konuya özel makale bekliyor.",
-      "topic_specific": false,
+      "url": "https://medlineplus.gov/huntingtonsdisease.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Explore Huntington disease and its inherited nature.",
+      "learning_prompt_tr": "Huntington hastalığını ve kalıtsal niteliğini araştırın.",
+      "topic_specific": true,
       "checked_at": "2026-12-02",
       "clinical_review": "pending"
     },
@@ -584,11 +584,11 @@
     },
     {
       "topic": "Traumatic brain injury",
-      "url": "https://www.ninds.nih.gov/publications?page=4",
-      "organization": "NINDS",
-      "learning_prompt_en": "Find the traumatic brain injury patient publication in this collection.",
-      "learning_prompt_tr": "Bu koleksiyonda travmatik beyin hasarı hasta rehberini bulun.",
-      "topic_specific": false,
+      "url": "https://medlineplus.gov/traumaticbraininjury.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn about traumatic brain injury and why prompt medical assessment matters.",
+      "learning_prompt_tr": "Travmatik beyin hasarını ve hızlı tıbbi değerlendirmenin önemini öğrenin.",
+      "topic_specific": true,
       "checked_at": "2026-12-02",
       "clinical_review": "pending"
     }
@@ -667,5 +667,5 @@
       "Bilgilendirilmiş onamı ve nörobilimin sorumlu yorumlanmasını araştırın."
     ]
   ],
-  "version": "1.1"
+  "version": "1.2"
 }
