@@ -28,3 +28,6 @@ let qi=0;function showQuestion(){const q=quiz[qi];$('question').textContent=q[la
 $('quiz-next').addEventListener('click',()=>{qi=(qi+1)%quiz.length;showQuestion()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){resetReaction();pause()}});
 setLanguage('en');memory();
+const shareUrl='https://neuropediaglobal.onrender.com/';
+$('share-copy').addEventListener('click',async()=>{try{if(!navigator.clipboard)throw Error('clipboard unavailable');await navigator.clipboard.writeText(shareUrl);$('share-status').textContent=tx('Link copied.','Bağlantı kopyalandı.')}catch{$('share-status').textContent=tx('Copy the visible link manually.','Görünen bağlantıyı elle kopyalayın.')}});
+$('share-native').addEventListener('click',async()=>{if(!navigator.share){$('share-status').textContent=tx('Use the copy link or social links.','Bağlantıyı kopyalayın veya sosyal bağlantıları kullanın.');return}try{await navigator.share({title:'NeuroPediaGlobal',text:tx('Open neuroscience learning preview','Açık nörobilim eğitim önizlemesi'),url:shareUrl})}catch(e){if(e.name!=='AbortError')$('share-status').textContent=tx('Sharing unavailable.','Paylaşım kullanılamıyor.')}});
