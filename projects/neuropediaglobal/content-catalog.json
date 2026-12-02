@@ -1,0 +1,374 @@
+{
+  "regions": [
+    [
+      "Frontal lobe",
+      "Frontal lob",
+      "Planning, voluntary movement and aspects of language.",
+      "Planlama, istemli hareket ve dilin bazı işlevleri."
+    ],
+    [
+      "Parietal lobe",
+      "Parietal lob",
+      "Integrates body sensation and spatial information.",
+      "Beden duyularını ve mekânsal bilgileri bütünleştirir."
+    ],
+    [
+      "Temporal lobe",
+      "Temporal lob",
+      "Hearing, language and memory networks.",
+      "İşitme, dil ve bellek ağlarında görev alır."
+    ],
+    [
+      "Occipital lobe",
+      "Oksipital lob",
+      "Visual processing.",
+      "Görsel bilginin işlenmesinde görev alır."
+    ],
+    [
+      "Cerebellum",
+      "Beyincik",
+      "Movement coordination, timing and learning.",
+      "Hareket koordinasyonu, zamanlama ve öğrenmeye katkı sağlar."
+    ],
+    [
+      "Brainstem",
+      "Beyin sapı",
+      "Connects the brain and spinal cord; regulates vital functions.",
+      "Beyin ile omuriliği bağlar; yaşamsal işlevlerin düzenlenmesine katılır."
+    ],
+    [
+      "Hippocampus",
+      "Hipokampus",
+      "Important for forming new declarative memories.",
+      "Yeni bildirimsel anıların oluşumunda önemlidir."
+    ],
+    [
+      "Amygdala",
+      "Amigdala",
+      "Participates in emotional learning and salience.",
+      "Duygusal öğrenme ve önem atfetmede görev alır."
+    ],
+    [
+      "Thalamus",
+      "Talamus",
+      "Relays and regulates information across brain networks.",
+      "Beyin ağları arasında bilginin iletilmesi ve düzenlenmesine katılır."
+    ]
+  ],
+  "conditions": [
+    [
+      "Alzheimer's disease",
+      "Alzheimer hastalığı",
+      0
+    ],
+    [
+      "Parkinson's disease",
+      "Parkinson hastalığı",
+      0
+    ],
+    [
+      "Depression",
+      "Depresyon",
+      1
+    ],
+    [
+      "Anxiety disorders",
+      "Kaygı bozuklukları",
+      1
+    ],
+    [
+      "PTSD",
+      "Travma sonrası stres bozukluğu",
+      1
+    ],
+    [
+      "Epilepsy",
+      "Epilepsi",
+      0
+    ],
+    [
+      "Stroke",
+      "İnme",
+      0
+    ],
+    [
+      "Multiple sclerosis",
+      "Multipl skleroz",
+      0
+    ],
+    [
+      "Migraine",
+      "Migren",
+      0
+    ],
+    [
+      "Substance use disorders",
+      "Madde kullanım bozuklukları",
+      1
+    ],
+    [
+      "Insomnia",
+      "Uykusuzluk",
+      0
+    ],
+    [
+      "ADHD",
+      "DEHB",
+      1
+    ],
+    [
+      "OCD",
+      "OKB",
+      1
+    ],
+    [
+      "Bipolar disorder",
+      "Bipolar bozukluk",
+      1
+    ],
+    [
+      "Schizophrenia",
+      "Şizofreni",
+      1
+    ],
+    [
+      "Autism",
+      "Otizm",
+      1
+    ],
+    [
+      "Tourette syndrome",
+      "Tourette sendromu",
+      0
+    ],
+    [
+      "Dyslexia",
+      "Disleksi",
+      0
+    ],
+    [
+      "ALS",
+      "ALS",
+      0
+    ],
+    [
+      "Huntington's disease",
+      "Huntington hastalığı",
+      0
+    ],
+    [
+      "Dementia",
+      "Demans",
+      0
+    ],
+    [
+      "Traumatic brain injury",
+      "Travmatik beyin hasarı",
+      0
+    ]
+  ],
+  "chemistry": [
+    [
+      "Dopamine",
+      "Dopamin",
+      "Movement, learning and motivation",
+      "Hareket, öğrenme ve motivasyon"
+    ],
+    [
+      "Serotonin",
+      "Serotonin",
+      "Multiple functions, including sleep and mood regulation",
+      "Uyku ve duygu durumu dahil birçok işlev"
+    ],
+    [
+      "GABA",
+      "GABA",
+      "Major inhibitory transmitter in the adult central nervous system",
+      "Erişkin merkezi sinir sisteminde temel inhibitör iletici"
+    ],
+    [
+      "Glutamate",
+      "Glutamat",
+      "Major excitatory transmitter",
+      "Temel uyarıcı iletici"
+    ],
+    [
+      "Acetylcholine",
+      "Asetilkolin",
+      "Attention, memory and neuromuscular signaling",
+      "Dikkat, bellek ve sinir-kas iletimi"
+    ],
+    [
+      "Norepinephrine",
+      "Noradrenalin",
+      "Arousal and attention",
+      "Uyanıklık ve dikkat"
+    ],
+    [
+      "Endorphins",
+      "Endorfinler",
+      "Endogenous opioid peptides involved in pain regulation",
+      "Ağrı düzenlemesine katılan endojen opioid peptitler"
+    ],
+    [
+      "Oxytocin",
+      "Oksitosin",
+      "Hormonal and neural signaling; context-dependent social effects",
+      "Hormonal ve sinirsel sinyalleşme; bağlama bağlı sosyal etkiler"
+    ],
+    [
+      "Melatonin",
+      "Melatonin",
+      "Hormone involved in circadian timing",
+      "Sirkadiyen zamanlamada görev alan hormon"
+    ],
+    [
+      "BDNF",
+      "BDNF",
+      "Neurotrophic protein involved in neuronal function and plasticity",
+      "Sinir hücresi işlevi ve plastisite ile ilişkili nörotrofik protein"
+    ],
+    [
+      "Anandamide",
+      "Anandamid",
+      "Endocannabinoid signaling",
+      "Endokannabinoid sinyalleşme"
+    ],
+    [
+      "Histamine",
+      "Histamin",
+      "Wakefulness and other signaling functions",
+      "Uyanıklık ve diğer sinyal işlevleri"
+    ],
+    [
+      "Adenosine",
+      "Adenozin",
+      "Sleep pressure and cellular signaling",
+      "Uyku baskısı ve hücresel sinyalleşme"
+    ],
+    [
+      "Vasopressin",
+      "Vazopressin",
+      "Water balance and neural signaling",
+      "Su dengesi ve sinirsel sinyalleşme"
+    ],
+    [
+      "Substance P",
+      "P maddesi",
+      "Neuropeptide involved in pain signaling",
+      "Ağrı sinyallerine katılan nöropeptit"
+    ],
+    [
+      "Neuropeptide Y",
+      "Nöropeptit Y",
+      "Appetite and stress-related signaling",
+      "İştah ve stresle ilişkili sinyalleşme"
+    ],
+    [
+      "Endocannabinoids",
+      "Endokannabinoidler",
+      "Lipid signaling molecules",
+      "Lipit sinyal molekülleri"
+    ],
+    [
+      "Cortisol",
+      "Kortizol",
+      "Hormone involved in stress and metabolism",
+      "Stres ve metabolizma ile ilişkili hormon"
+    ],
+    [
+      "Dynorphin",
+      "Dinorfin",
+      "Endogenous opioid peptide signaling",
+      "Endojen opioid peptit sinyalleşmesi"
+    ],
+    [
+      "Orexin",
+      "Oreksin",
+      "Wakefulness and sleep regulation",
+      "Uyanıklık ve uyku düzenlemesi"
+    ]
+  ],
+  "books": [
+    [
+      "The Brain That Changes Itself",
+      "Norman Doidge"
+    ],
+    [
+      "The Body Keeps the Score",
+      "Bessel van der Kolk"
+    ],
+    [
+      "Why We Sleep",
+      "Matthew Walker"
+    ],
+    [
+      "Spark",
+      "John J. Ratey"
+    ],
+    [
+      "Altered Traits",
+      "Daniel Goleman & Richard Davidson"
+    ],
+    [
+      "Thinking, Fast and Slow",
+      "Daniel Kahneman"
+    ],
+    [
+      "Behave",
+      "Robert Sapolsky"
+    ],
+    [
+      "The Man Who Mistook His Wife for a Hat",
+      "Oliver Sacks"
+    ],
+    [
+      "Incognito",
+      "David Eagleman"
+    ],
+    [
+      "The Tell-Tale Brain",
+      "V. S. Ramachandran"
+    ],
+    [
+      "Descartes' Error",
+      "Antonio Damasio"
+    ],
+    [
+      "Consciousness Explained",
+      "Daniel Dennett"
+    ]
+  ],
+  "sources": [
+    [
+      "NIH · Brain Basics",
+      "https://www.ninds.nih.gov/health-information/public-education/brain-basics"
+    ],
+    [
+      "NIH · Brain Education Resources",
+      "https://www.ninds.nih.gov/health-information/public-education/brain-education-resources"
+    ],
+    [
+      "NIMH · Health Topics",
+      "https://www.nimh.nih.gov/health/topics"
+    ],
+    [
+      "NIMH · OCD",
+      "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd"
+    ],
+    [
+      "NINDS · Patient & Caregiver Education",
+      "https://www.ninds.nih.gov/health-information/patient-caregiver-education"
+    ],
+    [
+      "PubMed",
+      "https://pubmed.ncbi.nlm.nih.gov/"
+    ]
+  ],
+  "review": "editorial_draft_not_clinician_reviewed",
+  "date": "2026-12-02",
+  "locales": [
+    "en",
+    "tr"
+  ]
+}
