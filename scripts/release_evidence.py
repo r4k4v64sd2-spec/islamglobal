@@ -1,0 +1,88 @@
+"""Structural, read-only release evidence gate. Not scholarly or security certification."""
+from pathlib import Path
+import json
+import re
+import unicodedata
+from datetime import date
+
+ROOT=Path(__file__).resolve().parents[1]
+def read(path):
+    return json.loads((ROOT/path).read_text(encoding="utf-8"))
+def check(condition,message):
+    if not condition:
+        raise ValueError(message)
+def text(v):
+    return isinstance(v,str) and bool(v.strip())
+def https(v):
+    return isinstance(v,str) and v.startswith("https://") and " " not in v
+def normalized(v):
+    return unicodedata.normalize("NFKC",v).casefold().strip()
+
+def validate(q,catalog,curriculum):
+    tasks=q["epics"]+q["islam_areas"]+q["vaulta_modules"]+q["crypto_profiles"]
+    ids=[t["id"] for t in tasks]
+    check(len(ids)==len(set(ids)),"Duplicate task ID")
+    check(len(q["epics"])>=13 and len(q["islam_areas"])>=44 and len(q["vaulta_modules"])>=50,"Required work packages lost")
+    byid={t["id"]:t for t in tasks}
+    states=set(q["workflow"]["states"])
+    for t in tasks:
+        check(t["status"] in states,t["id"]+": invalid status")
+        check(t["priority"] in {"P0","P1","P2","P3"},t["id"]+": invalid priority")
+        check(all(d in byid and d!=t["id"] for d in t.get("depends_on",[])),t["id"]+": missing or self dependency")
+        if "parent" in t:
+            check(t["parent"] in byid and t["parent"]!=t["id"],t["id"]+": invalid parent")
+        if t["status"]=="blocked":
+            check(text(t.get("blocker")),t["id"]+": blocked without reason")
+        if t["status"]=="done":
+            # A human-reviewed evidence record is a separate release gate, not a claim made by CI.
+            r=t.get("completion",{})
+            check(all(text(r.get(k)) for k in ("scope","reviewer","review_date","test_summary","rollback_note")),t["id"]+": missing completion record")
+            check(all(https(r.get(k)) for k in ("source_url","change_url","test_url")),t["id"]+": missing evidence links")
+            try:
+                date.fromisoformat(r["review_date"])
+            except (KeyError,ValueError,TypeError):
+                raise ValueError(t["id"]+": invalid review date")
+            check(r.get("production_status") in {"verified","not_applicable"},t["id"]+": production status missing")
+            check(https(r.get("production_url")) if r["production_status"]=="verified" else text(r.get("production_explanation")),t["id"]+": production evidence missing")
+            check(all(byid[d]["status"]=="done" for d in t.get("depends_on",[])),t["id"]+": dependency incomplete")
+            check(all(x["status"]=="done" for x in tasks if x.get("parent")==t["id"]),t["id"]+": child task incomplete")
+            check(all(x.get("status")=="verified" for x in t.get("checkpoints",[])),t["id"]+": checkpoint incomplete")
+    visited=set()
+    active=set()
+    def visit(k):
+        check(k not in active,"Circular dependency: "+k)
+        if k in visited: return
+        active.add(k)
+        for d in byid[k].get("depends_on",[]): visit(d)
+        active.remove(k)
+        visited.add(k)
+    for k in ids: visit(k)
+    profiles=q["crypto_profiles"]
+    assets=catalog["assets"]
+    a_ids=[a["id"] for a in assets]
+    p_ids=[p["profile"] for p in profiles]
+    check(len(a_ids)==len(set(a_ids)) and len(p_ids)==len(set(p_ids)) and len(p_ids)>=150 and set(p_ids)==set(a_ids),"Catalog/profile mismatch")
+    modules=[m["id"] for m in q["common_modules"]]
+    check(len(modules)==len(set(modules)) and len(modules)>=50,"Common module inventory incomplete")
+    amap={a["id"]:a for a in assets}
+    for p in profiles:
+        a=amap[p["profile"]]
+        check(p["url"]==a["primary"] and p["hosting"]==a["hosting"],p["id"]+": stale catalog mapping")
+        check(set(p["required_module_ids"])==set(modules) and len(p["required_module_ids"])==len(modules),p["id"]+": incomplete module coverage")
+        if p["status"]=="done":
+            m=p.get("module_evidence",{})
+            check(set(m)==set(modules),p["id"]+": module evidence missing")
+            for key,v in m.items():
+                check(v.get("status") in {"verified","not_applicable"},p["id"]+":"+key+": invalid result")
+                check(https(v.get("source_url")) and text(v.get("evidence")) if v["status"]=="verified" else text(v.get("reason")),p["id"]+":"+key+": no evidence")
+    areas=curriculum["areas"]
+    check(len({a["id"] for a in areas})==len(areas)>=44,"Curriculum area inventory lost")
+    check(len(q["islam_areas"])==len(areas),"Islam area task count mismatch")
+    for a in areas:
+        names=[normalized(s) for s in a["topics"]]
+        check(all(names) and len(names)==len(set(names)),str(a["id"])+": empty or duplicate topic")
+    counts={s:sum(t["status"]==s for t in tasks) for s in sorted(states)}
+    return {"task_count":len(tasks),"status_counts":counts,"fully_closed_percent":round(100*counts.get("done",0)/len(tasks),2),"crypto_profiles":len(profiles),"planned_module_checks":len(profiles)*len(modules),"islam_topics":sum(len(a["topics"]) for a in areas),"scope":"Structural gate only; no external evidence or human identity certified"}
+
+if __name__=="__main__":
+    print(json.dumps(validate(read("portfolio/work-queue.json"),read("portfolio/research-catalog-v2.json"),read("site/curriculum.json")),ensure_ascii=False,indent=2))
