@@ -18,6 +18,7 @@ on:
       - 'site/dinle.html'
       - 'scripts/check_flagship_design.py'
       - 'scripts/check_browser.mjs'
+      - 'scripts/check_audio_logic.mjs'
       - 'site/locale.html'
       - 'site/locale.js'
       - 'site/locales/**'
@@ -59,6 +60,7 @@ jobs:
       - run: python3 scripts/check_flagship_design.py
       - run: node scripts/check_discovery.mjs
       - run: node --check site/academy.js
+      - run: node scripts/check_audio_logic.mjs
       - run: node --check site/study.js
       - run: node --check site/locale.js
       - name: Install pinned browser and accessibility tools
