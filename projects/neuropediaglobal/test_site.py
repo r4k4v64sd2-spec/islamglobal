@@ -37,6 +37,11 @@ assert set(re.findall(r"\$\('([^']+)'\)",js))<=a.ids, 'JS references missing HTM
 print('PASS: static structure, catalog counts, internal anchors, security and privacy gates; browser interaction testing is separate.')
 
 assert len(d['condition_guides'])==22 and len(d['academy_modules'])==12
-assert sum(x['topic_specific'] for x in d['condition_guides'])==16
+assert sum(x['topic_specific'] for x in d['condition_guides'])==22
 assert 'id="share-copy"' in html and 'id="academy"' in html
 assert 'navigator.share' in js
+
+assert 'name="referrer" content="no-referrer"' in html
+assert 'id="privacy"' in html
+assert all(x['clinical_review']=='pending' for x in d['condition_guides'])
+assert all(x['url'].startswith('https://') for x in d['condition_guides'])
