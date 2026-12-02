@@ -1,9 +1,9 @@
 {
-  "version": 1,
+  "version": 2,
   "scope": "Exact 148 additional site names from user's latest list, excluding previously existing BTC, ETH, Vaulta and IslamGlobal.",
   "target": 148,
-  "registered": 49,
-  "not_created": 99,
+  "registered": 113,
+  "not_created": 35,
   "assets": [
     {
       "order": 1,
@@ -15,7 +15,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usdtglobal/",
+      "deployment_slug": "usdtglobal"
     },
     {
       "order": 2,
@@ -27,7 +29,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bnbglobal/",
+      "deployment_slug": "bnbglobal"
     },
     {
       "order": 3,
@@ -39,7 +43,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usdcglobal/",
+      "deployment_slug": "usdcglobal"
     },
     {
       "order": 4,
@@ -51,7 +57,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xrpglobal/",
+      "deployment_slug": "xrpglobal"
     },
     {
       "order": 5,
@@ -63,7 +71,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/solglobal/",
+      "deployment_slug": "solglobal"
     },
     {
       "order": 6,
@@ -75,7 +85,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/trxglobal/",
+      "deployment_slug": "trxglobal"
     },
     {
       "order": 7,
@@ -87,7 +99,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/hypeglobal/",
+      "deployment_slug": "hypeglobal"
     },
     {
       "order": 8,
@@ -99,7 +113,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/zecglobal/",
+      "deployment_slug": "zecglobal"
     },
     {
       "order": 9,
@@ -111,7 +127,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/dogeglobal/",
+      "deployment_slug": "dogeglobal"
     },
     {
       "order": 10,
@@ -123,7 +141,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/leoglobal/",
+      "deployment_slug": "leoglobal"
     },
     {
       "order": 11,
@@ -135,7 +155,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xmrglobal/",
+      "deployment_slug": "xmrglobal"
     },
     {
       "order": 12,
@@ -147,7 +169,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/linkglobal/",
+      "deployment_slug": "linkglobal"
     },
     {
       "order": 13,
@@ -159,7 +183,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/adaglobal/",
+      "deployment_slug": "adaglobal"
     },
     {
       "order": 14,
@@ -171,7 +197,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usdeglobal/",
+      "deployment_slug": "usdeglobal"
     },
     {
       "order": 15,
@@ -183,7 +211,9 @@
       "platform": "pages",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xlmglobal/",
+      "deployment_slug": "xlmglobal"
     },
     {
       "order": 16,
@@ -195,7 +225,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/daiglobal/",
+      "deployment_slug": "daiglobal"
     },
     {
       "order": 17,
@@ -207,7 +239,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bchglobal/",
+      "deployment_slug": "bchglobal"
     },
     {
       "order": 18,
@@ -219,7 +253,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/nearglobal/",
+      "deployment_slug": "nearglobal"
     },
     {
       "order": 19,
@@ -231,7 +267,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ltcglobal/",
+      "deployment_slug": "ltcglobal"
     },
     {
       "order": 20,
@@ -243,7 +281,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/uniglobal/",
+      "deployment_slug": "uniglobal"
     },
     {
       "order": 21,
@@ -255,7 +295,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ccglobal/",
+      "deployment_slug": "ccglobal"
     },
     {
       "order": 22,
@@ -267,7 +309,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/avaxglobal/",
+      "deployment_slug": "avaxglobal"
     },
     {
       "order": 23,
@@ -279,7 +323,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/gramglobal/",
+      "deployment_slug": "gramglobal"
     },
     {
       "order": 24,
@@ -291,7 +337,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/rlusdglobal/",
+      "deployment_slug": "rlusdglobal"
     },
     {
       "order": 25,
@@ -303,7 +351,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/suiglobal/",
+      "deployment_slug": "suiglobal"
     },
     {
       "order": 26,
@@ -315,7 +365,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xautglobal/",
+      "deployment_slug": "xautglobal"
     },
     {
       "order": 27,
@@ -327,7 +379,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usdgglobal/",
+      "deployment_slug": "usdgglobal"
     },
     {
       "order": 28,
@@ -339,7 +393,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usd1global/",
+      "deployment_slug": "usd1global"
     },
     {
       "order": 29,
@@ -351,7 +407,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pyusdglobal/",
+      "deployment_slug": "pyusdglobal"
     },
     {
       "order": 30,
@@ -363,7 +421,9 @@
       "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/hbarglobal/",
+      "deployment_slug": "hbarglobal"
     },
     {
       "order": 31,
@@ -375,7 +435,9 @@
       "platform": "workers",
       "identity_note": "Official reference excerpts reviewed; exact contract and on-chain identity still pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/shibglobal/",
+      "deployment_slug": "shibglobal"
     },
     {
       "order": 32,
@@ -387,7 +449,9 @@
       "platform": "workers",
       "identity_note": "Official reference excerpts reviewed; exact contract and on-chain identity still pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/taoglobal/",
+      "deployment_slug": "taoglobal"
     },
     {
       "order": 33,
@@ -399,7 +463,9 @@
       "platform": "workers",
       "identity_note": "Official reference excerpts reviewed; exact contract and on-chain identity still pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/croglobal/",
+      "deployment_slug": "croglobal"
     },
     {
       "order": 34,
@@ -411,7 +477,9 @@
       "platform": "workers",
       "identity_note": "Official reference excerpts reviewed; exact contract and on-chain identity still pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/okbglobal/",
+      "deployment_slug": "okbglobal"
     },
     {
       "order": 35,
@@ -423,31 +491,37 @@
       "platform": "workers",
       "identity_note": "Official reference excerpts reviewed; exact contract and on-chain identity still pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/qntglobal/",
+      "deployment_slug": "qntglobal"
     },
     {
       "order": 36,
       "requested_id": "mglobal",
       "requested_symbol": "M",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://mglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/mglobal/",
+      "deployment_slug": "mglobal"
     },
     {
       "order": 37,
       "requested_id": "uglobal",
       "requested_symbol": "U",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://uglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/uglobal/",
+      "deployment_slug": "uglobal"
     },
     {
       "order": 38,
@@ -459,7 +533,9 @@
       "platform": "workers",
       "identity_note": "Official reference excerpts reviewed; exact contract and on-chain identity still pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/paxgglobal/",
+      "deployment_slug": "paxgglobal"
     },
     {
       "order": 39,
@@ -471,7 +547,9 @@
       "platform": "workers",
       "identity_note": "Official reference excerpts reviewed; exact contract and on-chain identity still pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/aaveglobal/",
+      "deployment_slug": "aaveglobal"
     },
     {
       "order": 40,
@@ -483,7 +561,9 @@
       "platform": "workers",
       "identity_note": "Primary reference excerpts reviewed; exact contract and on-chain identity pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usddglobal/",
+      "deployment_slug": "usddglobal"
     },
     {
       "order": 41,
@@ -495,19 +575,23 @@
       "platform": "workers",
       "identity_note": "Primary reference excerpts reviewed; exact contract and on-chain identity pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/enaglobal/",
+      "deployment_slug": "enaglobal"
     },
     {
       "order": 42,
       "requested_id": "pepeglobal",
       "requested_symbol": "PEPE",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://pepeglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pepeglobal/",
+      "deployment_slug": "pepeglobal"
     },
     {
       "order": 43,
@@ -519,43 +603,51 @@
       "platform": "workers",
       "identity_note": "Primary reference excerpts reviewed; exact contract and on-chain identity pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ondoglobal/",
+      "deployment_slug": "ondoglobal"
     },
     {
       "order": 44,
       "requested_id": "asterglobal",
       "requested_symbol": "ASTER",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://asterglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/asterglobal/",
+      "deployment_slug": "asterglobal"
     },
     {
       "order": 45,
       "requested_id": "pumpglobal",
       "requested_symbol": "PUMP",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://pumpglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pumpglobal/",
+      "deployment_slug": "pumpglobal"
     },
     {
       "order": 46,
       "requested_id": "jstglobal",
       "requested_symbol": "JST",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://jstglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/jstglobal/",
+      "deployment_slug": "jstglobal"
     },
     {
       "order": 47,
@@ -567,7 +659,9 @@
       "platform": "workers",
       "identity_note": "Official project references reviewed; mainnet chain ID and latest block observed through one RPC on 2026-12-02. Holder identity and cross-source validation pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/mntglobal/",
+      "deployment_slug": "mntglobal"
     },
     {
       "order": 48,
@@ -579,19 +673,23 @@
       "platform": "workers",
       "identity_note": "Primary reference excerpts reviewed; exact contract and on-chain identity pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/skyglobal/",
+      "deployment_slug": "skyglobal"
     },
     {
       "order": 49,
       "requested_id": "vvvglobal",
       "requested_symbol": "VVV",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://vvvglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/vvvglobal/",
+      "deployment_slug": "vvvglobal"
     },
     {
       "order": 50,
@@ -603,7 +701,9 @@
       "platform": "workers",
       "identity_note": "Official reference excerpts reviewed; exact contract and on-chain identity still pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/dotglobal/",
+      "deployment_slug": "dotglobal"
     },
     {
       "order": 51,
@@ -615,19 +715,23 @@
       "platform": "workers",
       "identity_note": "Primary reference excerpts reviewed; exact contract and on-chain identity pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/icpglobal/",
+      "deployment_slug": "icpglobal"
     },
     {
       "order": 52,
       "requested_id": "bgbglobal",
       "requested_symbol": "BGB",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://bgbglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bgbglobal/",
+      "deployment_slug": "bgbglobal"
     },
     {
       "order": 53,
@@ -639,7 +743,9 @@
       "platform": "workers",
       "identity_note": "Primary reference excerpts reviewed; exact contract and on-chain identity pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/morphoglobal/",
+      "deployment_slug": "morphoglobal"
     },
     {
       "order": 54,
@@ -651,7 +757,9 @@
       "platform": "workers",
       "identity_note": "Primary reference excerpts reviewed; exact contract and on-chain identity pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/wldglobal/",
+      "deployment_slug": "wldglobal"
     },
     {
       "order": 55,
@@ -663,55 +771,65 @@
       "platform": "workers",
       "identity_note": "Primary reference excerpts reviewed; exact contract and on-chain identity pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/etcglobal/",
+      "deployment_slug": "etcglobal"
     },
     {
       "order": 56,
       "requested_id": "pieverseglobal",
       "requested_symbol": "PIEVERSE",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://pieverseglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pieverseglobal/",
+      "deployment_slug": "pieverseglobal"
     },
     {
       "order": 57,
       "requested_id": "nightglobal",
       "requested_symbol": "NIGHT",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://nightglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/nightglobal/",
+      "deployment_slug": "nightglobal"
     },
     {
       "order": 58,
       "requested_id": "zroglobal",
       "requested_symbol": "ZRO",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://zroglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/zroglobal/",
+      "deployment_slug": "zroglobal"
     },
     {
       "order": 59,
       "requested_id": "kcsglobal",
       "requested_symbol": "KCS",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://kcsglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/kcsglobal/",
+      "deployment_slug": "kcsglobal"
     },
     {
       "order": 60,
@@ -723,7 +841,9 @@
       "platform": "workers",
       "identity_note": "Official project references reviewed; mainnet chain ID and latest block observed through one RPC on 2026-12-02. Holder identity and cross-source validation pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/arbglobal/",
+      "deployment_slug": "arbglobal"
     },
     {
       "order": 61,
@@ -735,631 +855,737 @@
       "platform": "workers",
       "identity_note": "Official project references reviewed; mainnet chain ID and latest block observed through one RPC on 2026-12-02. Holder identity and cross-source validation pending.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/polglobal/",
+      "deployment_slug": "polglobal"
     },
     {
       "order": 62,
       "requested_id": "jupglobal",
       "requested_symbol": "JUP",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://jupglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/jupglobal/",
+      "deployment_slug": "jupglobal"
     },
     {
       "order": 63,
       "requested_id": "gtglobal",
       "requested_symbol": "GT",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://gtglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/gtglobal/",
+      "deployment_slug": "gtglobal"
     },
     {
       "order": 64,
       "requested_id": "algoglobal",
       "requested_symbol": "ALGO",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://algoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/algoglobal/",
+      "deployment_slug": "algoglobal"
     },
     {
       "order": 65,
       "requested_id": "kasglobal",
       "requested_symbol": "KAS",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://kasglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/kasglobal/",
+      "deployment_slug": "kasglobal"
     },
     {
       "order": 66,
       "requested_id": "litglobal",
       "requested_symbol": "LIT",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://litglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/litglobal/",
+      "deployment_slug": "litglobal"
     },
     {
       "order": 67,
       "requested_id": "renderglobal",
       "requested_symbol": "RENDER",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://renderglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/renderglobal/",
+      "deployment_slug": "renderglobal"
     },
     {
       "order": 68,
       "requested_id": "atomglobal",
       "requested_symbol": "ATOM",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://atomglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/atomglobal/",
+      "deployment_slug": "atomglobal"
     },
     {
       "order": 69,
       "requested_id": "injglobal",
       "requested_symbol": "INJ",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://injglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/injglobal/",
+      "deployment_slug": "injglobal"
     },
     {
       "order": 70,
       "requested_id": "xdcglobal",
       "requested_symbol": "XDC",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://xdcglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xdcglobal/",
+      "deployment_slug": "xdcglobal"
     },
     {
       "order": 71,
       "requested_id": "piglobal",
       "requested_symbol": "PI",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://piglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/piglobal/",
+      "deployment_slug": "piglobal"
     },
     {
       "order": 72,
       "requested_id": "stxglobal",
       "requested_symbol": "STX",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://stxglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/stxglobal/",
+      "deployment_slug": "stxglobal"
     },
     {
       "order": 73,
       "requested_id": "cakeglobal",
       "requested_symbol": "CAKE",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://cakeglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/cakeglobal/",
+      "deployment_slug": "cakeglobal"
     },
     {
       "order": 74,
       "requested_id": "tusdglobal",
       "requested_symbol": "TUSD",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://tusdglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/tusdglobal/",
+      "deployment_slug": "tusdglobal"
     },
     {
       "order": 75,
       "requested_id": "币安人生global",
       "requested_symbol": "币安人生",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://bianrenshengglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": "ASCII slug or IDNA domain required; preserve requested name as display label"
+      "domain_constraint": "ASCII slug or IDNA domain required; preserve requested name as display label",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bianrenshengglobal/",
+      "deployment_slug": "bianrenshengglobal"
     },
     {
       "order": 76,
       "requested_id": "dashglobal",
       "requested_symbol": "DASH",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://dashglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/dashglobal/",
+      "deployment_slug": "dashglobal"
     },
     {
       "order": 77,
       "requested_id": "filglobal",
       "requested_symbol": "FIL",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://filglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/filglobal/",
+      "deployment_slug": "filglobal"
     },
     {
       "order": 78,
       "requested_id": "ethfiglobal",
       "requested_symbol": "ETHFI",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://ethfiglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ethfiglobal/",
+      "deployment_slug": "ethfiglobal"
     },
     {
       "order": 79,
       "requested_id": "eurcglobal",
       "requested_symbol": "EURC",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://eurcglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/eurcglobal/",
+      "deployment_slug": "eurcglobal"
     },
     {
       "order": 80,
       "requested_id": "flrglobal",
       "requested_symbol": "FLR",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://flrglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/flrglobal/",
+      "deployment_slug": "flrglobal"
     },
     {
       "order": 81,
       "requested_id": "stableglobal",
       "requested_symbol": "STABLE",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://stableglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/stableglobal/",
+      "deployment_slug": "stableglobal"
     },
     {
       "order": 82,
       "requested_id": "vetglobal",
       "requested_symbol": "VET",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://vetglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/vetglobal/",
+      "deployment_slug": "vetglobal"
     },
     {
       "order": 83,
       "requested_id": "nexoglobal",
       "requested_symbol": "NEXO",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://nexoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/nexoglobal/",
+      "deployment_slug": "nexoglobal"
     },
     {
       "order": 84,
       "requested_id": "wlfiglobal",
       "requested_symbol": "WLFI",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://wlfiglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/wlfiglobal/",
+      "deployment_slug": "wlfiglobal"
     },
     {
       "order": 85,
       "requested_id": "pythglobal",
       "requested_symbol": "PYTH",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://pythglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pythglobal/",
+      "deployment_slug": "pythglobal"
     },
     {
       "order": 86,
       "requested_id": "rayglobal",
       "requested_symbol": "RAY",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://rayglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/rayglobal/",
+      "deployment_slug": "rayglobal"
     },
     {
       "order": 87,
       "requested_id": "aptglobal",
       "requested_symbol": "APT",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://aptglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/aptglobal/",
+      "deployment_slug": "aptglobal"
     },
     {
       "order": 88,
       "requested_id": "ffglobal",
       "requested_symbol": "FF",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://ffglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ffglobal/",
+      "deployment_slug": "ffglobal"
     },
     {
       "order": 89,
       "requested_id": "tiaglobal",
       "requested_symbol": "TIA",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://tiaglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/tiaglobal/",
+      "deployment_slug": "tiaglobal"
     },
     {
       "order": 90,
       "requested_id": "aeroglobal",
       "requested_symbol": "AERO",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://aeroglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/aeroglobal/",
+      "deployment_slug": "aeroglobal"
     },
     {
       "order": 91,
       "requested_id": "kiteglobal",
       "requested_symbol": "KITE",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://kiteglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/kiteglobal/",
+      "deployment_slug": "kiteglobal"
     },
     {
       "order": 92,
       "requested_id": "fetglobal",
       "requested_symbol": "FET",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://fetglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/fetglobal/",
+      "deployment_slug": "fetglobal"
     },
     {
       "order": 93,
       "requested_id": "bttglobal",
       "requested_symbol": "BTT",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://bttglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bttglobal/",
+      "deployment_slug": "bttglobal"
     },
     {
       "order": 94,
       "requested_id": "seiglobal",
       "requested_symbol": "SEI",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://seiglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/seiglobal/",
+      "deployment_slug": "seiglobal"
     },
     {
       "order": 95,
       "requested_id": "bsvglobal",
       "requested_symbol": "BSV",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://bsvglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bsvglobal/",
+      "deployment_slug": "bsvglobal"
     },
     {
       "order": 96,
       "requested_id": "penguglobal",
       "requested_symbol": "PENGU",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://penguglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/penguglobal/",
+      "deployment_slug": "penguglobal"
     },
     {
       "order": 97,
       "requested_id": "fdusdglobal",
       "requested_symbol": "FDUSD",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://fdusdglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/fdusdglobal/",
+      "deployment_slug": "fdusdglobal"
     },
     {
       "order": 98,
       "requested_id": "crvglobal",
       "requested_symbol": "CRV",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://crvglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/crvglobal/",
+      "deployment_slug": "crvglobal"
     },
     {
       "order": 99,
       "requested_id": "sunglobal",
       "requested_symbol": "SUN",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://sunglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/sunglobal/",
+      "deployment_slug": "sunglobal"
     },
     {
       "order": 100,
       "requested_id": "spxglobal",
       "requested_symbol": "SPX",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://spxglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/spxglobal/",
+      "deployment_slug": "spxglobal"
     },
     {
       "order": 101,
       "requested_id": "luncglobal",
       "requested_symbol": "LUNC",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://luncglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/luncglobal/",
+      "deployment_slug": "luncglobal"
     },
     {
       "order": 102,
       "requested_id": "xtzglobal",
       "requested_symbol": "XTZ",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://xtzglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xtzglobal/",
+      "deployment_slug": "xtzglobal"
     },
     {
       "order": 103,
       "requested_id": "trumpglobal",
       "requested_symbol": "TRUMP",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://trumpglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/trumpglobal/",
+      "deployment_slug": "trumpglobal"
     },
     {
       "order": 104,
       "requested_id": "xplglobal",
       "requested_symbol": "XPL",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://xplglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xplglobal/",
+      "deployment_slug": "xplglobal"
     },
     {
       "order": 105,
       "requested_id": "virtualglobal",
       "requested_symbol": "VIRTUAL",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://virtualglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/virtualglobal/",
+      "deployment_slug": "virtualglobal"
     },
     {
       "order": 106,
       "requested_id": "gnoglobal",
       "requested_symbol": "GNO",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://gnoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/gnoglobal/",
+      "deployment_slug": "gnoglobal"
     },
     {
       "order": 107,
       "requested_id": "monglobal",
       "requested_symbol": "MON",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://monglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/monglobal/",
+      "deployment_slug": "monglobal"
     },
     {
       "order": 108,
       "requested_id": "strkglobal",
       "requested_symbol": "STRK",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://strkglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/strkglobal/",
+      "deployment_slug": "strkglobal"
     },
     {
       "order": 109,
       "requested_id": "telglobal",
       "requested_symbol": "TEL",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://telglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/telglobal/",
+      "deployment_slug": "telglobal"
     },
     {
       "order": 110,
       "requested_id": "pendleglobal",
       "requested_symbol": "PENDLE",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://pendleglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pendleglobal/",
+      "deployment_slug": "pendleglobal"
     },
     {
       "order": 111,
       "requested_id": "beamglobal",
       "requested_symbol": "BEAM",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://beamglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/beamglobal/",
+      "deployment_slug": "beamglobal"
     },
     {
       "order": 112,
       "requested_id": "ldoglobal",
       "requested_symbol": "LDO",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://ldoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ldoglobal/",
+      "deployment_slug": "ldoglobal"
     },
     {
       "order": 113,
       "requested_id": "runeglobal",
       "requested_symbol": "RUNE",
       "asset_identity_verified": false,
-      "publication": "not_created",
-      "url": null,
-      "platform": null,
+      "publication": "registered",
+      "url": "https://runeglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/runeglobal/",
+      "deployment_slug": "runeglobal"
     },
     {
       "order": 114,
@@ -1371,7 +1597,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bonkglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 115,
@@ -1383,7 +1611,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/imxglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 116,
@@ -1395,7 +1625,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/sentglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 117,
@@ -1407,7 +1639,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/kaiaglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 118,
@@ -1419,7 +1653,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/dcrglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 119,
@@ -1431,7 +1667,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/compglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 120,
@@ -1443,7 +1681,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/grtglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 121,
@@ -1455,7 +1695,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/nftglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 122,
@@ -1467,7 +1709,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/cfxglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 123,
@@ -1479,7 +1723,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/soonglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 124,
@@ -1491,7 +1737,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/opglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 125,
@@ -1503,7 +1751,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/zbcnglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 126,
@@ -1515,7 +1765,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/flokiglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 127,
@@ -1527,7 +1779,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/jasmyglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 128,
@@ -1539,7 +1793,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/gominingglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 129,
@@ -1551,7 +1807,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/arglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 130,
@@ -1563,7 +1821,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/iotaglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 131,
@@ -1575,7 +1835,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/aktglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 132,
@@ -1587,7 +1849,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ensglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 133,
@@ -1599,7 +1863,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/capglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 134,
@@ -1611,7 +1877,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/kmnoglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 135,
@@ -1623,7 +1891,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/zamaglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 136,
@@ -1635,7 +1905,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/vsnglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 137,
@@ -1647,7 +1919,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/wifglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 138,
@@ -1659,7 +1933,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/thetaglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 139,
@@ -1671,7 +1947,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/twtglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 140,
@@ -1683,7 +1961,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/mxglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 141,
@@ -1695,7 +1975,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/fluidglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 142,
@@ -1707,7 +1989,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/jtoglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 143,
@@ -1719,7 +2003,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/tracglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 144,
@@ -1731,7 +2017,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xcnglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 145,
@@ -1743,7 +2031,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/sglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 146,
@@ -1755,7 +2045,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/axsglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 147,
@@ -1767,7 +2059,9 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/cvxglobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     },
     {
       "order": 148,
@@ -1779,7 +2073,12 @@
       "platform": null,
       "identity_note": "Resolve official project, chain/contract and canonical market identifier before data publication.",
       "quality_gates": "pending",
-      "domain_constraint": null
+      "domain_constraint": null,
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/managlobal/",
+      "shared_homepage_verified_at": "2026-12-02"
     }
-  ]
+  ],
+  "shared_homepages_verified": 35,
+  "independent_host_pending": 35,
+  "coverage_note": "113 independently registered targets; the 35 remaining targets have individually checked shared-worker homepages. Independent registration and shared routes are not counted twice. Feature completeness, identities and translations remain unverified."
 }
