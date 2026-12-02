@@ -6,6 +6,7 @@ import json
 import pathlib
 import re
 import urllib.request
+import urllib.parse
 from html.parser import HTMLParser
 
 ORIGIN = "https://fda7e1fb.islamglobal.pages.dev"
@@ -17,9 +18,14 @@ ASSETS = {"brand.webp": "image/webp", "icon-192.png": "image/png",
           "status.json": "json"}
 LIMIT = 4 * 1024 * 1024
 
-class NoRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, *args, **kwargs):
-        raise ValueError("Unexpected redirect")
+class ArchiveRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        # Only the observed legacy curriculum redirect is allowed.
+        expected = ORIGIN + "/curriculum-legacy"
+        target = urllib.parse.urlsplit(newurl)
+        if req.full_url != expected or target.scheme != "https" or target.netloc != "a4ede886.islamglobal.pages.dev" or target.path not in ("", "/") or target.query or target.fragment not in ("", "curriculum"):
+            raise ValueError("Unexpected redirect")
+        return super().redirect_request(req, fp, code, msg, headers, urllib.parse.urlunsplit((target.scheme, target.netloc, "/", "", "")))
 
 class Guide(HTMLParser):
     def __init__(self):
@@ -44,9 +50,10 @@ def recover(item, out):
     row = {"path": path, "source": ORIGIN + "/" + path, "recovered": False}
     try:
         req = urllib.request.Request(row["source"], headers={"User-Agent":"IslamGlobalArchiveRecovery/1.0"})
-        with urllib.request.build_opener(NoRedirect()).open(req, timeout=15) as r:
+        with urllib.request.build_opener(ArchiveRedirect()).open(req, timeout=15) as r:
             if r.status != 200:
                 raise ValueError("Unexpected status")
+            row["final_url"] = r.geturl()
             ctype = r.headers.get("Content-Type", "").lower()
             if mime not in ctype:
                 raise ValueError("Unexpected content type: " + ctype)
@@ -61,7 +68,9 @@ def recover(item, out):
                 raise ValueError("Guide validation failed")
             target += ".html"
         elif mime == "text/html":
-            raw.decode("utf-8")
+            decoded = raw.decode("utf-8")
+            if path == "curriculum-legacy" and not (re.search(r"""id=['"]curriculum['"]""", decoded, re.I) and re.search(r"<title[^>]*>[^<]*ISLAMGLOBAL", decoded, re.I)):
+                raise ValueError("Archived curriculum identity not verified")
             target += ".html"
         elif mime == "json":
             json.loads(raw)
