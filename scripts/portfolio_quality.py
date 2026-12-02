@@ -34,13 +34,15 @@ class SameOrigin(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 
 def validate():
-    assert len(REG["projects"])==19
-    assert len({p["id"] for p in REG["projects"]})==19
+    assert len(REG["projects"])==34
+    assert len({p["id"] for p in REG["projects"]})==34
     assert len(REG["locales"])==len(set(REG["locales"]))==33
     assert REG["projects"][0]["id"]==REG["priority"]=="islamglobal"
     assert REG["reference"]=="vaultaglobal"
     for p in REG["projects"]:
-        assert p["url"]=="https://"+p["id"]+".pages.dev/"
+        assert p["platform"] in {"pages", "workers"}
+        suffix = ".pages.dev/" if p["platform"] == "pages" else ".kmh-intelligence.workers.dev/"
+        assert p["url"] == "https://"+p["id"]+suffix
         assert len(p["topics"])>=6
         assert p["locale_verification"]=="pending"
     q=Page()

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "priority": "islamglobal",
   "reference": "vaultaglobal",
   "locales": [
@@ -51,7 +51,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "partial_recovered",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "vaultaglobal",
@@ -68,7 +69,8 @@
       "source_status": "repository_present",
       "legacy_aliases": [
         "https://kmh-intelligence.pages.dev/"
-      ]
+      ],
+      "platform": "pages"
     },
     {
       "id": "btcglobal",
@@ -83,7 +85,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "ethglobal",
@@ -98,7 +101,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "bnbglobal",
@@ -113,7 +117,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "solglobal",
@@ -128,7 +133,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "xrpglobal",
@@ -143,7 +149,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "trxglobal",
@@ -158,7 +165,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "adaglobal",
@@ -173,7 +181,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "linkglobal",
@@ -188,7 +197,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "xlmglobal",
@@ -203,7 +213,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "dogeglobal",
@@ -218,7 +229,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "xmrglobal",
@@ -233,7 +245,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "zecglobal",
@@ -248,7 +261,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "hypeglobal",
@@ -263,7 +277,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "leoglobal",
@@ -278,7 +293,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "usdtglobal",
@@ -293,7 +309,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "usdcglobal",
@@ -308,7 +325,8 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "platform": "pages"
     },
     {
       "id": "usdeglobal",
@@ -320,6 +338,247 @@
         "Karşı taraf riski",
         "İtfa",
         "Peg"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "platform": "pages"
+    },
+    {
+      "id": "avaxglobal",
+      "url": "https://avaxglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Avalanche konsensüsü",
+        "L1 ağları ve C-Chain",
+        "Validatör ve staking",
+        "Arz ve ücret yakımı",
+        "Köprü ve likidite",
+        "Ağ güvenliği"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "bchglobal",
+      "url": "https://bchglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "UTXO",
+        "Proof of Work",
+        "Madencilik ve hash gücü",
+        "Arz",
+        "Ödeme kullanımı",
+        "CashTokens"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "ccglobal",
+      "url": "https://ccglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Canton Network kimlik doğrulaması",
+        "Kurumsal ağ ve izinler",
+        "Gizlilik sınırları",
+        "Token ve ücret ekonomisi",
+        "Uygulama ve katılımcılar",
+        "Resmî kaynak doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "daiglobal",
+      "url": "https://daiglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "DAI kontrat ve ağ ayrımı",
+        "Teminat türleri",
+        "Sky geçişi",
+        "Peg ve likidite",
+        "Tasfiye ve oracle",
+        "Yönetişim"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "gramglobal",
+      "url": "https://gramglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Token kimliği ve kontrat doğrulaması",
+        "TON ile ilişki iddiası",
+        "Arz",
+        "Likidite",
+        "İhraççı ve güvenlik",
+        "Holder kapsamı"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "hbarglobal",
+      "url": "https://hbarglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Hashgraph",
+        "Governing Council",
+        "Arz ve treasury",
+        "Staking ve node",
+        "Consensus Service",
+        "Token Service"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "ltcglobal",
+      "url": "https://ltcglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Scrypt madenciliği",
+        "Halving ve arz",
+        "UTXO",
+        "MWEB gizlilik sınırları",
+        "Ödemeler",
+        "Hash gücü"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "nearglobal",
+      "url": "https://nearglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Sharding",
+        "Validatör ve staking",
+        "Arz ve ücret",
+        "Chain abstraction",
+        "Akıllı sözleşmeler",
+        "Köprü güvenliği"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "pyusdglobal",
+      "url": "https://pyusdglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "İhraççı ve düzenleme",
+        "Rezerv beyanları",
+        "Kontrat ve ağ ayrımı",
+        "Mint/burn",
+        "Peg ve likidite",
+        "İtfa ve saklama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "rlusdglobal",
+      "url": "https://rlusdglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "İhraççı ve düzenleme",
+        "Rezerv beyanları",
+        "XRPL ve Ethereum ayrımı",
+        "Mint/burn",
+        "Peg ve likidite",
+        "İtfa"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "suiglobal",
+      "url": "https://suiglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Object modeli",
+        "Move sözleşmeleri",
+        "Validatörler",
+        "Arz açılımı",
+        "DeFi ve likidite",
+        "Güvenlik"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "uniglobal",
+      "url": "https://uniglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Uniswap sürümleri",
+        "Likidite havuzları",
+        "Yönetişim",
+        "UNI arzı",
+        "Ücret ve gelir",
+        "Akıllı sözleşme riskleri"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "usd1global",
+      "url": "https://usd1global.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "İhraççı kimliği",
+        "Rezerv ve doğrulama",
+        "Ağ ve kontrat ayrımı",
+        "Mint/burn",
+        "Peg ve likidite",
+        "İtfa koşulları"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "usdgglobal",
+      "url": "https://usdgglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "İhraççı ve düzenleme",
+        "Rezerv raporları",
+        "Ağ ve kontrat ayrımı",
+        "Mint/burn",
+        "Peg ve likidite",
+        "İtfa koşulları"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "xautglobal",
+      "url": "https://xautglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Altın saklama ve mülkiyet",
+        "Bar ve rezerv kanıtı",
+        "İhraç ve itfa",
+        "Kontrat ve ağ ayrımı",
+        "Altın fiyatı ve prim",
+        "Saklama ve hukuki risk"
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
@@ -335,5 +594,22 @@
     "all_33_locales_verified",
     "mobile_accessibility_verified",
     "production_release_verified"
-  ]
+  ],
+  "target_new_sites": 148,
+  "legacy_sites": 5,
+  "inventory_evidence": "Cloudflare project and script list 2026-12-02; Workers public reachability requires probe",
+  "release_gates": [
+    "source_recovered",
+    "unique_curriculum",
+    "verified_primary_sources",
+    "live_data_provenance",
+    "top100_methodology_or_documented_limitation",
+    "dated_news_and_counterevidence",
+    "security_accessibility",
+    "33_locales_native_review",
+    "upper_left_selector_browser_test",
+    "privacy_safe_analytics",
+    "production_and_rollback"
+  ],
+  "full_target_list_status": "not_recovered"
 }
