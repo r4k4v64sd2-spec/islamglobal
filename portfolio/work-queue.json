@@ -133,9 +133,43 @@
       "repo": "r4k4v64sd2-spec/vaulta-intelligence",
       "scope": "A/BOX/V/BRAM farklı blok; tethertether USDT aynı blok çelişkisi; XSAT arz/sıralama; USDT/USDC exSat hassasiyet; Alcor sıralama; EOS/CHEX tek kaynak; native RAM adaptörü. EOSEyes, iki RPC ve indexer kanıtını ayrı tut.",
       "acceptance": "Her 12 varlık için blok, sözleşme, kesin integer, arz sınırı ve kaynak testleri; çelişkili veri karantina; gerçek kapsam gösterimi; 333 eksikse partial.",
-      "status": "open",
-      "evidence": [],
-      "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/19"
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/pull/21",
+          "commit": "ee29bf04ed2550d44015a4cda53657f82e5581a8",
+          "detail": "Legacy A archive replaced Math.round with strict atomic-unit conversion, rejected zero and negative update block; 3 regression cases added. CI underway, no deploy."
+        }
+      ],
+      "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/19",
+      "checkpoints": [
+        {
+          "name": "12 varlık ve legacy arşiv kodu teşhisi",
+          "status": "verified"
+        },
+        {
+          "name": "Kesin atomik birim doğrulaması ve taslak PR",
+          "status": "verified"
+        },
+        {
+          "name": "CI ve insan incelemesi",
+          "status": "pending"
+        },
+        {
+          "name": "XSAT, USDT/USDC, EOS/CHEX kaynak uyuşmazlıkları",
+          "status": "pending"
+        },
+        {
+          "name": "Native RAM adaptörü",
+          "status": "pending"
+        },
+        {
+          "name": "Canlı üretim doğrulaması",
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "GW-003",
