@@ -1,0 +1,1226 @@
+{
+  "status": "draft_not_for_publication",
+  "date": "2026-12-02",
+  "basis": "User-supplied Marifetullah-centered outline; numbered citations supplied without bibliography. Editorial paraphrases, not verified lessons.",
+  "baseline": {
+    "curriculum_blob": "dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f",
+    "areas": 44,
+    "topics": 418
+  },
+  "architecture": "Cross-cutting navigational index; do not replace or duplicate existing 44 areas. Topic-level equivalence review required. Proposed distinct critical history submodule MAR-11; not occult practice.",
+  "opening_framework": [
+    "Three muarrifs attributed to Nursi; original work locator pending",
+    "Four Quranic aims in Nursi's interpretation; not exclusive universal classification",
+    "Four existential questions (source heading says three); exact attribution pending",
+    "Marifetullah as foundation of knowledge; quotation and locator pending"
+  ],
+  "sections": [
+    {
+      "id": "MAR-00",
+      "source_section": 0,
+      "title": {
+        "tr": "Usûl: Bilgi nasıl bilinir?",
+        "ar": "المنهج وأصول المعرفة"
+      },
+      "mapped_area_ids": [
+        40,
+        11,
+        9,
+        31,
+        6,
+        1
+      ],
+      "topics": [
+        {
+          "id": "MAR-00-01",
+          "source_section": "0.1",
+          "title_tr": "Vahiy, akıl, duyu ve kişisel tecrübenin delil değeri",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-00-02",
+          "source_section": "0.2",
+          "title_tr": "Mânâ-yı harfî ve mânâ-yı ismî",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-00-03",
+          "source_section": "0.3",
+          "title_tr": "Taklidî ve tahkikî iman",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-00-04",
+          "source_section": "0.4",
+          "title_tr": "Temsil ve temsilin sınırları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-00-05",
+          "source_section": "0.5",
+          "title_tr": "Âfâkî ve enfüsî tefekkür",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-00-06",
+          "source_section": "0.6",
+          "title_tr": "İlimlerin klasik tasnifleri",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-00-07",
+          "source_section": "0.7",
+          "title_tr": "Rivayet ve keşif iddialarının denetimi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-00-08",
+          "source_section": "0.8",
+          "title_tr": "Osmanlıca, Arapça ve Farsça terimler",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-01",
+      "source_section": 1,
+      "title": {
+        "tr": "Mârifetullah",
+        "ar": "معرفة الله"
+      },
+      "mapped_area_ids": [
+        1,
+        2,
+        3,
+        4,
+        19
+      ],
+      "topics": [
+        {
+          "id": "MAR-01-01",
+          "source_section": "1.1",
+          "title_tr": "Mârifet kavramının bağlama göre tanımı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-01-02",
+          "source_section": "1.2",
+          "title_tr": "Mârifetü’n-nefs ve mârifetü’l-âlem; meşhur sözlerin tahrici",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-01-03",
+          "source_section": "1.3",
+          "title_tr": "Rububiyet, ulûhiyet ve ubudiyet",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-01-04",
+          "source_section": "1.4",
+          "title_tr": "Esmâ, cemâl, celâl, kemâl; vâhidiyet, ehadiyet, şüûnât",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-01-05",
+          "source_section": "1.5",
+          "title_tr": "Zât, sıfat, fiil ve tekvin tartışmaları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-01-06",
+          "source_section": "1.6",
+          "title_tr": "İlme’l-yakîn, ayne’l-yakîn, hakka’l-yakîn",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-01-07",
+          "source_section": "1.7",
+          "title_tr": "Acz, fakr, şefkat, tefekkür ve şükür",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-01-08",
+          "source_section": "1.8",
+          "title_tr": "Cibril hadisi ve ihsan",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-01-09",
+          "source_section": "1.9",
+          "title_tr": "Marifet, muhabbet, rıza ve kulluk",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-02",
+      "source_section": 2,
+      "title": {
+        "tr": "Kur’an ve ilimleri",
+        "ar": "القرآن وعلومه"
+      },
+      "mapped_area_ids": [
+        5,
+        6,
+        7,
+        11,
+        24
+      ],
+      "topics": [
+        {
+          "id": "MAR-02-01",
+          "source_section": "2.1",
+          "title_tr": "Vahyin mahiyeti, cem, yedi harf ve kıraat ayrımı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-02-02",
+          "source_section": "2.2",
+          "title_tr": "İ’câz, nazım, beyan ve tekrar",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-02-03",
+          "source_section": "2.3",
+          "title_tr": "İşârî tefsir ve sınırları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-02-04",
+          "source_section": "2.4",
+          "title_tr": "Nursî’nin Kur’an maksatları tasnifi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-02-05",
+          "source_section": "2.5",
+          "title_tr": "Sûre ve temel âyetler arasında konu bağlantıları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-02-06",
+          "source_section": "2.6",
+          "title_tr": "Manevî tefsir geleneği ve kaynakları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-02-07",
+          "source_section": "2.7",
+          "title_tr": "Meal, tefsir ve yorum yöntemleri",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-02-08",
+          "source_section": "2.8",
+          "title_tr": "İşârâtü’l-İ’câz",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-03",
+      "source_section": 3,
+      "title": {
+        "tr": "Nübüvvet ve sünnet",
+        "ar": "النبوة والسنة"
+      },
+      "mapped_area_ids": [
+        21,
+        22,
+        10,
+        8,
+        9,
+        23,
+        3
+      ],
+      "topics": [
+        {
+          "id": "MAR-03-01",
+          "source_section": "3.1",
+          "title_tr": "Nübüvvet delilleri",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-03-02",
+          "source_section": "3.2",
+          "title_tr": "Peygamber sıfatları ve ismet tartışmaları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-03-03",
+          "source_section": "3.3",
+          "title_tr": "Mucizât-ı Ahmediye ve rivayet tenkidi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-03-04",
+          "source_section": "3.4",
+          "title_tr": "Hudeybiye ve Veda Hutbesi kaynakları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-03-05",
+          "source_section": "3.5",
+          "title_tr": "Sünnet-i Seniyye: On Birinci Lem’a",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-03-06",
+          "source_section": "3.6",
+          "title_tr": "Hadis usulü ve şerh geleneği",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-03-07",
+          "source_section": "3.7",
+          "title_tr": "Yirmi Dördüncü Söz, Üçüncü Dal: hadis yorumunda on iki asıl",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-03-08",
+          "source_section": "3.8",
+          "title_tr": "Sahâbe, Ehl-i beyt ve aşere-i mübeşşere",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-04",
+      "source_section": 4,
+      "title": {
+        "tr": "İman esasları ve kelâm",
+        "ar": "أصول الدين وعلم الكلام"
+      },
+      "mapped_area_ids": [
+        3,
+        2,
+        43,
+        13,
+        37,
+        40
+      ],
+      "topics": [
+        {
+          "id": "MAR-04-01",
+          "source_section": "4.1",
+          "title_tr": "Hudûs, imkân, nizam, fıtrat ve temânu delilleri",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-04-02",
+          "source_section": "4.2",
+          "title_tr": "Hakikî ve zâhirî tevhid; Âyetü’l-Kübrâ",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-04-03",
+          "source_section": "4.3",
+          "title_tr": "Melek, cin, ruh, Levh-i Mahfuz ve gayb kavramları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-04-04",
+          "source_section": "4.4",
+          "title_tr": "İlâhî kitaplara iman",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-04-05",
+          "source_section": "4.5",
+          "title_tr": "Kader, kazâ, cüz’î irade, ecel ve rızık",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-04-06",
+          "source_section": "4.6",
+          "title_tr": "Haşir delilleri, sem’iyyât, rü’yetullah ve şefaat",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-04-07",
+          "source_section": "4.7",
+          "title_tr": "İman-amel, büyük günah ve tekfir sınırları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-04-08",
+          "source_section": "4.8",
+          "title_tr": "Kelâm ekolleri ve tarihî fırkalar",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-04-09",
+          "source_section": "4.9",
+          "title_tr": "Ahir zaman rivayetleri ve tahric",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-05",
+      "source_section": 5,
+      "title": {
+        "tr": "Fıkıh ve amel",
+        "ar": "الفقه وأصوله"
+      },
+      "mapped_area_ids": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        26,
+        30,
+        32,
+        33,
+        34,
+        44
+      ],
+      "topics": [
+        {
+          "id": "MAR-05-01",
+          "source_section": "5.1",
+          "title_tr": "İbadet, adak, yemin ve ruhsatlar",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-05-02",
+          "source_section": "5.2",
+          "title_tr": "Münâkehât, nafaka ve ferâiz",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-05-03",
+          "source_section": "5.3",
+          "title_tr": "Muâmelât; selem, mudârebe, sigorta ve dijital varlıklar",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-05-04",
+          "source_section": "5.4",
+          "title_tr": "Ukûbât ve tarihsel savaş hukuku: hukukî bağlam ve sivil koruma",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-05-05",
+          "source_section": "5.5",
+          "title_tr": "Usûl-i fıkıh; deliller ve mezhep yöntemleri",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-05-06",
+          "source_section": "5.6",
+          "title_tr": "Makâsıd ve zarûrât-ı hamse",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-05-07",
+          "source_section": "5.7",
+          "title_tr": "Nâzileler ve çağdaş tıbbî/teknolojik etik",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-05-08",
+          "source_section": "5.8",
+          "title_tr": "İbadet hikmeti ile fıkhî hükmün ayrımı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-06",
+      "source_section": 6,
+      "title": {
+        "tr": "İhsan, tasavvuf ve ahlâk",
+        "ar": "التصوف والأخلاق"
+      },
+      "mapped_area_ids": [
+        1,
+        19,
+        20,
+        18,
+        13,
+        24,
+        4
+      ],
+      "topics": [
+        {
+          "id": "MAR-06-01",
+          "source_section": "6.1",
+          "title_tr": "Şeriat, tarikat, hakikat, marifet tasnifi ve ihtilaflar",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-02",
+          "source_section": "6.2",
+          "title_tr": "Nefis mertebelerinin tasavvufî tasnifi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-03",
+          "source_section": "6.3",
+          "title_tr": "Letâif-i hamse ve farklı tasnifler",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-04",
+          "source_section": "6.4",
+          "title_tr": "Makamlar ve ahvâlin ayrımı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-05",
+          "source_section": "6.5",
+          "title_tr": "Kabz, bast, fenâ, bekâ, cem, fark, sekr ve sahv",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-06",
+          "source_section": "6.6",
+          "title_tr": "Murakabe, muhasebe, zikir, sohbet ve riyazet",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-07",
+          "source_section": "6.7",
+          "title_tr": "İhlâs, uhuvvet, iktisat, hilm ve istiğna",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-08",
+          "source_section": "6.8",
+          "title_tr": "Ucup, riya, haset, yeis ve vesvese",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-09",
+          "source_section": "6.9",
+          "title_tr": "Vahdet-i vücûd, vahdet-i şühûd ve âyân-ı sâbite",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-10",
+          "source_section": "6.10",
+          "title_tr": "Tarikatların tarihi, üveysîlik, rabıta ve istismar sınırları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-11",
+          "source_section": "6.11",
+          "title_tr": "Telvihât-ı Tis’a ve Nursî’nin yaklaşımı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-12",
+          "source_section": "6.12",
+          "title_tr": "İsm-i A’zam rivayetleri ve Otuzuncu Lem’a",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-06-13",
+          "source_section": "6.13",
+          "title_tr": "İnsan-ı kâmil, velâyet ve nübüvvet",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-07",
+      "source_section": 7,
+      "title": {
+        "tr": "İnsan ve nefis",
+        "ar": "الإنسان ومعرفة النفس"
+      },
+      "mapped_area_ids": [
+        19,
+        28,
+        31,
+        41,
+        42,
+        1
+      ],
+      "topics": [
+        {
+          "id": "MAR-07-01",
+          "source_section": "7.1",
+          "title_tr": "Ene ve Zerre: Otuzuncu Söz",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-07-02",
+          "source_section": "7.2",
+          "title_tr": "Ahsen-i takvim ve insanın sorumluluğu",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-07-03",
+          "source_section": "7.3",
+          "title_tr": "Akıl, kalb, ruh, nefis, hayal ve vehim kavramları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-07-04",
+          "source_section": "7.4",
+          "title_tr": "Emanet, imtihan, irade ve sorumluluk",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-07-05",
+          "source_section": "7.5",
+          "title_tr": "Gençlik, hastalık, yaşlılık, musibet ve ölüm risaleleri",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-07-06",
+          "source_section": "7.6",
+          "title_tr": "On Birinci Söz’de insanın gayeleri",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-07-07",
+          "source_section": "7.7",
+          "title_tr": "Günlük nefis muhasebesi; takıntıyı artırmayan uygulama",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-08",
+      "source_section": 8,
+      "title": {
+        "tr": "Kâinat ve bilim",
+        "ar": "الكون والآفاق"
+      },
+      "mapped_area_ids": [
+        36,
+        37,
+        38,
+        2,
+        1,
+        40
+      ],
+      "topics": [
+        {
+          "id": "MAR-08-01",
+          "source_section": "8.1",
+          "title_tr": "Âyetü’l-Kübrâ ve kâinat tefekkürü",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-08-02",
+          "source_section": "8.2",
+          "title_tr": "Zerreden galaksiye ölçekler; Hüve Nüktesi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-08-03",
+          "source_section": "8.3",
+          "title_tr": "Tabiat Risalesi, sebepler ve tesadüf",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-08-04",
+          "source_section": "8.4",
+          "title_tr": "Yirminci Söz’de fenler ve esmâ bağlantısı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-08-05",
+          "source_section": "8.5",
+          "title_tr": "Bilimsel yöntem, nedensellik, evrim ve metafizik ayrımı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-08-06",
+          "source_section": "8.6",
+          "title_tr": "Hikmet, gaye, kötülük problemi ve afetler",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-09",
+      "source_section": 9,
+      "title": {
+        "tr": "Tarih, toplum ve medeniyet",
+        "ar": "التاريخ والحضارة"
+      },
+      "mapped_area_ids": [
+        25,
+        34,
+        24,
+        35,
+        33,
+        26
+      ],
+      "topics": [
+        {
+          "id": "MAR-09-01",
+          "source_section": "9.1",
+          "title_tr": "İslam tarihinin dönemleri ve bölgesel çeşitlilik",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-09-02",
+          "source_section": "9.2",
+          "title_tr": "Hilafet, şûra, biat; adalet-i mahza ve izafiye",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-09-03",
+          "source_section": "9.3",
+          "title_tr": "Kerbelâ, fitne ve ittihad-ı İslâm",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-09-04",
+          "source_section": "9.4",
+          "title_tr": "Medrese, vakıf, hat, tezhip, ebru ve mimari; bilim tarihi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-09-05",
+          "source_section": "9.5",
+          "title_tr": "Modernite, sömürgecilik, oryantalizm ve İslamofobi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-09-06",
+          "source_section": "9.6",
+          "title_tr": "Toplumsal fıkıh ve insan hakları",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-09-07",
+          "source_section": "9.7",
+          "title_tr": "Hutbe-i Şâmiye: altı toplumsal sorun",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-10",
+      "source_section": 10,
+      "title": {
+        "tr": "Dua, vird ve günlük hayat",
+        "ar": "الدعاء والورد والأذكار"
+      },
+      "mapped_area_ids": [
+        18,
+        14,
+        19,
+        42,
+        41,
+        32,
+        31
+      ],
+      "topics": [
+        {
+          "id": "MAR-10-01",
+          "source_section": "10.1",
+          "title_tr": "Namaz tesbihatı; Cevşen, Delâilü’n-Nur ve Münâcâtü’l-Kur’an: kaynak ve sıhhat",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-10-02",
+          "source_section": "10.2",
+          "title_tr": "Dua çeşitleri ve kabulüne ilişkin deliller",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-10-03",
+          "source_section": "10.3",
+          "title_tr": "Tevbe, helalleşme ve hak iadesi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-10-04",
+          "source_section": "10.4",
+          "title_tr": "Rüya, istihare, tevessül, teberrük, keramet ve istidrac",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-10-05",
+          "source_section": "10.5",
+          "title_tr": "Doğum, isim verme, taziye ve kabir ziyareti",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-10-06",
+          "source_section": "10.6",
+          "title_tr": "Zaman, iktisat, dijital dikkat ve stres",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-11",
+      "source_section": 11,
+      "title": {
+        "tr": "Harf ve sayı gelenekleri: tarih ve eleştiri",
+        "ar": "علم الحروف والأعداد: دراسة تاريخية نقدية"
+      },
+      "mapped_area_ids": [
+        11,
+        40,
+        6,
+        43,
+        24
+      ],
+      "topics": [
+        {
+          "id": "MAR-11-01",
+          "source_section": "11.1",
+          "title_tr": "Ebced, hisâb-ı cümmel, cefr, hurûf, vefk ve havâs terminolojisi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-11-02",
+          "source_section": "11.2",
+          "title_tr": "Ebced-i kebîr ve bölgesel harf dizileri",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-11-03",
+          "source_section": "11.3",
+          "title_tr": "Harf ilimlerinin tarihî eserleri ve müellif nispeti",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-11-04",
+          "source_section": "11.4",
+          "title_tr": "Tarih düşürme, şiir ve alfabetik tasnif",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-11-05",
+          "source_section": "11.5",
+          "title_tr": "Gayb iddiası, kehanet ve ilmî sınırlar",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-11-06",
+          "source_section": "11.6",
+          "title_tr": "Sikke-i Tasdik-i Gaybî ve işârî yorumların tarihî bağlamı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-11-07",
+          "source_section": "11.7",
+          "title_tr": "Dokuzuncu Lem’a: cifr suiistimali uyarısı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-11-08",
+          "source_section": "11.8",
+          "title_tr": "Tevafuk, bağımsız delil, sayı örüntüsü ve seçilim yanlılığı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-12",
+      "source_section": 12,
+      "title": {
+        "tr": "Şüpheler ve itirazlar",
+        "ar": "الشبهات والردود"
+      },
+      "mapped_area_ids": [
+        35,
+        40,
+        28,
+        34,
+        3,
+        6,
+        9
+      ],
+      "topics": [
+        {
+          "id": "MAR-12-01",
+          "source_section": "12.1",
+          "title_tr": "Ateizm, deizm, agnostisizm, materyalizm, nihilizm ve pozitivizm",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-12-02",
+          "source_section": "12.2",
+          "title_tr": "Kötülük problemi, kader ve özgür irade",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-12-03",
+          "source_section": "12.3",
+          "title_tr": "Tarihselcilik, hadis eleştirisi ve bilimcilik",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-12-04",
+          "source_section": "12.4",
+          "title_tr": "Kadın, kölelik, savaş, irtidat ve çoğulculuk: tarih ve hukuk",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-12-05",
+          "source_section": "12.5",
+          "title_tr": "Vesvese, şüphe ve OKB ayrımı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-12-06",
+          "source_section": "12.6",
+          "title_tr": "Taassup, ifrat-tefrit ve grup aidiyeti",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-12-07",
+          "source_section": "12.7",
+          "title_tr": "Karşılaştırmalı dinler tarihi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    },
+    {
+      "id": "MAR-13",
+      "source_section": 13,
+      "title": {
+        "tr": "Kaynak haritası ve okuma programı",
+        "ar": "المصادر وخطة القراءة"
+      },
+      "mapped_area_ids": [
+        24,
+        31,
+        11,
+        19,
+        6
+      ],
+      "topics": [
+        {
+          "id": "MAR-13-01",
+          "source_section": "13.1",
+          "title_tr": "Risale-i Nur eserleri ve edisyon/fihrist haritası",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-13-02",
+          "source_section": "13.2",
+          "title_tr": "Klasik eserler: İhyâ, Kuşeyrî Risalesi, Hikem, Mârifetnâme, Mesnevî, Mektûbât ve diğerleri",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-13-03",
+          "source_section": "13.3",
+          "title_tr": "TDV ve diğer kurumsal bibliyografyaların kullanımı",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        },
+        {
+          "id": "MAR-13-04",
+          "source_section": "13.4",
+          "title_tr": "Kapsam, sıhhat, kaynak, ihtilaf ve telif denetimi",
+          "status": "needs_item_level_review",
+          "possible_overlap": true,
+          "arabic_title_status": "pending_editorial_translation"
+        }
+      ]
+    }
+  ],
+  "verified_reference_candidates": [
+    {
+      "id": "R1",
+      "title": "Mârifet — TDV",
+      "url": "https://islamansiklopedisi.org.tr/marifet",
+      "scope": "technical Sufi usage",
+      "author": "Süleyman Uludağ"
+    },
+    {
+      "id": "R2",
+      "title": "Ebced — TDV",
+      "url": "https://islamansiklopedisi.org.tr/ebced",
+      "scope": "historical letter-number notation",
+      "author": "Mustafa İsmet Uzun"
+    },
+    {
+      "id": "R3",
+      "title": "Cefr — TDV",
+      "url": "https://islamansiklopedisi.org.tr/cefr",
+      "scope": "historical claims and critique",
+      "author": "Metin Yurdagür"
+    },
+    {
+      "id": "R4",
+      "title": "On Birinci Lem’a",
+      "url": "https://risalekulliyati.com/diyanet/lem-alar/on-birinci-lem-a",
+      "scope": "digital text copy; edition and rights require review"
+    },
+    {
+      "id": "R5",
+      "title": "Dokuzuncu Lem’a",
+      "url": "https://risale.online/oku/lemalar/dokuzuncu-lem-a",
+      "scope": "digital text copy; corroborate edition and rights"
+    },
+    {
+      "id": "R6",
+      "title": "Dokuzuncu Lem’a parallel text",
+      "url": "https://www.erisale.com/tr/lemalar/dokuzuncu-lema-besinci-sual",
+      "scope": "parallel witness; URL path and displayed section differ; verify edition"
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "3.5 and 13.1",
+      "note": "Sünnet-i Seniyye is On Birinci Lem’a, not first.",
+      "refs": [
+        "R4"
+      ]
+    },
+    {
+      "scope": "1.1",
+      "note": "TDV definition is specifically tasavvuf terminology, not exhaustive Islamic epistemology.",
+      "refs": [
+        "R1"
+      ]
+    },
+    {
+      "scope": "11",
+      "note": "Ebced notation is distinct from divination. Cifr does not establish unseen knowledge or religious rulings; distinguish the historical claims and Nursi’s caution.",
+      "refs": [
+        "R2",
+        "R3",
+        "R5",
+        "R6"
+      ]
+    },
+    {
+      "scope": "0 and 13",
+      "note": "14 numbered sections 0–13, not 13; four questions listed under three. No universal completeness claim."
+    },
+    {
+      "scope": "6 and 13",
+      "note": "Review school-specific claims, seven-stage nafs taxonomy, references to Lem'a 2 and claims about tariqas; no blanket consensus."
+    },
+    {
+      "scope": "1.2",
+      "note": "Popular maxims not established as prophetic hadith without verified takhrij; do not infer theological truth from popularity."
+    }
+  ],
+  "release_gate": [
+    "Each source subsection mapped to existing content or new unique topic; manual semantic duplicate check",
+    "Original source/edition/locator, hadith grading, competing views, license and specialist review",
+    "Arabic subsection titles and translation by competent reviewer; RTL and accessibility",
+    "Reviewed content only via PR/CI and authorized production verification; no music playback or occult practice module"
+  ]
+}
