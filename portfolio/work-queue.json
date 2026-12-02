@@ -59,6 +59,26 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/pull/3",
           "commit": "89d7d7de0d8bed09169844f3266a7654e08b83d2",
           "detail": "Code and 3 regression tests authored; CI not confirmed; no deployment."
+        },
+        {
+          "date": "2026-12-02",
+          "type": "ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/46887121043",
+          "detail": "First CI failed pinned-SHA policy; fixed by pinning both actions to verified commit SHAs.",
+          "fix_commit": "bc822ba2e965c31d6eeaa9eca706af9a89938837",
+          "latest_ci": [
+            {
+              "id": 46887320159,
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "type": "cron",
+          "url": "https://global-research.kmh-intelligence.workers.dev/api/archive/status",
+          "detail": "D1 observed market and holders collector status at 13:00:37Z; market upstream_http_403, holders telglobal/polygon-pos unavailable, 0 rows. Cron execution confirmed, successful collection not confirmed."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1",
@@ -81,7 +101,8 @@
         },
         {
           "name": "Gerçek cron ve üretim doğrulaması",
-          "status": "pending"
+          "status": "pending",
+          "detail": "Cron status written, successful data acquisition pending (403 and holder unavailable)."
         }
       ]
     },
