@@ -1,0 +1,72 @@
+"""Read-only checks. Never infer translations or features from labels alone."""
+import concurrent.futures
+import json
+import pathlib
+import sys
+import urllib.parse
+import urllib.request
+from html.parser import HTMLParser
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+REG = json.loads((ROOT / "portfolio/registry.json").read_text(encoding="utf-8"))
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.langs=set()
+        self.lang_menu_marker=False
+        self.has_title=False
+        self.noindex=False
+    def handle_starttag(self, tag, attrs):
+        a=dict(attrs)
+        if tag=="title": self.has_title=True
+        if tag=="a" and a.get("lang"): self.langs.add(a["lang"])
+        if "ig-language" in a.get("class","").split() or a.get("id") in {"language-select","lang-select"}:
+            self.lang_menu_marker=True
+        if tag=="meta" and a.get("name","").lower()=="robots" and "noindex" in a.get("content","").lower():
+            self.noindex=True
+
+class SameOrigin(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        old=urllib.parse.urlsplit(req.full_url)
+        new=urllib.parse.urlsplit(newurl)
+        if new.scheme!="https" or new.netloc!=old.netloc:
+            raise ValueError("cross-origin redirect refused")
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
+
+def validate():
+    assert len(REG["projects"])==19
+    assert len({p["id"] for p in REG["projects"]})==19
+    assert len(REG["locales"])==len(set(REG["locales"]))==33
+    assert REG["projects"][0]["id"]==REG["priority"]=="islamglobal"
+    assert REG["reference"]=="vaultaglobal"
+    for p in REG["projects"]:
+        assert p["url"]=="https://"+p["id"]+".pages.dev/"
+        assert len(p["topics"])>=6
+        assert p["locale_verification"]=="pending"
+    q=Page()
+    q.feed('<title>Example</title><div class="ig-language"><a lang="tr">TR</a></div><meta name="robots" content="noindex">')
+    assert q.has_title and q.lang_menu_marker and q.langs=={"tr"} and q.noindex
+
+def probe(p):
+    row={"id":p["id"],"url":p["url"],"homepage_accessible":False,"language_links_observed":None,"all_33_translations_verified":None,"upper_left_position_verified":None}
+    try:
+        req=urllib.request.Request(p["url"], headers={"User-Agent":"GlobalProjectsQualityAudit/1.0"})
+        with urllib.request.build_opener(SameOrigin()).open(req,timeout=15) as r:
+            body=r.read(2*1024*1024)
+            q=Page()
+            q.feed(body.decode("utf-8",errors="replace"))
+            row.update(http_status=r.status,homepage_accessible=r.status==200 and q.has_title,language_links_observed=len(q.langs.intersection(REG["locales"])),language_menu_marker_observed=q.lang_menu_marker,noindex=q.noindex or "noindex" in r.headers.get("X-Robots-Tag","").lower(),https=True)
+    except Exception as e:
+        row["error"]=str(e)[:200]
+    return row
+
+if __name__=="__main__":
+    validate()
+    if "--live" not in sys.argv:
+        print("Registry and parser checks passed; no live checks performed.")
+        sys.exit(0)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        results=list(pool.map(probe,REG["projects"]))
+    count=sum(r["homepage_accessible"] for r in results)
+    print(json.dumps({"checked":len(results),"accessible":count,"homepage_access_percent":round(count*100/len(results),1),"overall_completion":None,"results":results},ensure_ascii=False,indent=2))
+    if count!=len(results): sys.exit(1)
