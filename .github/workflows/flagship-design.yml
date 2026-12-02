@@ -21,6 +21,12 @@ on:
       - 'site/locale.js'
       - 'site/locales/**'
       - 'site/languages.html'
+      - 'site/discover.html'
+      - 'site/robots.txt'
+      - 'site/sitemap.xml'
+      - 'site/llms.txt'
+      - 'site/_headers'
+      - 'scripts/check_discovery.mjs'
       - '.github/workflows/flagship-design.yml'
 permissions:
   contents: read
@@ -48,6 +54,7 @@ jobs:
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
       - run: python3 scripts/check_flagship_design.py
+      - run: node scripts/check_discovery.mjs
       - run: node --check site/academy.js
       - run: node --check site/study.js
       - run: node --check site/locale.js
