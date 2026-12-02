@@ -370,8 +370,16 @@
       "repo": "r4k4v64sd2-spec/islamglobal",
       "scope": "TR/EN tam olmayan kapsam, diğer 31 dil kısa rehber; Vaulta 2/34 tam ana etiket, diğerleri 10/56; GlobalWeb 33 etiket, müfredat TR. Sol üst dil seçici, RTL, klavye, mobil, düşük bant.",
       "acceptance": "Dil/anahtar/ders bazında gerçek çeviri oranı, uzman/çevirmen onayı; WCAG testleri; dinî metin ve çeviri lisansı; fallback açık.",
-      "status": "open",
-      "evidence": [],
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "b845cff2f16f01e6e84db6ddd04ec4dc5a602f33263f36aa135fd1723a62dfc8",
+          "detail": "IslamGlobal homepage, academy, Quran index, listening, Marifetullah and reading plan design. Source comparison retained 114 surah cards, 30 study cards, 365 reading days and their main source links. Exact-head CI 46916618889 and 46916618822 both success. Browser layout, keyboard interaction, accessibility, full translations, review and live deployment remain pending."
+        }
+      ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
     },
     {
