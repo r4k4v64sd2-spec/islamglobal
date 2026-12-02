@@ -1,0 +1,3 @@
+# Archived public asset recovery
+
+The fixed source is the original deployment `https://fda7e1fb.islamglobal.pages.dev`. The workflow attempts 31 draft language guides and nine legacy dependencies, preserving raw public bytes with SHA-256 provenance. It rejects redirects, unexpected MIME types, oversized responses and unexpected language/active content in guides. Files are quarantined in an artifact, not deployed or automatically copied into the repository. Review all HTML, JS, translations, licenses and interactive behavior before use. A recovered archive is not a recovered Worker source or a production approval. Partial recovery fails the job while preserving available files and the report. No payment or credentials are required by the recovery script.
