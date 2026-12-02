@@ -1,0 +1,500 @@
+{
+  "scope": "Six navigation labels per locale, editorial translation draft; no lesson or sacred-text translation",
+  "locales": [
+    {
+      "code": "tr",
+      "name": "Türkçe",
+      "direction": "ltr",
+      "labels": {
+        "language": "Dil",
+        "home": "Ana sayfa",
+        "quran": "Kur’ân",
+        "listen": "Dinle",
+        "academy": "Akademi",
+        "sources": "Kaynaklar"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "direction": "ltr",
+      "labels": {
+        "language": "Language",
+        "home": "Home",
+        "quran": "Quran",
+        "listen": "Listen",
+        "academy": "Academy",
+        "sources": "Sources"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "direction": "ltr",
+      "labels": {
+        "language": "Idioma",
+        "home": "Inicio",
+        "quran": "Corán",
+        "listen": "Escuchar",
+        "academy": "Academia",
+        "sources": "Fuentes"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ar",
+      "name": "العربية",
+      "direction": "rtl",
+      "labels": {
+        "language": "اللغة",
+        "home": "الرئيسية",
+        "quran": "القرآن الكريم",
+        "listen": "استماع",
+        "academy": "الأكاديمية",
+        "sources": "المصادر"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "fr",
+      "name": "Français",
+      "direction": "ltr",
+      "labels": {
+        "language": "Langue",
+        "home": "Accueil",
+        "quran": "Coran",
+        "listen": "Écouter",
+        "academy": "Académie",
+        "sources": "Sources"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "direction": "ltr",
+      "labels": {
+        "language": "Sprache",
+        "home": "Startseite",
+        "quran": "Koran",
+        "listen": "Anhören",
+        "academy": "Akademie",
+        "sources": "Quellen"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "pt",
+      "name": "Português",
+      "direction": "ltr",
+      "labels": {
+        "language": "Idioma",
+        "home": "Início",
+        "quran": "Alcorão",
+        "listen": "Ouvir",
+        "academy": "Academia",
+        "sources": "Fontes"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "direction": "ltr",
+      "labels": {
+        "language": "Язык",
+        "home": "Главная",
+        "quran": "Коран",
+        "listen": "Слушать",
+        "academy": "Академия",
+        "sources": "Источники"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "zh-Hans",
+      "name": "简体中文",
+      "direction": "ltr",
+      "labels": {
+        "language": "语言",
+        "home": "首页",
+        "quran": "古兰经",
+        "listen": "收听",
+        "academy": "学院",
+        "sources": "来源"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "zh-Hant",
+      "name": "繁體中文",
+      "direction": "ltr",
+      "labels": {
+        "language": "語言",
+        "home": "首頁",
+        "quran": "古蘭經",
+        "listen": "收聽",
+        "academy": "學院",
+        "sources": "來源"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी",
+      "direction": "ltr",
+      "labels": {
+        "language": "भाषा",
+        "home": "मुखपृष्ठ",
+        "quran": "क़ुरआन",
+        "listen": "सुनें",
+        "academy": "अकादमी",
+        "sources": "स्रोत"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "bn",
+      "name": "বাংলা",
+      "direction": "ltr",
+      "labels": {
+        "language": "ভাষা",
+        "home": "প্রচ্ছদ",
+        "quran": "কুরআন",
+        "listen": "শুনুন",
+        "academy": "একাডেমি",
+        "sources": "উৎস"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ur",
+      "name": "اردو",
+      "direction": "rtl",
+      "labels": {
+        "language": "زبان",
+        "home": "مرکزی صفحہ",
+        "quran": "قرآن",
+        "listen": "سنیں",
+        "academy": "اکیڈمی",
+        "sources": "ماخذ"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "id",
+      "name": "Bahasa Indonesia",
+      "direction": "ltr",
+      "labels": {
+        "language": "Bahasa",
+        "home": "Beranda",
+        "quran": "Al-Qur’an",
+        "listen": "Dengarkan",
+        "academy": "Akademi",
+        "sources": "Sumber"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ms",
+      "name": "Bahasa Melayu",
+      "direction": "ltr",
+      "labels": {
+        "language": "Bahasa",
+        "home": "Laman utama",
+        "quran": "Al-Quran",
+        "listen": "Dengar",
+        "academy": "Akademi",
+        "sources": "Sumber"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "fil",
+      "name": "Filipino",
+      "direction": "ltr",
+      "labels": {
+        "language": "Wika",
+        "home": "Pangunahing pahina",
+        "quran": "Quran",
+        "listen": "Makinig",
+        "academy": "Akademya",
+        "sources": "Mga sanggunian"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "direction": "ltr",
+      "labels": {
+        "language": "言語",
+        "home": "ホーム",
+        "quran": "クルアーン",
+        "listen": "聴く",
+        "academy": "アカデミー",
+        "sources": "出典"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "direction": "ltr",
+      "labels": {
+        "language": "언어",
+        "home": "홈",
+        "quran": "꾸란",
+        "listen": "듣기",
+        "academy": "아카데미",
+        "sources": "출처"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "direction": "ltr",
+      "labels": {
+        "language": "Lingua",
+        "home": "Home",
+        "quran": "Corano",
+        "listen": "Ascolta",
+        "academy": "Accademia",
+        "sources": "Fonti"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands",
+      "direction": "ltr",
+      "labels": {
+        "language": "Taal",
+        "home": "Startpagina",
+        "quran": "Koran",
+        "listen": "Luisteren",
+        "academy": "Academie",
+        "sources": "Bronnen"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "pl",
+      "name": "Polski",
+      "direction": "ltr",
+      "labels": {
+        "language": "Język",
+        "home": "Strona główna",
+        "quran": "Koran",
+        "listen": "Słuchaj",
+        "academy": "Akademia",
+        "sources": "Źródła"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "fa",
+      "name": "فارسی",
+      "direction": "rtl",
+      "labels": {
+        "language": "زبان",
+        "home": "صفحهٔ اصلی",
+        "quran": "قرآن",
+        "listen": "گوش دادن",
+        "academy": "آکادمی",
+        "sources": "منابع"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "sw",
+      "name": "Kiswahili",
+      "direction": "ltr",
+      "labels": {
+        "language": "Lugha",
+        "home": "Mwanzo",
+        "quran": "Kurani",
+        "listen": "Sikiliza",
+        "academy": "Akademia",
+        "sources": "Vyanzo"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "vi",
+      "name": "Tiếng Việt",
+      "direction": "ltr",
+      "labels": {
+        "language": "Ngôn ngữ",
+        "home": "Trang chủ",
+        "quran": "Kinh Qur’an",
+        "listen": "Nghe",
+        "academy": "Học viện",
+        "sources": "Nguồn"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "th",
+      "name": "ไทย",
+      "direction": "ltr",
+      "labels": {
+        "language": "ภาษา",
+        "home": "หน้าหลัก",
+        "quran": "อัลกุรอาน",
+        "listen": "ฟัง",
+        "academy": "สถาบันการเรียนรู้",
+        "sources": "แหล่งข้อมูล"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ta",
+      "name": "தமிழ்",
+      "direction": "ltr",
+      "labels": {
+        "language": "மொழி",
+        "home": "முகப்பு",
+        "quran": "குர்ஆன்",
+        "listen": "கேளுங்கள்",
+        "academy": "அகாடமி",
+        "sources": "ஆதாரங்கள்"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "te",
+      "name": "తెలుగు",
+      "direction": "ltr",
+      "labels": {
+        "language": "భాష",
+        "home": "ముఖపుట",
+        "quran": "ఖురాన్",
+        "listen": "వినండి",
+        "academy": "అకాడమీ",
+        "sources": "మూలాలు"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "pa",
+      "name": "ਪੰਜਾਬੀ",
+      "direction": "ltr",
+      "labels": {
+        "language": "ਭਾਸ਼ਾ",
+        "home": "ਮੁੱਖ ਸਫ਼ਾ",
+        "quran": "ਕੁਰਆਨ",
+        "listen": "ਸੁਣੋ",
+        "academy": "ਅਕਾਦਮੀ",
+        "sources": "ਸਰੋਤ"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ha",
+      "name": "Hausa",
+      "direction": "ltr",
+      "labels": {
+        "language": "Harshe",
+        "home": "Shafin farko",
+        "quran": "Alƙur’ani",
+        "listen": "Saurara",
+        "academy": "Makaranta",
+        "sources": "Madogara"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "am",
+      "name": "አማርኛ",
+      "direction": "ltr",
+      "labels": {
+        "language": "ቋንቋ",
+        "home": "መነሻ",
+        "quran": "ቁርአን",
+        "listen": "አዳምጡ",
+        "academy": "አካዳሚ",
+        "sources": "ምንጮች"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "so",
+      "name": "Soomaali",
+      "direction": "ltr",
+      "labels": {
+        "language": "Luqad",
+        "home": "Bogga hore",
+        "quran": "Qur’aanka",
+        "listen": "Dhageyso",
+        "academy": "Akadeemiyada",
+        "sources": "Ilaha"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "uz",
+      "name": "O‘zbekcha",
+      "direction": "ltr",
+      "labels": {
+        "language": "Til",
+        "home": "Bosh sahifa",
+        "quran": "Qur’on",
+        "listen": "Tinglash",
+        "academy": "Akademiya",
+        "sources": "Manbalar"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "uk",
+      "name": "Українська",
+      "direction": "ltr",
+      "labels": {
+        "language": "Мова",
+        "home": "Головна",
+        "quran": "Коран",
+        "listen": "Слухати",
+        "academy": "Академія",
+        "sources": "Джерела"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    }
+  ]
+}
