@@ -1,5 +1,7 @@
 name: IslamGlobal flagship design checks
 on:
+  push:
+    branches: [gw-040-flagship-design-v3]
   pull_request:
     paths:
       - 'site/index.html'
@@ -13,13 +15,18 @@ on:
       - 'site/marifetullah.html'
       - 'site/dinle.html'
       - 'scripts/check_flagship_design.py'
+      - 'scripts/check_browser.mjs'
+      - 'site/locale.html'
+      - 'site/locale.js'
+      - 'site/locales/**'
+      - 'site/languages.html'
       - '.github/workflows/flagship-design.yml'
 permissions:
   contents: read
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - name: Checkout exact public source revision
         env:
@@ -42,3 +49,15 @@ jobs:
       - run: python3 scripts/check_flagship_design.py
       - run: node --check site/academy.js
       - run: node --check site/study.js
+      - run: node --check site/locale.js
+      - name: Install pinned browser and accessibility tools
+        run: |
+          npm install --no-save --ignore-scripts --package-lock=false playwright@1.59.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium webkit
+      - name: Browser regression and accessibility
+        run: |
+          python3 scripts/serve.py > /tmp/islamglobal-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/check_browser.mjs
