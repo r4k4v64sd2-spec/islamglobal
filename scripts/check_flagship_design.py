@@ -1,0 +1,38 @@
+from html.parser import HTMLParser
+from pathlib import Path
+import json
+import re
+
+site=Path(__file__).resolve().parents[1]/'site'
+class Page(HTMLParser):
+    def __init__(self, text):
+        super().__init__(); self.ids=[]; self.links=[]; self.forms=[]; self.inputs=[]; self.feed(text)
+    def handle_starttag(self, tag, attrs):
+        a=dict(attrs)
+        if 'id' in a: self.ids.append(a['id'])
+        if tag=='a': self.links.append(a.get('href',''))
+        if tag=='form': self.forms.append(a)
+        if tag=='input': self.inputs.append(a)
+
+home=(site/'index.html').read_text(encoding='utf-8')
+academy=(site/'akademi.html').read_text(encoding='utf-8')
+js=(site/'academy.js').read_text(encoding='utf-8')
+css=(site/'academy.css').read_text(encoding='utf-8')
+h=Page(home); a=Page(academy)
+for p in (h,a):
+    assert len(set(p.ids))==len(p.ids), 'duplicate IDs'
+    for link in p.links:
+        if link.startswith('#'): assert link[1:] in p.ids, link
+assert any(f.get('action')=='/akademi' and f.get('method')=='get' for f in h.forms)
+assert any(i.get('name')=='q' and i.get('id')=='home-search' for i in h.inputs)
+assert 'URLSearchParams(location.search)' in js and 'ig-no-results' in js
+assert len(re.findall(r'<a lang="[^"]+"',home))==33
+assert len(re.findall(r'class="ig-entry"',home))==22
+data=json.loads((site/'curriculum.json').read_text(encoding='utf-8'))
+assert len(re.findall(r'<details class="area" id="a\d+">',academy))==len(data['areas'])
+assert len(re.findall(r'<li>\d+\.\d+ · .*?</li>',academy))==sum(len(x['topics']) for x in data['areas'])
+assert len(re.findall(r'id="ig-group-\d+"',academy))==8
+assert 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ' in home
+assert 'noindex,follow' in home and 'noindex,follow' in academy
+assert '.ig-home .hero' in css and '.ig-academy .toolbar' in css
+print('Flagship design structure passed; browser layout and interactions require separate testing.')
