@@ -55,9 +55,13 @@ def validate():
     for p in REG["projects"]:
         assert p["platform"] in {"pages", "workers"}
         suffix = ".pages.dev/" if p["platform"] == "pages" else ".kmh-intelligence.workers.dev/"
-        assert p["url"] == "https://"+p["id"]+suffix
+        assert p["url"] == "https://"+p.get("deployment_slug", p["id"])+suffix
         assert len(p["topics"])>=6
         assert p["locale_verification"]=="pending"
+    shared=REG.get("shared_profiles", [])
+    assert len(shared)==targets.get("shared_homepages_verified",0)==targets["not_created"]
+    assert {p["id"] for p in shared}=={a["requested_id"] for a in assets if a["publication"]=="not_created"}
+    assert all(p["url"]=="https://global-research.kmh-intelligence.workers.dev/s/"+p["id"]+"/" for p in shared)
     q=Page()
     q.feed('<title>Example</title><div class="ig-language"><a lang="tr">TR</a></div><meta name="robots" content="noindex">')
     assert q.has_title and q.lang_menu_marker and q.langs=={"tr"} and q.noindex
@@ -81,7 +85,7 @@ if __name__=="__main__":
         print("Registry and parser checks passed; no live checks performed.")
         sys.exit(0)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        results=list(pool.map(probe,REG["projects"]))
+        results=list(pool.map(probe,REG["projects"]+REG.get("shared_profiles",[])))
     count=sum(r["homepage_accessible"] for r in results)
     print(json.dumps({"checked":len(results),"accessible":count,"homepage_access_percent":round(count*100/len(results),1),"overall_completion":None,"results":results},ensure_ascii=False,indent=2))
     if count!=len(results): sys.exit(1)

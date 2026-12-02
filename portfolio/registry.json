@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "priority": "islamglobal",
   "reference": "vaultaglobal",
   "locales": [
@@ -47,7 +47,8 @@
         "İbadet ve fıkıh",
         "Siyer",
         "Ahlak ve günlük uygulama",
-        "Kaynak ve ilmî denetim"
+        "Kaynak ve ilmî denetim",
+        "İslam âlimleri ve eserleri"
       ],
       "locale_verification": "pending",
       "source_status": "partial_recovered",
@@ -59,7 +60,7 @@
       "url": "https://vaultaglobal.pages.dev/",
       "topics": [
         "Arz ve emisyon",
-        "Top 100 doğrulanabilir holder",
+        "Top 333 doğrulanabilir holder",
         "RAM",
         "exSat",
         "B1 ve borsa hesapları",
@@ -118,7 +119,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "bnbglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bnbglobal/"
     },
     {
       "id": "solglobal",
@@ -134,7 +137,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "solglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/solglobal/"
     },
     {
       "id": "xrpglobal",
@@ -150,7 +155,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "xrpglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xrpglobal/"
     },
     {
       "id": "trxglobal",
@@ -166,7 +173,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "trxglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/trxglobal/"
     },
     {
       "id": "adaglobal",
@@ -182,7 +191,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "adaglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/adaglobal/"
     },
     {
       "id": "linkglobal",
@@ -198,7 +209,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "linkglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/linkglobal/"
     },
     {
       "id": "xlmglobal",
@@ -214,7 +227,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "xlmglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xlmglobal/"
     },
     {
       "id": "dogeglobal",
@@ -230,7 +245,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "dogeglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/dogeglobal/"
     },
     {
       "id": "xmrglobal",
@@ -246,7 +263,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "xmrglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xmrglobal/"
     },
     {
       "id": "zecglobal",
@@ -262,7 +281,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "zecglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/zecglobal/"
     },
     {
       "id": "hypeglobal",
@@ -278,7 +299,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "hypeglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/hypeglobal/"
     },
     {
       "id": "leoglobal",
@@ -294,7 +317,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "leoglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/leoglobal/"
     },
     {
       "id": "usdtglobal",
@@ -310,7 +335,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "usdtglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usdtglobal/"
     },
     {
       "id": "usdcglobal",
@@ -326,7 +353,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "usdcglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usdcglobal/"
     },
     {
       "id": "usdeglobal",
@@ -342,7 +371,9 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": [],
-      "platform": "pages"
+      "platform": "pages",
+      "deployment_slug": "usdeglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usdeglobal/"
     },
     {
       "id": "avaxglobal",
@@ -358,7 +389,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "avaxglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/avaxglobal/"
     },
     {
       "id": "bchglobal",
@@ -374,7 +407,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "bchglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bchglobal/"
     },
     {
       "id": "ccglobal",
@@ -390,7 +425,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "ccglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ccglobal/"
     },
     {
       "id": "daiglobal",
@@ -406,7 +443,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "daiglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/daiglobal/"
     },
     {
       "id": "gramglobal",
@@ -422,7 +461,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "gramglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/gramglobal/"
     },
     {
       "id": "hbarglobal",
@@ -438,7 +479,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "hbarglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/hbarglobal/"
     },
     {
       "id": "ltcglobal",
@@ -454,7 +497,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "ltcglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ltcglobal/"
     },
     {
       "id": "nearglobal",
@@ -470,7 +515,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "nearglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/nearglobal/"
     },
     {
       "id": "pyusdglobal",
@@ -486,7 +533,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "pyusdglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pyusdglobal/"
     },
     {
       "id": "rlusdglobal",
@@ -502,7 +551,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "rlusdglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/rlusdglobal/"
     },
     {
       "id": "suiglobal",
@@ -518,7 +569,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "suiglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/suiglobal/"
     },
     {
       "id": "uniglobal",
@@ -534,7 +587,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "uniglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/uniglobal/"
     },
     {
       "id": "usd1global",
@@ -550,7 +605,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "usd1global",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usd1global/"
     },
     {
       "id": "usdgglobal",
@@ -566,7 +623,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "usdgglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usdgglobal/"
     },
     {
       "id": "xautglobal",
@@ -582,7 +641,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "not_confirmed",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "xautglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xautglobal/"
     },
     {
       "id": "shibglobal",
@@ -598,7 +659,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "shibglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/shibglobal/"
     },
     {
       "id": "taoglobal",
@@ -614,7 +677,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "taoglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/taoglobal/"
     },
     {
       "id": "croglobal",
@@ -630,7 +695,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "croglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/croglobal/"
     },
     {
       "id": "okbglobal",
@@ -646,7 +713,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "okbglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/okbglobal/"
     },
     {
       "id": "qntglobal",
@@ -662,7 +731,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "qntglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/qntglobal/"
     },
     {
       "id": "paxgglobal",
@@ -678,7 +749,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "paxgglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/paxgglobal/"
     },
     {
       "id": "aaveglobal",
@@ -694,7 +767,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "aaveglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/aaveglobal/"
     },
     {
       "id": "dotglobal",
@@ -710,7 +785,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "dotglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/dotglobal/"
     },
     {
       "id": "usddglobal",
@@ -726,7 +803,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "usddglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/usddglobal/"
     },
     {
       "id": "enaglobal",
@@ -742,7 +821,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "enaglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/enaglobal/"
     },
     {
       "id": "ondoglobal",
@@ -758,7 +839,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "ondoglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ondoglobal/"
     },
     {
       "id": "skyglobal",
@@ -774,7 +857,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "skyglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/skyglobal/"
     },
     {
       "id": "icpglobal",
@@ -790,7 +875,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "icpglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/icpglobal/"
     },
     {
       "id": "morphoglobal",
@@ -806,7 +893,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "morphoglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/morphoglobal/"
     },
     {
       "id": "wldglobal",
@@ -822,7 +911,9 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "wldglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/wldglobal/"
     },
     {
       "id": "etcglobal",
@@ -838,7 +929,1215 @@
       ],
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
-      "legacy_aliases": []
+      "legacy_aliases": [],
+      "deployment_slug": "etcglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/etcglobal/"
+    },
+    {
+      "id": "arbglobal",
+      "url": "https://arbglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "ArbitrumDAO",
+        "Rollup ve kesinleşme",
+        "ARB kontratları ve köprüler",
+        "Top 333 hedefi",
+        "Resmî geliştirme ve güvenlik güncellemeleri",
+        "Piyasa likiditesi ve kaynak doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "repository_present",
+      "legacy_aliases": [],
+      "platform": "workers",
+      "deployment_slug": "arbglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/arbglobal/"
+    },
+    {
+      "id": "mntglobal",
+      "url": "https://mntglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Mantle L2",
+        "Hazine ve yönetişim",
+        "Yerel MNT",
+        "Top 333 hedefi",
+        "Resmî geliştirme ve güvenlik güncellemeleri",
+        "Piyasa likiditesi ve kaynak doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "repository_present",
+      "legacy_aliases": [],
+      "platform": "workers",
+      "deployment_slug": "mntglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/mntglobal/"
+    },
+    {
+      "id": "polglobal",
+      "url": "https://polglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "MATIC → POL",
+        "PoS ve checkpoint",
+        "İhraç ve yakım",
+        "Top 333 hedefi",
+        "Resmî geliştirme ve güvenlik güncellemeleri",
+        "Piyasa likiditesi ve kaynak doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "repository_present",
+      "legacy_aliases": [],
+      "platform": "workers",
+      "deployment_slug": "polglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/polglobal/"
+    },
+    {
+      "id": "mglobal",
+      "topics": [
+        "MemeCore — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://mglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "mglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/mglobal/"
+    },
+    {
+      "id": "uglobal",
+      "topics": [
+        "United Stables — İhraççı, rezerv ve itfa",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://uglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "uglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/uglobal/"
+    },
+    {
+      "id": "pepeglobal",
+      "topics": [
+        "Pepe — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://pepeglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "pepeglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pepeglobal/"
+    },
+    {
+      "id": "asterglobal",
+      "topics": [
+        "Aster — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://asterglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "asterglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/asterglobal/"
+    },
+    {
+      "id": "pumpglobal",
+      "topics": [
+        "Pump.fun — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://pumpglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "pumpglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pumpglobal/"
+    },
+    {
+      "id": "jstglobal",
+      "topics": [
+        "JUST — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://jstglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "jstglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/jstglobal/"
+    },
+    {
+      "id": "vvvglobal",
+      "topics": [
+        "Venice Token — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://vvvglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "vvvglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/vvvglobal/"
+    },
+    {
+      "id": "bgbglobal",
+      "topics": [
+        "Bitget Token — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://bgbglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "bgbglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bgbglobal/"
+    },
+    {
+      "id": "pieverseglobal",
+      "topics": [
+        "Pieverse — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://pieverseglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "pieverseglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pieverseglobal/"
+    },
+    {
+      "id": "nightglobal",
+      "topics": [
+        "Midnight — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://nightglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "nightglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/nightglobal/"
+    },
+    {
+      "id": "zroglobal",
+      "topics": [
+        "LayerZero — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://zroglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "zroglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/zroglobal/"
+    },
+    {
+      "id": "kcsglobal",
+      "topics": [
+        "KuCoin — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://kcsglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "kcsglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/kcsglobal/"
+    },
+    {
+      "id": "jupglobal",
+      "topics": [
+        "Jupiter — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://jupglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "jupglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/jupglobal/"
+    },
+    {
+      "id": "gtglobal",
+      "topics": [
+        "Gate — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://gtglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "gtglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/gtglobal/"
+    },
+    {
+      "id": "algoglobal",
+      "topics": [
+        "Algorand — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://algoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "algoglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/algoglobal/"
+    },
+    {
+      "id": "kasglobal",
+      "topics": [
+        "Kaspa — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://kasglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "kasglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/kasglobal/"
+    },
+    {
+      "id": "litglobal",
+      "topics": [
+        "Lighter — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://litglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "litglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/litglobal/"
+    },
+    {
+      "id": "renderglobal",
+      "topics": [
+        "Render — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://renderglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "renderglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/renderglobal/"
+    },
+    {
+      "id": "atomglobal",
+      "topics": [
+        "Cosmos Hub — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://atomglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "atomglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/atomglobal/"
+    },
+    {
+      "id": "injglobal",
+      "topics": [
+        "Injective — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://injglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "injglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/injglobal/"
+    },
+    {
+      "id": "xdcglobal",
+      "topics": [
+        "XDC Network — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://xdcglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "xdcglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xdcglobal/"
+    },
+    {
+      "id": "piglobal",
+      "topics": [
+        "Pi Network — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://piglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "piglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/piglobal/"
+    },
+    {
+      "id": "stxglobal",
+      "topics": [
+        "Stacks — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://stxglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "stxglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/stxglobal/"
+    },
+    {
+      "id": "cakeglobal",
+      "topics": [
+        "PancakeSwap — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://cakeglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "cakeglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/cakeglobal/"
+    },
+    {
+      "id": "tusdglobal",
+      "topics": [
+        "TrueUSD — İhraççı, rezerv ve itfa",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://tusdglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "tusdglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/tusdglobal/"
+    },
+    {
+      "id": "币安人生global",
+      "topics": [
+        "币安人生 (BinanceLife) — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://bianrenshengglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "bianrenshengglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bianrenshengglobal/"
+    },
+    {
+      "id": "dashglobal",
+      "topics": [
+        "Dash — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://dashglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "dashglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/dashglobal/"
+    },
+    {
+      "id": "filglobal",
+      "topics": [
+        "Filecoin — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://filglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "filglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/filglobal/"
+    },
+    {
+      "id": "ethfiglobal",
+      "topics": [
+        "Ether.fi — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://ethfiglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "ethfiglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ethfiglobal/"
+    },
+    {
+      "id": "eurcglobal",
+      "topics": [
+        "EURC — İhraççı, rezerv ve itfa",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://eurcglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "eurcglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/eurcglobal/"
+    },
+    {
+      "id": "flrglobal",
+      "topics": [
+        "Flare — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://flrglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "flrglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/flrglobal/"
+    },
+    {
+      "id": "stableglobal",
+      "topics": [
+        "Stable — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://stableglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "stableglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/stableglobal/"
+    },
+    {
+      "id": "vetglobal",
+      "topics": [
+        "VeChain — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://vetglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "vetglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/vetglobal/"
+    },
+    {
+      "id": "nexoglobal",
+      "topics": [
+        "NEXO — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://nexoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "nexoglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/nexoglobal/"
+    },
+    {
+      "id": "wlfiglobal",
+      "topics": [
+        "World Liberty Financial — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://wlfiglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "wlfiglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/wlfiglobal/"
+    },
+    {
+      "id": "pythglobal",
+      "topics": [
+        "Pyth Network — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://pythglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "pythglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pythglobal/"
+    },
+    {
+      "id": "rayglobal",
+      "topics": [
+        "Raydium — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://rayglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "rayglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/rayglobal/"
+    },
+    {
+      "id": "aptglobal",
+      "topics": [
+        "Aptos — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://aptglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "aptglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/aptglobal/"
+    },
+    {
+      "id": "ffglobal",
+      "topics": [
+        "Falcon Finance — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://ffglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "ffglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ffglobal/"
+    },
+    {
+      "id": "tiaglobal",
+      "topics": [
+        "Celestia — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://tiaglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "tiaglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/tiaglobal/"
+    },
+    {
+      "id": "aeroglobal",
+      "topics": [
+        "Aero — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://aeroglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "aeroglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/aeroglobal/"
+    },
+    {
+      "id": "kiteglobal",
+      "topics": [
+        "Kite — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://kiteglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "kiteglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/kiteglobal/"
+    },
+    {
+      "id": "fetglobal",
+      "topics": [
+        "Artificial Superintelligence Alliance — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://fetglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "fetglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/fetglobal/"
+    },
+    {
+      "id": "bttglobal",
+      "topics": [
+        "BitTorrent — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://bttglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "bttglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bttglobal/"
+    },
+    {
+      "id": "seiglobal",
+      "topics": [
+        "Sei — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://seiglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "seiglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/seiglobal/"
+    },
+    {
+      "id": "bsvglobal",
+      "topics": [
+        "Bitcoin SV — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://bsvglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "bsvglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/bsvglobal/"
+    },
+    {
+      "id": "penguglobal",
+      "topics": [
+        "Pudgy Penguins — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://penguglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "penguglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/penguglobal/"
+    },
+    {
+      "id": "fdusdglobal",
+      "topics": [
+        "First Digital USD — İhraççı, rezerv ve itfa",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://fdusdglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "fdusdglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/fdusdglobal/"
+    },
+    {
+      "id": "crvglobal",
+      "topics": [
+        "Curve DAO — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://crvglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "crvglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/crvglobal/"
+    },
+    {
+      "id": "sunglobal",
+      "topics": [
+        "Sun Token — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://sunglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "sunglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/sunglobal/"
+    },
+    {
+      "id": "spxglobal",
+      "topics": [
+        "SPX6900 — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://spxglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "spxglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/spxglobal/"
+    },
+    {
+      "id": "luncglobal",
+      "topics": [
+        "Terra Luna Classic — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://luncglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "luncglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/luncglobal/"
+    },
+    {
+      "id": "xtzglobal",
+      "topics": [
+        "Tezos — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://xtzglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "xtzglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xtzglobal/"
+    },
+    {
+      "id": "trumpglobal",
+      "topics": [
+        "Official Trump — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://trumpglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "trumpglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/trumpglobal/"
+    },
+    {
+      "id": "xplglobal",
+      "topics": [
+        "Plasma — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://xplglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "xplglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/xplglobal/"
+    },
+    {
+      "id": "virtualglobal",
+      "topics": [
+        "Virtuals Protocol — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://virtualglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "virtualglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/virtualglobal/"
+    },
+    {
+      "id": "gnoglobal",
+      "topics": [
+        "Gnosis — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://gnoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "gnoglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/gnoglobal/"
+    },
+    {
+      "id": "monglobal",
+      "topics": [
+        "Monad — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://monglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "monglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/monglobal/"
+    },
+    {
+      "id": "strkglobal",
+      "topics": [
+        "Starknet — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://strkglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "strkglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/strkglobal/"
+    },
+    {
+      "id": "telglobal",
+      "topics": [
+        "Telcoin — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://telglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "telglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/telglobal/"
+    },
+    {
+      "id": "pendleglobal",
+      "topics": [
+        "Pendle — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://pendleglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "pendleglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/pendleglobal/"
+    },
+    {
+      "id": "beamglobal",
+      "topics": [
+        "Beam — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://beamglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "beamglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/beamglobal/"
+    },
+    {
+      "id": "ldoglobal",
+      "topics": [
+        "Lido DAO — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://ldoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "ldoglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/ldoglobal/"
+    },
+    {
+      "id": "runeglobal",
+      "topics": [
+        "THORChain — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": [],
+      "url": "https://runeglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "deployment_slug": "runeglobal",
+      "shared_url": "https://global-research.kmh-intelligence.workers.dev/s/runeglobal/"
     }
   ],
   "criteria": [
@@ -868,5 +2167,252 @@
     "production_and_rollback"
   ],
   "full_target_list_status": "recovered_from_user_message",
-  "target_manifest": "portfolio/target-sites.json"
+  "target_manifest": "portfolio/target-sites.json",
+  "shared_profiles": [
+    {
+      "id": "bonkglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/bonkglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "imxglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/imxglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "sentglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/sentglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "kaiaglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/kaiaglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "dcrglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/dcrglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "compglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/compglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "grtglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/grtglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "nftglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/nftglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "cfxglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/cfxglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "soonglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/soonglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "opglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/opglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "zbcnglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/zbcnglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "flokiglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/flokiglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "jasmyglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/jasmyglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "gominingglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/gominingglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "arglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/arglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "iotaglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/iotaglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "aktglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/aktglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "ensglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/ensglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "capglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/capglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "kmnoglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/kmnoglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "zamaglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/zamaglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "vsnglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/vsnglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "wifglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/wifglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "thetaglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/thetaglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "twtglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/twtglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "mxglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/mxglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "fluidglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/fluidglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "jtoglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/jtoglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "tracglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/tracglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "xcnglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/xcnglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "sglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/sglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "axsglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/axsglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "cvxglobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/cvxglobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    },
+    {
+      "id": "managlobal",
+      "url": "https://global-research.kmh-intelligence.workers.dev/s/managlobal/",
+      "homepage_verified_at": "2026-12-02",
+      "locale_verification": "pending",
+      "quality_gates": "pending"
+    }
+  ]
 }
