@@ -47,7 +47,8 @@
         "İbadet ve fıkıh",
         "Siyer",
         "Ahlak ve günlük uygulama",
-        "Kaynak ve ilmî denetim"
+        "Kaynak ve ilmî denetim",
+        "İslam âlimleri ve eserleri"
       ],
       "locale_verification": "pending",
       "source_status": "partial_recovered",
@@ -59,7 +60,7 @@
       "url": "https://vaultaglobal.pages.dev/",
       "topics": [
         "Arz ve emisyon",
-        "Top 100 doğrulanabilir holder",
+        "Top 333 doğrulanabilir holder",
         "RAM",
         "exSat",
         "B1 ve borsa hesapları",
@@ -839,6 +840,48 @@
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
       "legacy_aliases": []
+    },
+    {
+      "id": "arbglobal",
+      "url": "https://arbglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "ArbitrumDAO",
+        "Rollup ve kesinleşme",
+        "ARB kontratları ve köprüler",
+        "Top 333 hedefi"
+      ],
+      "locale_verification": "pending",
+      "source_status": "repository_present",
+      "legacy_aliases": [],
+      "platform": "workers"
+    },
+    {
+      "id": "mntglobal",
+      "url": "https://mntglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Mantle L2",
+        "Hazine ve yönetişim",
+        "Yerel MNT",
+        "Top 333 hedefi"
+      ],
+      "locale_verification": "pending",
+      "source_status": "repository_present",
+      "legacy_aliases": [],
+      "platform": "workers"
+    },
+    {
+      "id": "polglobal",
+      "url": "https://polglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "MATIC → POL",
+        "PoS ve checkpoint",
+        "İhraç ve yakım",
+        "Top 333 hedefi"
+      ],
+      "locale_verification": "pending",
+      "source_status": "repository_present",
+      "legacy_aliases": [],
+      "platform": "workers"
     }
   ],
   "criteria": [
