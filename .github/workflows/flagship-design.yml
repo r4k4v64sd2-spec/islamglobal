@@ -1,0 +1,23 @@
+name: IslamGlobal flagship design checks
+on:
+  pull_request:
+    paths:
+      - 'site/index.html'
+      - 'site/akademi.html'
+      - 'site/academy.css'
+      - 'site/academy.js'
+      - 'scripts/check_flagship_design.py'
+      - '.github/workflows/flagship-design.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - run: python3 scripts/check_flagship_design.py
+      - run: node --check site/academy.js
