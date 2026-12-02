@@ -1,0 +1,2407 @@
+{
+  "version": 2,
+  "as_of": "2026-12-02",
+  "scope": "Research curriculum, not proof of implemented measurements. Official documentation links verified individually for ten assets. Other identity checks pending.",
+  "assets": [
+    {
+      "id": "usdtglobal",
+      "slug": "usdtglobal",
+      "hosting": "independent",
+      "primary": "https://usdtglobal.pages.dev/",
+      "topics": [
+        "Rezerv raporları",
+        "İhraç ve itfa",
+        "Zincir arzı",
+        "İhraççı riski",
+        "Peg",
+        "Düzenleme"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "bnbglobal",
+      "slug": "bnbglobal",
+      "hosting": "independent",
+      "primary": "https://bnbglobal.pages.dev/",
+      "topics": [
+        "BNB Chain",
+        "Validatörler",
+        "Yakımlar",
+        "Binance ilişkileri",
+        "DeFi",
+        "Köprü güvenliği"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "usdcglobal",
+      "slug": "usdcglobal",
+      "hosting": "independent",
+      "primary": "https://usdcglobal.pages.dev/",
+      "topics": [
+        "Circle",
+        "Rezerv ve doğrulama raporları",
+        "İhraç ve itfa",
+        "Zincir arzı",
+        "Peg",
+        "Düzenleme"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "xrpglobal",
+      "slug": "xrpglobal",
+      "hosting": "independent",
+      "primary": "https://xrpglobal.pages.dev/",
+      "topics": [
+        "XRPL",
+        "Escrow",
+        "Ödeme ağı",
+        "Validatörler",
+        "Ripple ilişkisi",
+        "Tokenizasyon"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "solglobal",
+      "slug": "solglobal",
+      "hosting": "independent",
+      "primary": "https://solglobal.pages.dev/",
+      "topics": [
+        "Validatörler",
+        "Ağ performansı",
+        "İhraç ve staking",
+        "MEV",
+        "DeFi",
+        "İstemci çeşitliliği"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "trxglobal",
+      "slug": "trxglobal",
+      "hosting": "independent",
+      "primary": "https://trxglobal.pages.dev/",
+      "topics": [
+        "Stablecoin transferleri",
+        "Enerji ve bant genişliği",
+        "Super Representatives",
+        "Arz",
+        "DeFi",
+        "Yönetişim"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "hypeglobal",
+      "slug": "hypeglobal",
+      "hosting": "independent",
+      "primary": "https://hypeglobal.pages.dev/",
+      "topics": [
+        "Hyperliquid",
+        "İşlem hacmi",
+        "Validatörler",
+        "Köprü",
+        "Token ekonomisi",
+        "Tasfiye ve protokol riski"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "zecglobal",
+      "slug": "zecglobal",
+      "hosting": "independent",
+      "primary": "https://zecglobal.pages.dev/",
+      "topics": [
+        "Sıfır bilgi kanıtları",
+        "Shielded ve transparent havuz",
+        "Madencilik",
+        "Arz",
+        "Yönetişim",
+        "Holder kapsam sınırları"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "dogeglobal",
+      "slug": "dogeglobal",
+      "hosting": "independent",
+      "primary": "https://dogeglobal.pages.dev/",
+      "topics": [
+        "Madencilik",
+        "Birleşik madencilik",
+        "Arz",
+        "Ağ kullanımı",
+        "Cüzdan hareketleri",
+        "Geliştirme"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "leoglobal",
+      "slug": "leoglobal",
+      "hosting": "independent",
+      "primary": "https://leoglobal.pages.dev/",
+      "topics": [
+        "iFinex",
+        "Token yakımı",
+        "Arz",
+        "İhraççı şeffaflığı",
+        "Likidite",
+        "Zincirler arası arz"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "xmrglobal",
+      "slug": "xmrglobal",
+      "hosting": "independent",
+      "primary": "https://xmrglobal.pages.dev/",
+      "topics": [
+        "RandomX",
+        "Gizlilik",
+        "Madencilik",
+        "Arz",
+        "Ağ güvenliği",
+        "Holder verisi doğrulanamaz"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "linkglobal",
+      "slug": "linkglobal",
+      "hosting": "independent",
+      "primary": "https://linkglobal.pages.dev/",
+      "topics": [
+        "Oracle ağları",
+        "CCIP",
+        "Staking",
+        "Token arzı",
+        "Entegrasyon doğrulama",
+        "Güvenlik"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "adaglobal",
+      "slug": "adaglobal",
+      "hosting": "independent",
+      "primary": "https://adaglobal.pages.dev/",
+      "topics": [
+        "Ouroboros",
+        "Staking havuzları",
+        "Yönetişim",
+        "Arz",
+        "UTXO",
+        "Geliştirme"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "usdeglobal",
+      "slug": "usdeglobal",
+      "hosting": "independent",
+      "primary": "https://usdeglobal.pages.dev/",
+      "topics": [
+        "Teminat",
+        "Hedge",
+        "Fonlama",
+        "Karşı taraf riski",
+        "İtfa",
+        "Peg"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "xlmglobal",
+      "slug": "xlmglobal",
+      "hosting": "independent",
+      "primary": "https://xlmglobal.pages.dev/",
+      "topics": [
+        "Stellar Consensus",
+        "Ödemeler",
+        "Soroban",
+        "Arz",
+        "Varlık ihraççıları",
+        "Tokenizasyon"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "daiglobal",
+      "slug": "daiglobal",
+      "hosting": "independent",
+      "primary": "https://daiglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "DAI kontrat ve ağ ayrımı",
+        "Teminat türleri",
+        "Sky geçişi",
+        "Peg ve likidite",
+        "Tasfiye ve oracle",
+        "Yönetişim"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "bchglobal",
+      "slug": "bchglobal",
+      "hosting": "independent",
+      "primary": "https://bchglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "UTXO",
+        "Proof of Work",
+        "Madencilik ve hash gücü",
+        "Arz",
+        "Ödeme kullanımı",
+        "CashTokens"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "nearglobal",
+      "slug": "nearglobal",
+      "hosting": "independent",
+      "primary": "https://nearglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Sharding",
+        "Validatör ve staking",
+        "Arz ve ücret",
+        "Chain abstraction",
+        "Akıllı sözleşmeler",
+        "Köprü güvenliği"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "ltcglobal",
+      "slug": "ltcglobal",
+      "hosting": "independent",
+      "primary": "https://ltcglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Scrypt madenciliği",
+        "Halving ve arz",
+        "UTXO",
+        "MWEB gizlilik sınırları",
+        "Ödemeler",
+        "Hash gücü"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "uniglobal",
+      "slug": "uniglobal",
+      "hosting": "independent",
+      "primary": "https://uniglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Uniswap sürümleri",
+        "Likidite havuzları",
+        "Yönetişim",
+        "UNI arzı",
+        "Ücret ve gelir",
+        "Akıllı sözleşme riskleri"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "ccglobal",
+      "slug": "ccglobal",
+      "hosting": "independent",
+      "primary": "https://ccglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Canton Network kimlik doğrulaması",
+        "Kurumsal ağ ve izinler",
+        "Gizlilik sınırları",
+        "Token ve ücret ekonomisi",
+        "Uygulama ve katılımcılar",
+        "Resmî kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "avaxglobal",
+      "slug": "avaxglobal",
+      "hosting": "independent",
+      "primary": "https://avaxglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Avalanche konsensüsü",
+        "L1 ağları ve C-Chain",
+        "Validatör ve staking",
+        "Arz ve ücret yakımı",
+        "Köprü ve likidite",
+        "Ağ güvenliği"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "gramglobal",
+      "slug": "gramglobal",
+      "hosting": "independent",
+      "primary": "https://gramglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Token kimliği ve kontrat doğrulaması",
+        "TON ile ilişki iddiası",
+        "Arz",
+        "Likidite",
+        "İhraççı ve güvenlik",
+        "Holder kapsamı"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "rlusdglobal",
+      "slug": "rlusdglobal",
+      "hosting": "independent",
+      "primary": "https://rlusdglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "İhraççı ve düzenleme",
+        "Rezerv beyanları",
+        "XRPL ve Ethereum ayrımı",
+        "Mint/burn",
+        "Peg ve likidite",
+        "İtfa"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "suiglobal",
+      "slug": "suiglobal",
+      "hosting": "independent",
+      "primary": "https://suiglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Object modeli",
+        "Move sözleşmeleri",
+        "Validatörler",
+        "Arz açılımı",
+        "DeFi ve likidite",
+        "Güvenlik"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "xautglobal",
+      "slug": "xautglobal",
+      "hosting": "independent",
+      "primary": "https://xautglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Altın saklama ve mülkiyet",
+        "Bar ve rezerv kanıtı",
+        "İhraç ve itfa",
+        "Kontrat ve ağ ayrımı",
+        "Altın fiyatı ve prim",
+        "Saklama ve hukuki risk"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "usdgglobal",
+      "slug": "usdgglobal",
+      "hosting": "independent",
+      "primary": "https://usdgglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "İhraççı ve düzenleme",
+        "Rezerv raporları",
+        "Ağ ve kontrat ayrımı",
+        "Mint/burn",
+        "Peg ve likidite",
+        "İtfa koşulları"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "usd1global",
+      "slug": "usd1global",
+      "hosting": "independent",
+      "primary": "https://usd1global.kmh-intelligence.workers.dev/",
+      "topics": [
+        "İhraççı kimliği",
+        "Rezerv ve doğrulama",
+        "Ağ ve kontrat ayrımı",
+        "Mint/burn",
+        "Peg ve likidite",
+        "İtfa koşulları"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "pyusdglobal",
+      "slug": "pyusdglobal",
+      "hosting": "independent",
+      "primary": "https://pyusdglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "İhraççı ve düzenleme",
+        "Rezerv beyanları",
+        "Kontrat ve ağ ayrımı",
+        "Mint/burn",
+        "Peg ve likidite",
+        "İtfa ve saklama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "hbarglobal",
+      "slug": "hbarglobal",
+      "hosting": "independent",
+      "primary": "https://hbarglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Hashgraph",
+        "Governing Council",
+        "Arz ve treasury",
+        "Staking ve node",
+        "Consensus Service",
+        "Token Service"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "shibglobal",
+      "slug": "shibglobal",
+      "hosting": "independent",
+      "primary": "https://shibglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "SHIB ve BONE ayrımı / Token roles",
+        "Yakım adresleri ve toplam arz / Burns and supply",
+        "Köprü teminatı / Bridge collateral",
+        "Kontrat yetkileri / Contract privileges",
+        "Saklama ve adres yoğunlaşması / Custody concentration",
+        "Likidite ve kullanım / Liquidity and usage"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "taoglobal",
+      "slug": "taoglobal",
+      "hosting": "independent",
+      "primary": "https://taoglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "TAO ve alpha ihraçları / Issuance",
+        "Subnet performansı / Subnet performance",
+        "Validator değerlendirmesi / Validator scoring",
+        "Staking ve delegasyon / Delegation",
+        "Yuma konsensüsü / Yuma consensus",
+        "Teşvikler ve gerçek hizmet talebi / Demand"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "croglobal",
+      "slug": "croglobal",
+      "hosting": "independent",
+      "primary": "https://croglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "POS ve EVM ağları / Network separation",
+        "Validator ve staking / Validators",
+        "İhraç ve yakım / Issuance and burn",
+        "Köprü ve zkEVM geçişi / Bridge migration",
+        "Crypto.com bağımlılığı / Exchange exposure",
+        "Yerleşim ve likidite / Settlement"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "okbglobal",
+      "slug": "okbglobal",
+      "hosting": "independent",
+      "primary": "https://okbglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "X Layer gas ve işlem kullanımı / Gas usage",
+        "Kontrat yükseltmeleri / Contract upgrades",
+        "Ağlar arası token geçişi / Migration",
+        "Arz ve yakım / Supply and burns",
+        "OKX karşı taraf riski / Counterparty exposure",
+        "Sequencer ve köprü güvenliği / Security"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "qntglobal",
+      "slug": "qntglobal",
+      "hosting": "independent",
+      "primary": "https://qntglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Overledger hizmetleri / Services",
+        "Fusion ağları / Fusion networks",
+        "QNT ödeme işlevi / Token payments",
+        "Kurumsal duyuru kanıtı / Institutional evidence",
+        "Arz ve saklama / Supply and custody",
+        "Ağ geçitleri ve yetkiler / Access controls"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "mglobal",
+      "slug": "mglobal",
+      "hosting": "independent",
+      "primary": "https://mglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "MemeCore — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "uglobal",
+      "slug": "uglobal",
+      "hosting": "independent",
+      "primary": "https://uglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "United Stables — İhraççı, rezerv ve itfa",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "paxgglobal",
+      "slug": "paxgglobal",
+      "hosting": "independent",
+      "primary": "https://paxgglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Külçe tahsisi / Bar allocation",
+        "Rezerv raporları / Reserve reports",
+        "İtfa ve teslim maliyeti / Redemption costs",
+        "Altın fiyatına göre prim / Gold premium",
+        "Zincirler arası arz / Cross-chain supply",
+        "Mülkiyet ve fıkhi kabz / Ownership and possession"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "aaveglobal",
+      "slug": "aaveglobal",
+      "hosting": "independent",
+      "primary": "https://aaveglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Yönetişim ve delegasyon / Governance",
+        "Teminat ve tasfiye / Collateral and liquidation",
+        "GHO ve peg / Stablecoin peg",
+        "Umbrella risk mekanizması / Risk protection",
+        "Oracle ve yetkiler / Oracle and permissions",
+        "Protokol geliri ve fıkhi değerlendirme / Revenue and Islamic assessment"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "usddglobal",
+      "slug": "usddglobal",
+      "hosting": "independent",
+      "primary": "https://usddglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Teminat kontratları / Collateral contracts",
+        "Borç ve tasfiye / Debt and liquidation",
+        "Oracle ve fiyat / Oracles and price",
+        "Peg ve likidite / Peg and liquidity",
+        "Yönetişim yetkileri / Governance controls",
+        "Rezerv ve faiz riski / Reserve and interest risk"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "enaglobal",
+      "slug": "enaglobal",
+      "hosting": "independent",
+      "primary": "https://enaglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Komiteler ve oy hakları / Governance",
+        "USDe teminat ve hedge / Collateral and hedge",
+        "Fonlama ve baz riski / Funding and basis",
+        "İhraç ve itfa / Mint and redemption",
+        "Kilit açılımları / Unlocks",
+        "Yetki ve karşı taraf / Privileges and counterparties"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "pepeglobal",
+      "slug": "pepeglobal",
+      "hosting": "independent",
+      "primary": "https://pepeglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Pepe — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "ondoglobal",
+      "slug": "ondoglobal",
+      "hosting": "independent",
+      "primary": "https://ondoglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "DAO ve yetkiler / DAO powers",
+        "Token hakları / Token rights",
+        "Vesting ve kilitli arz / Locked supply",
+        "Kurumsal saklama / Custody",
+        "RWA hukuki yapısı / Legal structure",
+        "İtfa ve likidite / Redemption and liquidity"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "asterglobal",
+      "slug": "asterglobal",
+      "hosting": "independent",
+      "primary": "https://asterglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Aster — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "pumpglobal",
+      "slug": "pumpglobal",
+      "hosting": "independent",
+      "primary": "https://pumpglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Pump.fun — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "jstglobal",
+      "slug": "jstglobal",
+      "hosting": "independent",
+      "primary": "https://jstglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "JUST — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "mntglobal",
+      "slug": "mntglobal",
+      "hosting": "independent",
+      "primary": "https://mntglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Mantle L2",
+        "Hazine ve yönetişim",
+        "Yerel MNT",
+        "Top 333 hedefi",
+        "Resmî geliştirme ve güvenlik güncellemeleri",
+        "Piyasa likiditesi ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "skyglobal",
+      "slug": "skyglobal",
+      "hosting": "independent",
+      "primary": "https://skyglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "MKR/SKY geçişi / Migration",
+        "Oy ve delegasyon / Voting",
+        "USDS ve teminat / Stablecoin backing",
+        "Gelir ve geri alım / Revenue and buybacks",
+        "Kontrat yetkileri / Contract controls",
+        "Faiz ve ekonomik risk / Interest and economic risk"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "vvvglobal",
+      "slug": "vvvglobal",
+      "hosting": "independent",
+      "primary": "https://vvvglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Venice Token — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "dotglobal",
+      "slug": "dotglobal",
+      "hosting": "independent",
+      "primary": "https://dotglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Coretime ve kullanım / Coretime usage",
+        "Validator ve nominator / Staking roles",
+        "Runtime yükseltmeleri / Runtime upgrades",
+        "XCM ve köprüler / Interoperability",
+        "Treasury ve referandumlar / Governance",
+        "Arz ve teşvik / Issuance"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "icpglobal",
+      "slug": "icpglobal",
+      "hosting": "independent",
+      "primary": "https://icpglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Cycles ve yakım / Cycles and burn",
+        "NNS ve neuron / Governance",
+        "Node sağlayıcıları / Node providers",
+        "Subnet güvenliği / Subnet security",
+        "Canister kullanım ekonomisi / Compute demand",
+        "İhraç ve net arz / Issuance and net supply"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "bgbglobal",
+      "slug": "bgbglobal",
+      "hosting": "independent",
+      "primary": "https://bgbglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Bitget Token — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "morphoglobal",
+      "slug": "morphoglobal",
+      "hosting": "independent",
+      "primary": "https://morphoglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Yönetişim ve delegasyon / Governance",
+        "Vault ve curator / Vault managers",
+        "İzole piyasa teminatı / Isolated markets",
+        "Oracle ve tasfiye / Oracle and liquidation",
+        "Kontrat ve ağ kimliği / Contracts",
+        "Getiri kaynakları ve fıkhi risk / Yield and Islamic assessment"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "wldglobal",
+      "slug": "wldglobal",
+      "hosting": "independent",
+      "primary": "https://wldglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Kilit açılımı / Unlocks",
+        "Köprü ve arz / Bridge accounting",
+        "World ID ve mahremiyet / Privacy",
+        "Kimlik doğrulama kapsamı / Identity coverage",
+        "Yönetişim ve dağıtım / Governance and allocation",
+        "Düzenleme ve veri koruma / Regulation"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "etcglobal",
+      "slug": "etcglobal",
+      "hosting": "independent",
+      "primary": "https://etcglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Hashrate ve havuz yoğunlaşması / Mining concentration",
+        "ECIP emisyon politikası / Emissions",
+        "Reorg ve kesinleşme / Reorganizations",
+        "İstemci sürümleri / Clients",
+        "EVM ve kontrat riski / Contract risk",
+        "Zincir kimliği ve likidite / Chain identity"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "pieverseglobal",
+      "slug": "pieverseglobal",
+      "hosting": "independent",
+      "primary": "https://pieverseglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Pieverse — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "nightglobal",
+      "slug": "nightglobal",
+      "hosting": "independent",
+      "primary": "https://nightglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Midnight — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "zroglobal",
+      "slug": "zroglobal",
+      "hosting": "independent",
+      "primary": "https://zroglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "LayerZero — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "kcsglobal",
+      "slug": "kcsglobal",
+      "hosting": "independent",
+      "primary": "https://kcsglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "KuCoin — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "arbglobal",
+      "slug": "arbglobal",
+      "hosting": "independent",
+      "primary": "https://arbglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "ArbitrumDAO",
+        "Rollup ve kesinleşme",
+        "ARB kontratları ve köprüler",
+        "Top 333 hedefi",
+        "Resmî geliştirme ve güvenlik güncellemeleri",
+        "Piyasa likiditesi ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "polglobal",
+      "slug": "polglobal",
+      "hosting": "independent",
+      "primary": "https://polglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "MATIC → POL",
+        "PoS ve checkpoint",
+        "İhraç ve yakım",
+        "Top 333 hedefi",
+        "Resmî geliştirme ve güvenlik güncellemeleri",
+        "Piyasa likiditesi ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "jupglobal",
+      "slug": "jupglobal",
+      "hosting": "independent",
+      "primary": "https://jupglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Jupiter — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "gtglobal",
+      "slug": "gtglobal",
+      "hosting": "independent",
+      "primary": "https://gtglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Gate — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "algoglobal",
+      "slug": "algoglobal",
+      "hosting": "independent",
+      "primary": "https://algoglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Algorand — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "kasglobal",
+      "slug": "kasglobal",
+      "hosting": "independent",
+      "primary": "https://kasglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Kaspa — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "litglobal",
+      "slug": "litglobal",
+      "hosting": "independent",
+      "primary": "https://litglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Lighter — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "renderglobal",
+      "slug": "renderglobal",
+      "hosting": "independent",
+      "primary": "https://renderglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Render — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "atomglobal",
+      "slug": "atomglobal",
+      "hosting": "independent",
+      "primary": "https://atomglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Cosmos Hub — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "injglobal",
+      "slug": "injglobal",
+      "hosting": "independent",
+      "primary": "https://injglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Injective — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "xdcglobal",
+      "slug": "xdcglobal",
+      "hosting": "independent",
+      "primary": "https://xdcglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "XDC Network — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "piglobal",
+      "slug": "piglobal",
+      "hosting": "independent",
+      "primary": "https://piglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Pi Network — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "stxglobal",
+      "slug": "stxglobal",
+      "hosting": "independent",
+      "primary": "https://stxglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Stacks — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "cakeglobal",
+      "slug": "cakeglobal",
+      "hosting": "independent",
+      "primary": "https://cakeglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "PancakeSwap — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "tusdglobal",
+      "slug": "tusdglobal",
+      "hosting": "independent",
+      "primary": "https://tusdglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "TrueUSD — İhraççı, rezerv ve itfa",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "币安人生global",
+      "slug": "bianrenshengglobal",
+      "hosting": "independent",
+      "primary": "https://bianrenshengglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "币安人生 (BinanceLife) — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "dashglobal",
+      "slug": "dashglobal",
+      "hosting": "independent",
+      "primary": "https://dashglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Dash — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "filglobal",
+      "slug": "filglobal",
+      "hosting": "independent",
+      "primary": "https://filglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Filecoin — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "ethfiglobal",
+      "slug": "ethfiglobal",
+      "hosting": "independent",
+      "primary": "https://ethfiglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Ether.fi — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "eurcglobal",
+      "slug": "eurcglobal",
+      "hosting": "independent",
+      "primary": "https://eurcglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "EURC — İhraççı, rezerv ve itfa",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "flrglobal",
+      "slug": "flrglobal",
+      "hosting": "independent",
+      "primary": "https://flrglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Flare — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "stableglobal",
+      "slug": "stableglobal",
+      "hosting": "independent",
+      "primary": "https://stableglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Stable — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "vetglobal",
+      "slug": "vetglobal",
+      "hosting": "independent",
+      "primary": "https://vetglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "VeChain — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "nexoglobal",
+      "slug": "nexoglobal",
+      "hosting": "independent",
+      "primary": "https://nexoglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "NEXO — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "wlfiglobal",
+      "slug": "wlfiglobal",
+      "hosting": "independent",
+      "primary": "https://wlfiglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "World Liberty Financial — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "pythglobal",
+      "slug": "pythglobal",
+      "hosting": "independent",
+      "primary": "https://pythglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Pyth Network — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "rayglobal",
+      "slug": "rayglobal",
+      "hosting": "independent",
+      "primary": "https://rayglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Raydium — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "aptglobal",
+      "slug": "aptglobal",
+      "hosting": "independent",
+      "primary": "https://aptglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Aptos — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "ffglobal",
+      "slug": "ffglobal",
+      "hosting": "independent",
+      "primary": "https://ffglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Falcon Finance — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "tiaglobal",
+      "slug": "tiaglobal",
+      "hosting": "independent",
+      "primary": "https://tiaglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Celestia — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "aeroglobal",
+      "slug": "aeroglobal",
+      "hosting": "independent",
+      "primary": "https://aeroglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Aero — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "kiteglobal",
+      "slug": "kiteglobal",
+      "hosting": "independent",
+      "primary": "https://kiteglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Kite — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "fetglobal",
+      "slug": "fetglobal",
+      "hosting": "independent",
+      "primary": "https://fetglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Artificial Superintelligence Alliance — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "bttglobal",
+      "slug": "bttglobal",
+      "hosting": "independent",
+      "primary": "https://bttglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "BitTorrent — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "seiglobal",
+      "slug": "seiglobal",
+      "hosting": "independent",
+      "primary": "https://seiglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Sei — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "bsvglobal",
+      "slug": "bsvglobal",
+      "hosting": "independent",
+      "primary": "https://bsvglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Bitcoin SV — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "penguglobal",
+      "slug": "penguglobal",
+      "hosting": "independent",
+      "primary": "https://penguglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Pudgy Penguins — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "fdusdglobal",
+      "slug": "fdusdglobal",
+      "hosting": "independent",
+      "primary": "https://fdusdglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "First Digital USD — İhraççı, rezerv ve itfa",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "crvglobal",
+      "slug": "crvglobal",
+      "hosting": "independent",
+      "primary": "https://crvglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Curve DAO — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "sunglobal",
+      "slug": "sunglobal",
+      "hosting": "independent",
+      "primary": "https://sunglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Sun Token — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "spxglobal",
+      "slug": "spxglobal",
+      "hosting": "independent",
+      "primary": "https://spxglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "SPX6900 — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "luncglobal",
+      "slug": "luncglobal",
+      "hosting": "independent",
+      "primary": "https://luncglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Terra Luna Classic — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "xtzglobal",
+      "slug": "xtzglobal",
+      "hosting": "independent",
+      "primary": "https://xtzglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Tezos — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "trumpglobal",
+      "slug": "trumpglobal",
+      "hosting": "independent",
+      "primary": "https://trumpglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Official Trump — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "xplglobal",
+      "slug": "xplglobal",
+      "hosting": "independent",
+      "primary": "https://xplglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Plasma — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "virtualglobal",
+      "slug": "virtualglobal",
+      "hosting": "independent",
+      "primary": "https://virtualglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Virtuals Protocol — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "gnoglobal",
+      "slug": "gnoglobal",
+      "hosting": "independent",
+      "primary": "https://gnoglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Gnosis — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "monglobal",
+      "slug": "monglobal",
+      "hosting": "independent",
+      "primary": "https://monglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Monad — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "strkglobal",
+      "slug": "strkglobal",
+      "hosting": "independent",
+      "primary": "https://strkglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Starknet — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "telglobal",
+      "slug": "telglobal",
+      "hosting": "independent",
+      "primary": "https://telglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Telcoin — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "pendleglobal",
+      "slug": "pendleglobal",
+      "hosting": "independent",
+      "primary": "https://pendleglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Pendle — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "beamglobal",
+      "slug": "beamglobal",
+      "hosting": "independent",
+      "primary": "https://beamglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Beam — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "ldoglobal",
+      "slug": "ldoglobal",
+      "hosting": "independent",
+      "primary": "https://ldoglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "Lido DAO — Akıllı sözleşme ve yönetişim",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "runeglobal",
+      "slug": "runeglobal",
+      "hosting": "independent",
+      "primary": "https://runeglobal.kmh-intelligence.workers.dev/",
+      "topics": [
+        "THORChain — Ağ mimarisi ve mutabakat",
+        "Arz, emisyon ve hazine",
+        "Top 333 adres/hesap ve kaynak kapsamı",
+        "Güvenlik ve geliştirme güncellemeleri",
+        "Piyasa, likidite ve risk",
+        "Resmî kaynaklar, tarihsel veri ve doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "bonkglobal",
+      "slug": "bonkglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/bonkglobal/",
+      "topics": [
+        "Solana token kimliği ve mint",
+        "Dağıtım, yakım ve arz",
+        "DEX likiditesi ve kayma",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "imxglobal",
+      "slug": "imxglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/imxglobal/",
+      "topics": [
+        "Immutable zkEVM ve eski ağ",
+        "Oyun altyapısı ve NFT",
+        "IMX token göçü ve ücretler",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": "https://docs.immutable.com/",
+      "quality_status": "pending"
+    },
+    {
+      "id": "sentglobal",
+      "slug": "sentglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/sentglobal/",
+      "topics": [
+        "AI ajanları ve model doğrulama",
+        "Ağ ve token kimliği",
+        "Lisanslar ve geliştirici ekosistemi",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "kaiaglobal",
+      "slug": "kaiaglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/kaiaglobal/",
+      "topics": [
+        "Klaytn/Finschia birleşimi",
+        "Mutabakat ve validatörler",
+        "KAIA emisyonu ve yönetişim",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": "https://docs.kaia.io/",
+      "quality_status": "pending"
+    },
+    {
+      "id": "dcrglobal",
+      "slug": "dcrglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/dcrglobal/",
+      "topics": [
+        "PoW/PoS hibrit mutabakat",
+        "Politeia ve hazine",
+        "Stake biletleri ve arz",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": "https://docs.decred.org/",
+      "quality_status": "pending"
+    },
+    {
+      "id": "compglobal",
+      "slug": "compglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/compglobal/",
+      "topics": [
+        "Compound III ve Comet",
+        "Teminat ve tasfiye",
+        "COMP yönetişimi ve protokol riski",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": "https://docs.compound.xyz/",
+      "quality_status": "pending"
+    },
+    {
+      "id": "grtglobal",
+      "slug": "grtglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/grtglobal/",
+      "topics": [
+        "Subgraph ve indeksleme",
+        "Indexer, delegator ve curator",
+        "GRT ödülleri ve protokol sözleşmeleri",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": "https://thegraph.com/docs/en/",
+      "quality_status": "pending"
+    },
+    {
+      "id": "nftglobal",
+      "slug": "nftglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/nftglobal/",
+      "topics": [
+        "NFT token kimliği ve marka değişimi",
+        "NFT pazar altyapısı",
+        "Sözleşmeler ve koleksiyon hakları",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "cfxglobal",
+      "slug": "cfxglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/cfxglobal/",
+      "topics": [
+        "Core Space ve eSpace",
+        "Tree-Graph ve mutabakat",
+        "Köprüler, ücretler ve staking",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": "https://doc.confluxnetwork.org/",
+      "quality_status": "pending"
+    },
+    {
+      "id": "soonglobal",
+      "slug": "soonglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/soonglobal/",
+      "topics": [
+        "Rollup mimarisi ve yürütme",
+        "Sequencer ve veri erişilebilirliği",
+        "Token dağıtımı ve ekosistem",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "opglobal",
+      "slug": "opglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/opglobal/",
+      "topics": [
+        "OP Stack ve Superchain",
+        "Fault proof ve köprü güvenliği",
+        "Optimism Collective yönetişimi",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": "https://docs.optimism.io/",
+      "quality_status": "pending"
+    },
+    {
+      "id": "zbcnglobal",
+      "slug": "zbcnglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/zbcnglobal/",
+      "topics": [
+        "Ödeme akışları ve maaş altyapısı",
+        "Token göçü ve zincirler",
+        "Saklama ve sözleşme riskleri",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "flokiglobal",
+      "slug": "flokiglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/flokiglobal/",
+      "topics": [
+        "Token zincirleri ve köprüler",
+        "Yakım ve dağıtım",
+        "Ürünler ve gerçek kullanım",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "jasmyglobal",
+      "slug": "jasmyglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/jasmyglobal/",
+      "topics": [
+        "Veri egemenliği ve IoT",
+        "JASMY sözleşme kimliği",
+        "Kurumsal kullanımın kanıtları",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "gominingglobal",
+      "slug": "gominingglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/gominingglobal/",
+      "topics": [
+        "Madencilik gelir modeli",
+        "Sözleşme ve hizmet koşulları",
+        "Hashrate, enerji ve ödeme riski",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "arglobal",
+      "slug": "arglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/arglobal/",
+      "topics": [
+        "Kalıcı veri depolama",
+        "Madenci teşvikleri ve endowment",
+        "AR emisyonu ve ağ maliyetleri",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "iotaglobal",
+      "slug": "iotaglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/iotaglobal/",
+      "topics": [
+        "Ağ sürümü ve token göçü",
+        "Validatörler ve mutabakat",
+        "Dijital kimlik ve veri altyapısı",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "aktglobal",
+      "slug": "aktglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/aktglobal/",
+      "topics": [
+        "Dağıtık bulut pazarı",
+        "Sağlayıcı ve kiralama ekonomisi",
+        "AKT staking ve yönetişim",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": "https://akash.network/docs/",
+      "quality_status": "pending"
+    },
+    {
+      "id": "ensglobal",
+      "slug": "ensglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/ensglobal/",
+      "topics": [
+        "ENS kayıt sistemi",
+        "İsim yenileme ve çözümleyiciler",
+        "DAO ve hazine",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": "https://docs.ens.domains/",
+      "quality_status": "pending"
+    },
+    {
+      "id": "capglobal",
+      "slug": "capglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/capglobal/",
+      "topics": [
+        "Token kimliği ve protokol belgeleri",
+        "Rezerv ve teminat mekanizması",
+        "İtfa, yönetişim ve sözleşme riskleri",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "kmnoglobal",
+      "slug": "kmnoglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/kmnoglobal/",
+      "topics": [
+        "Solana likidite ve borç piyasaları",
+        "Otomatik stratejiler ve teminat",
+        "KMNO yönetişimi ve risk",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": "https://docs.kamino.com/",
+      "quality_status": "pending"
+    },
+    {
+      "id": "zamaglobal",
+      "slug": "zamaglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/zamaglobal/",
+      "topics": [
+        "Tam homomorfik şifreleme",
+        "Gizli akıllı sözleşmeler",
+        "Token ekonomisi ve kriptografik denetim",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "vsnglobal",
+      "slug": "vsnglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/vsnglobal/",
+      "topics": [
+        "Token kimliği ve sözleşme doğrulaması",
+        "Ekosistem ve ücret kullanımı",
+        "Dağıtım ve yönetişim",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "wifglobal",
+      "slug": "wifglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/wifglobal/",
+      "topics": [
+        "Solana mint doğrulaması",
+        "DEX derinliği ve kayma",
+        "Yoğunlaşma ve likidite riski",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "thetaglobal",
+      "slug": "thetaglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/thetaglobal/",
+      "topics": [
+        "Video dağıtımı ve edge ağı",
+        "THETA ve TFUEL ayrımı",
+        "Validatörler ve staking",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "twtglobal",
+      "slug": "twtglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/twtglobal/",
+      "topics": [
+        "Cüzdan ekosistemi",
+        "TWT token kullanım kapsamı",
+        "Saklama ve güvenlik",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "mxglobal",
+      "slug": "mxglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/mxglobal/",
+      "topics": [
+        "Borsa tokeni ve kullanım koşulları",
+        "Yakım ve arz raporları",
+        "Borsa bağımlılığı ve karşı taraf riski",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "fluidglobal",
+      "slug": "fluidglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/fluidglobal/",
+      "topics": [
+        "Borç ve DEX mimarisi",
+        "Likidite katmanı ve teminat",
+        "FLUID yönetişimi ve göç",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "jtoglobal",
+      "slug": "jtoglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/jtoglobal/",
+      "topics": [
+        "Solana MEV ve block engine",
+        "JitoSOL ve JTO ayrımı",
+        "Staking, yönetişim ve dağıtım",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "tracglobal",
+      "slug": "tracglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/tracglobal/",
+      "topics": [
+        "Decentralized Knowledge Graph",
+        "Bilgi varlıkları ve doğrulanabilirlik",
+        "TRAC token ve node ekonomisi",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "xcnglobal",
+      "slug": "xcnglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/xcnglobal/",
+      "topics": [
+        "Onyx token ve ağ kimliği",
+        "Sözleşme ve göç geçmişi",
+        "Yönetişim, hazine ve kullanım",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "sglobal",
+      "slug": "sglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/sglobal/",
+      "topics": [
+        "Sonic ve Fantom göçü",
+        "Ağ mutabakatı ve ücretler",
+        "S emisyonu ve validatörler",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "axsglobal",
+      "slug": "axsglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/axsglobal/",
+      "topics": [
+        "Axie oyun ekonomisi",
+        "AXS, SLP ve Ronin ayrımı",
+        "Staking ve oyun talebi",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "cvxglobal",
+      "slug": "cvxglobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/cvxglobal/",
+      "topics": [
+        "Curve ve Convex ilişkisi",
+        "Ödül ve oy gücü mekanizması",
+        "CVX kilitleri ve protokol riski",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "managlobal",
+      "slug": "managlobal",
+      "hosting": "shared",
+      "primary": "https://global-research.kmh-intelligence.workers.dev/s/managlobal/",
+      "topics": [
+        "Decentraland sanal arazi sistemi",
+        "MANA ve LAND ayrımı",
+        "DAO, hazine ve kullanım",
+        "Top 333 hesap kapsamı ve tarihçe",
+        "Resmî geliştirmeler ve güvenlik",
+        "Piyasa likiditesi, risk ve kaynak doğrulama"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "btcglobal",
+      "slug": "btcglobal",
+      "hosting": "independent",
+      "primary": "https://btcglobal.pages.dev/",
+      "topics": [
+        "Arz ve halving",
+        "Madencilik",
+        "Hashrate ve zorluk",
+        "Lightning",
+        "ETF ve saklama",
+        "UTXO sahiplik sınırları"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    },
+    {
+      "id": "ethglobal",
+      "slug": "ethglobal",
+      "hosting": "independent",
+      "primary": "https://ethglobal.pages.dev/",
+      "topics": [
+        "İhraç ve yakım",
+        "PoS staking",
+        "L2",
+        "Akıllı sözleşmeler",
+        "MEV ve merkeziyet",
+        "GitHub"
+      ],
+      "official_docs": null,
+      "quality_status": "pending"
+    }
+  ]
+}
