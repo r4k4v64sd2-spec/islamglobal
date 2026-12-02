@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "priority": "islamglobal",
   "reference": "vaultaglobal",
   "locales": [
@@ -711,6 +711,134 @@
       "locale_verification": "pending",
       "source_status": "public_apache_2_0_software",
       "legacy_aliases": []
+    },
+    {
+      "id": "usddglobal",
+      "url": "https://usddglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Teminat kontratları / Collateral contracts",
+        "Borç ve tasfiye / Debt and liquidation",
+        "Oracle ve fiyat / Oracles and price",
+        "Peg ve likidite / Peg and liquidity",
+        "Yönetişim yetkileri / Governance controls",
+        "Rezerv ve faiz riski / Reserve and interest risk"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "enaglobal",
+      "url": "https://enaglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Komiteler ve oy hakları / Governance",
+        "USDe teminat ve hedge / Collateral and hedge",
+        "Fonlama ve baz riski / Funding and basis",
+        "İhraç ve itfa / Mint and redemption",
+        "Kilit açılımları / Unlocks",
+        "Yetki ve karşı taraf / Privileges and counterparties"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "ondoglobal",
+      "url": "https://ondoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "DAO ve yetkiler / DAO powers",
+        "Token hakları / Token rights",
+        "Vesting ve kilitli arz / Locked supply",
+        "Kurumsal saklama / Custody",
+        "RWA hukuki yapısı / Legal structure",
+        "İtfa ve likidite / Redemption and liquidity"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "skyglobal",
+      "url": "https://skyglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "MKR/SKY geçişi / Migration",
+        "Oy ve delegasyon / Voting",
+        "USDS ve teminat / Stablecoin backing",
+        "Gelir ve geri alım / Revenue and buybacks",
+        "Kontrat yetkileri / Contract controls",
+        "Faiz ve ekonomik risk / Interest and economic risk"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "icpglobal",
+      "url": "https://icpglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Cycles ve yakım / Cycles and burn",
+        "NNS ve neuron / Governance",
+        "Node sağlayıcıları / Node providers",
+        "Subnet güvenliği / Subnet security",
+        "Canister kullanım ekonomisi / Compute demand",
+        "İhraç ve net arz / Issuance and net supply"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "morphoglobal",
+      "url": "https://morphoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Yönetişim ve delegasyon / Governance",
+        "Vault ve curator / Vault managers",
+        "İzole piyasa teminatı / Isolated markets",
+        "Oracle ve tasfiye / Oracle and liquidation",
+        "Kontrat ve ağ kimliği / Contracts",
+        "Getiri kaynakları ve fıkhi risk / Yield and Islamic assessment"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "wldglobal",
+      "url": "https://wldglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Kilit açılımı / Unlocks",
+        "Köprü ve arz / Bridge accounting",
+        "World ID ve mahremiyet / Privacy",
+        "Kimlik doğrulama kapsamı / Identity coverage",
+        "Yönetişim ve dağıtım / Governance and allocation",
+        "Düzenleme ve veri koruma / Regulation"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "etcglobal",
+      "url": "https://etcglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Hashrate ve havuz yoğunlaşması / Mining concentration",
+        "ECIP emisyon politikası / Emissions",
+        "Reorg ve kesinleşme / Reorganizations",
+        "İstemci sürümleri / Clients",
+        "EVM ve kontrat riski / Contract risk",
+        "Zincir kimliği ve likidite / Chain identity"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
     }
   ],
   "criteria": [
@@ -725,7 +853,7 @@
   ],
   "target_new_sites": 148,
   "legacy_sites": 5,
-  "inventory_evidence": "Eight additional Worker publications verified by external homepage checks on 2026-12-02; registry 42 primary sites, not a quality certification.",
+  "inventory_evidence": "2026-12-02: 16 new Worker homepages externally checked in two batches; registry 50 primary sites, not quality certification.",
   "release_gates": [
     "source_recovered",
     "unique_curriculum",
