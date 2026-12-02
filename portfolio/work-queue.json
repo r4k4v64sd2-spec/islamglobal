@@ -141,6 +141,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/pull/21",
           "commit": "ee29bf04ed2550d44015a4cda53657f82e5581a8",
           "detail": "Legacy A archive replaced Math.round with strict atomic-unit conversion, rejected zero and negative update block; 3 regression cases added. CI underway, no deploy."
+        },
+        {
+          "date": "2026-12-02",
+          "type": "ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/pull/21",
+          "detail": "All 3 CI workflows successful; draft unmerged, provider conflicts unresolved."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/19",
@@ -154,7 +160,11 @@
           "status": "verified"
         },
         {
-          "name": "CI ve insan incelemesi",
+          "name": "Web, Cloudflare ve mobil CI",
+          "status": "verified"
+        },
+        {
+          "name": "İnsan incelemesi",
           "status": "pending"
         },
         {
@@ -179,9 +189,43 @@
       "repo": "r4k4v64sd2-spec/islamglobal",
       "scope": "148 ek hedefte identity_verified alanı false. 150 profil, 115 bağımsız/35 ortak; USD1 ve AERO son denetimde timeout. Top 100 kalıntıları BTC/ETH ve eski bağımsız sayfalarda. Özellikle ticker çakışması, göç, chain ID, kontrat, market ID; 35 adres kapasite engeli.",
       "acceptance": "150 kimlik kanıtı veya açık belirsizlik; her bir gerçek canlı URL ve standart uyumu; eski alias korunur; kota/ücret aşılmaz. Zaman aşımı tekrar ölçülür.",
-      "status": "open",
-      "evidence": [],
-      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/14"
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/23",
+          "commit": "8f860d1a2b690e9bc6df9e73a3e6d3b26d97db4d333e3295f64ebbfc1c4022e9",
+          "detail": "150 evidence records; six primary-doc reviews, nine configured addresses matched issuer docs. No identity_verified flag set. CI success"
+        }
+      ],
+      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/14",
+      "checkpoints": [
+        {
+          "name": "150 varlık kanıt envanteri",
+          "status": "verified"
+        },
+        {
+          "name": "İlk altı kaynak belgesi ve dokuz sözleşme eşleşmesi",
+          "status": "verified"
+        },
+        {
+          "name": "PR ve yapısal CI",
+          "status": "verified"
+        },
+        {
+          "name": "Kalan varlık ve tüm ağ kimlikleri",
+          "status": "pending"
+        },
+        {
+          "name": "Piyasa kimliği, canlı zincir ve Top333 uyumu",
+          "status": "pending"
+        },
+        {
+          "name": "İnceleme ve yayın",
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "GW-004",
@@ -191,9 +235,43 @@
       "repo": "r4k4v64sd2-spec/islamglobal",
       "scope": "Kaynak, lisans, ilmî ve uzman incelemesi; güvenlik, mahremiyet, bağımlılık ve rollback. noindex ancak uygun içerik onayı sonrası. Kişisel veri toplama yok.",
       "acceptance": "Testler doğrulanmış, kaynak ve lisans kaydı, hassas içerik insan incelemesi; test geçmeden merge/deploy yok; yanlış içerik düzeltilir ve geçmişi tutulur.",
-      "status": "open",
-      "evidence": [],
-      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15"
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22",
+          "commit": "24355dbfd7c46b9ee1c358e99578a4af7e1a6ebf17b9da2093f65181b9c44d50",
+          "detail": "Structural release evidence validator, seven tests, controlled curriculum growth; portfolio CI passed. No security or scholarly certification, no deployment."
+        }
+      ],
+      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
+      "checkpoints": [
+        {
+          "name": "Mevcut yayın ve içerik kontrolü",
+          "status": "verified"
+        },
+        {
+          "name": "Görev kanıtı ve modül bütünlüğü denetim kodu",
+          "status": "verified"
+        },
+        {
+          "name": "Yedi regresyon testi ve müfredat büyüme kontrolü CI",
+          "status": "verified"
+        },
+        {
+          "name": "Lisans ve insan/uzman incelemesi",
+          "status": "pending"
+        },
+        {
+          "name": "Güvenlik, erişilebilirlik ve yayın geri dönüş testi",
+          "status": "pending"
+        },
+        {
+          "name": "Üretim kabulü",
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "GW-010",
