@@ -45,9 +45,45 @@
       "repo": "r4k4v64sd2-spec/vaulta-audit",
       "scope": "İlk cron çalışması kanıtı yok; dört manuel piyasa kaydı, sıfır global holder geçmişi. Market ve holder görevlerini ayrı izle; HTTP 429 backoff, hata kaydı, kaynak zaman damgası, D1 kullanım sınırı ve eski veri etiketi.",
       "acceptance": "Canlı cron tarafından yazılmış collector_status ve gerçek gözlem; hata simülasyonu, kota/depoma sınırı, geriye uyumluluk ve rollback testi.",
-      "status": "open",
-      "evidence": [],
-      "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1"
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "diagnosis",
+          "source": "https://global-research.kmh-intelligence.workers.dev/api/archive/status",
+          "detail": "D1: 4 market rows, 0 holder rows, no collector_status at check; configured cron not yet evidenced."
+        },
+        {
+          "date": "2026-12-02",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/pull/3",
+          "commit": "89d7d7de0d8bed09169844f3266a7654e08b83d2",
+          "detail": "Code and 3 regression tests authored; CI not confirmed; no deployment."
+        }
+      ],
+      "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1",
+      "checkpoints": [
+        {
+          "name": "Üretim durumu ve arşiv teşhisi",
+          "status": "verified"
+        },
+        {
+          "name": "Sınırlı düzeltme, regresyon testleri ve PR",
+          "status": "verified"
+        },
+        {
+          "name": "CI ve insan incelemesi",
+          "status": "pending"
+        },
+        {
+          "name": "Kota/backoff ve kaynak sınırları doğrulaması",
+          "status": "pending"
+        },
+        {
+          "name": "Gerçek cron ve üretim doğrulaması",
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "GW-002",
