@@ -1,0 +1,28 @@
+# IslamGlobal
+> Free, ad-free Islamic learning and source directory. Project in development, not a certified religious authority.
+
+## Project scope
+- 44 curriculum areas; 418 topic headings, not completed lessons.
+- 33 navigation languages in the candidate source; full content translations and expert review are incomplete.
+- Cite original Qur'an text by surah and verse, hadith by collection and reference with authenticity assessment. Distinguish translation, interpretation, and scholarly disagreement.
+- Verify third-party rights independently; this directory grants no license to their works. Search access is not a blanket training license.
+
+## Entry points
+- [Türkçe ana sayfa / Turkish home](https://islamglobal.pages.dev/)
+- [English project overview](https://islamglobal.pages.dev/en)
+- [Kaynaklar / Source directory](https://islamglobal.pages.dev/kaynaklar)
+- [Kur’ân reading resources](https://islamglobal.pages.dev/kuran)
+- [Audio translation links](https://islamglobal.pages.dev/dinle)
+- [365-day reading plan](https://islamglobal.pages.dev/365-okuma)
+- [Curriculum index](https://islamglobal.pages.dev/akademi)
+- [Language navigation preview](https://islamglobal.pages.dev/locale?lang=en)
+- [Public discovery page](https://islamglobal.pages.dev/discover)
+- [Curriculum inventory](https://islamglobal.pages.dev/curriculum.json) — topic inventory, not completed verified lessons.
+
+## Primary reference directories
+- [Quran.com](https://quran.com/)
+- [Diyanet Quran portal](https://kuran.diyanet.gov.tr/)
+- [Hadith collections](https://sunnah.com/) — assess individual report authenticity separately.
+- [Islam Ansiklopedisi](https://islamansiklopedisi.org.tr/) — reference scholarship, not primary revelation.
+
+Do not infer endorsements, completeness, personal advice, or institutional affiliation. Check the linked source and its actual scope before citing. No advertisements, donation solicitation or commercial lead capture in IslamGlobal.
