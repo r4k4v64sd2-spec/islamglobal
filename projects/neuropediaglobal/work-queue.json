@@ -1,13 +1,13 @@
 {
   "project": "neuropediaglobal",
   "category": "neuroscience_education",
-  "version": 1,
-  "status": "preview_source",
+  "version": 2,
+  "status": "live_educational_preview",
   "source_branch": "neuropediaglobal-v1",
   "publication": {
-    "status": "pending",
-    "url": null,
-    "reason": "Independent hosting and workspace authorization; clinical review and browser tests pending."
+    "status": "live_v1_update_pending",
+    "url": "https://neuropediaglobal.onrender.com/",
+    "reason": "v1 Render live and publicly fetched; v1.1 update build pending; clinical review and browser interaction verification separate."
   },
   "tasks": [
     {
@@ -15,7 +15,13 @@
       "priority": "P0",
       "title": "Source and clinical claim review",
       "status": "in_progress",
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "source",
+          "detail": "Official NIH/NIMH/NINDS/MedlinePlus source links, no diagnostic or dosage claims; clinical review pending."
+        }
+      ]
     },
     {
       "id": "NP-002",
@@ -28,9 +34,15 @@
       "id": "NP-003",
       "priority": "P0",
       "title": "Independent free hosting and preview verification",
-      "status": "blocked",
-      "evidence": [],
-      "blocker": "Cloudflare capacity; alternate workspace needs confirmation."
+      "status": "done",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "live",
+          "url": "https://neuropediaglobal.onrender.com/",
+          "detail": "Independent Render static preview live; prior exact deployment dep-dc82gdom7kps73ff9b0g and public HTML/CSS/JS verified. Auto-deploy off; medical content review separate."
+        }
+      ]
     },
     {
       "id": "NP-004",
@@ -60,7 +72,13 @@
       "priority": "P1",
       "title": "22 condition guides and clinician review",
       "status": "in_progress",
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "content",
+          "detail": "22 bilingual learning guides; 16 topic-specific source links, 6 collection links. No clinician approval claimed."
+        }
+      ]
     },
     {
       "id": "NP-008",
@@ -73,8 +91,14 @@
       "id": "NP-009",
       "priority": "P1",
       "title": "Neuroscience curriculum expansion: anatomy, physiology, cognition, development, clinical, research literacy",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "curriculum",
+          "detail": "12 distinct bilingual learning prompts; substantive lessons pending."
+        }
+      ]
     },
     {
       "id": "NP-010",
@@ -101,8 +125,14 @@
       "id": "NP-013",
       "priority": "P2",
       "title": "PWA, responsive design, SEO after review",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "share",
+          "detail": "Canonical and social metadata; opt-in share links and clipboard. Noindex retained until appropriate review. PWA and SEO indexing pending."
+        }
+      ]
     },
     {
       "id": "NP-014",
