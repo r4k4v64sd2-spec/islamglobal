@@ -9,3 +9,6 @@ The central queue is authoritative. Coordinate ownership with existing tasks and
 
 ## Local scope
 Flagship education, central portfolio, translation, user benefit. Read portfolio/ and site/ sources. Run python3 scripts/check_content.py and python3 scripts/portfolio_quality.py; use release_evidence.py and regression tests when available on current branch. Current relevant review PRs #22, #23. Preserve Qur'an text, hadith authenticity, recognized sources, licenses and qualified review; no invented references. Do not remove noindex before quality review.
+
+## IslamGlobal flagship — binding mission
+Read portfolio/ISLAMGLOBAL-MISSION.md before any IslamGlobal change. It defines the permanent goal of one accessible source-backed Islamic knowledge center, source hierarchy, user-submitted information intake, curriculum mapping and review, ongoing audit, and priority. Keep queue evidence and no unreviewed production publication; preserve other projects. This is a mission, not a claim of completeness.
