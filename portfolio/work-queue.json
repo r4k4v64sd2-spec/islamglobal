@@ -45,7 +45,7 @@
       "repo": "r4k4v64sd2-spec/vaulta-audit",
       "scope": "İlk cron çalışması kanıtı yok; dört manuel piyasa kaydı, sıfır global holder geçmişi. Market ve holder görevlerini ayrı izle; HTTP 429 backoff, hata kaydı, kaynak zaman damgası, D1 kullanım sınırı ve eski veri etiketi.",
       "acceptance": "Canlı cron tarafından yazılmış collector_status ve gerçek gözlem; hata simülasyonu, kota/depoma sınırı, geriye uyumluluk ve rollback testi.",
-      "status": "in_progress",
+      "status": "blocked",
       "evidence": [
         {
           "date": "2026-12-02",
@@ -79,32 +79,51 @@
           "type": "cron",
           "url": "https://global-research.kmh-intelligence.workers.dev/api/archive/status",
           "detail": "D1 observed market and holders collector status at 13:00:37Z; market upstream_http_403, holders telglobal/polygon-pos unavailable, 0 rows. Cron execution confirmed, successful collection not confirmed."
+        },
+        {
+          "date": "2026-12-02",
+          "type": "ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/46887863788",
+          "commit": "0aef13d9a3fea027dff761ad93400d5f63e51099",
+          "detail": "CI 5/5 passed. Persisted 403/429 cooldown, Retry-After support, separate holder network cooldown, row limits 55000 market/1000 holder (conservative application limits, not provider quota guarantees). Actual D1 file size 28672 bytes observed. No production deploy."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1",
       "checkpoints": [
         {
-          "name": "Üretim durumu ve arşiv teşhisi",
+          "name": "Üretim teşhisi",
           "status": "verified"
         },
         {
-          "name": "Sınırlı düzeltme, regresyon testleri ve PR",
+          "name": "Sınırlı kod düzeltmesi ve açık PR",
           "status": "verified"
         },
         {
-          "name": "CI ve insan incelemesi",
+          "name": "Regresyon CI (5/5)",
+          "status": "verified"
+        },
+        {
+          "name": "403/429 bekleme ve arşiv kapasitesi koruma testleri",
+          "status": "verified"
+        },
+        {
+          "name": "Gerçek cron çağrısı gözlemi",
+          "status": "verified"
+        },
+        {
+          "name": "İnsan incelemesi ve onay",
           "status": "pending"
         },
         {
-          "name": "Kota/backoff ve kaynak sınırları doğrulaması",
+          "name": "Üretim dağıtımı, rollback ve gerçek kapasite kontrolü",
           "status": "pending"
         },
         {
-          "name": "Gerçek cron ve üretim doğrulaması",
-          "status": "pending",
-          "detail": "Cron status written, successful data acquisition pending (403 and holder unavailable)."
+          "name": "Başarılı gerçek piyasa ve holder arşiv gözlemi",
+          "status": "pending"
         }
-      ]
+      ],
+      "blocker": "Taslak PR için insan incelemesi gerekli; üretimde piyasa sağlayıcısı 403, holder sağlayıcısı unavailable. İzinli veri erişimi ve gerçek toplama doğrulanmadan tamamlanamaz. Kaynak kota kuralı aşılmaz."
     },
     {
       "id": "GW-002",
