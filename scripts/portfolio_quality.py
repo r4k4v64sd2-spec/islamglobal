@@ -42,12 +42,13 @@ def validate():
     assert assets[74]["requested_id"]=="币安人生global"
     current={p["id"]:p["url"] for p in REG["projects"]}
     published=[a for a in assets if a["publication"]=="registered"]
-    assert len(published)==targets["registered"]==30
-    assert sum(a["publication"]=="not_created" for a in assets)==targets["not_created"]==118
+    assert len(published)==targets["registered"]
+    assert targets["registered"]+targets["not_created"]==targets["target"]
+    assert sum(a["publication"]=="not_created" for a in assets)==targets["not_created"]
     assert all(current.get(a["requested_id"])==a["url"] for a in published)
     assert all(a["url"] is None for a in assets if a["publication"]=="not_created")
-    assert len(REG["projects"])==34
-    assert len({p["id"] for p in REG["projects"]})==34
+    assert len(REG["projects"])==targets["registered"]+4
+    assert len({p["id"] for p in REG["projects"]})==len(REG["projects"])
     assert len(REG["locales"])==len(set(REG["locales"]))==33
     assert REG["projects"][0]["id"]==REG["priority"]=="islamglobal"
     assert REG["reference"]=="vaultaglobal"

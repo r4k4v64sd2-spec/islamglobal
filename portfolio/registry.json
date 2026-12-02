@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "priority": "islamglobal",
   "reference": "vaultaglobal",
   "locales": [
@@ -583,6 +583,134 @@
       "locale_verification": "pending",
       "source_status": "not_confirmed",
       "legacy_aliases": []
+    },
+    {
+      "id": "shibglobal",
+      "url": "https://shibglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "SHIB ve BONE ayrımı / Token roles",
+        "Yakım adresleri ve toplam arz / Burns and supply",
+        "Köprü teminatı / Bridge collateral",
+        "Kontrat yetkileri / Contract privileges",
+        "Saklama ve adres yoğunlaşması / Custody concentration",
+        "Likidite ve kullanım / Liquidity and usage"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "taoglobal",
+      "url": "https://taoglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "TAO ve alpha ihraçları / Issuance",
+        "Subnet performansı / Subnet performance",
+        "Validator değerlendirmesi / Validator scoring",
+        "Staking ve delegasyon / Delegation",
+        "Yuma konsensüsü / Yuma consensus",
+        "Teşvikler ve gerçek hizmet talebi / Demand"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "croglobal",
+      "url": "https://croglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "POS ve EVM ağları / Network separation",
+        "Validator ve staking / Validators",
+        "İhraç ve yakım / Issuance and burn",
+        "Köprü ve zkEVM geçişi / Bridge migration",
+        "Crypto.com bağımlılığı / Exchange exposure",
+        "Yerleşim ve likidite / Settlement"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "okbglobal",
+      "url": "https://okbglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "X Layer gas ve işlem kullanımı / Gas usage",
+        "Kontrat yükseltmeleri / Contract upgrades",
+        "Ağlar arası token geçişi / Migration",
+        "Arz ve yakım / Supply and burns",
+        "OKX karşı taraf riski / Counterparty exposure",
+        "Sequencer ve köprü güvenliği / Security"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "qntglobal",
+      "url": "https://qntglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Overledger hizmetleri / Services",
+        "Fusion ağları / Fusion networks",
+        "QNT ödeme işlevi / Token payments",
+        "Kurumsal duyuru kanıtı / Institutional evidence",
+        "Arz ve saklama / Supply and custody",
+        "Ağ geçitleri ve yetkiler / Access controls"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "paxgglobal",
+      "url": "https://paxgglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Külçe tahsisi / Bar allocation",
+        "Rezerv raporları / Reserve reports",
+        "İtfa ve teslim maliyeti / Redemption costs",
+        "Altın fiyatına göre prim / Gold premium",
+        "Zincirler arası arz / Cross-chain supply",
+        "Mülkiyet ve fıkhi kabz / Ownership and possession"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "aaveglobal",
+      "url": "https://aaveglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Yönetişim ve delegasyon / Governance",
+        "Teminat ve tasfiye / Collateral and liquidation",
+        "GHO ve peg / Stablecoin peg",
+        "Umbrella risk mekanizması / Risk protection",
+        "Oracle ve yetkiler / Oracle and permissions",
+        "Protokol geliri ve fıkhi değerlendirme / Revenue and Islamic assessment"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
+    },
+    {
+      "id": "dotglobal",
+      "url": "https://dotglobal.kmh-intelligence.workers.dev/",
+      "platform": "workers",
+      "topics": [
+        "Coretime ve kullanım / Coretime usage",
+        "Validator ve nominator / Staking roles",
+        "Runtime yükseltmeleri / Runtime upgrades",
+        "XCM ve köprüler / Interoperability",
+        "Treasury ve referandumlar / Governance",
+        "Arz ve teşvik / Issuance"
+      ],
+      "locale_verification": "pending",
+      "source_status": "public_apache_2_0_software",
+      "legacy_aliases": []
     }
   ],
   "criteria": [
@@ -597,7 +725,7 @@
   ],
   "target_new_sites": 148,
   "legacy_sites": 5,
-  "inventory_evidence": "Cloudflare project and script list 2026-12-02; Workers public reachability requires probe",
+  "inventory_evidence": "Eight additional Worker publications verified by external homepage checks on 2026-12-02; registry 42 primary sites, not a quality certification.",
   "release_gates": [
     "source_recovered",
     "unique_curriculum",
