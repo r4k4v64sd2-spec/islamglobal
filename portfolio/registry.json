@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "priority": "islamglobal",
+  "reference": "vaultaglobal",
+  "locales": [
+    "tr",
+    "en",
+    "es",
+    "ar",
+    "fr",
+    "de",
+    "pt",
+    "ru",
+    "zh-Hans",
+    "zh-Hant",
+    "hi",
+    "bn",
+    "ur",
+    "id",
+    "ms",
+    "fil",
+    "ja",
+    "ko",
+    "it",
+    "nl",
+    "pl",
+    "fa",
+    "sw",
+    "vi",
+    "th",
+    "ta",
+    "te",
+    "pa",
+    "ha",
+    "am",
+    "so",
+    "uz",
+    "uk"
+  ],
+  "projects": [
+    {
+      "id": "islamglobal",
+      "url": "https://islamglobal.pages.dev/",
+      "topics": [
+        "Kur’an ve sahih sünnet",
+        "Mârifetullah",
+        "İbadet ve fıkıh",
+        "Siyer",
+        "Ahlak ve günlük uygulama",
+        "Kaynak ve ilmî denetim"
+      ],
+      "locale_verification": "pending",
+      "source_status": "partial_recovered",
+      "legacy_aliases": []
+    },
+    {
+      "id": "vaultaglobal",
+      "url": "https://vaultaglobal.pages.dev/",
+      "topics": [
+        "Arz ve emisyon",
+        "Top 100 doğrulanabilir holder",
+        "RAM",
+        "exSat",
+        "B1 ve borsa hesapları",
+        "GitHub"
+      ],
+      "locale_verification": "pending",
+      "source_status": "repository_present",
+      "legacy_aliases": [
+        "https://kmh-intelligence.pages.dev/"
+      ]
+    },
+    {
+      "id": "btcglobal",
+      "url": "https://btcglobal.pages.dev/",
+      "topics": [
+        "Arz ve halving",
+        "Madencilik",
+        "Hashrate ve zorluk",
+        "Lightning",
+        "ETF ve saklama",
+        "UTXO sahiplik sınırları"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "ethglobal",
+      "url": "https://ethglobal.pages.dev/",
+      "topics": [
+        "İhraç ve yakım",
+        "PoS staking",
+        "L2",
+        "Akıllı sözleşmeler",
+        "MEV ve merkeziyet",
+        "GitHub"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "bnbglobal",
+      "url": "https://bnbglobal.pages.dev/",
+      "topics": [
+        "BNB Chain",
+        "Validatörler",
+        "Yakımlar",
+        "Binance ilişkileri",
+        "DeFi",
+        "Köprü güvenliği"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "solglobal",
+      "url": "https://solglobal.pages.dev/",
+      "topics": [
+        "Validatörler",
+        "Ağ performansı",
+        "İhraç ve staking",
+        "MEV",
+        "DeFi",
+        "İstemci çeşitliliği"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "xrpglobal",
+      "url": "https://xrpglobal.pages.dev/",
+      "topics": [
+        "XRPL",
+        "Escrow",
+        "Ödeme ağı",
+        "Validatörler",
+        "Ripple ilişkisi",
+        "Tokenizasyon"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "trxglobal",
+      "url": "https://trxglobal.pages.dev/",
+      "topics": [
+        "Stablecoin transferleri",
+        "Enerji ve bant genişliği",
+        "Super Representatives",
+        "Arz",
+        "DeFi",
+        "Yönetişim"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "adaglobal",
+      "url": "https://adaglobal.pages.dev/",
+      "topics": [
+        "Ouroboros",
+        "Staking havuzları",
+        "Yönetişim",
+        "Arz",
+        "UTXO",
+        "Geliştirme"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "linkglobal",
+      "url": "https://linkglobal.pages.dev/",
+      "topics": [
+        "Oracle ağları",
+        "CCIP",
+        "Staking",
+        "Token arzı",
+        "Entegrasyon doğrulama",
+        "Güvenlik"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "xlmglobal",
+      "url": "https://xlmglobal.pages.dev/",
+      "topics": [
+        "Stellar Consensus",
+        "Ödemeler",
+        "Soroban",
+        "Arz",
+        "Varlık ihraççıları",
+        "Tokenizasyon"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "dogeglobal",
+      "url": "https://dogeglobal.pages.dev/",
+      "topics": [
+        "Madencilik",
+        "Birleşik madencilik",
+        "Arz",
+        "Ağ kullanımı",
+        "Cüzdan hareketleri",
+        "Geliştirme"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "xmrglobal",
+      "url": "https://xmrglobal.pages.dev/",
+      "topics": [
+        "RandomX",
+        "Gizlilik",
+        "Madencilik",
+        "Arz",
+        "Ağ güvenliği",
+        "Holder verisi doğrulanamaz"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "zecglobal",
+      "url": "https://zecglobal.pages.dev/",
+      "topics": [
+        "Sıfır bilgi kanıtları",
+        "Shielded ve transparent havuz",
+        "Madencilik",
+        "Arz",
+        "Yönetişim",
+        "Holder kapsam sınırları"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "hypeglobal",
+      "url": "https://hypeglobal.pages.dev/",
+      "topics": [
+        "Hyperliquid",
+        "İşlem hacmi",
+        "Validatörler",
+        "Köprü",
+        "Token ekonomisi",
+        "Tasfiye ve protokol riski"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "leoglobal",
+      "url": "https://leoglobal.pages.dev/",
+      "topics": [
+        "iFinex",
+        "Token yakımı",
+        "Arz",
+        "İhraççı şeffaflığı",
+        "Likidite",
+        "Zincirler arası arz"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "usdtglobal",
+      "url": "https://usdtglobal.pages.dev/",
+      "topics": [
+        "Rezerv raporları",
+        "İhraç ve itfa",
+        "Zincir arzı",
+        "İhraççı riski",
+        "Peg",
+        "Düzenleme"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "usdcglobal",
+      "url": "https://usdcglobal.pages.dev/",
+      "topics": [
+        "Circle",
+        "Rezerv ve doğrulama raporları",
+        "İhraç ve itfa",
+        "Zincir arzı",
+        "Peg",
+        "Düzenleme"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    },
+    {
+      "id": "usdeglobal",
+      "url": "https://usdeglobal.pages.dev/",
+      "topics": [
+        "Teminat",
+        "Hedge",
+        "Fonlama",
+        "Karşı taraf riski",
+        "İtfa",
+        "Peg"
+      ],
+      "locale_verification": "pending",
+      "source_status": "not_confirmed",
+      "legacy_aliases": []
+    }
+  ],
+  "criteria": [
+    "source_recovered",
+    "curriculum_implemented",
+    "news_verified",
+    "data_sources_verified",
+    "language_selector_upper_left",
+    "all_33_locales_verified",
+    "mobile_accessibility_verified",
+    "production_release_verified"
+  ]
+}

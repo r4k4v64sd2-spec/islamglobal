@@ -1,0 +1,3 @@
+# Portfolio release gates
+
+IslamGlobal is the priority; VaultaGlobal is the reference, not a claim of parity. Each project has independent subject modules. Registry values describe planned scope, not live implementation. The portfolio workflow checks public homepage accessibility and language-markup evidence only. It never claims 33 translated languages, visual placement, organic traffic or total completion from markup. No private data, no write or deploy access. Review actual source, verify data provenance, editorial and translation correctness, responsive accessibility, route coverage, then publish. Religious texts require qualified review and licensed sources; privacy chains must not fabricate holder identity. No paid infrastructure added.
