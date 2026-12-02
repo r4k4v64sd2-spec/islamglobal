@@ -63,3 +63,14 @@ assert 'ig-clear-search' in academy and 'ig-clear-search' in js
 assert 'el.hidden=!match' in js and 'topics+=count' in js
 assert 'safe-area-inset-bottom' in css and 'safe-area-inset-bottom' in (site/'study.css').read_text(encoding='utf-8')
 print('Persistent mobile navigation and topic filtering structural checks passed.')
+
+# Homepage v4 keeps functional search, essential routes and the separate stylesheet.
+assert 'class="ig-home ig-v4"' in home
+assert 'href="/home-v4.css"' in home
+assert len(re.findall(r'class="v4-card"',home))==6
+assert 'id="theme"' in h.ids or 'theme' in h.ids
+assert 'tabindex="-1"' in home
+assert 'Dil · 33' in home
+assert all(route in h.links for route in ['/kuran','/dinle','/akademi','/marifetullah','/library','/365-okuma','/kaynaklar','/discover'])
+assert (site/'home-v4.css').is_file()
+print('Homepage v4 structure passed; visual and browser gates remain separate.')
