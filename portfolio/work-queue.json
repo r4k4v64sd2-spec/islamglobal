@@ -46,7 +46,8 @@
       "scope": "İlk cron çalışması kanıtı yok; dört manuel piyasa kaydı, sıfır global holder geçmişi. Market ve holder görevlerini ayrı izle; HTTP 429 backoff, hata kaydı, kaynak zaman damgası, D1 kullanım sınırı ve eski veri etiketi.",
       "acceptance": "Canlı cron tarafından yazılmış collector_status ve gerçek gözlem; hata simülasyonu, kota/depoma sınırı, geriye uyumluluk ve rollback testi.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1"
     },
     {
       "id": "GW-002",
@@ -57,7 +58,8 @@
       "scope": "A/BOX/V/BRAM farklı blok; tethertether USDT aynı blok çelişkisi; XSAT arz/sıralama; USDT/USDC exSat hassasiyet; Alcor sıralama; EOS/CHEX tek kaynak; native RAM adaptörü. EOSEyes, iki RPC ve indexer kanıtını ayrı tut.",
       "acceptance": "Her 12 varlık için blok, sözleşme, kesin integer, arz sınırı ve kaynak testleri; çelişkili veri karantina; gerçek kapsam gösterimi; 333 eksikse partial.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/19"
     },
     {
       "id": "GW-003",
@@ -68,7 +70,8 @@
       "scope": "148 ek hedefte identity_verified alanı false. 150 profil, 115 bağımsız/35 ortak; USD1 ve AERO son denetimde timeout. Top 100 kalıntıları BTC/ETH ve eski bağımsız sayfalarda. Özellikle ticker çakışması, göç, chain ID, kontrat, market ID; 35 adres kapasite engeli.",
       "acceptance": "150 kimlik kanıtı veya açık belirsizlik; her bir gerçek canlı URL ve standart uyumu; eski alias korunur; kota/ücret aşılmaz. Zaman aşımı tekrar ölçülür.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/14"
     },
     {
       "id": "GW-004",
@@ -79,7 +82,8 @@
       "scope": "Kaynak, lisans, ilmî ve uzman incelemesi; güvenlik, mahremiyet, bağımlılık ve rollback. noindex ancak uygun içerik onayı sonrası. Kişisel veri toplama yok.",
       "acceptance": "Testler doğrulanmış, kaynak ve lisans kaydı, hassas içerik insan incelemesi; test geçmeden merge/deploy yok; yanlış içerik düzeltilir ve geçmişi tutulur.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15"
     },
     {
       "id": "GW-010",
@@ -92,7 +96,8 @@
       "scope": "44 alan ve 418 başlığı koru; 2.000 özgün konu hedefi; 365 Mârifetullah (30 mevcut çalışma, 335 eksik); tamamlanmış ders ayrı ölçülür.",
       "acceptance": "44 alt görev kapsamı; konu başına delil, metin, açıklama, ihtilaf, uygulama, test, lisans ve ehil inceleme; kopya konu yok.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/16"
     },
     {
       "id": "GW-011",
@@ -105,7 +110,8 @@
       "scope": "114 sûre fihristi, 365 okuma planı, ayet bazlı arama, muteber meal/tefsir, sesli erişim ve tecvid; hadis tahriç/sıhhat; 14 âlimden genişletilmiş kitap kataloğu; yalnız resmî Hayalhanem ve Risale-i Nur video kaynakları.",
       "acceptance": "Metin/meal ayrımı, kaynak/numara, ses oynatma cihaz testleri, lisans ve erişilebilirlik; doğrulanmamış rivayet/kitap metni yayınlanmaz.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/17"
     },
     {
       "id": "GW-020",
@@ -118,7 +124,8 @@
       "scope": "50 modülün her biri; B1/Binance hesapları, rezerv açılımı, A/BOX/XSAT/V/RAM; ABD/Kore/Çin/HK şirket ve düzenleyici radarları; GitHub commit/release/contributor; resmi ortaklık ve karşı kanıt.",
       "acceptance": "Modül bazında kaynak, tarih, ölçüm, yöntem, kapsam, veri testi; iddia ile kanıt ayrımı; bağlantı söylentisi mülkiyet kanıtı değildir.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/20"
     },
     {
       "id": "GW-030",
@@ -132,7 +139,8 @@
       "scope": "150 ayrı alt görev ve 50 ortak modül standardı. 64 genel şablonu öncelikle özelleştir; BTC/ETH 20/27 mevcut rehberi koru. Stablecoin, RWA, PoW/PoS, gizlilik, DeFi, borsa, AI, oyun varlıklarına uygun derinlik.",
       "acceptance": "Her profil 50 uygulanabilir modül veya gerekçeli N/A; 6 başlıkla bitmiş sayma; konu sayısı değil doğrulanmış içerik, yöntem ve öğrenci çıktısı ölç.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/18"
     },
     {
       "id": "GW-031",
@@ -146,7 +154,8 @@
       "scope": "Native/UTXO, EVM, Solana ve diğer ağ adaptörleri; Monero/Zcash gizlilik sınırı; sıralama 333, blok sabitleme, rezerv/itfa, tedarikçi hatası, tarihsel kapsam; günlük gözlem OHLC değildir.",
       "acceptance": "Ağ ve varlık başına kanıtlı adapter, arşiv okuma-yazma testi, gerçek satır sayısı ve tazelik; iki tam kıyaslanabilir gözlem olmadan giriş/çıkış yok; sentetik veri yok.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/2"
     },
     {
       "id": "GW-032",
@@ -160,7 +169,8 @@
       "scope": "140 merkezi katalog belgesi eksik; resmi proje/issuer kaynakları, repo kimliği, duyuru tarihi, olay tarihi, şirket, düzenleyici, güvenlik ve scam düzeltmeleri.",
       "acceptance": "Her profil için kaynak kaydı, URL kontrolü, kanıt seviyesi, tekrar giderme, yanlış haber düzeltme geçmişi; bağımsız doğrulama ve karşı kanıt.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/19"
     },
     {
       "id": "GW-040",
@@ -173,7 +183,8 @@
       "scope": "TR/EN tam olmayan kapsam, diğer 31 dil kısa rehber; Vaulta 2/34 tam ana etiket, diğerleri 10/56; GlobalWeb 33 etiket, müfredat TR. Sol üst dil seçici, RTL, klavye, mobil, düşük bant.",
       "acceptance": "Dil/anahtar/ders bazında gerçek çeviri oranı, uzman/çevirmen onayı; WCAG testleri; dinî metin ve çeviri lisansı; fallback açık.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
     },
     {
       "id": "GW-041",
@@ -187,7 +198,8 @@
       "scope": "Sitemap/canonical/hreflang, noindex kontrolü, açık kaynak lisansı ve yeniden üretilebilir dağıtım; toplu mahremiyetli analitik, merkezi envanter, geri dönüş.",
       "acceptance": "İndeksleme yalnız onaylı sayfalar, link ve başlık testleri, lisans kaydı, secret taraması; kişisel profil/ham IP yok; maliyet veya silme yok.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/21"
     },
     {
       "id": "GW-050",
@@ -202,7 +214,8 @@
       "scope": "Mevcut issue #2 #3 #4 ile ilerle; Flutter/FastAPI, imzalama ve mağaza incelemesi; IslamGlobal ve GlobalWeb için mobil erişim/PWA, yerel uygulama gereksinimleri.",
       "acceptance": "CI, cihaz, erişilebilirlik, güvenlik ve gerçek API testleri; imzalı yapı ve mağaza onayı olmadan yayında denmez; kullanıcı onayı olmadan ücret yok.",
       "status": "open",
-      "evidence": []
+      "evidence": [],
+      "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/3"
     }
   ],
   "common_modules": [
