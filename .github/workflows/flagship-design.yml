@@ -1,5 +1,6 @@
 name: IslamGlobal flagship design checks
 on:
+  workflow_dispatch:
   push:
     branches: [gw-040-flagship-design-v3]
   pull_request:
