@@ -1,0 +1,3 @@
+# Flagship design update
+
+33 language entry points, native keyboard-accessible menu at upper left of Turkish and English homepage and other academy.js pages. Responsive homepage styling and honest curriculum coverage. No new third-party translation script, no claim of full translations, noindex preserved. Existing Arabic text and Quran sources preserved. Verify all routes, accessibility, right-to-left rendering, source review and content licensing before production. This repository is a recovered static snapshot, not a full export of the existing Pages Worker; do not overwrite production using it. No paid dependencies.

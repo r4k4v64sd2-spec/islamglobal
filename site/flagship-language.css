@@ -1,0 +1,8 @@
+
+/* Flagship identity and progressive language navigation */
+.ig-language{position:relative;z-index:30;max-width:100%;font:600 14px/1.4 system-ui,sans-serif;text-align:left;direction:ltr;padding:10px max(14px,calc((100% - 1180px)/2)) 0}
+.ig-language details{background:var(--card,#fff);color:var(--ink,#15392d);border:1px solid var(--line,#c9d7cd);border-radius:10px;width:max-content;max-width:100%;margin:0}
+.ig-language summary{display:flex;align-items:center;gap:.5rem;cursor:pointer;padding:.6rem .8rem;list-style:none;font-size:14px}
+.ig-language summary::-webkit-details-marker{display:none}.ig-language summary:after{content:'▾';font-size:12px}
+.ig-language .ig-panel{padding:.8rem;position:absolute;top:100%;left:max(14px,calc((100% - 1180px)/2));width:min(350px,calc(100vw - 36px));max-height:65vh;overflow:auto;background:var(--card,#fff);color:var(--ink,#15392d);border:1px solid var(--line,#c9d7cd);border-radius:12px;box-shadow:0 12px 32px #0002}
+.ig-panel p{font-size:12px;margin:.25rem 0 .75rem;color:inherit}.ig-panel ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0;padding:0}.ig-panel li{margin:0;padding:0;border:0}.ig-panel a{display:block;padding:8px 6px;border-radius:6px;text-decoration:none;color:inherit}.ig-panel a:hover,.ig-panel a:focus-visible{background:#c4d9c533;text-decoration:underline}.ig-language a:focus-visible,.ig-language summary:focus-visible{outline:3px solid #b18a37;outline-offset:2px}
