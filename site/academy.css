@@ -34,3 +34,7 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 
 /* Localized skip link remains visible above sticky header in all themes. */
 .ig-localized .skip{z-index:100;color:#142f25;inset-inline-start:12px}.ig-localized a.card{min-height:44px}
+
+/* WCAG AA: academy section labels on light and dark surfaces. Keep hero gold. */
+.ig-academy .eyebrow{color:var(--muted)}
+.ig-academy .hero .eyebrow{color:#e2c687}
