@@ -16,7 +16,7 @@
         "Peg",
         "Düzenleme"
       ],
-      "official_docs": null,
+      "official_docs": "https://tether.to/en/supported-protocols/",
       "quality_status": "pending"
     },
     {
@@ -48,7 +48,7 @@
         "Peg",
         "Düzenleme"
       ],
-      "official_docs": null,
+      "official_docs": "https://developers.circle.com/stablecoins/usdc-contract-addresses",
       "quality_status": "pending"
     },
     {
@@ -416,7 +416,7 @@
         "Altın fiyatı ve prim",
         "Saklama ve hukuki risk"
       ],
-      "official_docs": null,
+      "official_docs": "https://tether.to/en/supported-protocols/",
       "quality_status": "pending"
     },
     {
@@ -608,7 +608,7 @@
         "Zincirler arası arz / Cross-chain supply",
         "Mülkiyet ve fıkhi kabz / Ownership and possession"
       ],
-      "official_docs": null,
+      "official_docs": "https://www.paxos.com/pax-gold",
       "quality_status": "pending"
     },
     {
@@ -2384,7 +2384,7 @@
         "ETF ve saklama",
         "UTXO sahiplik sınırları"
       ],
-      "official_docs": null,
+      "official_docs": "https://developer.bitcoin.org/devguide/",
       "quality_status": "pending"
     },
     {
@@ -2400,7 +2400,7 @@
         "MEV ve merkeziyet",
         "GitHub"
       ],
-      "official_docs": null,
+      "official_docs": "https://ethereum.org/developers/docs/",
       "quality_status": "pending"
     }
   ]
