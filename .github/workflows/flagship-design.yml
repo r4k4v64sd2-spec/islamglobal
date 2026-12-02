@@ -74,3 +74,21 @@ jobs:
           trap 'kill "$server" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
           node scripts/check_browser.mjs
+      - name: Package exact tested static site
+        run: |
+          set -eu
+          mkdir -p release
+          git rev-parse HEAD > release/revision.txt
+          tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner -czf release/islamglobal-site.tar.gz -C site .
+          tar -tzf release/islamglobal-site.tar.gz > release/files.txt
+          for file in index.html sitemap.xml robots.txt llms.txt _headers; do
+            grep -Fx "./$file" release/files.txt
+          done
+          (cd release && sha256sum islamglobal-site.tar.gz > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - name: Upload verified release candidate (not a deployment)
+        uses: actions/upload-artifact@v4
+        with:
+          name: islamglobal-site-${{ github.event.pull_request.head.sha || github.sha }}
+          path: release/
+          if-no-files-found: error
+          retention-days: 3
