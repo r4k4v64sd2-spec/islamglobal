@@ -2,7 +2,7 @@
   "id": "neuropediaglobal",
   "display_name": "NeuroPediaGlobal",
   "kind": "neuroscience_education",
-  "status": "draft_preview_source",
+  "status": "deployment_in_progress",
   "registered_at": "2026-12-02",
   "source": {
     "repo": "r4k4v64sd2-spec/islamglobal",
@@ -22,6 +22,16 @@
     "tr"
   ],
   "target_languages": 33,
-  "hosting": "independent_free_host_pending",
-  "policy": "portfolio/public-benefit-standard.md"
+  "hosting": "render_static_site",
+  "policy": "portfolio/public-benefit-standard.md",
+  "deployment": {
+    "url": "https://neuropediaglobal.onrender.com",
+    "service_id": "srv-dc82gd8m7kps73ff992g",
+    "deploy_id": "dep-dc82gdom7kps73ff9b0g",
+    "source_commit": "fc1884288896265e7e461c87e5e7b82aabc9fe96c901c94c87286e7bbdbf762f",
+    "auto_deploy": false,
+    "verified": false,
+    "checked_at": "2026-12-02",
+    "scope": "educational noindex preview, guest only"
+  }
 }
