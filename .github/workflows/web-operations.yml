@@ -1,0 +1,37 @@
+name: Web operations
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/web-operations.yml', 'scripts/web_operations.py', 'site/**', 'deploy/cloudflare/**']
+  pull_request:
+    paths: ['.github/workflows/web-operations.yml', 'scripts/web_operations.py', 'site/**', 'deploy/cloudflare/**']
+  schedule:
+    - cron: '42 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: web-operations-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Source verification
+        run: python3 scripts/check_content.py
+      - name: Validate monitoring code
+        run: python3 -m py_compile scripts/web_operations.py
+  production:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Public endpoint verification
+        run: python3 scripts/web_operations.py
