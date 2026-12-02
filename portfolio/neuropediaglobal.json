@@ -1,0 +1,27 @@
+{
+  "id": "neuropediaglobal",
+  "display_name": "NeuroPediaGlobal",
+  "kind": "neuroscience_education",
+  "status": "draft_preview_source",
+  "registered_at": "2026-12-02",
+  "source": {
+    "repo": "r4k4v64sd2-spec/islamglobal",
+    "branch": "neuropediaglobal-v1",
+    "path": "projects/neuropediaglobal",
+    "pull_request": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/24"
+  },
+  "task_queue": "projects/neuropediaglobal/work-queue.json",
+  "live_url": null,
+  "clinical_review": "pending",
+  "authentication": {
+    "google": "not_configured",
+    "apple": "not_configured"
+  },
+  "content_languages": [
+    "en",
+    "tr"
+  ],
+  "target_languages": 33,
+  "hosting": "independent_free_host_pending",
+  "policy": "portfolio/public-benefit-standard.md"
+}
