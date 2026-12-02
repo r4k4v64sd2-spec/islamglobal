@@ -15,5 +15,8 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
       - run: python3 projects/neuropediaglobal/test_site.py
       - run: node --check projects/neuropediaglobal/public/app.js
