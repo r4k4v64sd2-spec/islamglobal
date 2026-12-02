@@ -848,7 +848,9 @@
         "ArbitrumDAO",
         "Rollup ve kesinleşme",
         "ARB kontratları ve köprüler",
-        "Top 333 hedefi"
+        "Top 333 hedefi",
+        "Resmî geliştirme ve güvenlik güncellemeleri",
+        "Piyasa likiditesi ve kaynak doğrulama"
       ],
       "locale_verification": "pending",
       "source_status": "repository_present",
@@ -862,7 +864,9 @@
         "Mantle L2",
         "Hazine ve yönetişim",
         "Yerel MNT",
-        "Top 333 hedefi"
+        "Top 333 hedefi",
+        "Resmî geliştirme ve güvenlik güncellemeleri",
+        "Piyasa likiditesi ve kaynak doğrulama"
       ],
       "locale_verification": "pending",
       "source_status": "repository_present",
@@ -876,7 +880,9 @@
         "MATIC → POL",
         "PoS ve checkpoint",
         "İhraç ve yakım",
-        "Top 333 hedefi"
+        "Top 333 hedefi",
+        "Resmî geliştirme ve güvenlik güncellemeleri",
+        "Piyasa likiditesi ve kaynak doğrulama"
       ],
       "locale_verification": "pending",
       "source_status": "repository_present",
