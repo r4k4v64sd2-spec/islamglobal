@@ -370,5 +370,302 @@
   "locales": [
     "en",
     "tr"
-  ]
+  ],
+  "condition_guides": [
+    {
+      "topic": "Alzheimer's disease",
+      "url": "https://medlineplus.gov/alzheimersdisease.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn how Alzheimer disease differs from other causes of dementia.",
+      "learning_prompt_tr": "Alzheimer hastalığının diğer demans nedenlerinden farkını öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Parkinson's disease",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease?topics=38&types=BSC.Blog",
+      "organization": "NINDS",
+      "learning_prompt_en": "Explore movement symptoms and specialist assessment.",
+      "learning_prompt_tr": "Hareket belirtilerini ve uzman değerlendirmesini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Depression",
+      "url": "https://www.nimh.nih.gov/health/publications/depression",
+      "organization": "NIMH",
+      "learning_prompt_en": "Learn about persistent symptoms and professional care options.",
+      "learning_prompt_tr": "Kalıcı belirtileri ve profesyonel bakım seçeneklerini öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Anxiety disorders",
+      "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+      "organization": "NIMH",
+      "learning_prompt_en": "Distinguish everyday worry from anxiety disorders that interfere with daily life.",
+      "learning_prompt_tr": "Günlük kaygı ile yaşamı etkileyen kaygı bozukluklarını ayırt etmeyi öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "PTSD",
+      "url": "https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd",
+      "organization": "NIMH",
+      "learning_prompt_en": "Explore trauma-related symptoms and professionally delivered care.",
+      "learning_prompt_tr": "Travmayla ilişkili belirtileri ve uzman desteğini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Epilepsy",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures",
+      "organization": "NINDS",
+      "learning_prompt_en": "Explore seizure types and why professional diagnosis matters.",
+      "learning_prompt_tr": "Nöbet türlerini ve uzman tanısının önemini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Stroke",
+      "url": "https://www.ninds.nih.gov/health-information/stroke/stroke-overview",
+      "organization": "NINDS",
+      "learning_prompt_en": "Learn about stroke and the importance of urgent assessment.",
+      "learning_prompt_tr": "İnmeyi ve acil değerlendirmenin önemini öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Multiple sclerosis",
+      "url": "https://www.ninds.nih.gov/publications?page=3",
+      "organization": "NINDS",
+      "learning_prompt_en": "Find the multiple sclerosis patient publication in this collection.",
+      "learning_prompt_tr": "Bu koleksiyonda multipl skleroz hasta rehberini bulun.",
+      "topic_specific": false,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Migraine",
+      "url": "https://www.ninds.nih.gov/health-information/patient-caregiver-education",
+      "organization": "NINDS",
+      "learning_prompt_en": "Explore headache and migraine resources; headache types differ.",
+      "learning_prompt_tr": "Baş ağrısı ve migren kaynaklarını araştırın; baş ağrısı türleri farklıdır.",
+      "topic_specific": false,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Substance use disorders",
+      "url": "https://www.nimh.nih.gov/health/topics/",
+      "organization": "NIMH",
+      "learning_prompt_en": "Find resources on substance use and co-occurring mental health conditions.",
+      "learning_prompt_tr": "Madde kullanımı ve eşlik eden ruh sağlığı sorunlarına ilişkin kaynakları bulun.",
+      "topic_specific": false,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Insomnia",
+      "url": "https://medlineplus.gov/insomnia.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn about difficulty initiating or maintaining sleep and when to seek advice.",
+      "learning_prompt_tr": "Uykuya dalma veya uykuyu sürdürme güçlüğünü ve ne zaman yardım alınacağını öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "ADHD",
+      "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd",
+      "organization": "NIMH",
+      "learning_prompt_en": "Explore attention, impulsivity and developmental assessment.",
+      "learning_prompt_tr": "Dikkat, dürtüsellik ve gelişimsel değerlendirmeyi araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "OCD",
+      "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd",
+      "organization": "NIMH",
+      "learning_prompt_en": "Learn about obsessions, compulsions and evidence-based professional care.",
+      "learning_prompt_tr": "Takıntıları, zorlantıları ve kanıta dayalı uzman desteğini öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Bipolar disorder",
+      "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder",
+      "organization": "NIMH",
+      "learning_prompt_en": "Learn how mood episodes differ from ordinary mood changes.",
+      "learning_prompt_tr": "Duygu durum dönemlerinin sıradan duygu değişimlerinden farkını öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Schizophrenia",
+      "url": "https://www.nimh.nih.gov/health/topics/schizophrenia",
+      "organization": "NIMH",
+      "learning_prompt_en": "Explore symptoms, supportive care and the importance of assessment.",
+      "learning_prompt_tr": "Belirtileri, destekleyici bakımı ve değerlendirmenin önemini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Autism",
+      "url": "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd",
+      "organization": "NIMH",
+      "learning_prompt_en": "Explore developmental differences and individualized support.",
+      "learning_prompt_tr": "Gelişimsel farklılıkları ve kişiye uygun desteği araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Tourette syndrome",
+      "url": "https://www.ninds.nih.gov/publications/tourette-syndrome",
+      "organization": "NINDS",
+      "learning_prompt_en": "Read about tics and support options.",
+      "learning_prompt_tr": "Tikler ve destek seçenekleri hakkında okuyun.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Dyslexia",
+      "url": "https://www.ninds.nih.gov/health-information/patient-caregiver-education",
+      "organization": "NINDS",
+      "learning_prompt_en": "Explore developmental learning resources; this topic needs a dedicated reference.",
+      "learning_prompt_tr": "Gelişimsel öğrenme kaynaklarını araştırın; bu konuya özel kaynak incelemesi bekliyor.",
+      "topic_specific": false,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "ALS",
+      "url": "https://www.ninds.nih.gov/current-research/focus-disorders/focus-amyotrophic-lateral-sclerosis",
+      "organization": "NINDS",
+      "learning_prompt_en": "Explore motor neuron research and why specialist care matters.",
+      "learning_prompt_tr": "Motor nöron araştırmalarını ve uzman bakımının önemini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Huntington's disease",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics",
+      "organization": "NINDS",
+      "learning_prompt_en": "Explore inherited neurological conditions; a dedicated article is pending.",
+      "learning_prompt_tr": "Kalıtsal nörolojik durumları araştırın; konuya özel makale bekliyor.",
+      "topic_specific": false,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Dementia",
+      "url": "https://medlineplus.gov/dementia.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn about different causes of cognitive decline and assessment.",
+      "learning_prompt_tr": "Bilişsel gerilemenin farklı nedenlerini ve değerlendirmeyi öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Traumatic brain injury",
+      "url": "https://www.ninds.nih.gov/publications?page=4",
+      "organization": "NINDS",
+      "learning_prompt_en": "Find the traumatic brain injury patient publication in this collection.",
+      "learning_prompt_tr": "Bu koleksiyonda travmatik beyin hasarı hasta rehberini bulun.",
+      "topic_specific": false,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    }
+  ],
+  "academy_modules": [
+    [
+      "Neurons and glia",
+      "Nöronlar ve glia",
+      "Compare cells that transmit signals with cells that support neural tissue.",
+      "Sinyal ileten hücreleri sinir dokusunu destekleyen hücrelerle karşılaştırın."
+    ],
+    [
+      "Electrical signaling",
+      "Elektriksel iletim",
+      "Explore membrane potential, action potentials and ion channels.",
+      "Zar potansiyeli, aksiyon potansiyeli ve iyon kanallarını keşfedin."
+    ],
+    [
+      "Synaptic communication",
+      "Sinaptik iletişim",
+      "Distinguish chemical signaling from electrical communication.",
+      "Kimyasal sinyalleşmeyi elektriksel iletişimden ayırın."
+    ],
+    [
+      "Development and aging",
+      "Gelişim ve yaşlanma",
+      "Study changes throughout life rather than a fixed maturity age.",
+      "Sabit olgunlaşma yaşı yerine yaşam boyu değişimleri inceleyin."
+    ],
+    [
+      "Senses and perception",
+      "Duyular ve algı",
+      "Trace how sensory information is processed across networks.",
+      "Duyusal bilginin ağlarda nasıl işlendiğini takip edin."
+    ],
+    [
+      "Movement and coordination",
+      "Hareket ve koordinasyon",
+      "Explore motor networks, cerebellum and spinal cord.",
+      "Motor ağları, beyinciği ve omuriliği keşfedin."
+    ],
+    [
+      "Memory and learning",
+      "Bellek ve öğrenme",
+      "Compare working memory, long-term memory and retrieval.",
+      "Çalışma belleğini, uzun süreli belleği ve hatırlamayı karşılaştırın."
+    ],
+    [
+      "Sleep and biological rhythms",
+      "Uyku ve biyolojik ritimler",
+      "Explore sleep stages and circadian timing.",
+      "Uyku evreleri ve sirkadiyen zamanlamayı keşfedin."
+    ],
+    [
+      "Emotion and attention",
+      "Duygu ve dikkat",
+      "Study distributed networks rather than one chemical explanations.",
+      "Tek kimyasalla açıklamalar yerine dağınık sinir ağlarını inceleyin."
+    ],
+    [
+      "Research methods",
+      "Araştırma yöntemleri",
+      "Distinguish observation, randomized trials and mechanistic evidence.",
+      "Gözlemsel araştırma, randomize deney ve mekanizma kanıtını ayırın."
+    ],
+    [
+      "Brain imaging",
+      "Beyin görüntüleme",
+      "Compare what EEG, MRI and fMRI can and cannot measure.",
+      "EEG, MR ve fMR'ın neyi ölçebildiğini ve ölçemediğini karşılaştırın."
+    ],
+    [
+      "Ethics and privacy",
+      "Etik ve mahremiyet",
+      "Explore informed consent and responsible interpretation of neuroscience.",
+      "Bilgilendirilmiş onamı ve nörobilimin sorumlu yorumlanmasını araştırın."
+    ]
+  ],
+  "version": "1.1"
 }
