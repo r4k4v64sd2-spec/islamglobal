@@ -26,3 +26,7 @@
 - [Islam Ansiklopedisi](https://islamansiklopedisi.org.tr/) — reference scholarship, not primary revelation.
 
 Do not infer endorsements, completeness, personal advice, or institutional affiliation. Check the linked source and its actual scope before citing. No advertisements, donation solicitation or commercial lead capture in IslamGlobal.
+
+## Additional scholarly reference
+- [International Islamic Fiqh Academy](https://iifa-aifi.org/en/) — contemporary jurisprudence; distinguish scholarly decisions from revelation.
+- [Public contribution task](https://github.com/r4k4v64sd2-spec/islamglobal/issues/21)
