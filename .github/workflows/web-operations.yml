@@ -1,7 +1,7 @@
 name: Web operations
 on:
   push:
-    branches: [main]
+    branches: [main, 'release/web-operations-*']
     paths: ['.github/workflows/web-operations.yml', 'scripts/web_operations.py', 'site/**', 'deploy/cloudflare/**']
   pull_request:
     paths: ['.github/workflows/web-operations.yml', 'scripts/web_operations.py', 'site/**', 'deploy/cloudflare/**']
@@ -21,6 +21,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          ref: ${{ github.event_name == 'pull_request' && format('refs/pull/{0}/head', github.event.pull_request.number) || github.ref }}
       - name: Source verification
         run: python3 scripts/check_content.py
       - name: Validate monitoring code
@@ -33,5 +34,6 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          ref: ${{ github.event_name == 'pull_request' && format('refs/pull/{0}/head', github.event.pull_request.number) || github.ref }}
       - name: Public endpoint verification
         run: python3 scripts/web_operations.py
