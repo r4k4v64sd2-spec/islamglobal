@@ -74,3 +74,13 @@ assert 'Dil · 33' in home
 assert all(route in h.links for route in ['/kuran','/dinle','/akademi','/marifetullah','/library','/365-okuma','/kaynaklar','/discover'])
 assert (site/'home-v4.css').is_file()
 print('Homepage v4 structure passed; visual and browser gates remain separate.')
+
+# All primary learning pages use local locale navigation, not the old deployment.
+locale_codes={v['code'] for v in json.loads((site/'locales/navigation.json').read_text(encoding='utf-8'))['locales']}
+for page in ('index.html','akademi.html','kuran.html','dinle.html','marifetullah.html','365-okuma.html'):
+    body=(site/page).read_text(encoding='utf-8')
+    local=set(re.findall(r'href="/locale\?lang=([^"]+)"',body))
+    assert local==locale_codes-{'tr','en'}, page
+    assert 'https://islamglobal.pages.dev/lang/' not in body,page
+assert 'https://islamglobal.pages.dev/lang/' not in js
+print('Local language routes passed; full content translations remain unverified.')
