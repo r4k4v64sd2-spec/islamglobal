@@ -37,8 +37,8 @@
     "finished_at": "2026-12-02T14:24:02.33449Z",
     "verification": [
       "Render live, build gate successful",
-      "External fetch timeout; prior v1 public verification remains separate",
-      "Interaction tests pending"
+      "Public HTML retrieved; markers {\"academy\":true,\"share\":false,\"conditions\":true,\"js\":true}",
+      "Browser interaction tests pending"
     ],
     "browser_interaction_tests": "pending"
   },
