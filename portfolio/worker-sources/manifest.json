@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "source": "Cloudflare Worker script content API",
+  "date": "2026-12-02",
+  "count": 15,
+  "review": "initial archive; no production change",
+  "sources": [
+    {
+      "name": "daiglobal",
+      "symbol": "DAI",
+      "source_path": "portfolio/worker-sources/daiglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "bchglobal",
+      "symbol": "BCH",
+      "source_path": "portfolio/worker-sources/bchglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "nearglobal",
+      "symbol": "NEAR",
+      "source_path": "portfolio/worker-sources/nearglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "ltcglobal",
+      "symbol": "LTC",
+      "source_path": "portfolio/worker-sources/ltcglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "uniglobal",
+      "symbol": "UNI",
+      "source_path": "portfolio/worker-sources/uniglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "ccglobal",
+      "symbol": "CC",
+      "source_path": "portfolio/worker-sources/ccglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "avaxglobal",
+      "symbol": "AVAX",
+      "source_path": "portfolio/worker-sources/avaxglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "gramglobal",
+      "symbol": "GRAM",
+      "source_path": "portfolio/worker-sources/gramglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "rlusdglobal",
+      "symbol": "RLUSD",
+      "source_path": "portfolio/worker-sources/rlusdglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "suiglobal",
+      "symbol": "SUI",
+      "source_path": "portfolio/worker-sources/suiglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "xautglobal",
+      "symbol": "XAUT",
+      "source_path": "portfolio/worker-sources/xautglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "usdgglobal",
+      "symbol": "USDG",
+      "source_path": "portfolio/worker-sources/usdgglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "usd1global",
+      "symbol": "USD1",
+      "source_path": "portfolio/worker-sources/usd1global.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "pyusdglobal",
+      "symbol": "PYUSD",
+      "source_path": "portfolio/worker-sources/pyusdglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    },
+    {
+      "name": "hbarglobal",
+      "symbol": "HBAR",
+      "source_path": "portfolio/worker-sources/hbarglobal.mjs",
+      "status": "archived_initial_profile",
+      "identity_review": "pending",
+      "source_links_review": "pending"
+    }
+  ]
+}
