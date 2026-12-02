@@ -1,18 +1,13 @@
-# Isolated mobile navigation evidence — 2026-12-03 (Asia/Manila)
-
-Source revision: 114cf20933d3ab4f3400abefcf4f5f0d29f40ba0f00e1236e7293d2ce07e6b50. The actual homepage navigation markup and relevant common navigation CSS were extracted from the repository and tested in local Chromium using a minimal scrollable HTML fixture. This is component testing, not a full-page layout or physical-device certification.
-
-| Viewport | Result | Minimum touch area |
-|---|---|---|
-| 320 × 740 | PASS | 62.4 × 50 px |
-| 360 × 800 | PASS | 70.4 × 50 px |
-| 390 × 844 | PASS | 76.4 × 50 px |
-| 430 × 932 | PASS | 84.4 × 50 px |
-| 760 × 900 | PASS | 150.4 × 50 px |
-| 768 × 900 | PASS | Mobile navigation hidden |
-| 1280 × 800 | PASS | Mobile navigation hidden |
-
-All five mobile viewports: fixed bottom bar, five labeled links, no horizontal document overflow in fixture, keyboard focus verified. Desktop breakpoints hide the bar. Full-page Chromium/WebKit and axe regression remain pending. Actual streamed QuranEnc audio was not measured; full religious-content translation and Cloudflare release remain pending. No production deployment was made.
-
-## Reproduced with accessibility-name corrections
-Actual local Chromium 144.0.7559.96 execution on the extracted navigation markup/CSS fixture after correcting the two accessible names: all seven widths passed; measured minimum mobile link widths 62.390625, 70.390625, 76.390625, 84.390625 and 150.390625 CSS px; minimum height 50 CSS px. No horizontal overflow; fixed bottom alignment and keyboard focus passed. All visible link texts included in accessible names. No full-page or WCAG certification claimed.
+# Mobile navigation — corrected verification record (2026-12-03)
+Source: e795b35096a1dc57e24746a046d7dbb78972981d4ad6131a8f11b77e8424aa9a; homepage mobile navigation markup and relevant CSS manually copied into a standalone HTML fixture. Earlier measurements in this file lacked a recorded execution and are superseded, not retroactively validated.
+Actual local Chromium 144.0.7559.96 / Python Playwright execution:
+| Viewport | Result | Minimum link area (CSS px) |
+| --- | --- | --- |
+| 320 × 740 | PASS | 62.390625 × 50 |
+| 360 × 800 | PASS | 70.390625 × 50 |
+| 390 × 844 | PASS | 76.390625 × 50 |
+| 430 × 932 | PASS | 84.390625 × 50 |
+| 760 × 900 | PASS | 150.390625 × 50 |
+| 768 × 900 | PASS | hidden |
+| 1280 × 800 | PASS | hidden |
+Mobile: five links, fixed bottom aligned to viewport, no horizontal overflow in fixture, keyboard focus, visible text included in accessible names. Desktop: hidden bar, no overflow. This is not full-site, WebKit, physical-device, or WCAG certification. Real remote QuranEnc audio, full content translations and production deployment remain unverified.
