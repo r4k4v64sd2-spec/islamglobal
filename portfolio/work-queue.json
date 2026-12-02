@@ -385,6 +385,13 @@
           "url": "https://islamglobal-design-preview.onrender.com/",
           "commit": "cb598acd8d3f53a0289144209ff3ae034089ac802e1db6d076b57eaa6fe7b1ca",
           "detail": "Exact-head GitHub workflows 46921990656 and 46921990640 succeeded. Render dep-dc843unavr4c73cih610 live; six preview routes accessible. TinyFish browser run f11db2dc-879b-423c-9cfb-0a12d099de0f reported 10 PASS and mobile viewport NOT TESTED. Reading next control presence confirmed but actual scroll not documented; audio not played. Search 'miras' matches area 33 and displays all its 11 topics, including exact topic 33.6. Full mobile, RTL, accessibility, audio, translation review, and production asset parity/authorized release remain pending. Existing Cloudflare production unchanged."
+        },
+        {
+          "date": "2026-12-03",
+          "type": "verified_preview",
+          "url": "https://islamglobal-design-preview.onrender.com/locale?lang=ar",
+          "commit": "a9f618f11705fbddef2886431a7958d0f666431f259a9a25dbe3cd6995099512",
+          "detail": "Render dep-dc849qeq1p3s73f7bn80 live; existing structural build gate passed. Added 33 draft locale navigation sets / 198 labels, no full lesson translation. TinyFish ca9036a3-026f-4652-9f07-a8ed5626362f confirmed Arabic, Persian, Urdu RTL and English LTR on locale page; first unread Day 1 scrolled into view without progress change; first audio ended event and next verse selection observed, playback time not independently measured. Mobile resizing unsupported in TinyFish; Playwright Chromium/WebKit and axe workflow added, latest run not yet confirmed. Production blocked by incomplete original Cloudflare Worker/assets backup. Do not mark full localization or accessibility complete."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
