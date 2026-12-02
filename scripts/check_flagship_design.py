@@ -84,3 +84,9 @@ for page in ('index.html','akademi.html','kuran.html','dinle.html','marifetullah
     assert 'https://islamglobal.pages.dev/lang/' not in body,page
 assert 'https://islamglobal.pages.dev/lang/' not in js
 print('Local language routes passed; full content translations remain unverified.')
+
+for page in ('languages.html','library.html','vesvese.html'):
+    body=(site/page).read_text(encoding='utf-8')
+    assert not re.search(r'href="https://islamglobal\.pages\.dev/lang/',body),page
+    assert set(re.findall(r'href="/locale\?lang=([^"]+)"',body))<=locale_codes,page
+print('Legacy language menu routes passed.')

@@ -22,6 +22,8 @@ on:
       - 'site/locale.js'
       - 'site/locales/**'
       - 'site/languages.html'
+      - 'site/library.html'
+      - 'site/vesvese.html'
       - 'site/discover.html'
       - 'site/robots.txt'
       - 'site/sitemap.xml'
