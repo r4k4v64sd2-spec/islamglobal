@@ -3,6 +3,7 @@ import {createServer} from 'node:http';
 
 const canonical = 'https://islamglobal.pages.dev/discover';
 const routes = {
+  '/curriculum-legacy': ['text/html', /id="legacy-curriculum-status"/, /href="\/akademi"/, /id="english" lang="en"/],
   '/sitemap.xml': ['application/xml', /^\s*(?:<\?xml[^>]*\?>\s*)?<urlset\b/i, /<loc>https:\/\/islamglobal\.pages\.dev\/discover<\/loc>/],
   '/llms.txt': ['text/plain', /^\s*# IslamGlobal\b/, /not completed verified lessons/],
   '/discover': ['text/html', /rel="canonical" href="https:\/\/islamglobal\.pages\.dev\/discover"/, /full lessons and translations are not yet verified/],
@@ -26,6 +27,7 @@ async function probe(base) {
   }
 }
 const samples = {
+  '/curriculum-legacy': ['text/html', '<p id="legacy-curriculum-status"></p><a href="/akademi"></a><section id="english" lang="en"></section>'],
   '/sitemap.xml': ['application/xml', '<urlset><url><loc>' + canonical + '</loc></url></urlset>'],
   '/llms.txt': ['text/plain', '# IslamGlobal\nnot completed verified lessons'],
   '/discover': ['text/html', '<link rel="canonical" href="' + canonical + '">full lessons and translations are not yet verified'],
@@ -51,10 +53,10 @@ async function selftest() {
     broken = true;
     await assert.rejects(() => probe(base), /sitemap.xml: MIME/);
   } finally { await new Promise(resolve => server.close(resolve)); }
-  console.log('HTTP route checks: 15 validator cases + 2 local HTTP scenarios passed');
+  console.log('HTTP route checks: 18 validator cases + 2 local HTTP scenarios passed');
 }
 await selftest();
 if (process.argv[2]) {
   await probe(process.argv[2]);
-  console.log('Five route HTTP contracts passed for ' + process.argv[2] + '; audio playback and indexing are separate gates.');
+  console.log('Six route HTTP contracts passed for ' + process.argv[2] + '; audio playback and indexing are separate gates.');
 }

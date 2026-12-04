@@ -15,10 +15,11 @@ Before moving a locale change forward:
    It rejects absent or fallback guide HTML, the wrong language/direction,
    and missing or invalid core assets. It deliberately fails against the
    current source-only `site/` tree. Verify exact source checksums separately.
-3. Run `python3 scripts/release_dependencies.py --strict` against the
-   assembled tree (the script currently audits the repository's `site/`
-   directory; use a disposable checkout). Do not treat a generic landing
-   page served with HTTP 200 as restoration of `/curriculum-legacy`.
+3. Run `python3 scripts/release_dependencies.py --strict --root PREVIEW_DIRECTORY`.
+   The compatibility page at `/curriculum-legacy` distinguishes the
+   historical public snapshot from the current catalogue; both links must
+   remain usable. The historical content is linked, not copied into the new
+   site or labeled as newly reviewed.
    Verify existing Cloudflare routing and rollback backup separately.
 4. Test the actual preview endpoint using
    `node scripts/check_http_routes.mjs PREVIEW_ORIGIN` and run the browser

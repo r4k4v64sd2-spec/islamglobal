@@ -14,3 +14,19 @@ assert.ok(guide.includes('not completed verified lessons'));
 assert.ok(!/paypal\.com|github\.com\/sponsors|adsbygoogle/i.test(page+guide));
 assert.ok(r('index.html').includes('content="noindex,follow"'));
 console.log('Discovery release invariants passed; verify real HTTP headers before launch.');
+
+const legacy=r('curriculum-legacy.html');
+assert.match(legacy,/<html lang="tr" dir="ltr">/);
+assert.match(legacy,/id="english" lang="en"/);
+assert.match(legacy,/id="legacy-curriculum-status"/);
+assert.match(legacy,/content="noindex,follow"/);
+assert.match(legacy,/href="\/akademi"/);
+assert.match(legacy,/href="\/en"/);
+assert.ok(legacy.includes('href="https://a4ede886.islamglobal.pages.dev/#curriculum"'));
+assert.ok(!sitemap.includes('curriculum-legacy'));
+for(const name of ['akademi','dinle','gelistirme','index','istatistik','kaynaklar','privacy','videolar']){
+ const html=r(name+'.html');
+ assert.match(html,/href="\/curriculum-legacy">Müfredat arşiv bilgisi/);
+ assert.ok(!html.includes(base+'/curriculum-legacy'),name+' preview bypass');
+}
+console.log('Legacy curriculum information route and eight referrers verified; no claim of restoring the old curriculum.');
