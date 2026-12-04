@@ -1,0 +1,99 @@
+name: IslamGlobal flagship design checks
+on:
+  workflow_dispatch:
+  push:
+    branches: [gw-040-flagship-design-v3]
+  pull_request:
+    paths:
+      - 'site/index.html'
+      - 'site/home-v4.css'
+      - 'site/akademi.html'
+      - 'site/academy.css'
+      - 'site/academy.js'
+      - 'site/study.css'
+      - 'site/study.js'
+      - 'site/kuran.html'
+      - 'site/kuran-en.html'
+      - 'site/kuran-es.html'
+      - 'site/kuran-ar.html'
+      - 'site/365-okuma.html'
+      - 'site/marifetullah.html'
+      - 'site/dinle.html'
+      - 'scripts/check_flagship_design.py'
+      - 'scripts/check_browser.mjs'
+      - 'scripts/check_audio_logic.mjs'
+      - 'site/locale.html'
+      - 'site/locale.js'
+      - 'site/locales/**'
+      - 'site/languages.html'
+      - 'site/library.html'
+      - 'site/vesvese.html'
+      - 'site/discover.html'
+      - 'site/robots.txt'
+      - 'site/sitemap.xml'
+      - 'site/llms.txt'
+      - 'site/_headers'
+      - 'scripts/check_discovery.mjs'
+      - 'scripts/check_http_routes.mjs'
+      - '.github/workflows/flagship-design.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout exact public source revision
+        env:
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -eu
+          case "$SOURCE_SHA" in
+            (*[!0-9a-f]*|'') exit 1 ;;
+          esac
+          case "${#SOURCE_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin https://github.com/r4k4v64sd2-spec/islamglobal.git
+          git -c protocol.version=2 fetch --no-tags --depth=1 origin "$SOURCE_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+      - run: python3 scripts/check_flagship_design.py
+      - run: node scripts/check_discovery.mjs
+      - run: node --check site/academy.js
+      - run: node scripts/check_audio_logic.mjs
+      - run: node --check site/study.js
+      - run: node --check site/locale.js
+      - name: Install pinned browser and accessibility tools
+        run: |
+          npm install --no-save --ignore-scripts --package-lock=false playwright@1.59.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium webkit
+      - name: Browser regression and accessibility
+        run: |
+          python3 scripts/serve.py > /tmp/islamglobal-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/check_http_routes.mjs http://127.0.0.1:8000
+          node scripts/check_browser.mjs
+      - name: Package exact tested static site
+        run: |
+          set -eu
+          mkdir -p release
+          git rev-parse HEAD > release/revision.txt
+          tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner -czf release/islamglobal-site.tar.gz -C site .
+          tar -tzf release/islamglobal-site.tar.gz > release/files.txt
+          for file in index.html sitemap.xml robots.txt llms.txt _headers; do
+            grep -Fx "./$file" release/files.txt
+          done
+          (cd release && sha256sum islamglobal-site.tar.gz > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - name: Upload verified release candidate (not a deployment)
+        uses: actions/upload-artifact@v4
+        with:
+          name: islamglobal-site-${{ github.event.pull_request.head.sha || github.sha }}
+          path: release/
+          if-no-files-found: error
+          retention-days: 3

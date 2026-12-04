@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Search and user-directed access are permitted. Training permission is separate.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://islamglobal.pages.dev/sitemap.xml
