@@ -1,0 +1,2329 @@
+{
+  "version": 1,
+  "scope": "Primary-document evidence against candidate Worker configuration; not live RPC, reserve or market ID verification. Never use as transaction advice.",
+  "worker_source": {
+    "repository": "r4k4v64sd2-spec/vaulta-audit",
+    "path": "global-research/releases/2026-12-02-ecosystem-v5.mjs",
+    "blob_sha": "24bc17b3e610ee8050ede34cab747e678b306449"
+  },
+  "records": [
+    {
+      "id": "usdtglobal",
+      "market_id_candidate": "tether",
+      "market_id_verified": false,
+      "identity_statement": "Tether USD token; chain-specific issuer-listed contracts",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://tether.to/en/supported-protocols/",
+        "https://tether.to/en/projects/usdt/index.html"
+      ],
+      "contract_matches": [
+        {
+          "network": "ethereum",
+          "source_address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "configured_address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "comparison": "matches_published_document",
+          "source_url": "https://tether.to/en/supported-protocols/",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "solana",
+          "source_address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "configured_address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "comparison": "matches_published_document",
+          "source_url": "https://tether.to/en/supported-protocols/",
+          "live_chain_verification": "pending"
+        }
+      ],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "bnbglobal",
+      "market_id_candidate": "binancecoin",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "usdcglobal",
+      "market_id_candidate": "usd-coin",
+      "market_id_verified": false,
+      "identity_statement": "Circle-listed USDC; native issued token differs from bridged representations",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+      ],
+      "contract_matches": [
+        {
+          "network": "ethereum",
+          "source_address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "configured_address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.circle.com/stablecoins/usdc-contract-addresses",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "base",
+          "source_address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "configured_address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.circle.com/stablecoins/usdc-contract-addresses",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "arbitrum-one",
+          "source_address": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+          "configured_address": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.circle.com/stablecoins/usdc-contract-addresses",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "optimistic-ethereum",
+          "source_address": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85",
+          "configured_address": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.circle.com/stablecoins/usdc-contract-addresses",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "polygon-pos",
+          "source_address": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "configured_address": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.circle.com/stablecoins/usdc-contract-addresses",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "solana",
+          "source_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "configured_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.circle.com/stablecoins/usdc-contract-addresses",
+          "live_chain_verification": "pending"
+        }
+      ],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "xrpglobal",
+      "market_id_candidate": "ripple",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "solglobal",
+      "market_id_candidate": "solana",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "trxglobal",
+      "market_id_candidate": "tron",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "hypeglobal",
+      "market_id_candidate": "hyperliquid",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "zecglobal",
+      "market_id_candidate": "zcash",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "dogeglobal",
+      "market_id_candidate": "dogecoin",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "leoglobal",
+      "market_id_candidate": "leo-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "xmrglobal",
+      "market_id_candidate": "monero",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "linkglobal",
+      "market_id_candidate": "chainlink",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "optimistic-ethereum",
+        "polygon-pos",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "adaglobal",
+      "market_id_candidate": "cardano",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "usdeglobal",
+      "market_id_candidate": "ethena-usde",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "optimistic-ethereum",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "xlmglobal",
+      "market_id_candidate": "stellar",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "daiglobal",
+      "market_id_candidate": "dai",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "bchglobal",
+      "market_id_candidate": "bitcoin-cash",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "nearglobal",
+      "market_id_candidate": "near",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "ltcglobal",
+      "market_id_candidate": "litecoin",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "uniglobal",
+      "market_id_candidate": "uniswap",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "optimistic-ethereum",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "ccglobal",
+      "market_id_candidate": "canton-network",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "avaxglobal",
+      "market_id_candidate": "avalanche-2",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "gramglobal",
+      "market_id_candidate": "the-open-network",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "rlusdglobal",
+      "market_id_candidate": "ripple-usd",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "optimistic-ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "suiglobal",
+      "market_id_candidate": "sui",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "xautglobal",
+      "market_id_candidate": "tether-gold",
+      "market_id_verified": false,
+      "identity_statement": "Tether Gold; issuer-listed XAUT, not USDT or aUSDT",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://tether.to/en/supported-protocols/",
+        "https://tether.to/en/faqs/"
+      ],
+      "contract_matches": [
+        {
+          "network": "ethereum",
+          "source_address": "0x68749665FF8D2d112Fa859AA293F07A622782F38",
+          "configured_address": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+          "comparison": "matches_published_document",
+          "source_url": "https://tether.to/en/supported-protocols/",
+          "live_chain_verification": "pending"
+        }
+      ],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "usdgglobal",
+      "market_id_candidate": "global-dollar",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "arbitrum-one",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "usd1global",
+      "market_id_candidate": "usd1-wlfi",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "pyusdglobal",
+      "market_id_candidate": "paypal-usd",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "arbitrum-one",
+        "polygon-pos",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "hbarglobal",
+      "market_id_candidate": "hedera-hashgraph",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "shibglobal",
+      "market_id_candidate": "shiba-inu",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "taoglobal",
+      "market_id_candidate": "bittensor",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "croglobal",
+      "market_id_candidate": "crypto-com-chain",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "okbglobal",
+      "market_id_candidate": "okb",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "qntglobal",
+      "market_id_candidate": "quant-network",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "mglobal",
+      "market_id_candidate": "memecore",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "uglobal",
+      "market_id_candidate": "united-stables",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "paxgglobal",
+      "market_id_candidate": "pax-gold",
+      "market_id_verified": false,
+      "identity_statement": "Pax Gold (PAXG); issuer describes tokenized allocated gold. Terms and redemption eligibility require separate review.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.paxos.com/pax-gold",
+        "https://www.paxos.com/terms-and-conditions/pax-gold-terms-conditions"
+      ],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "aaveglobal",
+      "market_id_candidate": "aave",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "optimistic-ethereum",
+        "polygon-pos",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "usddglobal",
+      "market_id_candidate": "usdd",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "enaglobal",
+      "market_id_candidate": "ethena",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "optimistic-ethereum",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "pepeglobal",
+      "market_id_candidate": "pepe",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "arbitrum-one"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "ondoglobal",
+      "market_id_candidate": "ondo-finance",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "asterglobal",
+      "market_id_candidate": "aster-2",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "pumpglobal",
+      "market_id_candidate": "pump-fun",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "jstglobal",
+      "market_id_candidate": "just",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "mntglobal",
+      "market_id_candidate": "mantle",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "skyglobal",
+      "market_id_candidate": "sky",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "vvvglobal",
+      "market_id_candidate": "venice-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "base"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "dotglobal",
+      "market_id_candidate": "polkadot",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "icpglobal",
+      "market_id_candidate": "internet-computer",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "bgbglobal",
+      "market_id_candidate": "bitget-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "morphoglobal",
+      "market_id_candidate": "morpho",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "wldglobal",
+      "market_id_candidate": "worldcoin-wld",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "optimistic-ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "etcglobal",
+      "market_id_candidate": "ethereum-classic",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "pieverseglobal",
+      "market_id_candidate": "pieverse",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "nightglobal",
+      "market_id_candidate": "midnight-3",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "zroglobal",
+      "market_id_candidate": "layerzero",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "optimistic-ethereum",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "kcsglobal",
+      "market_id_candidate": "kucoin-shares",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "arbglobal",
+      "market_id_candidate": "arbitrum",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "arbitrum-one",
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "polglobal",
+      "market_id_candidate": "polygon-ecosystem-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "jupglobal",
+      "market_id_candidate": "jupiter-exchange-solana",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "gtglobal",
+      "market_id_candidate": "gatechain-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "algoglobal",
+      "market_id_candidate": "algorand",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "kasglobal",
+      "market_id_candidate": "kaspa",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "litglobal",
+      "market_id_candidate": "lighter",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "renderglobal",
+      "market_id_candidate": "render-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "atomglobal",
+      "market_id_candidate": "cosmos",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "injglobal",
+      "market_id_candidate": "injective-protocol",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "xdcglobal",
+      "market_id_candidate": "xdce-crowd-sale",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "piglobal",
+      "market_id_candidate": "pi-network",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "stxglobal",
+      "market_id_candidate": "blockstack",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "cakeglobal",
+      "market_id_candidate": "pancakeswap-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "tusdglobal",
+      "market_id_candidate": "true-usd",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "币安人生global",
+      "market_id_candidate": "bianrensheng",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "dashglobal",
+      "market_id_candidate": "dash",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "filglobal",
+      "market_id_candidate": "filecoin",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "ethfiglobal",
+      "market_id_candidate": "ether-fi",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "eurcglobal",
+      "market_id_candidate": "euro-coin",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "optimistic-ethereum",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "flrglobal",
+      "market_id_candidate": "flare-networks",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "stableglobal",
+      "market_id_candidate": "stable-2",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "vetglobal",
+      "market_id_candidate": "vechain",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "nexoglobal",
+      "market_id_candidate": "nexo",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "wlfiglobal",
+      "market_id_candidate": "world-liberty-financial",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "pythglobal",
+      "market_id_candidate": "pyth-network",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "rayglobal",
+      "market_id_candidate": "raydium",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "aptglobal",
+      "market_id_candidate": "aptos",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "ffglobal",
+      "market_id_candidate": "falcon-finance-ff",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "tiaglobal",
+      "market_id_candidate": "celestia",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "aeroglobal",
+      "market_id_candidate": "aero",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "base"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "kiteglobal",
+      "market_id_candidate": "kite-2",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "fetglobal",
+      "market_id_candidate": "fetch-ai",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "bttglobal",
+      "market_id_candidate": "bittorrent",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "seiglobal",
+      "market_id_candidate": "sei-network",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "bsvglobal",
+      "market_id_candidate": "bitcoin-cash-sv",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "penguglobal",
+      "market_id_candidate": "pudgy-penguins",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana",
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "fdusdglobal",
+      "market_id_candidate": "first-digital-usd",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "arbitrum-one",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "crvglobal",
+      "market_id_candidate": "curve-dao-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "optimistic-ethereum",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "sunglobal",
+      "market_id_candidate": "sun-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "spxglobal",
+      "market_id_candidate": "spx6900",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "luncglobal",
+      "market_id_candidate": "terra-luna",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "xtzglobal",
+      "market_id_candidate": "tezos",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "trumpglobal",
+      "market_id_candidate": "official-trump",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "xplglobal",
+      "market_id_candidate": "plasma",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "virtualglobal",
+      "market_id_candidate": "virtual-protocol",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "gnoglobal",
+      "market_id_candidate": "gnosis",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "arbitrum-one"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "monglobal",
+      "market_id_candidate": "monad",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "strkglobal",
+      "market_id_candidate": "starknet",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "telglobal",
+      "market_id_candidate": "telcoin-2",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "pendleglobal",
+      "market_id_candidate": "pendle",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "optimistic-ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "beamglobal",
+      "market_id_candidate": "beam-2",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "ldoglobal",
+      "market_id_candidate": "lido-dao",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "arbitrum-one",
+        "optimistic-ethereum",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "runeglobal",
+      "market_id_candidate": "thorchain",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "bonkglobal",
+      "market_id_candidate": "bonk",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana",
+        "ethereum",
+        "arbitrum-one",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "imxglobal",
+      "market_id_candidate": "immutable-x",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "sentglobal",
+      "market_id_candidate": "sentient",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "kaiaglobal",
+      "market_id_candidate": "kaia",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "dcrglobal",
+      "market_id_candidate": "decred",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "compglobal",
+      "market_id_candidate": "compound-governance-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "grtglobal",
+      "market_id_candidate": "the-graph",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "arbitrum-one",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "nftglobal",
+      "market_id_candidate": "apenft",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "cfxglobal",
+      "market_id_candidate": "conflux-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "soonglobal",
+      "market_id_candidate": "soon-2",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "base",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "opglobal",
+      "market_id_candidate": "optimism",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "optimistic-ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "zbcnglobal",
+      "market_id_candidate": "zebec-network",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "flokiglobal",
+      "market_id_candidate": "floki",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "jasmyglobal",
+      "market_id_candidate": "jasmycoin",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "gominingglobal",
+      "market_id_candidate": "gmt-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "arglobal",
+      "market_id_candidate": "arweave",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "iotaglobal",
+      "market_id_candidate": "iota",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "aktglobal",
+      "market_id_candidate": "akash-network",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "ensglobal",
+      "market_id_candidate": "ethereum-name-service",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "capglobal",
+      "market_id_candidate": "cap-4",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "kmnoglobal",
+      "market_id_candidate": "kamino",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "zamaglobal",
+      "market_id_candidate": "zama",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "vsnglobal",
+      "market_id_candidate": "vision-3",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "arbitrum-one"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "wifglobal",
+      "market_id_candidate": "dogwifcoin",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "thetaglobal",
+      "market_id_candidate": "theta-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "twtglobal",
+      "market_id_candidate": "trust-wallet-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "mxglobal",
+      "market_id_candidate": "mx-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "fluidglobal",
+      "market_id_candidate": "instadapp",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base",
+        "arbitrum-one",
+        "polygon-pos",
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "jtoglobal",
+      "market_id_candidate": "jito-governance-token",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "solana"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "tracglobal",
+      "market_id_candidate": "origintrail",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "xcnglobal",
+      "market_id_candidate": "chain-2",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "base"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "sglobal",
+      "market_id_candidate": "sonic-3",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "axsglobal",
+      "market_id_candidate": "axie-infinity",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "cvxglobal",
+      "market_id_candidate": "convex-finance",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "managlobal",
+      "market_id_candidate": "decentraland",
+      "market_id_verified": false,
+      "identity_statement": null,
+      "primary_source_review": "pending",
+      "sources": [],
+      "contract_matches": [],
+      "remaining_configured_networks": [
+        "ethereum",
+        "polygon-pos"
+      ],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": null
+    },
+    {
+      "id": "btcglobal",
+      "market_id_candidate": "bitcoin",
+      "market_id_verified": false,
+      "identity_statement": "Bitcoin / BTC; native UTXO asset, not an ERC-20",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://bitcoin.org/en/vocabulary",
+        "https://developer.bitcoin.org/devguide/"
+      ],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "ethglobal",
+      "market_id_candidate": "ethereum",
+      "market_id_verified": false,
+      "identity_statement": "Ether (ETH), native currency of Ethereum",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://ethereum.org/developers/docs/intro-to-ethereum/",
+        "https://ethereum.org/developers/docs/intro-to-ether/"
+      ],
+      "contract_matches": [],
+      "remaining_configured_networks": [],
+      "identity_verified": false,
+      "publication_gate": "pending",
+      "checked_at": "2026-12-02"
+    }
+  ]
+}
