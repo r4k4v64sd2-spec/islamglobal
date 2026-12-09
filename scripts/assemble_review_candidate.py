@@ -1,0 +1,87 @@
+"""Assemble an isolated review candidate from the pinned recovery artifact.
+
+Never deploy or overwrite source. Recompute both raw and transformed hashes,
+replay the exact static transformation, and run independent parity checks.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import shutil
+from recover_archived import PREVIEW_ORIGIN, recovery_items, LIMIT, inspect_guide, static_preview_candidate
+from check_legacy_locale_parity import problems, LOCALES
+from release_dependencies import audit
+
+def read_record(root, record, expected):
+    if record.get("file") != expected:
+        raise ValueError("Unexpected artifact path: " + expected)
+    p = root / expected
+    if not p.is_file() or p.is_symlink() or not p.resolve().is_relative_to(root.resolve()):
+        raise ValueError("Missing or unsafe file: " + expected)
+    if not 0 < p.stat().st_size <= LIMIT:
+        raise ValueError("Invalid file size: " + expected)
+    raw = p.read_bytes()
+    if len(raw) != record.get("bytes") or hashlib.sha256(raw).hexdigest() != record.get("sha256"):
+        raise ValueError("Artifact hash mismatch: " + expected)
+    return raw
+
+def collect(root):
+    manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+    expected = dict(recovery_items("preview"))
+    if (manifest.get("origin") != PREVIEW_ORIGIN or manifest.get("source_mode") != "preview"
+            or manifest.get("requested") != len(expected) or manifest.get("production_ready") is not False
+            or manifest.get("review_required") is not True):
+        raise ValueError("Unexpected manifest scope")
+    rows = manifest["files"]
+    if len(rows) != len(expected) or {r["path"] for r in rows} != set(expected):
+        raise ValueError("Missing or duplicate artifact records")
+    files = {}
+    for row in rows:
+        path = row["path"]
+        if row.get("source") != PREVIEW_ORIGIN + "/" + path or row.get("final_url") != row["source"]:
+            raise ValueError("Origin mismatch: " + path)
+        if path.startswith("lang/"):
+            code = path.split("/")[-1]
+            raw = read_record(root, row["rejected_bytes"], "rejected/" + path + ".bin")
+            candidate = row["static_review_candidate"]
+            clean = read_record(root, candidate, "review-static/" + path + ".bin")
+            if candidate.get("review_required") is not True or candidate.get("transformation") != "remove_exact_empty_cloudflare_beacon":
+                raise ValueError("Unexpected transformation: " + path)
+            if static_preview_candidate(raw, code) != clean or not inspect_guide(clean, code)["accepted"]:
+                raise ValueError("Guide replay failed: " + path)
+            files[path + ".html"] = clean
+        else:
+            if row.get("recovered") is not True or expected[path] not in row.get("content_type", ""):
+                raise ValueError("Unaccepted asset: " + path)
+            files[path] = read_record(root, row, path)
+    return files
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--artifact", type=Path, required=True)
+    p.add_argument("--out", type=Path, required=True)
+    args = p.parse_args()
+    source = Path(__file__).resolve().parents[1] / "site"
+    out = args.out.resolve()
+    artifact = args.artifact.resolve()
+    if out.exists() or out.is_relative_to(source) or source.is_relative_to(out) or out.is_relative_to(artifact) or artifact.is_relative_to(out):
+        raise SystemExit("Output must be a new isolated directory")
+    files = collect(artifact)
+    shutil.copytree(source, out)
+    for name, raw in files.items():
+        target = out / name
+        if target.exists():
+            raise ValueError("Refuse to replace existing source: " + name)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(raw)
+    locales = json.loads(LOCALES.read_text(encoding="utf-8"))["locales"]
+    errors = problems(out, locales)
+    dependencies = audit(out)
+    report = {"replayed_files": len(files), "guide_files": sum(n.startswith("lang/") for n in files),
+              "parity_errors": errors, "dependencies": dependencies,
+              "review_required": True, "production_ready": False}
+    print(json.dumps(report, indent=2, ensure_ascii=False))
+    return 1 if errors or not dependencies["standalone_references_complete"] else 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())

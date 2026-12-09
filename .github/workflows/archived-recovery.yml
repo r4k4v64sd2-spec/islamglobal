@@ -4,10 +4,13 @@ on:
     paths:
       - 'scripts/recover_archived.py'
       - 'scripts/test_recover_archived.py'
+      - 'scripts/assemble_review_candidate.py'
+      - 'scripts/test_assemble_review_candidate.py'
       - '.github/workflows/archived-recovery.yml'
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   recover:
     runs-on: ubuntu-24.04
@@ -33,13 +36,25 @@ jobs:
           test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
       - name: Test quarantine and unchanged validation gate
         run: python3 -m unittest discover -s scripts -p test_recover_archived.py
-      - name: Recover archived public files and verify formats
-        run: python3 scripts/recover_archived.py --source preview --out recovery-quarantine
-      - name: Save review-only recovery archive
+      - name: Test artifact verification
+        run: python3 -m unittest discover -s scripts -p test_assemble_review_candidate.py
+      - name: Verify and retrieve pinned prior recovery artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api repos/r4k4v64sd2-spec/islamglobal/actions/artifacts/16310899713 > /tmp/ig-artifact.json
+          python3 -c 'import json; a=json.load(open("/tmp/ig-artifact.json")); assert a["id"]==16310899713 and a["workflow_run"]["id"]==48361065938 and a["workflow_run"]["head_sha"]=="880d47d645337c6cffd1ab291d89b97bdacc972ed3002b2b5cd5f8a98f12d0a3" and not a["expired"]'
+          gh run download 48361065938 --repo r4k4v64sd2-spec/islamglobal --name islamglobal-preview-recovery-assets --dir recovery-quarantine
+      - name: Assemble and audit isolated review candidate
+        run: |
+          set -o pipefail
+          python3 scripts/assemble_review_candidate.py --artifact recovery-quarantine --out review-candidate | tee review-audit.json
+      - name: Save review audit only
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: islamglobal-preview-recovery-assets
-          path: recovery-quarantine/
+          name: islamglobal-assembled-review-audit
+          path: review-audit.json
           retention-days: 7
-          if-no-files-found: error
+          if-no-files-found: warn
