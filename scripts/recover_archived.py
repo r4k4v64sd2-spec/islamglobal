@@ -35,6 +35,8 @@ class Guide(HTMLParser):
         self.title = False
         self.noindex = False
         self.active = False
+        self.active_tags = set()
+        self.active_attributes = set()
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == "html":
@@ -43,8 +45,12 @@ class Guide(HTMLParser):
             self.title = True
         if tag == "meta" and a.get("name") == "robots":
             self.noindex = "noindex" in a.get("content", "").lower()
-        if tag in {"script", "iframe", "object", "embed", "form"} or any(k.startswith("on") or str(v).lower().lstrip().startswith("javascript:") for k,v in attrs):
-            self.active = True
+        if tag in {"script", "iframe", "object", "embed", "form"}:
+            self.active_tags.add(tag)
+        for k, v in attrs:
+            if k.startswith("on") or str(v).lower().lstrip().startswith("javascript:"):
+                self.active_attributes.add(k)
+        self.active = bool(self.active_tags or self.active_attributes)
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
@@ -56,6 +62,23 @@ def recovery_items(source):
         assets.pop("curriculum-legacy")  # already in candidate source; not the old archive
         assets["icon-512.png"] = "image/png"
     return [( "lang/" + l, "text/html") for l in LANGS] + list(assets.items())
+
+def inspect_guide(raw, expected_lang):
+    p = Guide()
+    p.feed(raw.decode("utf-8"))
+    p.close()
+    return {"lang_matches": p.lang == expected_lang, "title_present": p.title,
+            "noindex": p.noindex, "active_tags": sorted(p.active_tags),
+            "active_attributes": sorted(p.active_attributes),
+            "accepted": p.lang == expected_lang and p.title and p.noindex and not p.active}
+
+def quarantine_rejected(raw, out, path):
+    # Inert extension; never write executable HTML or promote rejected bytes.
+    target = pathlib.Path("rejected") / (path + ".bin")
+    f = out / target
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_bytes(raw)
+    return {"file": target.as_posix(), "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
 
 def recover(item, out, source="archive"):
     path, mime = item
@@ -78,9 +101,11 @@ def recover(item, out, source="archive"):
             raise ValueError("Empty or oversized asset")
         target = path
         if path.startswith("lang/"):
-            p = Guide()
-            p.feed(raw.decode("utf-8"))
-            if p.lang != path.split("/")[-1] or not p.title or not p.noindex or p.active:
+            diagnostic = inspect_guide(raw, path.split("/")[-1])
+            row["guide_checks"] = diagnostic
+            if not diagnostic["accepted"]:
+                if source == "preview":
+                    row["rejected_bytes"] = quarantine_rejected(raw, out, path)
                 raise ValueError("Guide validation failed")
             target += ".html"
         elif mime == "text/html":

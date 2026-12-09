@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'scripts/recover_archived.py'
+      - 'scripts/test_recover_archived.py'
       - '.github/workflows/archived-recovery.yml'
   workflow_dispatch:
 permissions:
@@ -30,6 +31,8 @@ jobs:
           git -c protocol.version=2 fetch --no-tags --depth=1 origin "$SOURCE_SHA"
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+      - name: Test quarantine and unchanged validation gate
+        run: python3 -m unittest discover -s scripts -p test_recover_archived.py
       - name: Recover archived public files and verify formats
         run: python3 scripts/recover_archived.py --source preview --out recovery-quarantine
       - name: Save review-only recovery archive
