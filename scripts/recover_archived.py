@@ -80,6 +80,50 @@ def quarantine_rejected(raw, out, path):
     f.write_bytes(raw)
     return {"file": target.as_posix(), "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
 
+class BeaconTag(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.tags = []
+
+    def handle_starttag(self, tag, attrs):
+        self.tags.append((tag, attrs))
+
+def static_preview_candidate(raw, expected_lang):
+    """Remove only the exact empty Cloudflare beacon; reject all other activity."""
+    html = raw.decode("utf-8")
+    pattern = re.compile(r"<script\b[^>]*>\s*</script\s*>", re.I)
+    matches = []
+    for m in pattern.finditer(html):
+        start = m.group().split(">", 1)[0] + ">"
+        parser = BeaconTag()
+        parser.feed(start)
+        if len(parser.tags) != 1:
+            continue
+        tag, pairs = parser.tags[0]
+        attrs = dict(pairs)
+        if (tag == "script" and len(attrs) == len(pairs)
+                and set(attrs) == {"defer", "src", "data-cf-beacon"}
+                and attrs["defer"] in (None, "", "defer")
+                and attrs["src"] == "https://static.cloudflareinsights.com/beacon.min.js"):
+            matches.append(m)
+    if len(matches) != 1:
+        return None
+    m = matches[0]
+    cleaned = (html[:m.start()] + html[m.end():]).encode("utf-8")
+    if not inspect_guide(cleaned, expected_lang)["accepted"]:
+        return None
+    return cleaned
+
+def store_static_candidate(raw, out, path):
+    # Review-only inert bytes, never accepted source or public HTML.
+    target = pathlib.Path("review-static") / (path + ".bin")
+    f = out / target
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_bytes(raw)
+    return {"file": target.as_posix(), "bytes": len(raw),
+            "sha256": hashlib.sha256(raw).hexdigest(),
+            "review_required": True, "transformation": "remove_exact_empty_cloudflare_beacon"}
+
 def recover(item, out, source="archive"):
     path, mime = item
     origin = PREVIEW_ORIGIN if source == "preview" else ORIGIN
@@ -106,6 +150,9 @@ def recover(item, out, source="archive"):
             if not diagnostic["accepted"]:
                 if source == "preview":
                     row["rejected_bytes"] = quarantine_rejected(raw, out, path)
+                    candidate = static_preview_candidate(raw, path.split("/")[-1])
+                    if candidate is not None:
+                        row["static_review_candidate"] = store_static_candidate(candidate, out, path)
                 raise ValueError("Guide validation failed")
             target += ".html"
         elif mime == "text/html":
@@ -144,7 +191,7 @@ def main():
     items = recovery_items(a.source)
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         rows = list(pool.map(lambda item: recover(item, out, a.source), items))
-    report = {"origin": PREVIEW_ORIGIN if a.source == "preview" else ORIGIN, "source_mode": a.source, "requested": len(items), "recovered": sum(r["recovered"] for r in rows), "production_ready": False, "review_required": True, "files": rows}
+    report = {"origin": PREVIEW_ORIGIN if a.source == "preview" else ORIGIN, "source_mode": a.source, "requested": len(items), "recovered": sum(r["recovered"] for r in rows), "static_review_candidates": sum("static_review_candidate" in r for r in rows), "production_ready": False, "review_required": True, "files": rows}
     (out / "manifest.json").write_text(json.dumps(report, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
     print(json.dumps(report, indent=2, ensure_ascii=False))
     return 0 if report["recovered"] == report["requested"] else 1
