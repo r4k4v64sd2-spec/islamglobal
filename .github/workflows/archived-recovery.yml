@@ -31,12 +31,12 @@ jobs:
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
       - name: Recover archived public files and verify formats
-        run: python3 scripts/recover_archived.py --out recovery-quarantine
+        run: python3 scripts/recover_archived.py --source preview --out recovery-quarantine
       - name: Save review-only recovery archive
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: islamglobal-archived-assets
+          name: islamglobal-preview-recovery-assets
           path: recovery-quarantine/
           retention-days: 7
           if-no-files-found: error

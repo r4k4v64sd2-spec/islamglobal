@@ -10,6 +10,7 @@ import urllib.parse
 from html.parser import HTMLParser
 
 ORIGIN = "https://fda7e1fb.islamglobal.pages.dev"
+PREVIEW_ORIGIN = "https://6134a66f.islamglobal.pages.dev"
 LANGS = "am ar bn de es fa fil fr ha hi id it ja ko ms nl pa pl pt ru so sw ta te th uk ur uz vi zh-Hans zh-Hant".split()
 ASSETS = {"brand.webp": "image/webp", "icon-192.png": "image/png",
           "curriculum-legacy": "text/html", "friday.js": "javascript",
@@ -45,15 +46,30 @@ class Guide(HTMLParser):
         if tag in {"script", "iframe", "object", "embed", "form"} or any(k.startswith("on") or str(v).lower().lstrip().startswith("javascript:") for k,v in attrs):
             self.active = True
 
-def recover(item, out):
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise ValueError("Unexpected preview redirect")
+
+def recovery_items(source):
+    assets = dict(ASSETS)
+    if source == "preview":
+        assets.pop("curriculum-legacy")  # already in candidate source; not the old archive
+        assets["icon-512.png"] = "image/png"
+    return [( "lang/" + l, "text/html") for l in LANGS] + list(assets.items())
+
+def recover(item, out, source="archive"):
     path, mime = item
-    row = {"path": path, "source": ORIGIN + "/" + path, "recovered": False}
+    origin = PREVIEW_ORIGIN if source == "preview" else ORIGIN
+    row = {"path": path, "source": origin + "/" + path, "recovered": False}
     try:
         req = urllib.request.Request(row["source"], headers={"User-Agent":"IslamGlobalArchiveRecovery/1.0"})
-        with urllib.request.build_opener(ArchiveRedirect()).open(req, timeout=15) as r:
+        handler = NoRedirect() if source == "preview" else ArchiveRedirect()
+        with urllib.request.build_opener(handler).open(req, timeout=15) as r:
             if r.status != 200:
                 raise ValueError("Unexpected status")
             row["final_url"] = r.geturl()
+            if source == "preview" and row["final_url"] != row["source"]:
+                raise ValueError("Preview identity changed")
             ctype = r.headers.get("Content-Type", "").lower()
             if mime not in ctype:
                 raise ValueError("Unexpected content type: " + ctype)
@@ -91,16 +107,19 @@ def recover(item, out):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--out", default="recovery-quarantine")
+    p.add_argument("--source", choices=("archive", "preview"), default="archive")
     a = p.parse_args()
     out = pathlib.Path(a.out).resolve()
     site = (pathlib.Path(__file__).resolve().parents[1] / "site").resolve()
     if out == site or site in out.parents or out in site.parents:
         raise SystemExit("Output must be isolated from the publication directory")
     out.mkdir(parents=True, exist_ok=True)
-    items = [("lang/" + l, "text/html") for l in LANGS] + list(ASSETS.items())
+    if any(out.iterdir()):
+        raise SystemExit("Recovery directory must be empty")
+    items = recovery_items(a.source)
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        rows = list(pool.map(lambda item: recover(item, out), items))
-    report = {"origin": ORIGIN, "requested": len(items), "recovered": sum(r["recovered"] for r in rows), "production_ready": False, "review_required": True, "files": rows}
+        rows = list(pool.map(lambda item: recover(item, out, a.source), items))
+    report = {"origin": PREVIEW_ORIGIN if a.source == "preview" else ORIGIN, "source_mode": a.source, "requested": len(items), "recovered": sum(r["recovered"] for r in rows), "production_ready": False, "review_required": True, "files": rows}
     (out / "manifest.json").write_text(json.dumps(report, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
     print(json.dumps(report, indent=2, ensure_ascii=False))
     return 0 if report["recovered"] == report["requested"] else 1
