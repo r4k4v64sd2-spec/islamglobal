@@ -33,3 +33,14 @@ Before moving a locale change forward:
 
 The Qur'an index in this change is localized in TR, EN, ES and AR. Its
 interface language does not select a translation edition on Quran.com.
+
+
+## 2026-12-10 Manila — deployed preview observation
+
+Read-only observation of `https://6134a66f.islamglobal.pages.dev` (Cloudflare preview deployment 6134a66f, metadata associates it with 1c628ef71d0a14d12a7461a55e78901cc2f459f406533d5c4b90216fc1e091ec). Canonical production deployment 3a7a3868 is separate and unchanged. The preview content extractor returned distinct guide titles and localized introductory text with `noindex,follow` for all 31 existing /lang/ routes:
+
+am ar bn de es fa fil fr ha hi id it ja ko ms nl pa pl pt ru so sw ta te th uk ur uz vi zh-Hans zh-Hant.
+
+The extractor normalizes both Chinese language metadata values to zh; their separate simplified/traditional bodies were observed. Raw HTML direction, original asset checksums, keyboard, browser viewport, and real audio playback were not verified by this observation. /curriculum-legacy returned the archive information page, /discover returned the distinct directory and production canonical, and /dinle returned the player interface (playback NOT RUN). Production /sitemap.xml, /llms.txt, /discover and /dinle.html returned the generic home content in the extractor. Production /dinle returned a player interface, not playback proof.
+
+A trial change 8625340373ebd80a5f5fe3d53a1afde2424125a3b4e7c8645c42fd7413436f94 added direct local guide links to the source-only languages page, but exact-head CI failed (source dependency audit rejects absent local guide files; a new test assertion also failed). The source-only link and test edits are reverted in the following corrective commit. Keep the existing strict source/assembled-preview gates: do not weaken them to make CI green. The next implementation step is approved raw asset recovery with provenance, then direct guide links only once the exact candidate contains the corresponding files. Do not promote this observation or any CI result to production approval or full 33-language completion.

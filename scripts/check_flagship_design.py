@@ -118,14 +118,3 @@ for code,route in routes.items():
     assert [(int(n),int(v),name,url) for n,v,name,url in rows]==[(s['number'],s['verses'],s['name'],s['url']) for s in source], code
     assert len(rows)==114 and sum(int(v) for n,v,name,url in rows)==6236, code
 print('Four index interface routes: selector, source data, direction, skip target and noindex passed; content review and live checks separate.')
-
-# Existing reference guides must remain directly discoverable, separately from UI previews.
-from collections import Counter
-reference_page = (site/'languages.html').read_text(encoding='utf-8')
-reference_links = re.findall(r'<a href="/lang/([^"]+)" lang="([^"]+)"([^>]*)>', reference_page)
-assert Counter(code for code, _, _ in reference_links) == Counter(locale_codes-{'tr','en'})
-assert all(code == lang for code, lang, _ in reference_links)
-assert all('dir="rtl"' in attrs for code, _, attrs in reference_links if code in {'ar','fa','ur'})
-assert 'id="reference-guides"' in reference_page and 'noindex,follow' in reference_page
-assert set(re.findall(r'href="/locale\\?lang=([^"]+)"', reference_page)) == locale_codes-{'tr','en'}
-print('31 direct reference guide links and separate navigation previews passed; deployed guide parity is a separate gate.')
