@@ -7,6 +7,78 @@ from pathlib import Path
 LOCALES = Path(__file__).resolve().parents[1] / 'site/locales/navigation.json'
 ASSETS = ('manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'brand.webp', 'site-release.json')
 
+# Describes review status only; never adds religious claims or changes guide bodies.
+REVIEW_DESCRIPTIONS = {
+    "am": "የ ISLAMGLOBAL የማጣቀሻ መመሪያ ረቂቅ። የይዘትና የምንጭ ግምገማ ገና አልተጠናቀቀም።",
+    "ar": "مسودة دليل ISLAMGLOBAL باللغة العربية. لا تزال مراجعة المحتوى والمصادر قيد الانتظار.",
+    "bn": "ISLAMGLOBAL-এর বাংলা খসড়া তথ্যনির্দেশিকা। বিষয়বস্তু ও উৎসের পর্যালোচনা এখনো সম্পন্ন হয়নি।",
+    "de": "Deutschsprachiger Referenzleitfaden von ISLAMGLOBAL im Entwurf. Die Prüfung der Inhalte und Quellen steht noch aus.",
+    "es": "Guía de referencia de ISLAMGLOBAL en español, en borrador. La revisión del contenido y de las fuentes está pendiente.",
+    "fa": "پیش‌نویس راهنمای مرجع ISLAMGLOBAL به فارسی. بررسی محتوا و منابع هنوز تکمیل نشده است.",
+    "fil": "Burador ng gabay na sanggunian ng ISLAMGLOBAL sa Filipino. Hindi pa tapos ang pagsusuri ng nilalaman at mga sanggunian.",
+    "fr": "Guide de référence ISLAMGLOBAL en français, à l’état de brouillon. La vérification du contenu et des sources reste à effectuer.",
+    "ha": "Daftarin jagorar ISLAMGLOBAL a Hausa. Har yanzu ba a kammala nazarin abubuwan ciki da tushensu ba.",
+    "hi": "ISLAMGLOBAL की हिंदी संदर्भ मार्गदर्शिका का प्रारूप। सामग्री और स्रोतों की समीक्षा अभी पूरी नहीं हुई है।",
+    "id": "Draf panduan referensi ISLAMGLOBAL dalam bahasa Indonesia. Peninjauan isi dan sumber belum selesai.",
+    "it": "Bozza della guida di riferimento ISLAMGLOBAL in italiano. La revisione dei contenuti e delle fonti è ancora da completare.",
+    "ja": "ISLAMGLOBALの日本語参考ガイド（草稿）です。内容と出典の確認はまだ完了していません。",
+    "ko": "ISLAMGLOBAL 한국어 참고 안내서 초안입니다. 내용과 출처에 대한 검토는 아직 완료되지 않았습니다.",
+    "ms": "Draf panduan rujukan ISLAMGLOBAL dalam bahasa Melayu. Semakan kandungan dan sumber belum selesai.",
+    "nl": "Nederlandstalige conceptversie van de ISLAMGLOBAL-referentiegids. De inhoud en bronnen moeten nog worden beoordeeld.",
+    "pa": "ISLAMGLOBAL ਦੀ ਪੰਜਾਬੀ ਹਵਾਲਾ ਗਾਈਡ ਦਾ ਖਰੜਾ। ਸਮੱਗਰੀ ਅਤੇ ਸਰੋਤਾਂ ਦੀ ਸਮੀਖਿਆ ਅਜੇ ਪੂਰੀ ਨਹੀਂ ਹੋਈ।",
+    "pl": "Robocza wersja polskiego przewodnika informacyjnego ISLAMGLOBAL. Weryfikacja treści i źródeł nie została jeszcze zakończona.",
+    "pt": "Rascunho do guia de referência ISLAMGLOBAL em português. A revisão do conteúdo e das fontes ainda está pendente.",
+    "ru": "Черновик справочного руководства ISLAMGLOBAL на русском языке. Проверка содержания и источников ещё не завершена.",
+    "so": "Qabyo-qoraalka hagaha tixraaca ISLAMGLOBAL ee Af-Soomaaliga. Dib-u-eegista nuxurka iyo ilaha weli lama dhammaystirin.",
+    "sw": "Rasimu ya mwongozo wa marejeo wa ISLAMGLOBAL kwa Kiswahili. Uhakiki wa maudhui na vyanzo bado haujakamilika.",
+    "ta": "ISLAMGLOBAL தமிழ் மேற்கோள் வழிகாட்டியின் வரைவு. உள்ளடக்கம் மற்றும் ஆதாரங்களின் மதிப்பாய்வு இன்னும் நிறைவடையவில்லை.",
+    "te": "ISLAMGLOBAL తెలుగు సూచన మార్గదర్శిని ముసాయిదా. విషయవస్తువు, మూలాధారాల సమీక్ష ఇంకా పూర్తికాలేదు.",
+    "th": "ร่างคู่มืออ้างอิง ISLAMGLOBAL ภาษาไทย การตรวจสอบเนื้อหาและแหล่งอ้างอิงยังไม่เสร็จสิ้น",
+    "uk": "Чернетка довідкового посібника ISLAMGLOBAL українською мовою. Перевірку змісту та джерел ще не завершено.",
+    "ur": "ISLAMGLOBAL کی اردو حوالہ جاتی رہنما کا مسودہ۔ مواد اور مآخذ کا جائزہ ابھی مکمل نہیں ہوا۔",
+    "uz": "ISLAMGLOBAL o‘zbekcha ma’lumotnoma qo‘llanmasining qoralamasi. Mazmun va manbalarni tekshirish hali yakunlanmagan.",
+    "vi": "Bản dự thảo hướng dẫn tham khảo ISLAMGLOBAL bằng tiếng Việt. Việc rà soát nội dung và nguồn vẫn chưa hoàn tất.",
+    "zh-Hans": "ISLAMGLOBAL 简体中文参考指南草稿。内容与来源的审核尚未完成。",
+    "zh-Hant": "ISLAMGLOBAL 繁體中文參考指南草稿。內容與來源的審查尚未完成。"
+}
+
+class DescriptionHead(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.in_head = False
+        self.heads = 0
+        self.descriptions = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'head':
+            self.heads += 1
+            self.in_head = True
+        if tag == 'meta' and dict(attrs).get('name', '').lower() == 'description':
+            self.descriptions.append((self.in_head, dict(attrs).get('content') or ''))
+
+    def handle_endtag(self, tag):
+        if tag == 'head':
+            self.in_head = False
+
+def review_description_html(html, code):
+    """Insert one locale-specific description into an isolated review guide."""
+    from html import escape
+    import re
+    if code not in REVIEW_DESCRIPTIONS:
+        raise ValueError('Unknown guide locale: ' + code)
+    head = DescriptionHead()
+    head.feed(html)
+    head.close()
+    if head.heads != 1 or len(re.findall(r'</head\s*>', html, re.I)) != 1:
+        raise ValueError('Invalid guide head: ' + code)
+    if head.descriptions:
+        if head.descriptions == [(True, REVIEW_DESCRIPTIONS[code])]:
+            return html
+        # Never silently overwrite unexpected archived metadata.
+        raise ValueError('Unexpected existing guide description: ' + code)
+    tag = '<meta name="description" content="' + escape(REVIEW_DESCRIPTIONS[code], quote=True) + '">'
+    return re.sub(r'</head\s*>', lambda m: tag + m.group(), html, count=1, flags=re.I)
+
 class Guide(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -34,7 +106,13 @@ def problems(root, locales):
         route = root / 'lang' / (code + '.html')
         try:
             guide = Guide()
-            guide.feed(route.read_text(encoding='utf-8'))
+            html = route.read_text(encoding='utf-8')
+            guide.feed(html)
+            head = DescriptionHead()
+            head.feed(html)
+            head.close()
+            if head.heads != 1 or head.descriptions != [(True, REVIEW_DESCRIPTIONS.get(code))]:
+                errors.append(f'{route.relative_to(root)}: missing, duplicate or incorrect review description')
             if not (guide.lang == code and guide.direction == locale['direction']
                     and guide.main and guide.quran and guide.noindex):
                 errors.append(f'{route.relative_to(root)}: wrong language, direction, guide body, or noindex')

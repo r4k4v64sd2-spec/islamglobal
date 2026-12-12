@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 import shutil
 from recover_archived import PREVIEW_ORIGIN, recovery_items, LIMIT, inspect_guide, static_preview_candidate
-from check_legacy_locale_parity import problems, LOCALES
+from check_legacy_locale_parity import problems, LOCALES, review_description_html
 from release_dependencies import audit
 
 def read_record(root, record, expected):
@@ -50,7 +50,8 @@ def collect(root):
                 raise ValueError("Unexpected transformation: " + path)
             if static_preview_candidate(raw, code) != clean or not inspect_guide(clean, code)["accepted"]:
                 raise ValueError("Guide replay failed: " + path)
-            files[path + ".html"] = clean
+            # Preserve pinned artifact replay above; enrich only assembled review bytes.
+            files[path + ".html"] = review_description_html(clean.decode("utf-8"), code).encode("utf-8")
         else:
             if row.get("recovered") is not True or expected[path] not in row.get("content_type", ""):
                 raise ValueError("Unaccepted asset: " + path)

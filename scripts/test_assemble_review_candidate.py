@@ -47,5 +47,34 @@ class GuideLinksTest(unittest.TestCase):
         self.assertIn('lang="ar" dir="rtl">', add_review_guide_links(source, ['ar']))
 
 
+from check_legacy_locale_parity import REVIEW_DESCRIPTIONS, review_description_html, DescriptionHead
+
+class GuideDescriptionTest(unittest.TestCase):
+    def test_all_locales_and_body_preserved(self):
+        self.assertEqual(set(REVIEW_DESCRIPTIONS), set(CODES))
+        self.assertEqual(len(set(REVIEW_DESCRIPTIONS.values())), 31)
+        for code in CODES:
+            body = '<body><main>Existing content &amp; references</main></body></html>'
+            source = f'<html lang="{code}"><head><title>Guide</title><meta name="robots" content="noindex,follow"></head>' + body
+            result = review_description_html(source, code)
+            parsed = DescriptionHead()
+            parsed.feed(result)
+            self.assertEqual(parsed.descriptions, [(True, REVIEW_DESCRIPTIONS[code])])
+            self.assertTrue(result.endswith(body))
+            self.assertIn('noindex,follow', result)
+            self.assertEqual(review_description_html(result, code), result)
+
+    def test_bad_head_existing_metadata_and_unknown_locale_fail(self):
+        for source, code in [
+            ('<html><body>Guide</body></html>', 'fr'),
+            ('<head></head><head></head>', 'fr'),
+            ('<head><meta name="description" content="Other"></head>', 'fr'),
+            ('<head></head><body><meta name="description" content="Other"></body>', 'fr'),
+            ('<head></head>', 'xx'),
+        ]:
+            with self.assertRaises(ValueError):
+                review_description_html(source, code)
+
+
 if __name__ == "__main__":
     unittest.main()
