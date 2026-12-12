@@ -10,6 +10,9 @@
     "zh-Hant": ["跳至經文","章和節（例如 2:255）","選擇經文","在 Quran.com 開啟","請核對章和節的編號。","已選擇經文：","譯文語言需在來源網站另行選擇。"],
     "hi": ["आयत पर जाएँ","सूरह और आयत (जैसे 2:255)","आयत चुनें","Quran.com पर खोलें","सूरह और आयत की संख्या जाँचें।","चुनी गई आयत:","अनुवाद की भाषा स्रोत वेबसाइट पर अलग से चुनें।"],
     "bn": ["আয়াতে যান","সূরা ও আয়াত (যেমন 2:255)","আয়াত নির্বাচন করুন","Quran.com-এ খুলুন","সূরা ও আয়াতের নম্বর যাচাই করুন।","নির্বাচিত আয়াত:","উৎসের ওয়েবসাইটে অনুবাদের ভাষা আলাদাভাবে নির্বাচন করুন।"],
+    "id": ["Lompat ke ayat","Surah dan ayat (misalnya 2:255)","Pilih ayat","Buka di Quran.com","Periksa nomor surah dan ayat.","Ayat terpilih:","Pilih bahasa terjemahan secara terpisah di situs sumber."],
+    "ms": ["Lompat ke ayat","Surah dan ayat (contohnya 2:255)","Pilih ayat","Buka di Quran.com","Semak nombor surah dan ayat.","Ayat dipilih:","Pilih bahasa terjemahan secara berasingan di laman sumber."],
+    "fil": ["Pumunta sa talata","Surah at talata (hal. 2:255)","Piliin ang talata","Buksan sa Quran.com","Suriin ang bilang ng surah at talata.","Napiling talata:","Piliin nang hiwalay ang wika ng salin sa pinagmulang website."],
     "ur": ["آیت پر جائیں","سورت اور آیت (مثلاً 2:255)","آیت منتخب کریں","Quran.com پر کھولیں","سورت اور آیت کے نمبر چیک کریں۔","منتخب آیت:","ترجمے کی زبان اصل ویب سائٹ پر الگ سے منتخب کریں۔"],
     ru: ['Перейти к аяту', 'Сура и аят (например, 2:255)', 'Выбрать аят', 'Открыть на Quran.com', 'Проверьте номера суры и аята.', 'Выбранный аят:', 'Язык перевода выбирается отдельно на сайте источника.'],
     pt: ['Ir para um versículo', 'Surata e versículo (ex.: 2:255)', 'Selecionar versículo', 'Abrir no Quran.com', 'Verifique os números da surata e do versículo.', 'Versículo selecionado:', 'O idioma da tradução é selecionado separadamente na página de origem.'],
@@ -18,7 +21,7 @@
     ar: ['الانتقال إلى آية', 'رقم السورة والآية (مثال: ٢:٢٥٥)', 'اختيار الآية', 'افتح في Quran.com', 'تحقّق من رقمَي السورة والآية.', 'الآية المختارة:', 'يمكن اختيار لغة ترجمة المعاني في موقع المصدر.']
   }[lang];
   if (!field || !labels) return;
-  const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt','/kuran-ru':'ru','/kuran-zh-Hans':'zh-Hans','/kuran-zh-Hant':'zh-Hant','/kuran-hi':'hi','/kuran-bn':'bn','/kuran-ur':'ur'};
+  const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt','/kuran-ru':'ru','/kuran-zh-Hans':'zh-Hans','/kuran-zh-Hant':'zh-Hant','/kuran-hi':'hi','/kuran-bn':'bn','/kuran-ur':'ur','/kuran-id':'id','/kuran-ms':'ms','/kuran-fil':'fil'};
   const toDigits = s => s.replace(/[\u0660-\u0669\u06f0-\u06f9]/g, d => String(d.charCodeAt(0) - (d.charCodeAt(0) <= 0x669 ? 0x660 : 0x6f0)));
   const rows = [...document.querySelectorAll('article[data-filter] .num')];
   const counts = new Map(rows.map(r => { const m = /^(\d+)\s*·\s*(\d+)/.exec(toDigits(r.textContent.trim())); return m ? [+m[1],+m[2]] : [0,0]; }));

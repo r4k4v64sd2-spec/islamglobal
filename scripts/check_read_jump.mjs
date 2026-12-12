@@ -5,7 +5,7 @@ const b=await chromium.launch(process.env.CHROMIUM_BIN?{executablePath:process.e
 let counts=0;
 try {
  const p=await b.newPage({viewport:{width:320,height:800}});
- for(const [lang,route] of [['tr','kuran'],['en','kuran-en'],['es','kuran-es'],['ar','kuran-ar'],['fr','kuran-fr'],['de','kuran-de'],['pt','kuran-pt'],['ru','kuran-ru'],['zh-Hans','kuran-zh-Hans'],['zh-Hant','kuran-zh-Hant'],['hi','kuran-hi'],['bn','kuran-bn'],['ur','kuran-ur']]){
+ for(const [lang,route] of [['tr','kuran'],['en','kuran-en'],['es','kuran-es'],['ar','kuran-ar'],['fr','kuran-fr'],['de','kuran-de'],['pt','kuran-pt'],['ru','kuran-ru'],['zh-Hans','kuran-zh-Hans'],['zh-Hant','kuran-zh-Hant'],['hi','kuran-hi'],['bn','kuran-bn'],['ur','kuran-ur'],['id','kuran-id'],['ms','kuran-ms'],['fil','kuran-fil']]){
    const r=await p.goto(base+'/'+route);
    assert(r.ok());assert.equal(await p.locator('html').getAttribute('lang'),lang);
    assert.equal(await p.locator('[data-filter]').count(),114);
@@ -30,5 +30,5 @@ try {
    assert.equal(await p.locator('#read-source-link').isHidden(),true);
    console.log(lang+': passage, locale transfer, reload, invalid reference, boundary, overflow OK');counts++;
  }
- console.log(counts+'/13 locale journeys passed.');
+ console.log(counts+'/16 locale journeys passed.');
 }finally{await b.close();}
