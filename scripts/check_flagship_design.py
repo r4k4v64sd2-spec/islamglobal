@@ -80,7 +80,7 @@ locale_codes={v['code'] for v in json.loads((site/'locales/navigation.json').rea
 for page in ('index.html','akademi.html','kuran.html','dinle.html','marifetullah.html','365-okuma.html'):
     body=(site/page).read_text(encoding='utf-8')
     local=set(re.findall(r'href="/locale\?lang=([^"]+)"',body))
-    direct={'tr','en','es','ar','fr','de','pt','ru'} if page=='kuran.html' else {'tr','en'}
+    direct={'tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur'} if page=='kuran.html' else {'tr','en'}
     assert local==locale_codes-direct, page
     assert 'https://islamglobal.pages.dev/lang/' not in body,page
 assert 'https://islamglobal.pages.dev/lang/' not in js
@@ -92,7 +92,7 @@ for page in ('languages.html','library.html','vesvese.html'):
     assert set(re.findall(r'href="/locale\?lang=([^"]+)"',body))<=locale_codes,page
 print('Legacy language menu routes passed.')
 
-# Eight Quran index interfaces have dedicated routes, not generic locale entries.
+# Thirteen Quran index interfaces have dedicated routes, not generic locale entries.
 # Verify every selector target, not just the presence of 33 links.
 class QuranPage(HTMLParser):
     def __init__(self, text):
@@ -102,14 +102,14 @@ class QuranPage(HTMLParser):
         if tag=='html': self.root=a
         if tag=='main': self.main=a
         if tag=='a' and 'lang' in a: self.languages.append(a)
-routes={'tr':'/kuran','en':'/kuran-en','es':'/kuran-es','ar':'/kuran-ar','fr':'/kuran-fr','de':'/kuran-de','pt':'/kuran-pt','ru':'/kuran-ru'}
+routes={'tr':'/kuran','en':'/kuran-en','es':'/kuran-es','ar':'/kuran-ar','fr':'/kuran-fr','de':'/kuran-de','pt':'/kuran-pt','ru':'/kuran-ru','zh-Hans':'/kuran-zh-Hans','zh-Hant':'/kuran-zh-Hant','hi':'/kuran-hi','bn':'/kuran-bn','ur':'/kuran-ur'}
 expected={code:routes.get(code,'/locale?lang='+code) for code in locale_codes}
 source=json.loads((site/'kuran.json').read_text(encoding='utf-8'))
 for code,route in routes.items():
     body=(site/(route[1:]+'.html')).read_text(encoding='utf-8')
     parsed=QuranPage(body)
     assert parsed.root.get('lang')==code, code
-    assert parsed.root.get('dir','ltr')==('rtl' if code=='ar' else 'ltr'), code
+    assert parsed.root.get('dir','ltr')==('rtl' if code in ('ar','ur') else 'ltr'), code
     assert len(parsed.languages)==33 and {a['lang']:a.get('href') for a in parsed.languages}==expected, code
     assert [a['lang'] for a in parsed.languages if a.get('aria-current')=='page']==[code], code
     assert parsed.main.get('id')=='main' and parsed.main.get('tabindex')=='-1', code
@@ -117,4 +117,4 @@ for code,route in routes.items():
     rows=re.findall(r'<article class="card" data-filter=""><span class="num">(\d{3}) · (\d+) [^<]+</span><h3(?: lang="tr" dir="ltr")?>([^<]+)</h3><a href="(https://quran\.com/\d+)">[^<]+</a></article>',body)
     assert [(int(n),int(v),name,url) for n,v,name,url in rows]==[(s['number'],s['verses'],s['name'],s['url']) for s in source], code
     assert len(rows)==114 and sum(int(v) for n,v,name,url in rows)==6236, code
-print('Eight index interface routes: selector, source data, direction, skip target and noindex passed; content review and live checks separate.')
+print('Thirteen index interface routes: selector, source data, direction, skip target and noindex passed; content review and live checks separate.')
