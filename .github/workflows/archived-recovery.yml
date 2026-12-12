@@ -8,6 +8,10 @@ on:
       - 'scripts/test_assemble_review_candidate.py'
       - 'scripts/check_legacy_locale_parity.py'
       - 'scripts/release_dependencies.py'
+      - 'scripts/check_assembled_guides.mjs'
+      - 'scripts/check_read_jump.mjs'
+      - 'scripts/check_http_routes.mjs'
+      - 'scripts/serve.py'
       - 'site/**'
       - '.github/workflows/archived-recovery.yml'
   workflow_dispatch:
@@ -17,7 +21,7 @@ permissions:
 jobs:
   recover:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout exact public revision
         env:
@@ -55,6 +59,28 @@ jobs:
           python3 scripts/assemble_review_candidate.py --artifact recovery-quarantine --out review-candidate | tee review-audit.json
       - name: Check assembled locale links and HTTP identity
         run: python3 scripts/check_legacy_locale_parity.py review-candidate --http
+      - name: Install pinned browser and accessibility tools
+        run: |
+          npm install --no-save --ignore-scripts --package-lock=false playwright@1.59.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium webkit
+      - name: Test assembled language guides and Quran index in real browsers
+        run: |
+          set -eu
+          python3 -c 'from scripts import serve; from pathlib import Path; serve.SITE=Path("review-candidate").resolve(); serve.ThreadingHTTPServer(("127.0.0.1",8000),serve.Handler).serve_forever()' > /tmp/ig-assembled-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/check_http_routes.mjs http://127.0.0.1:8000
+          node scripts/check_assembled_guides.mjs
+          node scripts/check_read_jump.mjs
+      - name: Save assembled guide browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: islamglobal-assembled-browser-evidence
+          path: assembled-guide-browser-evidence.json
+          retention-days: 7
+          if-no-files-found: warn
       - name: Package exact assembled review candidate (not a deployment)
         run: |
           set -eu
