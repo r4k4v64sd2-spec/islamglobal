@@ -6,13 +6,14 @@
     tr: ['Ayete git', 'Sûre ve ayet (ör. 2:255)', 'Ayet seç', 'Quran.com’da aç', 'Sûre ve ayet numarasını kontrol edin.', 'Seçilen ayet:', 'Kaynak sitesinde meal dili ayrıca seçilir.'],
     en: ['Go to a verse', 'Surah and verse (e.g. 2:255)', 'Select verse', 'Open on Quran.com', 'Check the surah and verse numbers.', 'Selected verse:', 'Choose a translation language separately on the source site.'],
     es: ['Ir a una aleya', 'Sura y aleya (p. ej. 2:255)', 'Seleccionar aleya', 'Abrir en Quran.com', 'Comprueba los números de sura y aleya.', 'Aleya seleccionada:', 'El idioma de la traducción se elige en el sitio de origen.'],
+    ru: ['Перейти к аяту', 'Сура и аят (например, 2:255)', 'Выбрать аят', 'Открыть на Quran.com', 'Проверьте номера суры и аята.', 'Выбранный аят:', 'Язык перевода выбирается отдельно на сайте источника.'],
     pt: ['Ir para um versículo', 'Surata e versículo (ex.: 2:255)', 'Selecionar versículo', 'Abrir no Quran.com', 'Verifique os números da surata e do versículo.', 'Versículo selecionado:', 'O idioma da tradução é selecionado separadamente na página de origem.'],
     de: ['Zu einem Vers springen', 'Sure und Vers (z. B. 2:255)', 'Vers auswählen', 'Auf Quran.com öffnen', 'Bitte prüfen Sie die Suren- und Versnummer.', 'Ausgewählter Vers:', 'Die Übersetzungssprache wird auf der Quellseite separat ausgewählt.'],
     fr: ['Aller à un verset', 'Sourate et verset (ex. 2:255)', 'Sélectionner le verset', 'Ouvrir sur Quran.com', 'Vérifiez les numéros de sourate et de verset.', 'Verset sélectionné :', 'Choisissez séparément la langue de traduction sur le site source.'],
     ar: ['الانتقال إلى آية', 'رقم السورة والآية (مثال: ٢:٢٥٥)', 'اختيار الآية', 'افتح في Quran.com', 'تحقّق من رقمَي السورة والآية.', 'الآية المختارة:', 'يمكن اختيار لغة ترجمة المعاني في موقع المصدر.']
   }[lang];
   if (!field || !labels) return;
-  const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt'};
+  const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt','/kuran-ru':'ru'};
   const toDigits = s => s.replace(/[\u0660-\u0669\u06f0-\u06f9]/g, d => String(d.charCodeAt(0) - (d.charCodeAt(0) <= 0x669 ? 0x660 : 0x6f0)));
   const rows = [...document.querySelectorAll('article[data-filter] .num')];
   const counts = new Map(rows.map(r => { const m = /^(\d+)\s*·\s*(\d+)/.exec(toDigits(r.textContent.trim())); return m ? [+m[1],+m[2]] : [0,0]; }));
