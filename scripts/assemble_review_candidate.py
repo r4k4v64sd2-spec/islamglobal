@@ -8,9 +8,10 @@ import hashlib
 import json
 import re
 from pathlib import Path
+from html import escape
 import shutil
 from recover_archived import PREVIEW_ORIGIN, recovery_items, LIMIT, inspect_guide, static_preview_candidate
-from check_legacy_locale_parity import problems, LOCALES, review_description_html
+from check_legacy_locale_parity import problems, LOCALES, review_description_html, REVIEW_LINK_LABELS, review_link_direction
 from release_dependencies import audit
 
 def read_record(root, record, expected):
@@ -65,8 +66,9 @@ def add_review_guide_links(html, codes):
         if not re.fullmatch(r'[a-z]{2,3}(?:-[A-Za-z]{4})?', code):
             raise ValueError('Invalid guide code: ' + code)
         pattern = r'(<article><a href="/locale\?lang=' + re.escape(code) + r'" lang="' + re.escape(code) + r'"[^>]*>[^<]+</a>)(</article>)'
-        link = (' · <a href="/lang/' + code + '" lang="en">Draft reference guide ('
-                + code + ')</a>')
+        direction = review_link_direction(code)
+        link = (' · <a href="/lang/' + code + '" lang="' + code + '" dir="' + direction + '">'
+                + escape(REVIEW_LINK_LABELS[code]) + '</a>')
         html, count = re.subn(pattern, lambda m: m.group(1) + link + m.group(2), html)
         if count != 1:
             raise ValueError('Expected one language card: ' + code)

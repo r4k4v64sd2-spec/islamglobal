@@ -33,21 +33,29 @@ class GuideLinksTest(unittest.TestCase):
         result = add_review_guide_links(source, CODES)
         self.assertEqual(result.count('href="/lang/'), 31)
         self.assertIn('noindex,follow', result)
+        self.assertEqual(set(REVIEW_LINK_LABELS), set(CODES))
         for code in CODES:
             self.assertIn(f'href="/locale?lang={code}"', result)
-            self.assertIn(f'href="/lang/{code}"', result)
+            direction = 'rtl' if code in ('ar', 'fa', 'ur') else 'ltr'
+            self.assertIn(f'href="/lang/{code}" lang="{code}" dir="{direction}">{REVIEW_LINK_LABELS[code]}</a>', result)
+        self.assertNotIn('Draft reference guide', result)
 
     def test_missing_duplicate_or_invalid_card_fails(self):
-        for source, codes in [('', ['ar']), (card('ar') * 2, ['ar']), (card('ar'), ['../ar'])]:
+        for source, codes in [('', ['ar']), (card('ar') * 2, ['ar']), (card('ar'), ['../ar']), (card('xx'), ['xx'])]:
             with self.assertRaises(ValueError):
                 add_review_guide_links(source, codes)
 
     def test_rtl_card_preserved(self):
         source = card('ar').replace('lang="ar">', 'lang="ar" dir="rtl">')
-        self.assertIn('lang="ar" dir="rtl">', add_review_guide_links(source, ['ar']))
+        result = add_review_guide_links(source, ['ar'])
+        self.assertIn('href="/locale?lang=ar" lang="ar" dir="rtl">Name</a>', result)
+        self.assertIn('href="/lang/ar" lang="ar" dir="rtl">مسودة الدليل</a>', result)
+        self.assertEqual(review_link_direction('fa'), 'rtl')
+        self.assertEqual(review_link_direction('ur'), 'rtl')
+        self.assertEqual(review_link_direction('fr'), 'ltr')
 
 
-from check_legacy_locale_parity import REVIEW_DESCRIPTIONS, review_description_html, DescriptionHead
+from check_legacy_locale_parity import REVIEW_DESCRIPTIONS, review_description_html, DescriptionHead, REVIEW_LINK_LABELS, review_link_direction
 
 class GuideDescriptionTest(unittest.TestCase):
     def test_all_locales_and_body_preserved(self):

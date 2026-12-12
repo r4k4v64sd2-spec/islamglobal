@@ -42,6 +42,47 @@ REVIEW_DESCRIPTIONS = {
     "zh-Hant": "ISLAMGLOBAL 繁體中文參考指南草稿。內容與來源的審查尚未完成。"
 }
 
+# Navigation labels only; translation review remains required before publication.
+REVIEW_LINK_LABELS = {
+    "am": "የመመሪያ ረቂቅ",
+    "ar": "مسودة الدليل",
+    "bn": "খসড়া নির্দেশিকা",
+    "de": "Leitfaden (Entwurf)",
+    "es": "Guía (borrador)",
+    "fa": "پیش‌نویس راهنما",
+    "fil": "Burador ng gabay",
+    "fr": "Guide (brouillon)",
+    "ha": "Daftarin jagora",
+    "hi": "मार्गदर्शिका (प्रारूप)",
+    "id": "Draf panduan",
+    "it": "Guida (bozza)",
+    "ja": "ガイド（草稿）",
+    "ko": "안내서 초안",
+    "ms": "Draf panduan",
+    "nl": "Conceptgids",
+    "pa": "ਗਾਈਡ ਦਾ ਖਰੜਾ",
+    "pl": "Przewodnik (wersja robocza)",
+    "pt": "Guia (rascunho)",
+    "ru": "Черновик руководства",
+    "so": "Qabyo-qoraalka hagaha",
+    "sw": "Rasimu ya mwongozo",
+    "ta": "வழிகாட்டி வரைவு",
+    "te": "మార్గదర్శిని ముసాయిదా",
+    "th": "ร่างคู่มือ",
+    "uk": "Чернетка посібника",
+    "ur": "رہنما کا مسودہ",
+    "uz": "Qo‘llanma qoralamasi",
+    "vi": "Bản dự thảo hướng dẫn",
+    "zh-Hans": "指南草稿",
+    "zh-Hant": "指南草稿"
+}
+RTL_GUIDES = frozenset(('ar', 'fa', 'ur'))
+
+def review_link_direction(code):
+    if code not in REVIEW_LINK_LABELS:
+        raise ValueError('Unknown guide locale: ' + code)
+    return 'rtl' if code in RTL_GUIDES else 'ltr'
+
 class DescriptionHead(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -167,9 +208,18 @@ def check_http(root, locales):
         def __init__(self):
             super().__init__()
             self.links = []
+            self.current = None
         def handle_starttag(self, tag, attrs):
             if tag == "a":
-                self.links.append(dict(attrs).get("href", ""))
+                self.current = (dict(attrs), [])
+        def handle_data(self, data):
+            if self.current is not None:
+                self.current[1].append(data)
+        def handle_endtag(self, tag):
+            if tag == "a" and self.current is not None:
+                attrs, chunks = self.current
+                self.links.append((attrs, ''.join(chunks)))
+                self.current = None
 
     server = ThreadingHTTPServer(("127.0.0.1", 0), partial(Handler, directory=str(root)))
     thread = Thread(target=server.serve_forever, daemon=True)
@@ -181,9 +231,16 @@ def check_http(root, locales):
         with urlopen(origin + "/languages", timeout=5) as response:
             directory = DirectoryLinks()
             directory.feed(response.read().decode("utf-8"))
-            links = [x for x in directory.links if x.startswith("/lang/")]
-            if sorted(links) != sorted("/lang/" + code for code in codes):
+            links = [(attrs, label) for attrs, label in directory.links
+                     if attrs.get("href", "").startswith("/lang/")]
+            if sorted(attrs["href"] for attrs, _ in links) != sorted("/lang/" + code for code in codes):
                 errors.append("Language directory: missing, extra or duplicate guide links")
+            for attrs, label in links:
+                code = attrs["href"].split("/")[-1]
+                if (code not in REVIEW_LINK_LABELS or attrs.get("lang") != code
+                        or attrs.get("dir") != review_link_direction(code)
+                        or label != REVIEW_LINK_LABELS[code]):
+                    errors.append("Language directory: incorrect guide label or direction: " + code)
         for code in codes:
             route = "/lang/" + code
             try:
