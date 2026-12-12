@@ -18,6 +18,7 @@ on:
       - 'site/kuran-ar.html'
       - 'site/kuran-fr.html'
       - 'site/kuran-de.html'
+      - 'site/kuran-pt.html'
       - 'site/read-jump.js'
       - 'site/365-okuma.html'
       - 'site/marifetullah.html'
