@@ -11,7 +11,8 @@ try {
    const r=await p.goto(base+'/'+route);
    assert(r.ok());assert.equal(await p.locator('html').getAttribute('lang'),lang);
    assert.equal(await p.locator('[data-filter]').count(),114);
-   await p.locator('#read-reference').fill(lang==='ar'?'٢:٢٥٥':lang==='fa'||lang==='ur'?'۲:۲۵۵':'2:255');
+   const localizedReference = {ar:'٢:٢٥٥',fa:'۲:۲۵۵',ur:'۲:۲۵۵',hi:'२:२५५',bn:'২:২৫৫',pa:'੨:੨੫੫',ta:'௨:௨௫௫',te:'౨:౨౫౫',th:'๒:๒๕๕',ja:'２：２５５','zh-Hans':'２：２５５','zh-Hant':'２：２５５'};
+   await p.locator('#read-reference').fill(localizedReference[lang] || '2:255');
    await p.locator('#read-reference').press('Enter');
    assert.equal(await p.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255');
    assert.equal(await p.locator('#read-reference-status bdi').innerText(),'2:255');

@@ -39,7 +39,9 @@
   }[lang];
   if (!field || !labels) return;
   const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt','/kuran-ru':'ru','/kuran-zh-Hans':'zh-Hans','/kuran-zh-Hant':'zh-Hant','/kuran-hi':'hi','/kuran-bn':'bn','/kuran-ur':'ur','/kuran-id':'id','/kuran-ms':'ms','/kuran-fil':'fil','/kuran-ja':'ja','/kuran-ko':'ko','/kuran-it':'it','/kuran-nl':'nl','/kuran-pl':'pl','/kuran-fa':'fa','/kuran-sw':'sw','/kuran-vi':'vi','/kuran-th':'th','/kuran-ta':'ta','/kuran-te':'te','/kuran-pa':'pa','/kuran-ha':'ha','/kuran-am':'am','/kuran-so':'so','/kuran-uz':'uz','/kuran-uk':'uk'};
-  const toDigits = s => s.replace(/[\u0660-\u0669\u06f0-\u06f9]/g, d => String(d.charCodeAt(0) - (d.charCodeAt(0) <= 0x669 ? 0x660 : 0x6f0)));
+  // Normalize decimal digits used by supported locales without accepting arbitrary symbols.
+  const digitZeros = [0x0660, 0x06f0, 0x0966, 0x09e6, 0x0a66, 0x0be6, 0x0c66, 0x0e50, 0xff10];
+  const toDigits = s => [...s].map(d => { const cp = d.codePointAt(0); const zero = digitZeros.find(z => cp >= z && cp <= z + 9); return zero === undefined ? d : String(cp - zero); }).join('');
   const rows = [...document.querySelectorAll('article[data-filter] .num')];
   const counts = new Map(rows.map(r => { const m = /^(\d+)\s*·\s*(\d+)/.exec(toDigits(r.textContent.trim())); return m ? [+m[1],+m[2]] : [0,0]; }));
   if (counts.has(0) || counts.size !== 114 || [...counts.values()].reduce((a,v)=>a+v,0) !== 6236) return;
