@@ -4,8 +4,10 @@ const base=process.env.TEST_BASE_URL||'http://127.0.0.1:8000';
 const b=await chromium.launch(process.env.CHROMIUM_BIN?{executablePath:process.env.CHROMIUM_BIN,args:['--no-sandbox']}:{headless:true});
 let counts=0;
 try {
- const p=await b.newPage({viewport:{width:320,height:800}});
  for(const [lang,route] of [['tr','kuran'],['en','kuran-en'],['es','kuran-es'],['ar','kuran-ar'],['fr','kuran-fr'],['de','kuran-de'],['pt','kuran-pt'],['ru','kuran-ru'],['zh-Hans','kuran-zh-Hans'],['zh-Hant','kuran-zh-Hant'],['hi','kuran-hi'],['bn','kuran-bn'],['ur','kuran-ur'],['id','kuran-id'],['ms','kuran-ms'],['fil','kuran-fil'],['ja','kuran-ja'],['ko','kuran-ko'],['it','kuran-it'],['nl','kuran-nl'],['pl','kuran-pl'],['fa','kuran-fa'],['sw','kuran-sw'],['vi','kuran-vi'],['th','kuran-th'],['ta','kuran-ta'],['te','kuran-te'],['pa','kuran-pa'],['ha','kuran-ha'],['am','kuran-am'],['so','kuran-so'],['uz','kuran-uz'],['uk','kuran-uk']]){
+   const context=await b.newContext({viewport:{width:320,height:800}});
+   try {
+   const p=await context.newPage();
    const r=await p.goto(base+'/'+route);
    assert(r.ok());assert.equal(await p.locator('html').getAttribute('lang'),lang);
    assert.equal(await p.locator('[data-filter]').count(),114);
@@ -29,6 +31,7 @@ try {
    await p.locator('#read-reference').fill('javascript:1');await p.locator('#read-reference').press('Enter');
    assert.equal(await p.locator('#read-source-link').isHidden(),true);
    console.log(lang+': passage, locale transfer, reload, invalid reference, boundary, overflow OK');counts++;
+   } finally { await context.close(); }
  }
  console.log(counts+'/33 locale journeys passed.');
 }finally{await b.close();}

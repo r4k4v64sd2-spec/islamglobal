@@ -23,7 +23,12 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
  await check(engine+' locale RTL and 33 switches',async()=>{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.documentElement.lang==='ar'&&document.querySelector('#locale-picker')?.value==='ar');for(const locale of locales){await page.locator('#locale-picker').selectOption(locale.code);assert.equal(await page.locator('html').getAttribute('dir'),locale.direction);assert.equal(await page.locator('#locale-quran-title').textContent(),locale.labels.quran);assert.equal(await page.locator('#locale-scope').textContent(),locale.labels.scope);assert.equal(await page.locator('#locale-status').textContent(),locale.labels.review);assert.equal(await page.locator('#locale-scope').getAttribute('lang'),locale.code);const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);assert(!overflow,locale.code+' horizontal overflow')}return {languages:33,rtl:['ar','fa','ur']}});
  await check(engine+' language directory opens correct Quran indexes',async()=>{
   const cases=[['es','/kuran-es','ltr','2:255'],['ar','/kuran-ar','rtl','٢:٢٥٥'],['en','/kuran-en','ltr','2:255'],['tr','/kuran','ltr','2:255'],['fr','/kuran-fr','ltr','2:255'],['de','/kuran-de','ltr','2:255'],['pt','/kuran-pt','ltr','2:255'],['ru','/kuran-ru','ltr','2:255'],['zh-Hans','/kuran-zh-Hans','ltr','2:255'],['zh-Hant','/kuran-zh-Hant','ltr','2:255'],['hi','/kuran-hi','ltr','2:255'],['bn','/kuran-bn','ltr','2:255'],['ur','/kuran-ur','rtl','۲:۲۵۵'],['id','/kuran-id','ltr','2:255'],['ms','/kuran-ms','ltr','2:255'],['fil','/kuran-fil','ltr','2:255'],['ja','/kuran-ja','ltr','2:255'],['ko','/kuran-ko','ltr','2:255'],['it','/kuran-it','ltr','2:255'],['nl','/kuran-nl','ltr','2:255'],['pl','/kuran-pl','ltr','2:255'],['fa','/kuran-fa','rtl','۲:۲۵۵'],['sw','/kuran-sw','ltr','2:255'],['vi','/kuran-vi','ltr','2:255'],['th','/kuran-th','ltr','2:255'],['ta','/kuran-ta','ltr','2:255'],['te','/kuran-te','ltr','2:255'],['pa','/kuran-pa','ltr','2:255'],['ha','/kuran-ha','ltr','2:255'],['am','/kuran-am','ltr','2:255'],['so','/kuran-so','ltr','2:255'],['uz','/kuran-uz','ltr','2:255'],['uk','/kuran-uk','ltr','2:255']];
+  // Each locale journey starts as a first-time visitor. Keep go() strict:
+  // a cached 304 from a previous journey is not a new 2xx route check.
   for(const [code,path,dir,input] of cases){
+   const journeyContext=await browser.newContext(contextOptions);
+   try {
+   const page=await journeyContext.newPage();
    await go(page,'/languages');
    const link=page.locator('main a[href="/locale?lang='+code+'"]').first();
    if(await link.count()) await link.click();
@@ -40,6 +45,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await page.locator('#read-reference').fill(input);
    await page.locator('#read-reference').press('Enter');
    assert.equal(await page.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255');
+   } finally { await journeyContext.close(); }
   }
   // All registered languages now have a dedicated index. Unknown locale still falls back to English.
   await go(page,'/locale?lang=zz');
