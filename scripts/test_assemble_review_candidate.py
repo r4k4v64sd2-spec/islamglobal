@@ -84,5 +84,31 @@ class GuideDescriptionTest(unittest.TestCase):
                 review_description_html(source, code)
 
 
+class IndexIdentityTest(unittest.TestCase):
+    def test_actual_source_and_negative_variants(self):
+        import json
+        from check_legacy_locale_parity import index_routes, index_identity_errors
+        site = Path(__file__).resolve().parents[1] / 'site'
+        locales = json.loads((site / 'locales/navigation.json').read_text(encoding='utf-8'))['locales']
+        source = json.loads((site / 'kuran.json').read_text(encoding='utf-8'))
+        routes = index_routes(locales)
+        self.assertEqual(len(routes), 33)
+        for code in ('tr', 'en', 'fa', 'uk'):
+            locale = next(x for x in locales if x['code'] == code)
+            html = (site / (routes[code][1:] + '.html')).read_text(encoding='utf-8')
+            self.assertEqual(index_identity_errors(html, locale, routes, source), [])
+            for changed in (
+                html.replace('lang="' + code + '"', 'lang="zz"', 1),
+                html.replace('noindex,follow', 'index,follow'),
+                html.replace('https://quran.com/114"', 'https://quran.com/113"'),
+                html.replace('href="/kuran-uk"', 'href="/kuran-en"', 1),
+                '<html lang="' + code + '"><main>Fallback</main></html>',
+            ):
+                self.assertNotEqual(changed, html)
+                self.assertTrue(index_identity_errors(changed, locale, routes, source))
+        with self.assertRaises(ValueError):
+            index_routes(locales[:-1])
+
+
 if __name__ == "__main__":
     unittest.main()

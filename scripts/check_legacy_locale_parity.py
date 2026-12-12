@@ -186,6 +186,53 @@ def problems(root, locales):
     return errors
 
 
+def index_routes(locales):
+    routes = {item['code']: ('/kuran' if item['code'] == 'tr' else '/kuran-' + item['code'])
+              for item in locales}
+    if len(routes) != 33 or len(locales) != 33:
+        raise ValueError('Expected exactly 33 registered locale routes')
+    return routes
+
+
+def index_identity_errors(html, locale, routes, source):
+    """Reject fallback, missing records, incorrect links or language on assembled index HTML."""
+    import re
+    class Index(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.root = {}
+            self.links = []
+            self.main = {}
+            self.noindex = False
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if tag == 'html': self.root = a
+            if tag == 'main': self.main = a
+            if tag == 'a' and 'lang' in a: self.links.append(a)
+            if tag == 'meta' and a.get('name', '').lower() == 'robots':
+                self.noindex |= 'noindex' in {x.strip() for x in a.get('content', '').lower().split(',')}
+    parser = Index()
+    parser.feed(html)
+    parser.close()
+    code = locale['code']
+    route = routes[code]
+    errors = []
+    if parser.root.get('lang') != code or parser.root.get('dir', 'ltr') != locale['direction']:
+        errors.append(route + ': incorrect language or direction')
+    if (len(parser.links) != len(routes) or
+            {a['lang']: a.get('href') for a in parser.links} != routes or
+            [a['lang'] for a in parser.links if a.get('aria-current') == 'page'] != [code]):
+        errors.append(route + ': incorrect locale selector')
+    if not parser.noindex or parser.main.get('id') != 'main' or parser.main.get('tabindex') != '-1':
+        errors.append(route + ': missing review protection or main target')
+    rows = re.findall(r'<article class="card" data-filter=""><span class="num">(\d{3}) · (\d+) [^<]+</span><h3(?: lang="tr" dir="ltr")?>([^<]+)</h3><a href="(https://quran\.com/\d+)">[^<]+</a></article>', html)
+    if (len(rows) != 114 or sum(int(v) for _, v, _, _ in rows) != 6236 or
+            [(int(n), int(v), name, url) for n, v, name, url in rows] !=
+            [(x['number'], x['verses'], x['name'], x['url']) for x in source]):
+        errors.append(route + ': incorrect source rows')
+    return errors
+
+
 def check_http(root, locales):
     """Exercise extensionless guide URLs over loopback, never a production deployment."""
     from functools import partial
@@ -228,6 +275,20 @@ def check_http(root, locales):
     codes = [x["code"] for x in locales if x["code"] not in ("tr", "en")]
     errors = []
     try:
+        routes = index_routes(locales)
+        source = json.loads((Path(__file__).resolve().parents[1] / 'site/kuran.json').read_text(encoding='utf-8'))
+        for locale in locales:
+            route = routes[locale['code']]
+            try:
+                with urlopen(origin + route, timeout=5) as response:
+                    data = response.read()
+                    if (response.status != 200 or response.geturl() != origin + route
+                            or response.headers.get_content_type() != "text/html"
+                            or data != (root / (route[1:] + '.html')).read_bytes()):
+                        errors.append(route + ": unexpected HTTP identity or content")
+                    errors.extend(index_identity_errors(data.decode('utf-8'), locale, routes, source))
+            except (OSError, URLError, ValueError) as exc:
+                errors.append(route + ": " + str(exc))
         with urlopen(origin + "/languages", timeout=5) as response:
             directory = DirectoryLinks()
             directory.feed(response.read().decode("utf-8"))
@@ -278,7 +339,7 @@ def main():
     if args.http and not errors:
         errors.extend(check_http(args.preview, locales))
         if not errors:
-            print(f'Loopback HTTP: {len(locales)-2} guide routes, {len(ASSETS)} asset routes and language directory passed.')
+            print(f'Loopback HTTP: {len(locales)} index routes, {len(locales)-2} guide routes, {len(ASSETS)} asset routes and language directory passed.')
     if errors:
         print('\n'.join(errors))
         return 1
