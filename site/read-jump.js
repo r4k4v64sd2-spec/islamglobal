@@ -18,11 +18,14 @@
     pt: ['Ir para um versículo', 'Surata e versículo (ex.: 2:255)', 'Selecionar versículo', 'Abrir no Quran.com', 'Verifique os números da surata e do versículo.', 'Versículo selecionado:', 'O idioma da tradução é selecionado separadamente na página de origem.'],
     de: ['Zu einem Vers springen', 'Sure und Vers (z. B. 2:255)', 'Vers auswählen', 'Auf Quran.com öffnen', 'Bitte prüfen Sie die Suren- und Versnummer.', 'Ausgewählter Vers:', 'Die Übersetzungssprache wird auf der Quellseite separat ausgewählt.'],
     fr: ['Aller à un verset', 'Sourate et verset (ex. 2:255)', 'Sélectionner le verset', 'Ouvrir sur Quran.com', 'Vérifiez les numéros de sourate et de verset.', 'Verset sélectionné :', 'Choisissez séparément la langue de traduction sur le site source.'],
+    ko: ["구절로 이동","수라와 구절 (예: 2:255)","구절 선택","Quran.com에서 열기","수라와 구절 번호를 확인하세요.","선택한 구절:","번역 언어는 출처 웹사이트에서 별도로 선택하세요."],
+    it: ["Vai al versetto","Sura e versetto (es. 2:255)","Seleziona il versetto","Apri su Quran.com","Verifica i numeri della sura e del versetto.","Versetto selezionato:","Seleziona la lingua della traduzione sul sito della fonte."],
+    nl: ["Ga naar vers","Soera en vers (bijv. 2:255)","Selecteer het vers","Open op Quran.com","Controleer het soera- en versnummer.","Geselecteerd vers:","Kies de vertaaltaal afzonderlijk op de website van de bron."],
     ja: ['節へ移動', '章と節（例：2:255）', '節を選択', 'Quran.com で開く', '章と節の番号を確認してください。', '選択した節：', '翻訳言語は参照先のウェブサイトで別途選択してください。'],
     ar: ['الانتقال إلى آية', 'رقم السورة والآية (مثال: ٢:٢٥٥)', 'اختيار الآية', 'افتح في Quran.com', 'تحقّق من رقمَي السورة والآية.', 'الآية المختارة:', 'يمكن اختيار لغة ترجمة المعاني في موقع المصدر.']
   }[lang];
   if (!field || !labels) return;
-  const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt','/kuran-ru':'ru','/kuran-zh-Hans':'zh-Hans','/kuran-zh-Hant':'zh-Hant','/kuran-hi':'hi','/kuran-bn':'bn','/kuran-ur':'ur','/kuran-id':'id','/kuran-ms':'ms','/kuran-fil':'fil','/kuran-ja':'ja'};
+  const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt','/kuran-ru':'ru','/kuran-zh-Hans':'zh-Hans','/kuran-zh-Hant':'zh-Hant','/kuran-hi':'hi','/kuran-bn':'bn','/kuran-ur':'ur','/kuran-id':'id','/kuran-ms':'ms','/kuran-fil':'fil','/kuran-ja':'ja','/kuran-ko':'ko','/kuran-it':'it','/kuran-nl':'nl'};
   const toDigits = s => s.replace(/[\u0660-\u0669\u06f0-\u06f9]/g, d => String(d.charCodeAt(0) - (d.charCodeAt(0) <= 0x669 ? 0x660 : 0x6f0)));
   const rows = [...document.querySelectorAll('article[data-filter] .num')];
   const counts = new Map(rows.map(r => { const m = /^(\d+)\s*·\s*(\d+)/.exec(toDigits(r.textContent.trim())); return m ? [+m[1],+m[2]] : [0,0]; }));
