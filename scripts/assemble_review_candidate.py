@@ -6,6 +6,7 @@ replay the exact static transformation, and run independent parity checks.
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 import shutil
 from recover_archived import PREVIEW_ORIGIN, recovery_items, LIMIT, inspect_guide, static_preview_candidate
@@ -56,6 +57,21 @@ def collect(root):
             files[path] = read_record(root, row, path)
     return files
 
+
+def add_review_guide_links(html, codes):
+    """Expose recovered guides only in the assembled, unapproved review tree."""
+    for code in codes:
+        if not re.fullmatch(r'[a-z]{2,3}(?:-[A-Za-z]{4})?', code):
+            raise ValueError('Invalid guide code: ' + code)
+        pattern = r'(<article><a href="/locale\?lang=' + re.escape(code) + r'" lang="' + re.escape(code) + r'"[^>]*>[^<]+</a>)(</article>)'
+        link = (' · <a href="/lang/' + code + '" lang="en">Draft reference guide ('
+                + code + ')</a>')
+        html, count = re.subn(pattern, lambda m: m.group(1) + link + m.group(2), html)
+        if count != 1:
+            raise ValueError('Expected one language card: ' + code)
+    return html
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--artifact", type=Path, required=True)
@@ -76,6 +92,10 @@ def main():
         target.write_bytes(raw)
     locales = json.loads(LOCALES.read_text(encoding="utf-8"))["locales"]
     errors = problems(out, locales)
+    if not errors:
+        directory = out / "languages.html"
+        codes = [locale["code"] for locale in locales if locale["code"] not in ("tr", "en")]
+        directory.write_text(add_review_guide_links(directory.read_text(encoding="utf-8"), codes), encoding="utf-8")
     dependencies = audit(out)
     report = {"replayed_files": len(files), "guide_files": sum(n.startswith("lang/") for n in files),
               "parity_errors": errors, "dependencies": dependencies,
