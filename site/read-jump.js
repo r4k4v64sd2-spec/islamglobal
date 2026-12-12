@@ -21,11 +21,24 @@
     ko: ["구절로 이동","수라와 구절 (예: 2:255)","구절 선택","Quran.com에서 열기","수라와 구절 번호를 확인하세요.","선택한 구절:","번역 언어는 출처 웹사이트에서 별도로 선택하세요."],
     it: ["Vai al versetto","Sura e versetto (es. 2:255)","Seleziona il versetto","Apri su Quran.com","Verifica i numeri della sura e del versetto.","Versetto selezionato:","Seleziona la lingua della traduzione sul sito della fonte."],
     nl: ["Ga naar vers","Soera en vers (bijv. 2:255)","Selecteer het vers","Open op Quran.com","Controleer het soera- en versnummer.","Geselecteerd vers:","Kies de vertaaltaal afzonderlijk op de website van de bron."],
+    pl: ["Przejdź do wersetu","Sura i werset (np. 2:255)","Wybierz werset","Otwórz na Quran.com","Sprawdź numer sury i wersetu.","Wybrany werset:","Język tłumaczenia wybierz osobno na stronie źródłowej."],
+    fa: ["رفتن به آیه","سوره و آیه (مثلاً ۲:۲۵۵)","انتخاب آیه","باز کردن در Quran.com","شماره سوره و آیه را بررسی کنید.","آیه انتخاب‌شده:","زبان ترجمه را جداگانه در سایت منبع انتخاب کنید."],
+    sw: ["Nenda kwenye aya","Sura na aya (mfano 2:255)","Chagua aya","Fungua kwenye Quran.com","Hakiki namba za sura na aya.","Aya iliyochaguliwa:","Chagua lugha ya tafsiri kando kwenye tovuti ya chanzo."],
+    vi: ["Đi đến câu","Surah và câu (ví dụ 2:255)","Chọn câu","Mở trên Quran.com","Kiểm tra số surah và câu.","Câu đã chọn:","Chọn ngôn ngữ bản dịch riêng trên trang nguồn."],
+    th: ["ไปยังอายะฮ์","ซูเราะฮ์และอายะฮ์ (เช่น 2:255)","เลือกอายะฮ์","เปิดบน Quran.com","ตรวจสอบหมายเลขซูเราะฮ์และอายะฮ์","อายะฮ์ที่เลือก:","เลือกภาษาคำแปลแยกต่างหากที่เว็บไซต์ต้นฉบับ"],
+    ta: ["வசனத்திற்குச் செல்லவும்","சூரா மற்றும் வசனம் (எ.கா. 2:255)","வசனத்தைத் தேர்ந்தெடுக்கவும்","Quran.com இல் திறக்கவும்","சூரா மற்றும் வசன எண்களைச் சரிபார்க்கவும்.","தேர்ந்தெடுத்த வசனம்:","மூல இணையதளத்தில் மொழிபெயர்ப்பு மொழியைத் தனியாகத் தேர்ந்தெடுக்கவும்."],
+    te: ["ఆయతుకు వెళ్లండి","సూరా మరియు ఆయతు (ఉదా. 2:255)","ఆయతును ఎంచుకోండి","Quran.com లో తెరవండి","సూరా మరియు ఆయతు సంఖ్యలను తనిఖీ చేయండి.","ఎంచుకున్న ఆయతు:","అనువాద భాషను మూల వెబ్‌సైట్‌లో విడిగా ఎంచుకోండి."],
+    pa: ["ਆਇਤ ਵੱਲ ਜਾਓ","ਸੂਰਤ ਅਤੇ ਆਇਤ (ਜਿਵੇਂ 2:255)","ਆਇਤ ਚੁਣੋ","Quran.com ਉੱਤੇ ਖੋਲ੍ਹੋ","ਸੂਰਤ ਅਤੇ ਆਇਤ ਦੇ ਨੰਬਰ ਜਾਂਚੋ।","ਚੁਣੀ ਆਇਤ:","ਅਨੁਵਾਦ ਦੀ ਭਾਸ਼ਾ ਸਰੋਤ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਚੁਣੋ।"],
+    ha: ["Je zuwa aya","Sura da aya (misali 2:255)","Zaɓi aya","Buɗe a Quran.com","Duba lambobin sura da aya.","Ayar da aka zaɓa:","Zaɓi harshen fassara dabam a shafin tushen."],
+    am: ["ወደ አንቀጽ ይሂዱ","ሱራና አንቀጽ (ለምሳሌ 2:255)","አንቀጽ ይምረጡ","በQuran.com ይክፈቱ","የሱራና አንቀጽ ቁጥሮችን ያረጋግጡ።","የተመረጠ አንቀጽ፦","የትርጉም ቋንቋን በምንጩ ድረ ገጽ ለብቻው ይምረጡ።"],
+    so: ["U gudub aayad","Suurad iyo aayad (tusaale 2:255)","Dooro aayad","Ka fur Quran.com","Hubi lambarrada suuradda iyo aayadda.","Aayadda la doortay:","Luqadda tarjumaadda si gaar ah uga dooro bogga isha."],
+    uz: ["Oyatga o‘tish","Sura va oyat (masalan 2:255)","Oyatni tanlash","Quran.com da ochish","Sura va oyat raqamlarini tekshiring.","Tanlangan oyat:","Tarjima tilini manba saytida alohida tanlang."],
+    uk: ["Перейти до аята","Сура й аят (наприклад, 2:255)","Вибрати аят","Відкрити на Quran.com","Перевірте номери сури й аята.","Вибраний аят:","Мову перекладу виберіть окремо на сайті джерела."],
     ja: ['節へ移動', '章と節（例：2:255）', '節を選択', 'Quran.com で開く', '章と節の番号を確認してください。', '選択した節：', '翻訳言語は参照先のウェブサイトで別途選択してください。'],
     ar: ['الانتقال إلى آية', 'رقم السورة والآية (مثال: ٢:٢٥٥)', 'اختيار الآية', 'افتح في Quran.com', 'تحقّق من رقمَي السورة والآية.', 'الآية المختارة:', 'يمكن اختيار لغة ترجمة المعاني في موقع المصدر.']
   }[lang];
   if (!field || !labels) return;
-  const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt','/kuran-ru':'ru','/kuran-zh-Hans':'zh-Hans','/kuran-zh-Hant':'zh-Hant','/kuran-hi':'hi','/kuran-bn':'bn','/kuran-ur':'ur','/kuran-id':'id','/kuran-ms':'ms','/kuran-fil':'fil','/kuran-ja':'ja','/kuran-ko':'ko','/kuran-it':'it','/kuran-nl':'nl'};
+  const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt','/kuran-ru':'ru','/kuran-zh-Hans':'zh-Hans','/kuran-zh-Hant':'zh-Hant','/kuran-hi':'hi','/kuran-bn':'bn','/kuran-ur':'ur','/kuran-id':'id','/kuran-ms':'ms','/kuran-fil':'fil','/kuran-ja':'ja','/kuran-ko':'ko','/kuran-it':'it','/kuran-nl':'nl','/kuran-pl':'pl','/kuran-fa':'fa','/kuran-sw':'sw','/kuran-vi':'vi','/kuran-th':'th','/kuran-ta':'ta','/kuran-te':'te','/kuran-pa':'pa','/kuran-ha':'ha','/kuran-am':'am','/kuran-so':'so','/kuran-uz':'uz','/kuran-uk':'uk'};
   const toDigits = s => s.replace(/[\u0660-\u0669\u06f0-\u06f9]/g, d => String(d.charCodeAt(0) - (d.charCodeAt(0) <= 0x669 ? 0x660 : 0x6f0)));
   const rows = [...document.querySelectorAll('article[data-filter] .num')];
   const counts = new Map(rows.map(r => { const m = /^(\d+)\s*·\s*(\d+)/.exec(toDigits(r.textContent.trim())); return m ? [+m[1],+m[2]] : [0,0]; }));

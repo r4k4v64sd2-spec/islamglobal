@@ -25,13 +25,13 @@ Before moving a locale change forward:
    `node scripts/check_http_routes.mjs PREVIEW_ORIGIN` and run the browser
    suite (set `TEST_BASE_URL` to the same preview). From the directory, open
    Spanish and Arabic and follow the Qur'an card, check language/direction,
-   then enter a verse reference. For languages without a localized index,
-   check that the Turkish destination is disclosed.
+   then enter a verse reference. Verify all 33 locale directory journeys,
+   cross-language verse selection, RTL and unknown-locale fallback.
 5. Recheck the 31 exact public guide paths and core asset MIME types over
    HTTP on the preview. Passing the local checks is not production approval
    or evidence of PWA, translation or editorial completion.
 
-The draft Qur'an index interface has 20 source routes (TR, EN, ES, AR, FR, DE, PT, RU, ZH-Hans, ZH-Hant, HI, BN, UR, ID, MS, FIL, JA, KO, IT, NL); confirm exact-head CI before accepting this count. Its
+The draft Qur'an index interface has 33 source routes (all currently registered locales); confirm exact-head CI before accepting this count. Its
 interface language does not select a translation edition on Quran.com.
 
 

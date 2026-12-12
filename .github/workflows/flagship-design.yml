@@ -37,12 +37,26 @@ on:
       - 'site/kuran-ko.html'
       - 'site/kuran-it.html'
       - 'site/kuran-nl.html'
+      - 'site/kuran-pl.html'
+      - 'site/kuran-fa.html'
+      - 'site/kuran-sw.html'
+      - 'site/kuran-vi.html'
+      - 'site/kuran-th.html'
+      - 'site/kuran-ta.html'
+      - 'site/kuran-te.html'
+      - 'site/kuran-pa.html'
+      - 'site/kuran-ha.html'
+      - 'site/kuran-am.html'
+      - 'site/kuran-so.html'
+      - 'site/kuran-uz.html'
+      - 'site/kuran-uk.html'
       - 'site/read-jump.js'
       - 'site/365-okuma.html'
       - 'site/marifetullah.html'
       - 'site/dinle.html'
       - 'scripts/check_flagship_design.py'
       - 'scripts/check_browser.mjs'
+      - 'scripts/check_read_jump.mjs'
       - 'scripts/check_audio_logic.mjs'
       - 'site/locale.html'
       - 'site/locale.js'
@@ -101,6 +115,7 @@ jobs:
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
           node scripts/check_http_routes.mjs http://127.0.0.1:8000
           node scripts/check_browser.mjs
+          node scripts/check_read_jump.mjs
       - name: Package exact tested static site
         run: |
           set -eu
