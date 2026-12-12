@@ -18,10 +18,11 @@
     pt: ['Ir para um versículo', 'Surata e versículo (ex.: 2:255)', 'Selecionar versículo', 'Abrir no Quran.com', 'Verifique os números da surata e do versículo.', 'Versículo selecionado:', 'O idioma da tradução é selecionado separadamente na página de origem.'],
     de: ['Zu einem Vers springen', 'Sure und Vers (z. B. 2:255)', 'Vers auswählen', 'Auf Quran.com öffnen', 'Bitte prüfen Sie die Suren- und Versnummer.', 'Ausgewählter Vers:', 'Die Übersetzungssprache wird auf der Quellseite separat ausgewählt.'],
     fr: ['Aller à un verset', 'Sourate et verset (ex. 2:255)', 'Sélectionner le verset', 'Ouvrir sur Quran.com', 'Vérifiez les numéros de sourate et de verset.', 'Verset sélectionné :', 'Choisissez séparément la langue de traduction sur le site source.'],
+    ja: ['節へ移動', '章と節（例：2:255）', '節を選択', 'Quran.com で開く', '章と節の番号を確認してください。', '選択した節：', '翻訳言語は参照先のウェブサイトで別途選択してください。'],
     ar: ['الانتقال إلى آية', 'رقم السورة والآية (مثال: ٢:٢٥٥)', 'اختيار الآية', 'افتح في Quran.com', 'تحقّق من رقمَي السورة والآية.', 'الآية المختارة:', 'يمكن اختيار لغة ترجمة المعاني في موقع المصدر.']
   }[lang];
   if (!field || !labels) return;
-  const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt','/kuran-ru':'ru','/kuran-zh-Hans':'zh-Hans','/kuran-zh-Hant':'zh-Hant','/kuran-hi':'hi','/kuran-bn':'bn','/kuran-ur':'ur','/kuran-id':'id','/kuran-ms':'ms','/kuran-fil':'fil'};
+  const routes = {'/kuran':'tr','/kuran-en':'en','/kuran-es':'es','/kuran-ar':'ar','/kuran-fr':'fr','/kuran-de':'de','/kuran-pt':'pt','/kuran-ru':'ru','/kuran-zh-Hans':'zh-Hans','/kuran-zh-Hant':'zh-Hant','/kuran-hi':'hi','/kuran-bn':'bn','/kuran-ur':'ur','/kuran-id':'id','/kuran-ms':'ms','/kuran-fil':'fil','/kuran-ja':'ja'};
   const toDigits = s => s.replace(/[\u0660-\u0669\u06f0-\u06f9]/g, d => String(d.charCodeAt(0) - (d.charCodeAt(0) <= 0x669 ? 0x660 : 0x6f0)));
   const rows = [...document.querySelectorAll('article[data-filter] .num')];
   const counts = new Map(rows.map(r => { const m = /^(\d+)\s*·\s*(\d+)/.exec(toDigits(r.textContent.trim())); return m ? [+m[1],+m[2]] : [0,0]; }));
