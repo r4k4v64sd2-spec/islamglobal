@@ -66,12 +66,84 @@ def problems(root, locales):
             errors.append(f'{asset}: missing or invalid')
     return errors
 
+
+def check_http(root, locales):
+    """Exercise extensionless guide URLs over loopback, never a production deployment."""
+    from functools import partial
+    from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+    from threading import Thread
+    from urllib.request import urlopen
+    from urllib.error import URLError
+
+    class Handler(SimpleHTTPRequestHandler):
+        def translate_path(self, path):
+            target = Path(super().translate_path(path))
+            if not target.exists() and target.with_suffix(".html").is_file():
+                return str(target.with_suffix(".html"))
+            return str(target)
+
+        def log_message(self, *_):
+            pass
+
+    class DirectoryLinks(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.links = []
+        def handle_starttag(self, tag, attrs):
+            if tag == "a":
+                self.links.append(dict(attrs).get("href", ""))
+
+    server = ThreadingHTTPServer(("127.0.0.1", 0), partial(Handler, directory=str(root)))
+    thread = Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    origin = "http://127.0.0.1:" + str(server.server_port)
+    codes = [x["code"] for x in locales if x["code"] not in ("tr", "en")]
+    errors = []
+    try:
+        with urlopen(origin + "/languages", timeout=5) as response:
+            directory = DirectoryLinks()
+            directory.feed(response.read().decode("utf-8"))
+            links = [x for x in directory.links if x.startswith("/lang/")]
+            if sorted(links) != sorted("/lang/" + code for code in codes):
+                errors.append("Language directory: missing, extra or duplicate guide links")
+        for code in codes:
+            route = "/lang/" + code
+            try:
+                with urlopen(origin + route, timeout=5) as response:
+                    data = response.read()
+                    if (response.status != 200 or response.geturl() != origin + route
+                            or response.headers.get_content_type() != "text/html"
+                            or data != (root / "lang" / (code + ".html")).read_bytes()):
+                        errors.append(route + ": unexpected HTTP identity or content")
+            except (OSError, URLError, ValueError) as exc:
+                errors.append(route + ": " + str(exc))
+        for asset in ASSETS:
+            try:
+                with urlopen(origin + "/" + asset, timeout=5) as response:
+                    if (response.status != 200 or response.geturl() != origin + "/" + asset
+                            or response.headers.get_content_type() == "text/html"
+                            or response.read() != (root / asset).read_bytes()):
+                        errors.append(asset + ": unexpected HTTP identity or content")
+            except (OSError, URLError, ValueError) as exc:
+                errors.append(asset + ": " + str(exc))
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join(timeout=5)
+    return errors
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('preview', type=Path, help='assembled static preview root')
+    parser.add_argument('--http', action='store_true', help='also verify assembled links and exact bytes over loopback HTTP')
     args = parser.parse_args()
     locales = json.loads(LOCALES.read_text(encoding='utf-8'))['locales']
     errors = problems(args.preview, locales)
+    if args.http and not errors:
+        errors.extend(check_http(args.preview, locales))
+        if not errors:
+            print(f'Loopback HTTP: {len(locales)-2} guide routes, {len(ASSETS)} asset routes and language directory passed.')
     if errors:
         print('\n'.join(errors))
         return 1

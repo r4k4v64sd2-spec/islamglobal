@@ -50,6 +50,8 @@ jobs:
         run: |
           set -o pipefail
           python3 scripts/assemble_review_candidate.py --artifact recovery-quarantine --out review-candidate | tee review-audit.json
+      - name: Check assembled locale links and HTTP identity
+        run: python3 scripts/check_legacy_locale_parity.py review-candidate --http
       - name: Save review audit only
         if: always()
         uses: actions/upload-artifact@v4
