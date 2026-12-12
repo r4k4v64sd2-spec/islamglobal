@@ -1,0 +1,70 @@
+import assert from 'node:assert/strict';
+import {chromium,webkit} from 'playwright';
+import axe from 'axe-core';
+import fs from 'node:fs';
+const base=process.env.TEST_BASE_URL||'http://127.0.0.1:8000';
+const locales=JSON.parse(fs.readFileSync('site/locales/navigation.json','utf8')).locales;
+const report=[];
+async function check(name,fn){try{const detail=await fn();report.push({name,status:'PASS',detail:detail??null})}catch(e){report.push({name,status:'FAIL',detail:String(e).slice(0,1800)})}}
+const routes=['/','/akademi','/kuran','/dinle','/marifetullah','/365-okuma'];
+async function go(page,path){const r=await page.goto(base+path,{waitUntil:'domcontentloaded'});assert(r?.ok(),path+' HTTP '+r?.status())}
+for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chromium,1280,800,false],['chromium-small',chromium,320,740,true],['webkit-mobile',webkit,390,844,true]]){
+ const browser=await browserType.launch({headless:true});
+ const contextOptions={viewport:{width,height},isMobile:mobile,hasTouch:mobile,deviceScaleFactor:1,reducedMotion:'reduce'};
+ const context=await browser.newContext(contextOptions);
+ const page=await context.newPage();
+ for(const path of routes){
+  await check(engine+' layout '+path,async()=>{await go(page,path);const result=await page.evaluate(()=>{const n=document.querySelector('.ig-mobile-nav'),r=n?.getBoundingClientRect(),s=n&&getComputedStyle(n);return {screen:innerWidth,scroll:document.documentElement.scrollWidth,nav:s?.display,position:s?.position,bottom:r?.bottom,height:innerHeight,links:n?.querySelectorAll('a').length}});assert(result.scroll<=result.screen+1,JSON.stringify(result));assert.equal(result.links,5);if(mobile){assert.notEqual(result.nav,'none');assert.equal(result.position,'fixed');assert(Math.abs(result.bottom-result.height)<=2,JSON.stringify(result));const targets=await page.locator('.ig-mobile-nav a').evaluateAll(nodes=>nodes.map(n=>({width:n.getBoundingClientRect().width,height:n.getBoundingClientRect().height,label:n.getAttribute('aria-label')})));assert(targets.every(t=>t.width>=44&&t.height>=44&&t.label),JSON.stringify(targets));await page.locator('.ig-mobile-nav a').first().focus();assert(await page.locator('.ig-mobile-nav a').first().evaluate(n=>document.activeElement===n));}else assert.equal(result.nav,'none');return result});
+  if(engine==='chromium-desktop')await check('axe WCAG A/AA '+path,async()=>{await page.evaluate(axe.source);const result=await page.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));const violations=result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target).slice(0,5)}));assert.equal(violations.length,0,JSON.stringify(violations));return {passes:result.passes.length,incomplete:result.incomplete.length}});
+ }
+
+ await check(engine+' Quran index thirty-three language routes',async()=>{for(const [lang,path,dir] of [['tr','/kuran','ltr'],['en','/kuran-en','ltr'],['es','/kuran-es','ltr'],['ar','/kuran-ar','rtl'],['fr','/kuran-fr','ltr'],['de','/kuran-de','ltr'],['pt','/kuran-pt','ltr'],['ru','/kuran-ru','ltr'],['zh-Hans','/kuran-zh-Hans','ltr'],['zh-Hant','/kuran-zh-Hant','ltr'],['hi','/kuran-hi','ltr'],['bn','/kuran-bn','ltr'],['ur','/kuran-ur','rtl'],['id','/kuran-id','ltr'],['ms','/kuran-ms','ltr'],['fil','/kuran-fil','ltr'],['ja','/kuran-ja','ltr'],['ko','/kuran-ko','ltr'],['it','/kuran-it','ltr'],['nl','/kuran-nl','ltr'],['pl','/kuran-pl','ltr'],['fa','/kuran-fa','rtl'],['sw','/kuran-sw','ltr'],['vi','/kuran-vi','ltr'],['th','/kuran-th','ltr'],['ta','/kuran-ta','ltr'],['te','/kuran-te','ltr'],['pa','/kuran-pa','ltr'],['ha','/kuran-ha','ltr'],['am','/kuran-am','ltr'],['so','/kuran-so','ltr'],['uz','/kuran-uz','ltr'],['uk','/kuran-uk','ltr']]){await go(page,path);assert.equal(await page.locator('html').getAttribute('lang'),lang);assert.equal(await page.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);assert.equal(await page.locator('[data-filter]').count(),114);assert.equal(await page.locator('.ig-language a[lang]').count(),33);await page.locator('.skip').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('main').evaluate(n=>document.activeElement===n),true);await page.locator('#filter').fill(({ar:'٢',fa:'۲',ur:'۲',hi:'२',bn:'২',pa:'੨',ta:'௨',te:'౨',th:'๒',ja:'２','zh-Hans':'２','zh-Hant':'２'})[lang]||'2');assert.equal(await page.locator('[data-filter]:visible').count(),1);assert.equal(await page.locator('[data-filter]:visible a').getAttribute('href'),'https://quran.com/2');assert.match(await page.locator('#filter-status').textContent(),/1 \/ 114/);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.locator('#filter').fill('');assert.equal(await page.locator('[data-filter]:visible').count(),114);}return {interfaceLocales:33,sourceLinks:114};});
+ await check(engine+' Quran reference and locale transfer',async()=>{await go(page,'/kuran-ar');await page.locator('#read-reference').fill('٢:٢٥٥');await page.locator('#read-reference').press('Enter');assert.equal(await page.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255');const es=await page.locator('.ig-language a[lang="es"]').getAttribute('href');assert.match(es,/#verse=2%3A255$/);await page.goto(es);assert.equal(await page.locator('#read-reference').inputValue(),'2:255');await page.locator('#read-reference').fill('114:7');await page.locator('#read-reference').press('Enter');assert.equal(await page.locator('#read-reference').getAttribute('aria-invalid'),'true');assert.equal(await page.locator('#read-source-link').isHidden(),true);return {preserved:'2:255',invalid:'114:7'}});
+ await check(engine+' locale RTL and 33 switches',async()=>{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.documentElement.lang==='ar'&&document.querySelector('#locale-picker')?.value==='ar');for(const locale of locales){await page.locator('#locale-picker').selectOption(locale.code);assert.equal(await page.locator('html').getAttribute('dir'),locale.direction);assert.equal(await page.locator('#locale-quran-title').textContent(),locale.labels.quran);assert.equal(await page.locator('#locale-scope').textContent(),locale.labels.scope);assert.equal(await page.locator('#locale-status').textContent(),locale.labels.review);assert.equal(await page.locator('#locale-scope').getAttribute('lang'),locale.code);const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);assert(!overflow,locale.code+' horizontal overflow')}return {languages:33,rtl:['ar','fa','ur']}});
+ await check(engine+' language directory opens correct Quran indexes',async()=>{
+  const cases=[['es','/kuran-es','ltr','2:255'],['ar','/kuran-ar','rtl','٢:٢٥٥'],['en','/kuran-en','ltr','2:255'],['tr','/kuran','ltr','2:255'],['fr','/kuran-fr','ltr','2:255'],['de','/kuran-de','ltr','2:255'],['pt','/kuran-pt','ltr','2:255'],['ru','/kuran-ru','ltr','2:255'],['zh-Hans','/kuran-zh-Hans','ltr','2:255'],['zh-Hant','/kuran-zh-Hant','ltr','2:255'],['hi','/kuran-hi','ltr','2:255'],['bn','/kuran-bn','ltr','2:255'],['ur','/kuran-ur','rtl','۲:۲۵۵'],['id','/kuran-id','ltr','2:255'],['ms','/kuran-ms','ltr','2:255'],['fil','/kuran-fil','ltr','2:255'],['ja','/kuran-ja','ltr','2:255'],['ko','/kuran-ko','ltr','2:255'],['it','/kuran-it','ltr','2:255'],['nl','/kuran-nl','ltr','2:255'],['pl','/kuran-pl','ltr','2:255'],['fa','/kuran-fa','rtl','۲:۲۵۵'],['sw','/kuran-sw','ltr','2:255'],['vi','/kuran-vi','ltr','2:255'],['th','/kuran-th','ltr','2:255'],['ta','/kuran-ta','ltr','2:255'],['te','/kuran-te','ltr','2:255'],['pa','/kuran-pa','ltr','2:255'],['ha','/kuran-ha','ltr','2:255'],['am','/kuran-am','ltr','2:255'],['so','/kuran-so','ltr','2:255'],['uz','/kuran-uz','ltr','2:255'],['uk','/kuran-uk','ltr','2:255']];
+  // Each locale journey starts as a first-time visitor. Keep go() strict:
+  // a cached 304 from a previous journey is not a new 2xx route check.
+  for(const [code,path,dir,input] of cases){
+   const journeyContext=await browser.newContext(contextOptions);
+   try {
+   const page=await journeyContext.newPage();
+   await go(page,'/languages');
+   const link=page.locator('main a[href="/locale?lang='+code+'"]').first();
+   if(await link.count()) await link.click();
+   else {
+    assert(['tr','en'].includes(code),'Missing directory link for '+code);
+    await go(page,'/locale?lang='+code);
+   }
+   await page.waitForFunction(lang=>document.documentElement.lang===lang&&!document.getElementById('locale-picker').disabled,code);
+   assert(await page.locator('#locale-quran-language').isHidden());
+   await page.locator('#locale-quran').click();
+   assert.equal(new URL(page.url()).pathname,path);
+   assert.equal(await page.locator('html').getAttribute('lang'),code);
+   assert.equal(await page.locator('html').getAttribute('dir')||'ltr',dir);
+   await page.locator('#read-reference').fill(input);
+   await page.locator('#read-reference').press('Enter');
+   assert.equal(await page.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255');
+   } finally { await journeyContext.close(); }
+  }
+  // All registered languages now have a dedicated index. Unknown locale still falls back to English.
+  await go(page,'/locale?lang=zz');
+  await page.waitForFunction(()=>document.documentElement.lang==='en'&&!document.getElementById('locale-picker').disabled);
+  assert.equal(await page.locator('#locale-quran').getAttribute('href'),'/kuran-en');
+  assert(await page.locator('#locale-quran-language').isHidden());
+  return {localizedJourneys:33,unknownLocaleFallback:'en'};
+ });
+ await check(engine+' locale unavailable fallback',async()=>{const pattern='**/locales/navigation.json';await page.route(pattern,r=>r.abort());try{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.getElementById('locale-status')?.textContent.includes('Reload to retry'));assert.equal(await page.locator('#locale-picker').inputValue(),'en');assert.equal(await page.locator('#locale-picker').isDisabled(),true);assert.equal(await page.locator('html').getAttribute('lang'),'en');assert.equal(await page.locator('#locale-quran-title').textContent(),'Quran');assert.equal(await page.locator('#locale-quran').getAttribute('href'),'/kuran');}finally{await page.unroute(pattern)}await page.reload();await page.waitForFunction(()=>document.documentElement.lang==='ar'&&!document.getElementById('locale-picker').disabled);return {failure:'English fallback',recovered:'Arabic navigation'}});
+ await check(engine+' next unread actual scroll and focus',async()=>{
+  // A fresh context isolates this check from prior navigations and route interception.
+  // WebKit may expose a cached HTTP 304 on a repeated navigation; keep go() strict.
+  const readingContext=await browser.newContext(contextOptions);
+  try{const page=await readingContext.newPage();await go(page,'/365-okuma');await page.evaluate(()=>localStorage.setItem('islamglobal-quran365-v1',JSON.stringify(Array.from({length:30},(_,i)=>i+1))));await page.reload();await page.locator('#reading-next').click();const target=page.locator('.day').filter({has:page.locator('input[data-day="31"]')});await target.waitFor({state:'visible'});assert.equal(await target.evaluate(n=>document.activeElement===n),true);const bounds=await target.boundingBox();assert(bounds&&bounds.y>=0&&bounds.y<height,JSON.stringify(bounds));assert.match(await page.locator('#reading-target-status').textContent(),/31/);assert.equal(await page.locator('input[data-day="31"]').isChecked(),false);return {target:31,bounds};}finally{await readingContext.close()}
+ });
+ if(engine==='chromium-desktop'){
+ await check('locale keyboard and accessibility',async()=>{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.documentElement.lang==='ar'&&document.querySelector('#locale-picker')?.value==='ar');await page.locator('.skip').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('main').evaluate(n=>document.activeElement===n),true);await page.evaluate(axe.source);const result=await page.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));assert.equal(result.violations.length,0,JSON.stringify(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));return {passes:result.passes.length,incomplete:result.incomplete.length}});
+ await check('real QuranEnc audio playback and next ayah',async()=>{await go(page,'/dinle');await page.locator('#edition').selectOption('english_rwwad');await page.locator('#surah').fill('1');await page.locator('#ayah').fill('1');await page.locator('#play').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});const a=await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}));assert(a.src.endsWith('/english_rwwad/001001.mp3'));await page.waitForFunction(()=>Number(document.getElementById('audio-progress-evidence')?.dataset.currentTime)>0.25);await page.locator('#next').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentSrc.endsWith('/001002.mp3')&&a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});return {first:a,next:await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}))}});
+ }
+ await context.close();await browser.close();
+}
+console.log(JSON.stringify(report,null,2));fs.writeFileSync('browser-evidence.json',JSON.stringify(report,null,2)+'\n');if(report.some(x=>x.status==='FAIL'))process.exitCode=1;

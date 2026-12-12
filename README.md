@@ -1,5 +1,11 @@
 # ISLAMGLOBAL
 
+**Free, ad-free Islamic learning and reference directory.**
+
+[Visit the public website](https://islamglobal.pages.dev/) · [Reference directory](https://islamglobal.pages.dev/kaynaklar) · [English overview](https://islamglobal.pages.dev/en)
+
+Qualified scholars, translators, librarians, accessibility specialists and developers are welcome to contribute to the [public distribution and quality task](https://github.com/r4k4v64sd2-spec/islamglobal/issues/21). Full lessons, translations and scholarly review remain incomplete. No institutional endorsement is claimed. No advertising or commercial solicitation.
+
 Ücretsiz, reklamsız, kaynak odaklı İslam eğitim portalı.
 
 - Canlı site: https://islamglobal.pages.dev/

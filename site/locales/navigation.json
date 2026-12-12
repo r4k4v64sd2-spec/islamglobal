@@ -1,0 +1,566 @@
+{
+  "scope": "Draft interface navigation and publication-status messages only; no full lesson translations or scholarly approval.",
+  "locales": [
+    {
+      "code": "tr",
+      "name": "Türkçe",
+      "direction": "ltr",
+      "labels": {
+        "language": "Dil",
+        "home": "Ana sayfa",
+        "quran": "Kur’ân",
+        "listen": "Dinle",
+        "academy": "Akademi",
+        "sources": "Kaynaklar",
+        "scope": "Yalnızca gezinme metinleri çevrilmiştir. Derslerin tamamı çevrilmemiş ve incelenmemiştir; bağlantılı sayfalar Türkçe olabilir.",
+        "review": "Editoryal inceleme bekleniyor."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "direction": "ltr",
+      "labels": {
+        "language": "Language",
+        "home": "Home",
+        "quran": "Quran",
+        "listen": "Listen",
+        "academy": "Academy",
+        "sources": "Sources",
+        "scope": "Only navigation is translated. Full lessons have not been translated or reviewed; linked pages may be in Turkish.",
+        "review": "Editorial review pending."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "direction": "ltr",
+      "labels": {
+        "language": "Idioma",
+        "home": "Inicio",
+        "quran": "Corán",
+        "listen": "Escuchar",
+        "academy": "Academia",
+        "sources": "Fuentes",
+        "scope": "Solo se ha traducido la navegación. Las lecciones completas no se han traducido ni revisado; las páginas enlazadas pueden estar en turco.",
+        "review": "Revisión editorial pendiente."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ar",
+      "name": "العربية",
+      "direction": "rtl",
+      "labels": {
+        "language": "اللغة",
+        "home": "الرئيسية",
+        "quran": "القرآن الكريم",
+        "listen": "استماع",
+        "academy": "الأكاديمية",
+        "sources": "المصادر",
+        "scope": "تُرجمت عناصر التنقل فقط. لم تُترجم الدروس كاملة ولم تُراجع؛ وقد تكون الصفحات المرتبطة باللغة التركية.",
+        "review": "المراجعة التحريرية قيد الانتظار."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "fr",
+      "name": "Français",
+      "direction": "ltr",
+      "labels": {
+        "language": "Langue",
+        "home": "Accueil",
+        "quran": "Coran",
+        "listen": "Écouter",
+        "academy": "Académie",
+        "sources": "Sources",
+        "scope": "Seule la navigation est traduite. Les leçons complètes ne sont pas traduites ni révisées ; les pages liées peuvent être en turc.",
+        "review": "Révision éditoriale en attente."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "direction": "ltr",
+      "labels": {
+        "language": "Sprache",
+        "home": "Startseite",
+        "quran": "Koran",
+        "listen": "Anhören",
+        "academy": "Akademie",
+        "sources": "Quellen",
+        "scope": "Nur die Navigation ist übersetzt. Die vollständigen Lektionen sind weder übersetzt noch geprüft; verlinkte Seiten können auf Türkisch sein.",
+        "review": "Redaktionelle Prüfung steht aus."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "pt",
+      "name": "Português",
+      "direction": "ltr",
+      "labels": {
+        "language": "Idioma",
+        "home": "Início",
+        "quran": "Alcorão",
+        "listen": "Ouvir",
+        "academy": "Academia",
+        "sources": "Fontes",
+        "scope": "Apenas a navegação foi traduzida. As lições completas não foram traduzidas nem revistas; as páginas ligadas podem estar em turco.",
+        "review": "Revisão editorial pendente."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "direction": "ltr",
+      "labels": {
+        "language": "Язык",
+        "home": "Главная",
+        "quran": "Коран",
+        "listen": "Слушать",
+        "academy": "Академия",
+        "sources": "Источники",
+        "scope": "Переведена только навигация. Полные уроки не переведены и не проверены; страницы по ссылкам могут быть на турецком языке.",
+        "review": "Ожидается редакционная проверка."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "zh-Hans",
+      "name": "简体中文",
+      "direction": "ltr",
+      "labels": {
+        "language": "语言",
+        "home": "首页",
+        "quran": "古兰经",
+        "listen": "收听",
+        "academy": "学院",
+        "sources": "来源",
+        "scope": "仅导航内容已翻译。完整课程尚未翻译或审核；链接页面可能为土耳其语。",
+        "review": "等待编辑审核。"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "zh-Hant",
+      "name": "繁體中文",
+      "direction": "ltr",
+      "labels": {
+        "language": "語言",
+        "home": "首頁",
+        "quran": "古蘭經",
+        "listen": "收聽",
+        "academy": "學院",
+        "sources": "來源",
+        "scope": "僅導覽內容已翻譯。完整課程尚未翻譯或審核；連結頁面可能為土耳其語。",
+        "review": "等待編輯審核。"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी",
+      "direction": "ltr",
+      "labels": {
+        "language": "भाषा",
+        "home": "मुखपृष्ठ",
+        "quran": "क़ुरआन",
+        "listen": "सुनें",
+        "academy": "अकादमी",
+        "sources": "स्रोत",
+        "scope": "केवल नेविगेशन का अनुवाद किया गया है। पूरे पाठों का अनुवाद या समीक्षा नहीं हुई है; लिंक किए गए पृष्ठ तुर्की भाषा में हो सकते हैं।",
+        "review": "संपादकीय समीक्षा लंबित है।"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "bn",
+      "name": "বাংলা",
+      "direction": "ltr",
+      "labels": {
+        "language": "ভাষা",
+        "home": "প্রচ্ছদ",
+        "quran": "কুরআন",
+        "listen": "শুনুন",
+        "academy": "একাডেমি",
+        "sources": "উৎস",
+        "scope": "শুধু নেভিগেশন অনুবাদ করা হয়েছে। সম্পূর্ণ পাঠ অনুবাদ বা পর্যালোচনা করা হয়নি; লিঙ্ক করা পৃষ্ঠাগুলি তুর্কি ভাষায় থাকতে পারে।",
+        "review": "সম্পাদকীয় পর্যালোচনা বাকি।"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ur",
+      "name": "اردو",
+      "direction": "rtl",
+      "labels": {
+        "language": "زبان",
+        "home": "مرکزی صفحہ",
+        "quran": "قرآن",
+        "listen": "سنیں",
+        "academy": "اکیڈمی",
+        "sources": "ماخذ",
+        "scope": "صرف نیویگیشن کا ترجمہ کیا گیا ہے۔ مکمل اسباق کا ترجمہ اور جائزہ نہیں ہوا؛ منسلک صفحات ترکی زبان میں ہو سکتے ہیں۔",
+        "review": "ادارتی جائزہ باقی ہے۔"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "id",
+      "name": "Bahasa Indonesia",
+      "direction": "ltr",
+      "labels": {
+        "language": "Bahasa",
+        "home": "Beranda",
+        "quran": "Al-Qur’an",
+        "listen": "Dengarkan",
+        "academy": "Akademi",
+        "sources": "Sumber",
+        "scope": "Hanya navigasi yang diterjemahkan. Pelajaran lengkap belum diterjemahkan atau ditinjau; halaman tertaut mungkin berbahasa Turki.",
+        "review": "Tinjauan editorial belum selesai."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ms",
+      "name": "Bahasa Melayu",
+      "direction": "ltr",
+      "labels": {
+        "language": "Bahasa",
+        "home": "Laman utama",
+        "quran": "Al-Quran",
+        "listen": "Dengar",
+        "academy": "Akademi",
+        "sources": "Sumber",
+        "scope": "Hanya navigasi diterjemahkan. Pelajaran penuh belum diterjemahkan atau disemak; halaman yang dipautkan mungkin dalam bahasa Turki.",
+        "review": "Semakan editorial belum selesai."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "fil",
+      "name": "Filipino",
+      "direction": "ltr",
+      "labels": {
+        "language": "Wika",
+        "home": "Pangunahing pahina",
+        "quran": "Quran",
+        "listen": "Makinig",
+        "academy": "Akademya",
+        "sources": "Mga sanggunian",
+        "scope": "Nabigasyon lamang ang isinalin. Hindi pa naisalin o nasuri ang buong mga aralin; maaaring nasa wikang Turko ang mga naka-link na pahina.",
+        "review": "Nakabinbin ang pagsusuring editoryal."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "direction": "ltr",
+      "labels": {
+        "language": "言語",
+        "home": "ホーム",
+        "quran": "クルアーン",
+        "listen": "聴く",
+        "academy": "アカデミー",
+        "sources": "出典",
+        "scope": "翻訳されているのはナビゲーションのみです。レッスン全体の翻訳とレビューは未完了です。リンク先はトルコ語の場合があります。",
+        "review": "編集レビュー待ちです。"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "direction": "ltr",
+      "labels": {
+        "language": "언어",
+        "home": "홈",
+        "quran": "꾸란",
+        "listen": "듣기",
+        "academy": "아카데미",
+        "sources": "출처",
+        "scope": "탐색 메뉴만 번역되었습니다. 전체 학습 자료는 아직 번역되거나 검토되지 않았으며, 연결된 페이지는 튀르키예어일 수 있습니다.",
+        "review": "편집 검토 대기 중입니다."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "direction": "ltr",
+      "labels": {
+        "language": "Lingua",
+        "home": "Home",
+        "quran": "Corano",
+        "listen": "Ascolta",
+        "academy": "Accademia",
+        "sources": "Fonti",
+        "scope": "È stata tradotta solo la navigazione. Le lezioni complete non sono state tradotte né revisionate; le pagine collegate potrebbero essere in turco.",
+        "review": "Revisione editoriale in sospeso."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands",
+      "direction": "ltr",
+      "labels": {
+        "language": "Taal",
+        "home": "Startpagina",
+        "quran": "Koran",
+        "listen": "Luisteren",
+        "academy": "Academie",
+        "sources": "Bronnen",
+        "scope": "Alleen de navigatie is vertaald. De volledige lessen zijn niet vertaald of beoordeeld; gekoppelde pagina’s kunnen in het Turks zijn.",
+        "review": "Redactionele beoordeling in behandeling."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "pl",
+      "name": "Polski",
+      "direction": "ltr",
+      "labels": {
+        "language": "Język",
+        "home": "Strona główna",
+        "quran": "Koran",
+        "listen": "Słuchaj",
+        "academy": "Akademia",
+        "sources": "Źródła",
+        "scope": "Przetłumaczono tylko nawigację. Pełne lekcje nie zostały przetłumaczone ani sprawdzone; strony docelowe mogą być po turecku.",
+        "review": "Oczekuje na weryfikację redakcyjną."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "fa",
+      "name": "فارسی",
+      "direction": "rtl",
+      "labels": {
+        "language": "زبان",
+        "home": "صفحهٔ اصلی",
+        "quran": "قرآن",
+        "listen": "گوش دادن",
+        "academy": "آکادمی",
+        "sources": "منابع",
+        "scope": "فقط بخش‌های پیمایش ترجمه شده‌اند. درس‌های کامل ترجمه و بررسی نشده‌اند؛ صفحه‌های پیوندشده ممکن است به زبان ترکی باشند.",
+        "review": "در انتظار بررسی ویراستاری."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "sw",
+      "name": "Kiswahili",
+      "direction": "ltr",
+      "labels": {
+        "language": "Lugha",
+        "home": "Mwanzo",
+        "quran": "Kurani",
+        "listen": "Sikiliza",
+        "academy": "Akademia",
+        "sources": "Vyanzo",
+        "scope": "Ni menyu za urambazaji pekee zilizotafsiriwa. Masomo kamili hayajatafsiriwa wala kukaguliwa; kurasa zilizounganishwa zinaweza kuwa katika lugha ya Kituruki.",
+        "review": "Ukaguzi wa uhariri unasubiriwa."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "vi",
+      "name": "Tiếng Việt",
+      "direction": "ltr",
+      "labels": {
+        "language": "Ngôn ngữ",
+        "home": "Trang chủ",
+        "quran": "Kinh Qur’an",
+        "listen": "Nghe",
+        "academy": "Học viện",
+        "sources": "Nguồn",
+        "scope": "Chỉ phần điều hướng được dịch. Toàn bộ bài học chưa được dịch hoặc rà soát; các trang liên kết có thể bằng tiếng Thổ Nhĩ Kỳ.",
+        "review": "Đang chờ biên tập rà soát."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "th",
+      "name": "ไทย",
+      "direction": "ltr",
+      "labels": {
+        "language": "ภาษา",
+        "home": "หน้าหลัก",
+        "quran": "อัลกุรอาน",
+        "listen": "ฟัง",
+        "academy": "สถาบันการเรียนรู้",
+        "sources": "แหล่งข้อมูล",
+        "scope": "แปลเฉพาะส่วนการนำทางเท่านั้น บทเรียนฉบับเต็มยังไม่ได้แปลหรือตรวจทาน หน้าที่เชื่อมโยงอาจเป็นภาษาตุรกี",
+        "review": "อยู่ระหว่างรอการตรวจทานโดยบรรณาธิการ"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ta",
+      "name": "தமிழ்",
+      "direction": "ltr",
+      "labels": {
+        "language": "மொழி",
+        "home": "முகப்பு",
+        "quran": "குர்ஆன்",
+        "listen": "கேளுங்கள்",
+        "academy": "அகாடமி",
+        "sources": "ஆதாரங்கள்",
+        "scope": "வழிசெலுத்தல் பகுதி மட்டுமே மொழிபெயர்க்கப்பட்டுள்ளது. முழுப் பாடங்கள் இன்னும் மொழிபெயர்க்கப்படவோ மதிப்பாய்வு செய்யப்படவோ இல்லை; இணைக்கப்பட்ட பக்கங்கள் துருக்கிய மொழியில் இருக்கலாம்.",
+        "review": "தொகுப்பாசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "te",
+      "name": "తెలుగు",
+      "direction": "ltr",
+      "labels": {
+        "language": "భాష",
+        "home": "ముఖపుట",
+        "quran": "ఖురాన్",
+        "listen": "వినండి",
+        "academy": "అకాడమీ",
+        "sources": "మూలాలు",
+        "scope": "నావిగేషన్ మాత్రమే అనువదించబడింది. పూర్తి పాఠాలు ఇంకా అనువదించబడలేదు లేదా సమీక్షించబడలేదు; లింక్ చేసిన పేజీలు టర్కిష్‌లో ఉండవచ్చు.",
+        "review": "సంపాదకీయ సమీక్ష పెండింగ్‌లో ఉంది."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "pa",
+      "name": "ਪੰਜਾਬੀ",
+      "direction": "ltr",
+      "labels": {
+        "language": "ਭਾਸ਼ਾ",
+        "home": "ਮੁੱਖ ਸਫ਼ਾ",
+        "quran": "ਕੁਰਆਨ",
+        "listen": "ਸੁਣੋ",
+        "academy": "ਅਕਾਦਮੀ",
+        "sources": "ਸਰੋਤ",
+        "scope": "ਸਿਰਫ਼ ਨੈਵੀਗੇਸ਼ਨ ਦਾ ਅਨੁਵਾਦ ਕੀਤਾ ਗਿਆ ਹੈ। ਪੂਰੇ ਪਾਠਾਂ ਦਾ ਅਨੁਵਾਦ ਜਾਂ ਸਮੀਖਿਆ ਨਹੀਂ ਹੋਈ; ਲਿੰਕ ਕੀਤੇ ਪੰਨੇ ਤੁਰਕੀ ਭਾਸ਼ਾ ਵਿੱਚ ਹੋ ਸਕਦੇ ਹਨ।",
+        "review": "ਸੰਪਾਦਕੀ ਸਮੀਖਿਆ ਬਾਕੀ ਹੈ।"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "ha",
+      "name": "Hausa",
+      "direction": "ltr",
+      "labels": {
+        "language": "Harshe",
+        "home": "Shafin farko",
+        "quran": "Alƙur’ani",
+        "listen": "Saurara",
+        "academy": "Makaranta",
+        "sources": "Madogara",
+        "scope": "An fassara menu na kewayawa kawai. Ba a fassara cikakkun darussa ko duba su ba; shafukan da aka haɗa na iya kasancewa da harshen Turkanci.",
+        "review": "Ana jiran bitar edita."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "am",
+      "name": "አማርኛ",
+      "direction": "ltr",
+      "labels": {
+        "language": "ቋንቋ",
+        "home": "መነሻ",
+        "quran": "ቁርአን",
+        "listen": "አዳምጡ",
+        "academy": "አካዳሚ",
+        "sources": "ምንጮች",
+        "scope": "የማሰሻ ምናሌው ብቻ ተተርጉሟል። ሙሉ ትምህርቶቹ ገና አልተተረጎሙም ወይም አልተገመገሙም፤ የተያያዙ ገጾች በቱርክኛ ሊሆኑ ይችላሉ።",
+        "review": "የአርትዖት ግምገማ በመጠባበቅ ላይ ነው።"
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "so",
+      "name": "Soomaali",
+      "direction": "ltr",
+      "labels": {
+        "language": "Luqad",
+        "home": "Bogga hore",
+        "quran": "Qur’aanka",
+        "listen": "Dhageyso",
+        "academy": "Akadeemiyada",
+        "sources": "Ilaha",
+        "scope": "Keliya hagidda bogga ayaa la turjumay. Casharrada oo dhan weli lama turjumin lamana dib u eegin; bogagga la xiriiriyey waxay ku qornaan karaan af Turki.",
+        "review": "Dib-u-eegista tifaftirka ayaa la sugayaa."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "uz",
+      "name": "O‘zbekcha",
+      "direction": "ltr",
+      "labels": {
+        "language": "Til",
+        "home": "Bosh sahifa",
+        "quran": "Qur’on",
+        "listen": "Tinglash",
+        "academy": "Akademiya",
+        "sources": "Manbalar",
+        "scope": "Faqat navigatsiya tarjima qilingan. To‘liq darslar tarjima qilinmagan va tekshirilmagan; havolalardagi sahifalar turk tilida bo‘lishi mumkin.",
+        "review": "Tahririy tekshiruv kutilmoqda."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    },
+    {
+      "code": "uk",
+      "name": "Українська",
+      "direction": "ltr",
+      "labels": {
+        "language": "Мова",
+        "home": "Головна",
+        "quran": "Коран",
+        "listen": "Слухати",
+        "academy": "Академія",
+        "sources": "Джерела",
+        "scope": "Перекладено лише навігацію. Повні уроки не перекладено й не перевірено; сторінки за посиланнями можуть бути турецькою.",
+        "review": "Очікується редакційна перевірка."
+      },
+      "review": "pending",
+      "lesson_translation": "not_completed"
+    }
+  ]
+}

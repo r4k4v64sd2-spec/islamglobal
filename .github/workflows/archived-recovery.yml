@@ -3,14 +3,25 @@ on:
   pull_request:
     paths:
       - 'scripts/recover_archived.py'
+      - 'scripts/test_recover_archived.py'
+      - 'scripts/assemble_review_candidate.py'
+      - 'scripts/test_assemble_review_candidate.py'
+      - 'scripts/check_legacy_locale_parity.py'
+      - 'scripts/release_dependencies.py'
+      - 'scripts/check_assembled_guides.mjs'
+      - 'scripts/check_read_jump.mjs'
+      - 'scripts/check_http_routes.mjs'
+      - 'scripts/serve.py'
+      - 'site/**'
       - '.github/workflows/archived-recovery.yml'
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   recover:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout exact public revision
         env:
@@ -30,13 +41,72 @@ jobs:
           git -c protocol.version=2 fetch --no-tags --depth=1 origin "$SOURCE_SHA"
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
-      - name: Recover archived public files and verify formats
-        run: python3 scripts/recover_archived.py --out recovery-quarantine
-      - name: Save review-only recovery archive
+      - name: Test quarantine and unchanged validation gate
+        run: python3 -m unittest discover -s scripts -p test_recover_archived.py
+      - name: Test artifact verification
+        run: python3 -m unittest discover -s scripts -p test_assemble_review_candidate.py
+      - name: Verify and retrieve pinned prior recovery artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api repos/r4k4v64sd2-spec/islamglobal/actions/artifacts/16310899713 > /tmp/ig-artifact.json
+          python3 -c 'import json; a=json.load(open("/tmp/ig-artifact.json")); assert a["id"]==16310899713 and a["workflow_run"]["id"]==48361065938 and a["workflow_run"]["head_sha"]=="880d47d645337c6cffd1ab291d89b97bdacc972ed3002b2b5cd5f8a98f12d0a3" and not a["expired"]'
+          gh run download 48361065938 --repo r4k4v64sd2-spec/islamglobal --name islamglobal-preview-recovery-assets --dir recovery-quarantine
+      - name: Assemble and audit isolated review candidate
+        run: |
+          set -o pipefail
+          python3 scripts/assemble_review_candidate.py --artifact recovery-quarantine --out review-candidate | tee review-audit.json
+      - name: Check assembled locale links and HTTP identity
+        run: python3 scripts/check_legacy_locale_parity.py review-candidate --http
+      - name: Install pinned browser and accessibility tools
+        run: |
+          npm install --no-save --ignore-scripts --package-lock=false playwright@1.59.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium webkit
+      - name: Test assembled language guides and Quran index in real browsers
+        run: |
+          set -eu
+          python3 -c 'from scripts import serve; from pathlib import Path; serve.SITE=Path("review-candidate").resolve(); serve.ThreadingHTTPServer(("127.0.0.1",8000),serve.Handler).serve_forever()' > /tmp/ig-assembled-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/check_http_routes.mjs http://127.0.0.1:8000
+          node scripts/check_assembled_guides.mjs
+          node scripts/check_read_jump.mjs
+      - name: Save assembled guide browser evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: islamglobal-archived-assets
-          path: recovery-quarantine/
+          name: islamglobal-assembled-browser-evidence
+          path: assembled-guide-browser-evidence.json
           retention-days: 7
+          if-no-files-found: warn
+      - name: Package exact assembled review candidate (not a deployment)
+        run: |
+          set -eu
+          mkdir -p assembled-review-package
+          git rev-parse HEAD > assembled-review-package/revision.txt
+          cp review-audit.json assembled-review-package/review-audit.json
+          python3 -c 'import json; a=json.load(open("review-audit.json")); assert a["guide_files"]==31 and not a["parity_errors"] and a["review_required"] is True and a["production_ready"] is False and a["dependencies"]["standalone_references_complete"] is True'
+          printf '%s\n' 'REVIEW ONLY — not production-approved; no automatic deployment.' > assembled-review-package/REVIEW-ONLY.txt
+          tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner -czf assembled-review-package/islamglobal-assembled-review.tar.gz -C review-candidate .
+          tar -tzf assembled-review-package/islamglobal-assembled-review.tar.gz > assembled-review-package/files.txt
+          for file in index.html _headers sitemap.xml robots.txt llms.txt lang/ar.html lang/zh-Hans.html lang/zh-Hant.html; do
+            grep -Fx "./$file" assembled-review-package/files.txt
+          done
+          (cd assembled-review-package && sha256sum islamglobal-assembled-review.tar.gz review-audit.json revision.txt files.txt REVIEW-ONLY.txt > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - name: Upload assembled review package
+        uses: actions/upload-artifact@v4
+        with:
+          name: islamglobal-assembled-review-${{ github.event.pull_request.head.sha || github.sha }}
+          path: assembled-review-package/
+          retention-days: 3
           if-no-files-found: error
+      - name: Save review audit only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: islamglobal-assembled-review-audit
+          path: review-audit.json
+          retention-days: 7
+          if-no-files-found: warn

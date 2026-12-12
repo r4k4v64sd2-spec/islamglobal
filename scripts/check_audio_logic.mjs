@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const js=fs.readFileSync('site/academy.js','utf8');
+const vals={edition:{value:'english_rwwad',options:[{value:'english_rwwad'},{value:'french_rashid'}]},surah:{value:'1',max:114},ayah:{value:'1',max:7},'audio-msg':{textContent:''},'audio-source':{},play:{},next:{}};
+let src='',writes=0,plays=0;const pending=[];
+vals.audio={get src(){return src},set src(v){src=v;writes++},getAttribute(k){return k==='src'?src:null},removeAttribute(){src=''},pause(){},load(){},play(){plays++;return new Promise((resolve,reject)=>pending.push({resolve,reject}))},addEventListener(){}};
+const doc={getElementById:id=>vals[id]??null,querySelectorAll:()=>[]};
+new Function('document',js.slice(0,js.indexOf('\n;(()=>')))(doc);
+assert.ok(src.endsWith('/english_rwwad/001001.mp3'));
+vals.play.onclick();assert.ok(writes===1&&plays===1);
+vals.next.onclick();assert.ok(src.endsWith('/001002.mp3')&&plays===2&&writes===2);
+pending[0].reject(Error('old request'));await Promise.resolve();await Promise.resolve();assert.equal(vals['audio-msg'].textContent,'Ses kaydı yükleniyor…');
+pending[1].resolve();vals.ayah.value='8';vals.ayah.onchange();assert.ok(src===''&&vals['audio-msg'].textContent.includes('Geçerli sûre'));
+vals.surah.value='1';vals.ayah.value='7';vals.next.onclick();assert.ok(vals.surah.value==2&&vals.ayah.value===1&&src.endsWith('/002001.mp3'));
+vals.edition.value='../unknown';vals.edition.onchange();assert.ok(src===''&&vals['audio-msg'].textContent.includes('meal dili'));
+vals.edition.value='french_rashid';vals.surah.value='114';vals.ayah.value='6';vals.edition.onchange();const before=plays;vals.next.onclick();assert.ok(plays===before&&src.endsWith('/french_rashid/114006.mp3'));
+console.log('8 audio logic checks passed (simulated media element, not live playback).');
