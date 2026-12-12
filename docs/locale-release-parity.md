@@ -31,7 +31,7 @@ Before moving a locale change forward:
    HTTP on the preview. Passing the local checks is not production approval
    or evidence of PWA, translation or editorial completion.
 
-The Qur'an index in this change is localized in TR, EN, ES and AR. Its
+The draft Qur'an index interface has 17 source routes (TR, EN, ES, AR, FR, DE, PT, RU, ZH-Hans, ZH-Hant, HI, BN, UR, ID, MS, FIL, JA); confirm exact-head CI before accepting this count. Its
 interface language does not select a translation edition on Quran.com.
 
 
