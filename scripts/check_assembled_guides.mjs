@@ -31,7 +31,10 @@ try {
           assert(response?.ok(),path+' HTTP '+response?.status());
           assert.equal(new URL(page.url()).pathname,path);
           assert.equal(await page.locator('html').getAttribute('lang'),locale.code);
-          assert.equal(await page.locator('html').getAttribute('dir'),locale.direction);
+          // HTML defaults to LTR when dir is absent; RTL must remain explicit.
+          const declaredDir=await page.locator('html').getAttribute('dir');
+          assert.equal(declaredDir??'ltr',locale.direction);
+          assert.equal(await page.locator('html').evaluate(n=>getComputedStyle(n).direction),locale.direction);
           assert.match(await page.locator('meta[name="robots"]').getAttribute('content'),/noindex/i);
           assert.equal(await page.locator('h1').count(),1);
           await page.waitForFunction(()=>{const i=document.querySelector('img.brand-art');return i?.complete&&i.naturalWidth>0;});
