@@ -55,6 +55,27 @@ jobs:
           python3 scripts/assemble_review_candidate.py --artifact recovery-quarantine --out review-candidate | tee review-audit.json
       - name: Check assembled locale links and HTTP identity
         run: python3 scripts/check_legacy_locale_parity.py review-candidate --http
+      - name: Package exact assembled review candidate (not a deployment)
+        run: |
+          set -eu
+          mkdir -p assembled-review-package
+          git rev-parse HEAD > assembled-review-package/revision.txt
+          cp review-audit.json assembled-review-package/review-audit.json
+          python3 -c 'import json; a=json.load(open("review-audit.json")); assert a["guide_files"]==31 and not a["parity_errors"] and a["review_required"] is True and a["production_ready"] is False and a["dependencies"]["standalone_references_complete"] is True'
+          printf '%s\n' 'REVIEW ONLY — not production-approved; no automatic deployment.' > assembled-review-package/REVIEW-ONLY.txt
+          tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner -czf assembled-review-package/islamglobal-assembled-review.tar.gz -C review-candidate .
+          tar -tzf assembled-review-package/islamglobal-assembled-review.tar.gz > assembled-review-package/files.txt
+          for file in index.html _headers sitemap.xml robots.txt llms.txt lang/ar.html lang/zh-Hans.html lang/zh-Hant.html; do
+            grep -Fx "./$file" assembled-review-package/files.txt
+          done
+          (cd assembled-review-package && sha256sum islamglobal-assembled-review.tar.gz review-audit.json revision.txt files.txt REVIEW-ONLY.txt > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - name: Upload assembled review package
+        uses: actions/upload-artifact@v4
+        with:
+          name: islamglobal-assembled-review-${{ github.event.pull_request.head.sha || github.sha }}
+          path: assembled-review-package/
+          retention-days: 3
+          if-no-files-found: error
       - name: Save review audit only
         if: always()
         uses: actions/upload-artifact@v4
