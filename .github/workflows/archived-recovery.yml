@@ -6,6 +6,9 @@ on:
       - 'scripts/test_recover_archived.py'
       - 'scripts/assemble_review_candidate.py'
       - 'scripts/test_assemble_review_candidate.py'
+      - 'scripts/check_legacy_locale_parity.py'
+      - 'scripts/release_dependencies.py'
+      - 'site/**'
       - '.github/workflows/archived-recovery.yml'
   workflow_dispatch:
 permissions:

@@ -118,3 +118,23 @@ for code,route in routes.items():
     assert [(int(n),int(v),name,url) for n,v,name,url in rows]==[(s['number'],s['verses'],s['name'],s['url']) for s in source], code
     assert len(rows)==114 and sum(int(v) for n,v,name,url in rows)==6236, code
 print('Seventeen index interface routes: selector, source data, direction, skip target and noindex passed; content review and live checks separate.')
+
+
+# Supporting page heading hierarchy — preserve accessible document structure.
+class HeadingPage(HTMLParser):
+    def __init__(self, text):
+        super().__init__(); self.in_main = False; self.headings = []; self.feed(text)
+    def handle_starttag(self, tag, attrs):
+        if tag == 'main': self.in_main = True
+        if self.in_main and tag in ('h1','h2','h3','h4','h5','h6'):
+            self.headings.append(int(tag[1]))
+    def handle_endtag(self, tag):
+        if tag == 'main': self.in_main = False
+
+for page in ('gelistirme.html','istatistik.html','kaynaklar.html','privacy.html','videolar.html'):
+    body = (site/page).read_text(encoding='utf-8')
+    levels = HeadingPage(body).headings
+    assert levels and levels[0] == 1 and levels.count(1) == 1, page
+    assert all(b <= a + 1 for a,b in zip(levels, levels[1:])), page
+    assert 'content="noindex,follow"' in body, page
+print('Supporting page heading hierarchy: five pages passed; noindex preserved.')
