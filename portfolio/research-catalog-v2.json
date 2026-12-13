@@ -80,7 +80,7 @@
         "DeFi",
         "İstemci çeşitliliği"
       ],
-      "official_docs": "https://solana.com/docs/core/accounts/account-structure",
+      "official_docs": "https://solana.com/developers/docs/core/accounts/account-structure",
       "quality_status": "pending"
     },
     {
@@ -272,7 +272,7 @@
         "Ödeme kullanımı",
         "CashTokens"
       ],
-      "official_docs": null,
+      "official_docs": "https://documentation.cash/protocol/overview.html",
       "quality_status": "pending"
     },
     {
@@ -304,7 +304,7 @@
         "Ödemeler",
         "Hash gücü"
       ],
-      "official_docs": "https://litecoin.org/",
+      "official_docs": "https://github.com/litecoin-project/litecoin/blob/master/README.md",
       "quality_status": "pending"
     },
     {

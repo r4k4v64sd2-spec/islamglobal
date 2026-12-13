@@ -143,7 +143,8 @@
       "identity_statement": "SOL balances in Solana accounts are recorded as integer lamports; one SOL equals 1 billion lamports. Token-program mint balances are a separate data model.",
       "primary_source_review": "document_reviewed",
       "sources": [
-        "https://solana.com/docs/core/accounts/account-structure"
+        "https://solana.com/developers/docs/core/accounts/account-structure",
+        "https://solana.com/developers/docs/core/accounts/account-types"
       ],
       "contract_matches": [],
       "remaining_configured_networks": [],
@@ -329,14 +330,17 @@
       "id": "bchglobal",
       "market_id_candidate": "bitcoin-cash",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Bitcoin Cash (BCH) uses a transaction output model; inputs spend previously unspent transaction outputs. Address balances are not proof of beneficial ownership.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://documentation.cash/protocol/overview.html",
+        "https://documentation.cash/protocol/blockchain/transaction.html"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "nearglobal",
@@ -358,7 +362,7 @@
       "identity_statement": "Litecoin (LTC) is digital money on its own blockchain. This source does not establish live balance, supply or market-provider identity.",
       "primary_source_review": "document_reviewed",
       "sources": [
-        "https://litecoin.org/"
+        "https://github.com/litecoin-project/litecoin/blob/master/README.md"
       ],
       "contract_matches": [],
       "remaining_configured_networks": [],
