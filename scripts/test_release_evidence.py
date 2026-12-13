@@ -66,4 +66,27 @@ class GateTests(unittest.TestCase):
         next(t for t in self.q["islam_areas"] if t["id"]=="IG-01")["id"]="IG-999"
         next(a for a in self.i["areas"] if a["id"]==1)["id"]=999
         with self.assertRaisesRegex(ValueError,"original task IDs missing: IG-01"): self.run_gate()
+    def test_original_common_module_cannot_be_replaced(self):
+        old=self.q["common_modules"][0]["id"]
+        self.q["common_modules"][0]["id"]="CM-999"
+        for p in self.q["crypto_profiles"]:
+            p["required_module_ids"]=["CM-999" if x==old else x for x in p["required_module_ids"]]
+        with self.assertRaisesRegex(ValueError,"Original common module IDs missing"): self.run_gate()
+    def test_profile_url_invalid_in_both_inventories(self):
+        p=self.q["crypto_profiles"][0]
+        p["url"]="https://"
+        next(a for a in self.c["assets"] if a["id"]==p["profile"])["primary"]="https://"
+        with self.assertRaisesRegex(ValueError,"invalid profile HTTPS URL"): self.run_gate()
+    def test_missing_or_blank_profile_topics(self):
+        for topics in ([],[" "],None,"not a list"):
+            with self.subTest(topics=topics):
+                self.q["crypto_profiles"][0]["existing_topics"]=topics
+                with self.assertRaisesRegex(ValueError,"missing or blank profile topics"): self.run_gate()
+    def test_duplicate_profile_topics(self):
+        p=self.q["crypto_profiles"][0]
+        p["existing_topics"].append(p["existing_topics"][0])
+        with self.assertRaisesRegex(ValueError,"duplicate profile topic"): self.run_gate()
+    def test_common_module_task_id_overlap(self):
+        self.q["common_modules"].append({"id":"GW-001","title":"collision"})
+        with self.assertRaisesRegex(ValueError,"IDs overlap"): self.run_gate()
 if __name__=="__main__": unittest.main()
