@@ -44,16 +44,18 @@
       "id": "bnbglobal",
       "market_id_candidate": "binancecoin",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "BNB is the native fee asset of BNB Smart Chain. This documentation does not verify the configured Ethereum token contract.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.bnbchain.org/bnb-smart-chain/developers/quick-guide/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "usdcglobal",
@@ -138,14 +140,16 @@
       "id": "solglobal",
       "market_id_candidate": "solana",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "SOL balances in Solana accounts are recorded as integer lamports; one SOL equals 1 billion lamports. Token-program mint balances are a separate data model.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://solana.com/docs/core/accounts/account-structure"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "trxglobal",
@@ -181,14 +185,16 @@
       "id": "zecglobal",
       "market_id_candidate": "zcash",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "ZEC supports transparent and shielded transactions; public transparent balances cannot establish a complete holder ranking across shielded funds.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://z.cash/learn/what-is-the-difference-between-shielded-and-transparent-zcash/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "dogeglobal",
@@ -293,14 +299,16 @@
       "id": "xlmglobal",
       "market_id_candidate": "stellar",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The lumen (XLM) is Stellar's native asset, used for network fees and account balance requirements; other issued assets are distinct.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://stellar.org/learn/lumens"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "daiglobal",

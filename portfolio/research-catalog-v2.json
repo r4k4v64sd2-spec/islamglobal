@@ -32,7 +32,7 @@
         "DeFi",
         "Köprü güvenliği"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.bnbchain.org/bnb-smart-chain/developers/quick-guide/",
       "quality_status": "pending"
     },
     {
@@ -80,7 +80,7 @@
         "DeFi",
         "İstemci çeşitliliği"
       ],
-      "official_docs": null,
+      "official_docs": "https://solana.com/docs/core/accounts/account-structure",
       "quality_status": "pending"
     },
     {
@@ -128,7 +128,7 @@
         "Yönetişim",
         "Holder kapsam sınırları"
       ],
-      "official_docs": null,
+      "official_docs": "https://z.cash/learn/what-is-the-difference-between-shielded-and-transparent-zcash/",
       "quality_status": "pending"
     },
     {
@@ -240,7 +240,7 @@
         "Varlık ihraççıları",
         "Tokenizasyon"
       ],
-      "official_docs": null,
+      "official_docs": "https://stellar.org/learn/lumens",
       "quality_status": "pending"
     },
     {
