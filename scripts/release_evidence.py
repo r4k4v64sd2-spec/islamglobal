@@ -30,6 +30,15 @@ def validate(q,catalog,curriculum):
     ids=[t["id"] for t in tasks]
     check(len(ids)==len(set(ids)),"Duplicate task ID")
     check(len(q["epics"])>=13 and len(q["islam_areas"])>=44 and len(q["vaulta_modules"])>=50,"Required work packages lost")
+    required_ids={
+        "epics": {"GW-001","GW-002","GW-003","GW-004","GW-010","GW-011","GW-020","GW-030","GW-031","GW-032","GW-040","GW-041","GW-050"},
+        "islam_areas": {f"IG-{i:02d}" for i in range(1,45)},
+        "vaulta_modules": {f"VA-{i:02d}" for i in range(1,51)},
+        "crypto_profiles": {f"CR-{i:03d}" for i in range(1,151)},
+    }
+    for group, required in required_ids.items():
+        missing=required-{t["id"] for t in q[group]}
+        check(not missing,group+": original task IDs missing: "+", ".join(sorted(missing)))
     byid={t["id"]:t for t in tasks}
     states=set(q["workflow"]["states"])
     check({"open","ready","in_progress","blocked","review","verified","done"}<=states,"Required workflow states missing")

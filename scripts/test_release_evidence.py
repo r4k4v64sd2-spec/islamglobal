@@ -52,5 +52,18 @@ class GateTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"empty or duplicate topic"): self.run_gate()
     def test_area_id_mapping(self):
         self.q["islam_areas"][0]["id"]="IG-999"
-        with self.assertRaisesRegex(ValueError,"area ID mapping"): self.run_gate()
+        with self.assertRaisesRegex(ValueError,"original task IDs missing: IG-01"): self.run_gate()
+    def test_original_epic_cannot_be_replaced(self):
+        next(t for t in self.q["epics"] if t["id"]=="GW-050")["id"]="GW-999"
+        with self.assertRaisesRegex(ValueError,"original task IDs missing: GW-050"): self.run_gate()
+    def test_original_vaulta_module_cannot_be_replaced(self):
+        self.q["vaulta_modules"][0]["id"]="VA-999"
+        with self.assertRaisesRegex(ValueError,"original task IDs missing: VA-01"): self.run_gate()
+    def test_original_crypto_profile_cannot_be_replaced(self):
+        self.q["crypto_profiles"][0]["id"]="CR-999"
+        with self.assertRaisesRegex(ValueError,"original task IDs missing: CR-001"): self.run_gate()
+    def test_original_islam_area_cannot_be_replaced_in_both_inventories(self):
+        next(t for t in self.q["islam_areas"] if t["id"]=="IG-01")["id"]="IG-999"
+        next(a for a in self.i["areas"] if a["id"]==1)["id"]=999
+        with self.assertRaisesRegex(ValueError,"original task IDs missing: IG-01"): self.run_gate()
 if __name__=="__main__": unittest.main()
