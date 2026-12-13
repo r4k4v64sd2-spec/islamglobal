@@ -55,6 +55,33 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   return {localizedJourneys:33,unknownLocaleFallback:'en'};
  });
  await check(engine+' locale unavailable fallback',async()=>{const pattern='**/locales/navigation.json';await page.route(pattern,r=>r.abort());try{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.getElementById('locale-status')?.textContent.includes('Reload to retry'));assert.equal(await page.locator('#locale-picker').inputValue(),'en');assert.equal(await page.locator('#locale-picker').isDisabled(),true);assert.equal(await page.locator('html').getAttribute('lang'),'en');assert.equal(await page.locator('#locale-quran-title').textContent(),'Quran');assert.equal(await page.locator('#locale-quran').getAttribute('href'),'/kuran');}finally{await page.unroute(pattern)}await page.reload();await page.waitForFunction(()=>document.documentElement.lang==='ar'&&!document.getElementById('locale-picker').disabled);return {failure:'English fallback',recovered:'Arabic navigation'}});
+
+ await check(engine+' four localized listening routes',async()=>{
+  for(const [code,dir,edition] of [['fr','ltr','french_rashid'],['pt','ltr','portuguese_nasr'],['fa','rtl','persian_ih'],['nl','ltr','dutch_center']]){
+   const audioContext=await browser.newContext(contextOptions);
+   try{
+    const tab=await audioContext.newPage();
+    await tab.route('https://d.quranenc.com/**',r=>r.abort());
+    await go(tab,'/locale?lang='+code);
+    await tab.waitForFunction(c=>document.documentElement.lang===c&&!document.getElementById('locale-picker').disabled,code);
+    assert.equal(await tab.locator('#locale-listen').getAttribute('href'),'/dinle-'+code);
+    await tab.locator('#locale-listen').click();
+    assert.equal(await tab.locator('html').getAttribute('lang'),code);
+    assert.equal(await tab.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);
+    assert.equal(await tab.locator('#edition').inputValue(),edition);
+    assert.equal(await tab.locator('#edition option').count(),11);
+    assert.equal(await tab.locator('.ig-language a[lang]').count(),33);
+    assert.equal(await tab.locator('meta[name="robots"]').getAttribute('content'),'noindex,follow');
+    await tab.locator('.skip').focus();await tab.keyboard.press('Enter');
+    assert(await tab.locator('main').evaluate(n=>document.activeElement===n));
+    await tab.locator('#ayah').fill('8');await tab.locator('#ayah').press('Tab');
+    const msg=tab.locator('#audio-msg');await tab.waitForFunction(()=>document.getElementById('audio-msg').textContent===document.getElementById('audio-msg').dataset.invalid);
+    assert.equal(await tab.locator('#audio').getAttribute('src'),null);
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   } finally {await audioContext.close()}
+  }
+  return {locales:4,media:'network blocked for deterministic UI validation; no playback claim'};
+ });
  await check(engine+' next unread actual scroll and focus',async()=>{
   // A fresh context isolates this check from prior navigations and route interception.
   // WebKit may expose a cached HTTP 304 on a repeated navigation; keep go() strict.
