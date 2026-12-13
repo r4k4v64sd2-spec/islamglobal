@@ -80,7 +80,7 @@ locale_codes={v['code'] for v in json.loads((site/'locales/navigation.json').rea
 for page in ('index.html','akademi.html','kuran.html','dinle.html','marifetullah.html','365-okuma.html'):
     body=(site/page).read_text(encoding='utf-8')
     local=set(re.findall(r'href="/locale\?lang=([^"]+)"',body))
-    direct={'tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur','id','ms','fil','ja','ko','it','nl','pl','fa','sw','vi','th','ta','te','pa','ha','am','so','uz','uk'} if page=='kuran.html' else ({'tr','en','es','ar','fr','de','pt'} if page=='365-okuma.html' else {'tr','en'})
+    direct={'tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur','id','ms','fil','ja','ko','it','nl','pl','fa','sw','vi','th','ta','te','pa','ha','am','so','uz','uk'} if page=='kuran.html' else ({'tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur'} if page=='365-okuma.html' else {'tr','en'})
     assert local==locale_codes-direct, page
     assert 'https://islamglobal.pages.dev/lang/' not in body,page
 assert 'https://islamglobal.pages.dev/lang/' not in js
@@ -155,17 +155,17 @@ print('English academy: 44 area IDs, 418 topic IDs and noindex retained; transla
 
 # Localized reading plans preserve every verse link and day.
 original_plan=(site/'365-okuma.html').read_text(encoding='utf-8')
-for code in ('en','es','ar','fr','de','pt'):
+for code in ('en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur'):
     localized=(site/f'365-okuma-{code}.html').read_text(encoding='utf-8')
-    assert f'lang="{code}" dir="'+('rtl' if code=='ar' else 'ltr')+'"' in localized
+    assert f'lang="{code}" dir="'+('rtl' if code in ('ar','ur','fa') else 'ltr')+'"' in localized
     assert 'noindex,follow' in localized
     assert re.findall(r'data-day="(\d+)"',localized)==re.findall(r'data-day="(\d+)"',original_plan)
     assert re.findall(r'href="(https://quran\.com/[^"]+)"',localized)==re.findall(r'href="(https://quran\.com/[^"]+)"',original_plan)
     assert len(re.findall(r'<a lang="[^"]+"',localized))==33
     assert len(Page(localized).ids)==len(set(Page(localized).ids))
     selector=QuranPage(localized).languages
-    plan_routes={c:('/365-okuma' if c=='tr' else '/365-okuma-'+c) if c in ('tr','en','es','ar','fr','de','pt') else '/locale?lang='+c for c in locale_codes}
+    plan_routes={c:('/365-okuma' if c=='tr' else '/365-okuma-'+c) if c in ('tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur') else '/locale?lang='+c for c in locale_codes}
     assert {a['lang']:a['href'] for a in selector}==plan_routes, code
     assert [a['lang'] for a in selector if a.get('aria-current')=='page']==[code], code
     assert 'href="/365-okuma-'+code+'"' in (site/f'kuran-{code}.html').read_text(encoding='utf-8'), code
-print('Six localized 365-day reading plans preserve source URLs, day IDs, navigation and noindex.')
+print('Twelve localized 365-day reading plans preserve source URLs, day IDs, navigation and noindex.')
