@@ -17,6 +17,15 @@ function validate(path, status, type, body) {
   assert.ok(mime === expected || (expected === 'application/xml' && mime === 'text/xml'), path + ': MIME ' + mime);
   for (const marker of markers) assert.match(body, marker, path + ': missing route marker');
 }
+function validateRobots(path, origin, header) {
+  const directives = header.toLowerCase().split(',').map(x=>x.trim());
+  const eligible = origin === 'https://islamglobal.pages.dev' && path === '/discover';
+  if (eligible) {
+    assert.ok(directives.includes('index') && !directives.includes('noindex') && !directives.includes('none'), path + ': production discovery index policy');
+  } else {
+    assert.ok(directives.includes('noindex') || directives.includes('none'), path + ': missing noindex policy');
+  }
+}
 async function probe(base) {
   for (const path of Object.keys(routes)) {
     const response = await fetch(new URL(path, base), {signal: AbortSignal.timeout(10000)});
@@ -24,6 +33,11 @@ async function probe(base) {
     assert.equal(final.origin, new URL(base).origin, path + ': unexpected redirect origin');
     assert.ok(final.pathname === path || (path === '/dinle.html' && final.pathname === '/dinle'), path + ': unexpected redirect path ' + final.pathname);
     validate(path, response.status, response.headers.get('content-type') || '', await response.text());
+    // Local static servers do not implement Cloudflare Pages _headers.
+    // Real Pages origins must enforce the release indexing policy.
+    if (final.hostname === 'islamglobal.pages.dev' || final.hostname.endsWith('.islamglobal.pages.dev')) {
+      validateRobots(path, final.origin, response.headers.get('x-robots-tag') || '');
+    }
   }
 }
 const samples = {
@@ -35,6 +49,15 @@ const samples = {
   '/dinle.html': ['text/html', '<audio id="audio"></audio><button id="play">Play</button>'],
 };
 async function selftest() {
+  const production = 'https://islamglobal.pages.dev', preview = 'https://example.islamglobal.pages.dev';
+  validateRobots('/discover', production, 'index, follow');
+  validateRobots('/discover', preview, 'noindex, follow');
+  validateRobots('/dinle', production, 'noindex, follow');
+  assert.throws(()=>validateRobots('/discover', preview, 'index, follow'));
+  assert.throws(()=>validateRobots('/discover', production, 'index, noindex'));
+  assert.throws(()=>validateRobots('/dinle', production, ''));
+  assert.throws(()=>validateRobots('/curriculum-legacy', production, 'index, follow'));
+  console.log('Seven indexing policy assertions passed (synthetic headers).');
   for (const [path, [type, body]] of Object.entries(samples)) {
     validate(path, 200, type, body);
     assert.throws(() => validate(path, 200, 'text/html', '<html>Home</html>'));
