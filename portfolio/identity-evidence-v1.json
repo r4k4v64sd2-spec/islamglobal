@@ -246,9 +246,12 @@
       "id": "linkglobal",
       "market_id_candidate": "chainlink",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "LINK is the Chainlink network token; Ethereum LINK implements ERC-677, which extends ERC-20. The network-specific contracts remain to be compared against the candidate configuration.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.chain.link/getting-started/conceptual-overview",
+        "https://docs.chain.link/resources/link-token-contracts"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -260,7 +263,7 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-14"
     },
     {
       "id": "adaglobal",
@@ -374,9 +377,11 @@
       "id": "uniglobal",
       "market_id_candidate": "uniswap",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "UNI is the ERC-20 governance token of the Uniswap protocol. Bridged UNI deployments must be checked separately against each configured network.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://developers.uniswap.org/docs/ecosystem/governance/uni"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -387,7 +392,7 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-14"
     },
     {
       "id": "ccglobal",
@@ -545,14 +550,16 @@
       "id": "hbarglobal",
       "market_id_candidate": "hedera-hashgraph",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "HBAR is the native cryptocurrency used for Hedera network service fees and network security.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://hedera.com/learning/how-hedera-works/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-14"
     },
     {
       "id": "shibglobal",
@@ -573,14 +580,16 @@
       "id": "taoglobal",
       "market_id_candidate": "bittensor",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "TAO is the native Bittensor token, distinct from subnet ALPHA tokens; the smallest unit is RAO.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://learnbittensor.org/concepts/tokenomics/tao"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-14"
     },
     {
       "id": "croglobal",
