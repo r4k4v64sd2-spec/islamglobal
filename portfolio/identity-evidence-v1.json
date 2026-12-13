@@ -355,14 +355,16 @@
       "id": "ltcglobal",
       "market_id_candidate": "litecoin",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Litecoin (LTC) is digital money on its own blockchain. This source does not establish live balance, supply or market-provider identity.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://litecoin.org/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "uniglobal",
@@ -447,14 +449,17 @@
       "id": "suiglobal",
       "market_id_candidate": "sui",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "SUI is the native fee and staking asset of Sui. One SUI equals one billion MIST; MIST is a denomination rather than a separate token.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.sui.io/develop/sui-architecture/tokenomics-overview",
+        "https://docs.sui.io/develop/sui-architecture/networks"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "xautglobal",

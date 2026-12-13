@@ -304,7 +304,7 @@
         "Ödemeler",
         "Hash gücü"
       ],
-      "official_docs": null,
+      "official_docs": "https://litecoin.org/",
       "quality_status": "pending"
     },
     {
@@ -400,7 +400,7 @@
         "DeFi ve likidite",
         "Güvenlik"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.sui.io/develop/sui-architecture/tokenomics-overview",
       "quality_status": "pending"
     },
     {
