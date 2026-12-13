@@ -123,14 +123,16 @@
       "id": "xrpglobal",
       "market_id_candidate": "ripple",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "XRP is the native asset of XRP Ledger, distinct from Ripple the company and issued ledger tokens.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://xrpl.org/about/xrp"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "solglobal",
@@ -149,27 +151,31 @@
       "id": "trxglobal",
       "market_id_candidate": "tron",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "TRX is TRON's native asset; one TRX equals one million sun, distinct from the SUN governance token.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://developers.tron.network/docs/token-standards-trx"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "hypeglobal",
       "market_id_candidate": "hyperliquid",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "HYPE is the native gas asset of HyperEVM; an arbitrary ERC-20 bearing its ticker is not evidence of that native identity.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "zecglobal",
@@ -188,14 +194,16 @@
       "id": "dogeglobal",
       "market_id_candidate": "dogecoin",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Dogecoin is an open-source peer-to-peer cryptocurrency with its own blockchain; similarly named tokens are not identity evidence.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://dogecoin.com/dogepedia/articles/what-is-dogecoin/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "leoglobal",
@@ -216,14 +224,16 @@
       "id": "xmrglobal",
       "market_id_candidate": "monero",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Monero uses privacy mechanisms that conceal transaction participants and amounts; a complete public holder-balance ranking cannot be inferred from these records.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.getmonero.org/get-started/faq/index.html"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "linkglobal",
@@ -249,14 +259,16 @@
       "id": "adaglobal",
       "market_id_candidate": "cardano",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "ADA is Cardano's principal currency; its smallest denomination is one lovelace (one million per ADA).",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.cardano.org/about-cardano/new-to-cardano/what-is-a-cryptocurrency"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "usdeglobal",
@@ -380,14 +392,16 @@
       "id": "avaxglobal",
       "market_id_candidate": "avalanche-2",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "AVAX is Avalanche Primary Network's native utility token; wrapped assets and chain-specific balance observations are separate.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.avax.network/docs/primary-network/avax-token"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-13"
     },
     {
       "id": "gramglobal",

@@ -64,7 +64,7 @@
         "Ripple ilişkisi",
         "Tokenizasyon"
       ],
-      "official_docs": null,
+      "official_docs": "https://xrpl.org/about/xrp",
       "quality_status": "pending"
     },
     {
@@ -96,7 +96,7 @@
         "DeFi",
         "Yönetişim"
       ],
-      "official_docs": null,
+      "official_docs": "https://developers.tron.network/docs/token-standards-trx",
       "quality_status": "pending"
     },
     {
@@ -112,7 +112,7 @@
         "Token ekonomisi",
         "Tasfiye ve protokol riski"
       ],
-      "official_docs": null,
+      "official_docs": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm",
       "quality_status": "pending"
     },
     {
@@ -144,7 +144,7 @@
         "Cüzdan hareketleri",
         "Geliştirme"
       ],
-      "official_docs": null,
+      "official_docs": "https://dogecoin.com/dogepedia/articles/what-is-dogecoin/",
       "quality_status": "pending"
     },
     {
@@ -176,7 +176,7 @@
         "Ağ güvenliği",
         "Holder verisi doğrulanamaz"
       ],
-      "official_docs": null,
+      "official_docs": "https://www.getmonero.org/get-started/faq/index.html",
       "quality_status": "pending"
     },
     {
@@ -208,7 +208,7 @@
         "UTXO",
         "Geliştirme"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.cardano.org/about-cardano/new-to-cardano/what-is-a-cryptocurrency",
       "quality_status": "pending"
     },
     {
@@ -352,7 +352,7 @@
         "Köprü ve likidite",
         "Ağ güvenliği"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.avax.network/docs/primary-network/avax-token",
       "quality_status": "pending"
     },
     {
