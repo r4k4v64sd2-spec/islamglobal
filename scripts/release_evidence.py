@@ -4,6 +4,7 @@ import json
 import re
 import unicodedata
 from datetime import date
+from urllib.parse import urlsplit
 
 ROOT=Path(__file__).resolve().parents[1]
 def read(path):
@@ -14,7 +15,13 @@ def check(condition,message):
 def text(v):
     return isinstance(v,str) and bool(v.strip())
 def https(v):
-    return isinstance(v,str) and v.startswith("https://") and " " not in v
+    if not isinstance(v,str) or not v.startswith("https://") or any(c.isspace() or ord(c)<32 or ord(c)==127 for c in v) or "\\" in v:
+        return False
+    try:
+        p=urlsplit(v)
+        return p.scheme=="https" and bool(p.hostname) and p.username is None and p.password is None and (p.port is None or 1<=p.port<=65535)
+    except ValueError:
+        return False
 def normalized(v):
     return unicodedata.normalize("NFKC",v).casefold().strip()
 
@@ -25,6 +32,9 @@ def validate(q,catalog,curriculum):
     check(len(q["epics"])>=13 and len(q["islam_areas"])>=44 and len(q["vaulta_modules"])>=50,"Required work packages lost")
     byid={t["id"]:t for t in tasks}
     states=set(q["workflow"]["states"])
+    check({"open","ready","in_progress","blocked","review","verified","done"}<=states,"Required workflow states missing")
+    for group,parent in (("islam_areas","GW-010"),("vaulta_modules","GW-020"),("crypto_profiles","GW-030")):
+        check(all(t.get("parent")==parent for t in q[group]),group+": incorrect parent")
     for t in tasks:
         check(t["status"] in states,t["id"]+": invalid status")
         check(t["priority"] in {"P0","P1","P2","P3"},t["id"]+": invalid priority")
@@ -54,6 +64,8 @@ def validate(q,catalog,curriculum):
         if k in visited: return
         active.add(k)
         for d in byid[k].get("depends_on",[]): visit(d)
+        for child in tasks:
+            if child.get("parent")==k: visit(child["id"])
         active.remove(k)
         visited.add(k)
     for k in ids: visit(k)
@@ -78,9 +90,10 @@ def validate(q,catalog,curriculum):
     areas=curriculum["areas"]
     check(len({a["id"] for a in areas})==len(areas)>=44,"Curriculum area inventory lost")
     check(len(q["islam_areas"])==len(areas),"Islam area task count mismatch")
+    check({t["id"] for t in q["islam_areas"]}=={f"IG-{a['id']:02d}" for a in areas},"Islam area ID mapping mismatch")
     for a in areas:
         names=[normalized(s) for s in a["topics"]]
-        check(all(names) and len(names)==len(set(names)),str(a["id"])+": empty or duplicate topic")
+        check(bool(names) and all(names) and len(names)==len(set(names)),str(a["id"])+": empty or duplicate topic")
     counts={s:sum(t["status"]==s for t in tasks) for s in sorted(states)}
     return {"task_count":len(tasks),"status_counts":counts,"fully_closed_percent":round(100*counts.get("done",0)/len(tasks),2),"crypto_profiles":len(profiles),"planned_module_checks":len(profiles)*len(modules),"islam_topics":sum(len(a["topics"]) for a in areas),"scope":"Structural gate only; no external evidence or human identity certified"}
 

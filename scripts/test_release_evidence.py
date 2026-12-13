@@ -1,6 +1,6 @@
 import copy
 import unittest
-from release_evidence import validate,read
+from release_evidence import validate,read,https
 class GateTests(unittest.TestCase):
     def setUp(self):
         self.q=read("portfolio/work-queue.json")
@@ -34,4 +34,23 @@ class GateTests(unittest.TestCase):
         t["status"]="blocked"
         t.pop("blocker",None)
         with self.assertRaisesRegex(ValueError,"blocked without reason"): self.run_gate()
+    def test_malformed_evidence_url(self):
+        for url in ("https://", "https://?x=1", "https://user:pass@example.org", "https://example.org:99999", "https://example.org/\n", "https://example.org\\path"):
+            with self.subTest(url=url): self.assertFalse(https(url))
+        self.assertTrue(https("https://example.org/path#source"))
+    def test_missing_required_state(self):
+        self.q["workflow"]["states"].remove("done")
+        with self.assertRaisesRegex(ValueError,"workflow states"): self.run_gate()
+    def test_wrong_profile_parent(self):
+        self.q["crypto_profiles"][0]["parent"]="GW-010"
+        with self.assertRaisesRegex(ValueError,"incorrect parent"): self.run_gate()
+    def test_parent_dependency_deadlock(self):
+        self.q["islam_areas"][0]["depends_on"].append("GW-010")
+        with self.assertRaisesRegex(ValueError,"Circular"): self.run_gate()
+    def test_empty_topic_inventory(self):
+        self.i["areas"][0]["topics"]=[]
+        with self.assertRaisesRegex(ValueError,"empty or duplicate topic"): self.run_gate()
+    def test_area_id_mapping(self):
+        self.q["islam_areas"][0]["id"]="IG-999"
+        with self.assertRaisesRegex(ValueError,"area ID mapping"): self.run_gate()
 if __name__=="__main__": unittest.main()
