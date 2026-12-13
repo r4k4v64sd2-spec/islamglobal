@@ -17,9 +17,9 @@ vals.edition.value='french_rashid';vals.surah.value='114';vals.ayah.value='6';va
 console.log('8 audio logic checks passed (simulated media element, not live playback).');
 
 
-for(const [code,edition,prefix,invalid] of [['fr','french_rashid','Traduction audio','Saisissez'],['pt','portuguese_nasr','Tradução em áudio','Introduza']]){
+for(const [code,edition,prefix,invalid] of [['fr','french_rashid','Traduction audio','Saisissez'],['pt','portuguese_nasr','Tradução em áudio','Introduza'],['fa','persian_ih','ترجمه صوتی','شماره'],['nl','dutch_center','Audiovertaling','Voer']]){
  const page=fs.readFileSync('site/dinle-'+code+'.html','utf8');
- assert.ok(page.includes('<html lang="'+code+'" dir="ltr">')&&page.includes('noindex,follow'));
+ assert.ok(page.includes('<html lang="'+code+'" dir="'+(code==='fa'?'rtl':'ltr')+'">')&&page.includes('noindex,follow'));
  assert.equal([...page.matchAll(/<option value="[^"]+"/g)].length,11);
  assert.ok(page.includes('value="'+edition+'" selected'));
  assert.ok(page.includes('data-prefix="'+prefix+'"')&&page.includes('data-invalid="'+invalid));
@@ -31,4 +31,4 @@ for(const [code,edition,prefix,invalid] of [['fr','french_rashid','Traduction au
  assert.ok(src.endsWith('/'+edition+'/001001.mp3'));assert.ok(vals['audio-msg'].textContent.startsWith(prefix));
  vals.ayah.value='8';vals.ayah.onchange();assert.equal(vals['audio-msg'].textContent,invalid+' test');
 }
-console.log('French and Portuguese listening route and localized audio logic regression passed (simulated audio, not playback).');
+console.log('Four localized listening routes and localized audio logic regression passed (simulated audio, not playback).');
