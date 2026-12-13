@@ -110,7 +110,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('a[href="/365-okuma-en"]').first().click();
    await tab.locator('input[data-day="1"]').check();
    assert((await tab.locator('#progress').textContent()).includes('1 / 365 days marked'));
-   for(const [code,dir,word] of [['es','ltr','días marcados'],['ar','rtl','تم تحديد']]){
+   for(const [code,dir,word] of [['es','ltr','días marcados'],['ar','rtl','تم تحديد'],['fr','ltr','jours cochés'],['de','ltr','Tage markiert'],['pt','ltr','dias assinalados']]){
     await go(tab,'/365-okuma-'+code);
     assert.equal(await tab.locator('html').getAttribute('lang'),code);
     assert.equal(await tab.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);
@@ -121,7 +121,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert(await tab.locator('.day').filter({has:tab.locator('input[data-day="2"]')}).evaluate(n=>document.activeElement===n));
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    }
-   return {languages:3,days:365,localProgress:true};
+   return {languages:6,days:365,localProgress:true};
   }finally{await ctx.close()}
  });
  await check(engine+' next unread actual scroll and focus',async()=>{
