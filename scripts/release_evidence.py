@@ -85,9 +85,15 @@ def validate(q,catalog,curriculum):
     check(len(a_ids)==len(set(a_ids)) and len(p_ids)==len(set(p_ids)) and len(p_ids)>=150 and set(p_ids)==set(a_ids),"Catalog/profile mismatch")
     modules=[m["id"] for m in q["common_modules"]]
     check(len(modules)==len(set(modules)) and len(modules)>=50,"Common module inventory incomplete")
+    check({f"CM-{i:02d}" for i in range(1,51)}<=set(modules),"Original common module IDs missing")
+    check(not set(modules)&set(ids),"Task and common module IDs overlap")
     amap={a["id"]:a for a in assets}
     for p in profiles:
         a=amap[p["profile"]]
+        check(https(p.get("url")),p["id"]+": invalid profile HTTPS URL")
+        topics=p.get("existing_topics")
+        check(isinstance(topics,list) and bool(topics) and all(text(s) for s in topics),p["id"]+": missing or blank profile topics")
+        check(len({normalized(s) for s in topics})==len(topics),p["id"]+": duplicate profile topic")
         check(p["url"]==a["primary"] and p["hosting"]==a["hosting"],p["id"]+": stale catalog mapping")
         check(set(p["required_module_ids"])==set(modules) and len(p["required_module_ids"])==len(modules),p["id"]+": incomplete module coverage")
         if p["status"]=="done":
