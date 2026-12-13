@@ -17,7 +17,7 @@ vals.edition.value='french_rashid';vals.surah.value='114';vals.ayah.value='6';va
 console.log('8 audio logic checks passed (simulated media element, not live playback).');
 
 
-for(const [code,edition,prefix,invalid] of [['fr','french_rashid','Traduction audio','Saisissez'],['pt','portuguese_nasr','Tradução em áudio','Introduza'],['fa','persian_ih','ترجمه صوتی','شماره'],['nl','dutch_center','Audiovertaling','Voer']]){
+for(const [code,edition,prefix,invalid] of [['fr','french_rashid','Traduction audio','Saisissez'],['pt','portuguese_nasr','Tradução em áudio','Introduza'],['fa','persian_ih','ترجمه صوتی','شماره'],['nl','dutch_center','Audiovertaling','Voer'],["vi","vietnamese_rwwad","Bản dịch âm thanh","Nhập số chương và câu hợp lệ."],["so","somali_yacob","Tarjumaad cod ah","Geli lambarka suuradda iyo aayadda oo sax ah."],["fil","tagalog_rwwad","Audio ng salin","Maglagay ng wastong numero ng surah at talata."],["ta","tamil_omar_brief","ஒலி மொழிபெயர்ப்பு","சரியான சூரா மற்றும் வசன எண்ணை உள்ளிடவும்."]]){
  const page=fs.readFileSync('site/dinle-'+code+'.html','utf8');
  assert.ok(page.includes('<html lang="'+code+'" dir="'+(code==='fa'?'rtl':'ltr')+'">')&&page.includes('noindex,follow'));
  assert.equal([...page.matchAll(/<option value="[^"]+"/g)].length,11);
@@ -31,4 +31,4 @@ for(const [code,edition,prefix,invalid] of [['fr','french_rashid','Traduction au
  assert.ok(src.endsWith('/'+edition+'/001001.mp3'));assert.ok(vals['audio-msg'].textContent.startsWith(prefix));
  vals.ayah.value='8';vals.ayah.onchange();assert.equal(vals['audio-msg'].textContent,invalid+' test');
 }
-console.log('Four localized listening routes and localized audio logic regression passed (simulated audio, not playback).');
+console.log('Eight localized listening routes and localized audio logic regression passed (simulated audio, not playback).');
