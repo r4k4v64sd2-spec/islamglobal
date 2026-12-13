@@ -102,6 +102,28 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
   return {areas:44,topics:418,scope:'draft translated catalog'};
  });
+
+ await check(engine+' localized reading plans share local progress',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/kuran-en');
+   await tab.locator('a[href="/365-okuma-en"]').first().click();
+   await tab.locator('input[data-day="1"]').check();
+   assert((await tab.locator('#progress').textContent()).includes('1 / 365 days marked'));
+   for(const [code,dir,word] of [['es','ltr','días marcados'],['ar','rtl','تم تحديد']]){
+    await go(tab,'/365-okuma-'+code);
+    assert.equal(await tab.locator('html').getAttribute('lang'),code);
+    assert.equal(await tab.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);
+    assert.equal(await tab.locator('input[data-day]').count(),365);
+    assert(await tab.locator('input[data-day="1"]').isChecked());
+    assert((await tab.locator('#progress').textContent()).includes(word));
+    await tab.locator('#reading-next').click();
+    assert(await tab.locator('.day').filter({has:tab.locator('input[data-day="2"]')}).evaluate(n=>document.activeElement===n));
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   }
+   return {languages:3,days:365,localProgress:true};
+  }finally{await ctx.close()}
+ });
  await check(engine+' next unread actual scroll and focus',async()=>{
   // A fresh context isolates this check from prior navigations and route interception.
   // WebKit may expose a cached HTTP 304 on a repeated navigation; keep go() strict.

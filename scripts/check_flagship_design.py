@@ -80,7 +80,7 @@ locale_codes={v['code'] for v in json.loads((site/'locales/navigation.json').rea
 for page in ('index.html','akademi.html','kuran.html','dinle.html','marifetullah.html','365-okuma.html'):
     body=(site/page).read_text(encoding='utf-8')
     local=set(re.findall(r'href="/locale\?lang=([^"]+)"',body))
-    direct={'tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur','id','ms','fil','ja','ko','it','nl','pl','fa','sw','vi','th','ta','te','pa','ha','am','so','uz','uk'} if page=='kuran.html' else {'tr','en'}
+    direct={'tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur','id','ms','fil','ja','ko','it','nl','pl','fa','sw','vi','th','ta','te','pa','ha','am','so','uz','uk'} if page=='kuran.html' else ({'tr','en','es','ar'} if page=='365-okuma.html' else {'tr','en'})
     assert local==locale_codes-direct, page
     assert 'https://islamglobal.pages.dev/lang/' not in body,page
 assert 'https://islamglobal.pages.dev/lang/' not in js
@@ -152,3 +152,15 @@ assert len(Page(english).ids)==len(set(Page(english).ids))
 assert '33.6 · Inheritance' in english and '28.6 · Distinguishing waswas and OCD' in english
 assert 'href="/akademi-en"' in academy
 print('English academy: 44 area IDs, 418 topic IDs and noindex retained; translation awaits review.')
+
+# Localized reading plans preserve every verse link and day.
+original_plan=(site/'365-okuma.html').read_text(encoding='utf-8')
+for code in ('en','es','ar'):
+    localized=(site/f'365-okuma-{code}.html').read_text(encoding='utf-8')
+    assert f'lang="{code}" dir="'+('rtl' if code=='ar' else 'ltr')+'"' in localized
+    assert 'noindex,follow' in localized
+    assert re.findall(r'data-day="(\d+)"',localized)==re.findall(r'data-day="(\d+)"',original_plan)
+    assert re.findall(r'href="(https://quran\.com/[^"]+)"',localized)==re.findall(r'href="(https://quran\.com/[^"]+)"',original_plan)
+    assert len(re.findall(r'<a lang="[^"]+"',localized))==33
+    assert len(Page(localized).ids)==len(set(Page(localized).ids))
+print('Three localized 365-day reading plans preserve source URLs, day IDs and noindex.')
