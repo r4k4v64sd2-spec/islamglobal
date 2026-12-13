@@ -224,7 +224,7 @@
         "İtfa",
         "Peg"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.ethena.fi/",
       "quality_status": "pending"
     },
     {
@@ -288,7 +288,7 @@
         "Akıllı sözleşmeler",
         "Köprü güvenliği"
       ],
-      "official_docs": null,
+      "official_docs": "https://www.near.org/blog/near-protocol-economics",
       "quality_status": "pending"
     },
     {
@@ -384,7 +384,7 @@
         "Peg ve likidite",
         "İtfa"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.ripple.com/products/stablecoin/overview/token-addresses",
       "quality_status": "pending"
     },
     {
@@ -464,7 +464,7 @@
         "Peg ve likidite",
         "İtfa ve saklama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.paxos.com/guides/stablecoin/pyusd/mainnet",
       "quality_status": "pending"
     },
     {
