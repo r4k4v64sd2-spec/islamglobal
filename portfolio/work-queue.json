@@ -197,6 +197,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/23",
           "commit": "8f860d1a2b690e9bc6df9e73a3e6d3b26d97db4d333e3295f64ebbfc1c4022e9",
           "detail": "150 evidence records; six primary-doc reviews, nine configured addresses matched issuer docs. No identity_verified flag set. CI success"
+        },
+        {
+          "date": "2026-12-13",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/23",
+          "commit": "3914b05c1affe885c1e79cba16773534625b2b2df4ecb9e8ba923c585d0dd269",
+          "detail": "Seven additional primary-document reviews (XRP, ADA, AVAX, TRX, XMR, DOGE, HYPE); 13/150 reviewed, 137 pending. Both files read back from exact head; 150 records preserved, no identity or market verification flag lifted. CI at observation: [{\"id\":49055633525,\"status\":\"completed\",\"conclusion\":\"success\"}]. No live-chain, full profile or production closure."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/14",
