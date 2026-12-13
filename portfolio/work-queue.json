@@ -399,6 +399,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49007230764",
           "commit": "69ba02eaa4bdb5c195a726769cd516044f8579a96d350d3ea8b8445d6debe57e",
           "detail": "Exact head 3/3 CI successful (49007230764, 49007230773, 49007230755). Assembled artifact 16631170351: independent SHA-256 5/5, 86 HTML pages, 31 guides, 40 recovered files, zero missing local dependencies and parity errors. 93/93 browser guide checks, 33 Quran index routes, 31 guide routes, 5 asset routes and six HTTP contracts passed in CI. Existing Cloudflare production 3a7a3868 and preview 6134a66f unchanged; full content translation, qualified review/licenses and exact hosted preview/production/rollback remain pending. This is verified technical checkpoint evidence, not release approval or full GW-040 closure."
+        },
+        {
+          "date": "2026-12-13",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49053648394",
+          "commit": "af1cba35208b0eb7fe0ca0b78ad7b300bb51f0d70eb517b2937713dea7df2e11",
+          "detail": "33 listening interfaces (Turkish original plus 32 localized drafts), exact-head CI successful: 49053648378, 49053648384, 49053648394. Interface/source language distinguished; 11 existing source editions, no claim of 33-language audio or full lesson translations. Browser localized UI tests block media network for deterministic UI checks. Qualified review and hosted preview/production acceptance remain pending. English academy catalog later committed at d1c517bd6f99eafd5a46d79d72b52f03c9a5cb565e9a0fe3df90d6f5cbaccf92: 44 areas and 418 draft English headings with original ID parity; CI not yet accepted."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
