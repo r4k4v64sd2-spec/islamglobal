@@ -82,6 +82,26 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }
   return {locales:32,media:'network blocked for deterministic UI validation; no playback claim'};
  });
+
+ await check(engine+' English academy translated topic search',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const page=await ctx.newPage();await go(page,'/locale?lang=en');
+   await page.waitForFunction(()=>!document.getElementById('locale-picker').disabled);
+   assert.equal(await page.locator('#locale-academy').getAttribute('href'),'/akademi-en');
+   await page.locator('#locale-academy').click();
+   assert.equal(await page.locator('html').getAttribute('lang'),'en');
+   assert.equal(await page.locator('.area').count(),44);
+   assert.equal(await page.locator('.area ol li').count(),418);
+   await page.locator('#search').fill('inheritance');
+   assert(await page.locator('#a33 li').filter({hasText:'33.6 · Inheritance'}).isVisible());
+   assert((await page.locator('#results').textContent()).includes('topic headings shown.'));
+   await page.locator('#search').fill('zzzz-no-such-topic');assert(await page.locator('#ig-no-results').isVisible());
+   await page.locator('#ig-clear-search').click();assert(!(await page.locator('#ig-no-results').isVisible()));
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  }finally{await ctx.close()}
+  return {areas:44,topics:418,scope:'draft translated catalog'};
+ });
  await check(engine+' next unread actual scroll and focus',async()=>{
   // A fresh context isolates this check from prior navigations and route interception.
   // WebKit may expose a cached HTTP 304 on a repeated navigation; keep go() strict.

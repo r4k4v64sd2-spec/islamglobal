@@ -139,3 +139,16 @@ for page in ('gelistirme.html','istatistik.html','kaynaklar.html','privacy.html'
     assert all(b <= a + 1 for a,b in zip(levels, levels[1:])), page
     assert 'content="noindex,follow"' in body, page
 print('Supporting page heading hierarchy: five pages passed; noindex preserved.')
+
+# English academy is an inventory translation, not an approved lesson translation.
+english=(site/'akademi-en.html').read_text(encoding='utf-8')
+assert 'lang="en" dir="ltr"' in english and 'noindex,follow' in english
+assert 'not completed lessons or scholarly approval' in english
+assert re.findall(r'<details class="area" id="(a\d+)">',english)==re.findall(r'<details class="area" id="(a\d+)">',academy)
+assert re.findall(r'<li>(\d+\.\d+) · ',english)==re.findall(r'<li>(\d+\.\d+) · ',academy)
+assert len(re.findall(r'<li>\d+\.\d+ · ',english))==418
+assert len(re.findall(r'<a lang="[^"]+"',english))==33
+assert len(Page(english).ids)==len(set(Page(english).ids))
+assert '33.6 · Inheritance' in english and '28.6 · Distinguishing waswas and OCD' in english
+assert 'href="/akademi-en"' in academy
+print('English academy: 44 area IDs, 418 topic IDs and noindex retained; translation awaits review.')
