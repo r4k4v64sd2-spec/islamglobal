@@ -115,7 +115,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('a[href="/365-okuma-en"]').first().click();
    await tab.locator('input[data-day="1"]').check();
    assert((await tab.locator('#progress').textContent()).includes('1 / 365 days marked'));
-   for(const [code,dir,word] of [['es','ltr','días marcados'],['ar','rtl','تم تحديد'],['fr','ltr','jours cochés'],['de','ltr','Tage markiert'],['pt','ltr','dias assinalados'],["ru","ltr","дней отмечено"],["zh-Hans","ltr","天已标记"],["zh-Hant","ltr","天已標記"],["hi","ltr","दिन चिह्नित"],["bn","ltr","দিন চিহ্নিত"],["ur","rtl","دن نشان زد"],["id","ltr","hari ditandai"],["ms","ltr","hari ditanda"],["fil","ltr","araw na minarkahan"],["ja","ltr","日分を記録済み"],["ko","ltr","일 기록됨"]]){
+   for(const [code,dir,word] of [['es','ltr','días marcados'],['ar','rtl','تم تحديد'],['fr','ltr','jours cochés'],['de','ltr','Tage markiert'],['pt','ltr','dias assinalados'],["ru","ltr","дней отмечено"],["zh-Hans","ltr","天已标记"],["zh-Hant","ltr","天已標記"],["hi","ltr","दिन चिह्नित"],["bn","ltr","দিন চিহ্নিত"],["ur","rtl","دن نشان زد"],["id","ltr","hari ditandai"],["ms","ltr","hari ditanda"],["fil","ltr","araw na minarkahan"],["ja","ltr","日分を記録済み"],["ko","ltr","일 기록됨"],["it","ltr","giorni contrassegnati"]]){
     await go(tab,'/365-okuma-'+code);
     assert.equal(await tab.locator('html').getAttribute('lang'),code);
     assert.equal(await tab.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);
@@ -126,7 +126,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert(await tab.locator('.day').filter({has:tab.locator('input[data-day="2"]')}).evaluate(n=>document.activeElement===n));
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    }
-   return {languages:17,days:365,localProgress:true};
+   return {languages:18,days:365,localProgress:true};
   }finally{await ctx.close()}
  });
  await check(engine+' next unread actual scroll and focus',async()=>{
