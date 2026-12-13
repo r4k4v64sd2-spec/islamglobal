@@ -56,8 +56,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
  });
  await check(engine+' locale unavailable fallback',async()=>{const pattern='**/locales/navigation.json';await page.route(pattern,r=>r.abort());try{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.getElementById('locale-status')?.textContent.includes('Reload to retry'));assert.equal(await page.locator('#locale-picker').inputValue(),'en');assert.equal(await page.locator('#locale-picker').isDisabled(),true);assert.equal(await page.locator('html').getAttribute('lang'),'en');assert.equal(await page.locator('#locale-quran-title').textContent(),'Quran');assert.equal(await page.locator('#locale-quran').getAttribute('href'),'/kuran');}finally{await page.unroute(pattern)}await page.reload();await page.waitForFunction(()=>document.documentElement.lang==='ar'&&!document.getElementById('locale-picker').disabled);return {failure:'English fallback',recovered:'Arabic navigation'}});
 
- await check(engine+' nineteen localized listening routes',async()=>{
-  for(const [code,dir,edition] of [['fr','ltr','french_rashid'],['pt','ltr','portuguese_nasr'],['fa','rtl','persian_ih'],['nl','ltr','dutch_center'],["vi","ltr","vietnamese_rwwad"],["so","ltr","somali_yacob"],["fil","ltr","tagalog_rwwad"],["ta","ltr","tamil_omar_brief"],["de","ltr","english_rwwad"],["ru","ltr","english_rwwad"],["id","ltr","english_rwwad"],["ms","ltr","english_rwwad"],["ur","rtl","english_rwwad"],["hi","ltr","english_rwwad"],["bn","ltr","english_rwwad"],["zh-Hans","ltr","english_rwwad"],["zh-Hant","ltr","english_rwwad"],["ja","ltr","english_rwwad"],["ko","ltr","english_rwwad"]]){
+ await check(engine+' twenty-five localized listening routes',async()=>{
+  for(const [code,dir,edition] of [['fr','ltr','french_rashid'],['pt','ltr','portuguese_nasr'],['fa','rtl','persian_ih'],['nl','ltr','dutch_center'],["vi","ltr","vietnamese_rwwad"],["so","ltr","somali_yacob"],["fil","ltr","tagalog_rwwad"],["ta","ltr","tamil_omar_brief"],["de","ltr","english_rwwad"],["ru","ltr","english_rwwad"],["id","ltr","english_rwwad"],["ms","ltr","english_rwwad"],["ur","rtl","english_rwwad"],["hi","ltr","english_rwwad"],["bn","ltr","english_rwwad"],["zh-Hans","ltr","english_rwwad"],["zh-Hant","ltr","english_rwwad"],["ja","ltr","english_rwwad"],["ko","ltr","english_rwwad"],["en","ltr","english_rwwad"],["es","ltr","english_rwwad"],["ar","rtl","english_rwwad"],["it","ltr","english_rwwad"],["pl","ltr","english_rwwad"],["uk","ltr","english_rwwad"]]){
    const audioContext=await browser.newContext(contextOptions);
    try{
     const tab=await audioContext.newPage();
@@ -80,7 +80,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    } finally {await audioContext.close()}
   }
-  return {locales:19,media:'network blocked for deterministic UI validation; no playback claim'};
+  return {locales:25,media:'network blocked for deterministic UI validation; no playback claim'};
  });
  await check(engine+' next unread actual scroll and focus',async()=>{
   // A fresh context isolates this check from prior navigations and route interception.
