@@ -320,9 +320,12 @@
       "id": "usdeglobal",
       "market_id_candidate": "ethena-usde",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Ethena describes USDe as its synthetic dollar, distinct from sUSDe. This is a protocol-description review, not a reserve, peg or contract-address verification.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.ethena.fi/",
+        "https://docs.ethena.fi/resources/usde-terms-and-conditions"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -333,7 +336,7 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-14"
     },
     {
       "id": "xlmglobal",
@@ -385,14 +388,17 @@
       "id": "nearglobal",
       "market_id_candidate": "near",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "NEAR is the native token used in NEAR Protocol for network fees and proof-of-stake participation. No token-contract or live-state verification is claimed.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.near.org/blog/near-protocol-economics",
+        "https://www.near.org/blog/evolving-near-tokenomics"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-14"
     },
     {
       "id": "ltcglobal",
@@ -512,18 +518,42 @@
       "id": "rlusdglobal",
       "market_id_candidate": "ripple-usd",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
-      "contract_matches": [],
-      "remaining_configured_networks": [
-        "ethereum",
-        "base",
-        "optimistic-ethereum"
+      "identity_statement": "RLUSD is a Ripple-issued USD-backed stablecoin; the issuer distinguishes XRPL issuer identity from EVM proxy contracts. Three configured EVM addresses match the published list; live verification remains pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.ripple.com/products/stablecoin/overview/token-addresses",
+        "https://docs.ripple.com/products/stablecoin/overview/rlusd"
       ],
+      "contract_matches": [
+        {
+          "network": "ethereum",
+          "source_address": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+          "configured_address": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+          "comparison": "matches_published_document",
+          "source_url": "https://docs.ripple.com/products/stablecoin/overview/token-addresses",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "base",
+          "source_address": "0x8d58c0c60b8d6b88fa98b291a646db34d0f98258",
+          "configured_address": "0x8d58c0c60b8d6b88fa98b291a646db34d0f98258",
+          "comparison": "matches_published_document",
+          "source_url": "https://docs.ripple.com/products/stablecoin/overview/token-addresses",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "optimistic-ethereum",
+          "source_address": "0x8d58c0c60b8d6b88fa98b291a646db34d0f98258",
+          "configured_address": "0x8d58c0c60b8d6b88fa98b291a646db34d0f98258",
+          "comparison": "matches_published_document",
+          "source_url": "https://docs.ripple.com/products/stablecoin/overview/token-addresses",
+          "live_chain_verification": "pending"
+        }
+      ],
+      "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-14"
     },
     {
       "id": "suiglobal",
@@ -603,19 +633,37 @@
       "id": "pyusdglobal",
       "market_id_candidate": "paypal-usd",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
-      "contract_matches": [],
+      "identity_statement": "PayPal USD (PYUSD) is a USD-denominated stablecoin issued by Paxos. Ethereum and Solana candidate addresses match the issuer's main-network documentation; remaining networks and live state are not verified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.paxos.com/guides/stablecoin/pyusd/mainnet",
+        "https://docs.paxos.com/guides/stablecoin/pyusd"
+      ],
+      "contract_matches": [
+        {
+          "network": "ethereum",
+          "source_address": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
+          "configured_address": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+          "comparison": "matches_published_document",
+          "source_url": "https://docs.paxos.com/guides/stablecoin/pyusd/mainnet",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "solana",
+          "source_address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+          "configured_address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+          "comparison": "matches_published_document",
+          "source_url": "https://docs.paxos.com/guides/stablecoin/pyusd/mainnet",
+          "live_chain_verification": "pending"
+        }
+      ],
       "remaining_configured_networks": [
-        "ethereum",
         "arbitrum-one",
-        "polygon-pos",
-        "solana"
+        "polygon-pos"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": "2026-12-14"
     },
     {
       "id": "hbarglobal",
