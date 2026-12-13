@@ -250,6 +250,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22",
           "commit": "24355dbfd7c46b9ee1c358e99578a4af7e1a6ebf17b9da2093f65181b9c44d50",
           "detail": "Structural release evidence validator, seven tests, controlled curriculum growth; portfolio CI passed. No security or scholarly certification, no deployment."
+        },
+        {
+          "type": "verified_review_artifact",
+          "date": "2026-12-13",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49055993324",
+          "commit": "cc7a7ccfb37d994509cec678cc170f7d0ca513a3a81d5073e6be2461f408b21b",
+          "detail": "PR #22 synchronized with main snapshot ded6e6361c1bfed2f389219b97a0a682896a1ee3b862f66dc9cf66814e946edf after verifying disjoint changes; GitHub mergeable=true. Exact-head quality CI passed (job 150896073042): 13/13 regression tests, 257 task records, 7500 planned module checks, content structure checks. Added six regression cases for malformed HTTPS links, missing states, wrong child parent, dependency/child deadlock, empty topics and incorrect area IDs. Production checks skipped by PR workflow; no human/license review, rollback or production approval. No task closure."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
