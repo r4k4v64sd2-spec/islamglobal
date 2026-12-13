@@ -246,20 +246,56 @@
       "id": "linkglobal",
       "market_id_candidate": "chainlink",
       "market_id_verified": false,
-      "identity_statement": "LINK is the Chainlink network token; Ethereum LINK implements ERC-677, which extends ERC-20. The network-specific contracts remain to be compared against the candidate configuration.",
+      "identity_statement": "LINK is the Chainlink network token; five configured network addresses match published documentation. Polygon remains unresolved: the candidate differs from the official ERC-677 LINK address; bridged LINK is a distinct representation. No live-chain validation.",
       "primary_source_review": "document_reviewed",
       "sources": [
         "https://docs.chain.link/getting-started/conceptual-overview",
         "https://docs.chain.link/resources/link-token-contracts"
       ],
-      "contract_matches": [],
+      "contract_matches": [
+        {
+          "network": "ethereum",
+          "source_address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+          "configured_address": "0x514910771af9ca656af840dff83e8264ecf986ca",
+          "comparison": "matches_published_document",
+          "source_url": "https://docs.chain.link/resources/link-token-contracts",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "base",
+          "source_address": "0x88Fb150BDc53A65fe94Dea0c9BA0a6dAf8C6e196",
+          "configured_address": "0x88fb150bdc53a65fe94dea0c9ba0a6daf8c6e196",
+          "comparison": "matches_published_document",
+          "source_url": "https://docs.chain.link/resources/link-token-contracts",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "arbitrum-one",
+          "source_address": "0xf97f4df75117a78c1A5a0DBb814Af92458539FB4",
+          "configured_address": "0xf97f4df75117a78c1a5a0dbb814af92458539fb4",
+          "comparison": "matches_published_document",
+          "source_url": "https://docs.chain.link/resources/link-token-contracts",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "optimistic-ethereum",
+          "source_address": "0x350a791Bfc2C21F9Ed5d10980Dad2e2638ffa7f6",
+          "configured_address": "0x350a791bfc2c21f9ed5d10980dad2e2638ffa7f6",
+          "comparison": "matches_published_document",
+          "source_url": "https://docs.chain.link/resources/link-token-contracts",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "solana",
+          "source_address": "LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L",
+          "configured_address": "LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L",
+          "comparison": "matches_published_document",
+          "source_url": "https://docs.chain.link/resources/link-token-contracts",
+          "live_chain_verification": "pending"
+        }
+      ],
       "remaining_configured_networks": [
-        "ethereum",
-        "base",
-        "arbitrum-one",
-        "optimistic-ethereum",
-        "polygon-pos",
-        "solana"
+        "polygon-pos"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
@@ -377,19 +413,54 @@
       "id": "uniglobal",
       "market_id_candidate": "uniswap",
       "market_id_verified": false,
-      "identity_statement": "UNI is the ERC-20 governance token of the Uniswap protocol. Bridged UNI deployments must be checked separately against each configured network.",
+      "identity_statement": "UNI is the ERC-20 governance token of the Uniswap protocol. Five configured network addresses match the published mainnet and bridged-token documentation; live-chain verification remains pending.",
       "primary_source_review": "document_reviewed",
       "sources": [
         "https://developers.uniswap.org/docs/ecosystem/governance/uni"
       ],
-      "contract_matches": [],
-      "remaining_configured_networks": [
-        "ethereum",
-        "base",
-        "arbitrum-one",
-        "optimistic-ethereum",
-        "polygon-pos"
+      "contract_matches": [
+        {
+          "network": "ethereum",
+          "source_address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "configured_address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.uniswap.org/docs/ecosystem/governance/uni",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "base",
+          "source_address": "0xc3De830EA07524a0761646a6a4e4be0e114a3C83",
+          "configured_address": "0xc3de830ea07524a0761646a6a4e4be0e114a3c83",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.uniswap.org/docs/ecosystem/governance/uni",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "arbitrum-one",
+          "source_address": "0xFa7F8980b0f1E64A2062791cc3b0871572f1F7f0",
+          "configured_address": "0xfa7f8980b0f1e64a2062791cc3b0871572f1f7f0",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.uniswap.org/docs/ecosystem/governance/uni",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "optimistic-ethereum",
+          "source_address": "0x6fd9d7AD17242c41f7131d257212c54A0e816691",
+          "configured_address": "0x6fd9d7ad17242c41f7131d257212c54a0e816691",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.uniswap.org/docs/ecosystem/governance/uni",
+          "live_chain_verification": "pending"
+        },
+        {
+          "network": "polygon-pos",
+          "source_address": "0x06e8bdE95BE4ce5cB1134BD47aD18a79fFB35822",
+          "configured_address": "0x06e8bde95be4ce5cb1134bd47ad18a79ffb35822",
+          "comparison": "matches_published_document",
+          "source_url": "https://developers.uniswap.org/docs/ecosystem/governance/uni",
+          "live_chain_verification": "pending"
+        }
       ],
+      "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
       "checked_at": "2026-12-14"
@@ -583,6 +654,7 @@
       "identity_statement": "TAO is the native Bittensor token, distinct from subnet ALPHA tokens; the smallest unit is RAO.",
       "primary_source_review": "document_reviewed",
       "sources": [
+        "https://www.bittensor.com/docs/concepts/network",
         "https://learnbittensor.org/concepts/tokenomics/tao"
       ],
       "contract_matches": [],
