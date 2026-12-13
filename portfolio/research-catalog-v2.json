@@ -192,7 +192,7 @@
         "Entegrasyon doğrulama",
         "Güvenlik"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.chain.link/getting-started/conceptual-overview",
       "quality_status": "pending"
     },
     {
@@ -320,7 +320,7 @@
         "Ücret ve gelir",
         "Akıllı sözleşme riskleri"
       ],
-      "official_docs": null,
+      "official_docs": "https://developers.uniswap.org/docs/ecosystem/governance/uni",
       "quality_status": "pending"
     },
     {
@@ -480,7 +480,7 @@
         "Consensus Service",
         "Token Service"
       ],
-      "official_docs": null,
+      "official_docs": "https://hedera.com/learning/how-hedera-works/",
       "quality_status": "pending"
     },
     {
@@ -512,7 +512,7 @@
         "Yuma konsensüsü / Yuma consensus",
         "Teşvikler ve gerçek hizmet talebi / Demand"
       ],
-      "official_docs": null,
+      "official_docs": "https://learnbittensor.org/concepts/tokenomics/tao",
       "quality_status": "pending"
     },
     {
