@@ -93,11 +93,16 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.equal(await page.locator('html').getAttribute('lang'),'en');
    assert.equal(await page.locator('.area').count(),44);
    assert.equal(await page.locator('.area ol li').count(),418);
+   await page.waitForFunction(()=>!document.getElementById('search').disabled&&typeof document.getElementById('search').oninput==='function');
    await page.locator('#search').fill('inheritance');
-   assert(await page.locator('#a33 li').filter({hasText:'33.6 · Inheritance'}).isVisible());
+   const inheritance=page.locator('#a33 li').filter({hasText:'33.6 · Inheritance'});
+   await inheritance.waitFor({state:'visible'});
+   assert(await inheritance.isVisible());
+   assert(await page.locator('#a33').evaluate(n=>n.open));
+   assert(await page.locator('.area ol li:visible').count()<418);
    assert((await page.locator('#results').textContent()).includes('topic headings shown.'));
-   await page.locator('#search').fill('zzzz-no-such-topic');assert(await page.locator('#ig-no-results').isVisible());
-   await page.locator('#ig-clear-search').click();assert(!(await page.locator('#ig-no-results').isVisible()));
+   await page.locator('#search').fill('zzzz-no-such-topic');await page.locator('#ig-no-results').waitFor({state:'visible'});assert.equal(await page.locator('.area:visible').count(),0);
+   await page.locator('#ig-clear-search').click();await page.locator('#ig-no-results').waitFor({state:'hidden'});assert.equal(await page.locator('.area').evaluateAll(nodes=>nodes.filter(n=>!n.hidden).length),44);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   }finally{await ctx.close()}
   return {areas:44,topics:418,scope:'draft translated catalog'};
