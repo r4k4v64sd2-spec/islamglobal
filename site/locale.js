@@ -7,7 +7,7 @@ document.getElementById('locale-listen').href=({fr:'/dinle-fr',pt:'/dinle-pt',fa
 document.getElementById('locale-quran').href=readRoute||'/kuran';
 document.getElementById('locale-quran-language').hidden=Boolean(readRoute);
 // Clearly identify links that leave the selected interface language.
-const planCodes=new Set(['tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur','id','ms','fil','ja','ko','it']);
+const planCodes=new Set(readRoutes.keys());
 const link=(id,label,path,target)=>{const el=document.getElementById(id);el.href=path;el.hreflang=target;el.textContent=label+(target===v.code?'':' · '+v.labels.fallback);};
 link('locale-home',v.labels.home,v.code==='en'?'/en':'/','en'===v.code?'en':'tr');
 link('locale-academy',v.labels.academy,v.code==='en'?'/akademi-en':'/akademi',v.code==='en'?'en':'tr');
