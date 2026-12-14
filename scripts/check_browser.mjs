@@ -107,8 +107,13 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert.equal(await tab.locator('#edition option').count(),11);
     assert.equal(await tab.locator('.ig-language a[lang]').count(),33);
     assert.equal(await tab.locator('meta[name="robots"]').getAttribute('content'),'noindex,follow');
-    await tab.locator('.skip').focus();await tab.keyboard.press('Enter');
-    assert(await tab.locator('main').evaluate(n=>document.activeElement===n));
+    await tab.locator('.skip').focus();
+    assert.equal(await tab.locator('.skip').evaluate(n=>document.activeElement===n),true,code+' skip link focus');
+    await tab.keyboard.press('Enter');
+    // Fragment navigation can complete after key dispatch. Require actual main focus,
+    // not a URL/hash alone; preserve the gate and identify the failing locale.
+    await tab.waitForFunction(()=>document.activeElement===document.querySelector('main'),null,{timeout:3000}).catch(e=>{throw new Error(code+' skip-to-main focus did not settle: '+e.message)});
+    assert.equal(await tab.locator('main').evaluate(n=>document.activeElement===n),true,code+' main focus');
     await tab.locator('#ayah').fill('8');await tab.locator('#ayah').press('Tab');
     const msg=tab.locator('#audio-msg');await tab.waitForFunction(()=>document.getElementById('audio-msg').textContent===document.getElementById('audio-msg').dataset.invalid);
     assert.equal(await tab.locator('#audio').getAttribute('src'),null);
