@@ -11,7 +11,7 @@ from pathlib import Path
 from html import escape
 import shutil
 from recover_archived import PREVIEW_ORIGIN, recovery_items, LIMIT, inspect_guide, static_preview_candidate
-from check_legacy_locale_parity import problems, LOCALES, review_description_html, REVIEW_LINK_LABELS, review_link_direction
+from check_legacy_locale_parity import problems, LOCALES, review_description_html, REVIEW_LINK_LABELS, review_link_direction, index_routes
 from release_dependencies import audit
 
 def read_record(root, record, expected):
@@ -75,6 +75,22 @@ def add_review_guide_links(html, codes):
     return html
 
 
+def protected_index_hashes(root, names):
+    """Hash existing Quran index files; this proves byte integrity, not textual authenticity."""
+    result = {}
+    for name in names:
+        p = root / name
+        if not p.is_file() or p.is_symlink() or not p.resolve().is_relative_to(root.resolve()):
+            raise ValueError("Missing or unsafe Quran index: " + name)
+        result[name] = hashlib.sha256(p.read_bytes()).hexdigest()
+    return result
+
+
+def verify_protected_indexes(root, expected):
+    if protected_index_hashes(root, expected) != expected:
+        raise ValueError("Quran index bytes changed during review assembly")
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--artifact", type=Path, required=True)
@@ -85,6 +101,9 @@ def main():
     artifact = args.artifact.resolve()
     if out.exists() or out.is_relative_to(source) or source.is_relative_to(out) or out.is_relative_to(artifact) or artifact.is_relative_to(out):
         raise SystemExit("Output must be a new isolated directory")
+    locales = json.loads(LOCALES.read_text(encoding="utf-8"))["locales"]
+    names = ["kuran.json"] + [route.lstrip("/") + ".html" for route in index_routes(locales).values()]
+    protected = protected_index_hashes(source, names)
     files = collect(artifact)
     shutil.copytree(source, out)
     for name, raw in files.items():
@@ -93,15 +112,18 @@ def main():
             raise ValueError("Refuse to replace existing source: " + name)
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(raw)
-    locales = json.loads(LOCALES.read_text(encoding="utf-8"))["locales"]
     errors = problems(out, locales)
     if not errors:
         directory = out / "languages.html"
         codes = [locale["code"] for locale in locales if locale["code"] not in ("tr", "en")]
         directory.write_text(add_review_guide_links(directory.read_text(encoding="utf-8"), codes), encoding="utf-8")
+    verify_protected_indexes(source, protected)
+    verify_protected_indexes(out, protected)
     dependencies = audit(out)
     report = {"replayed_files": len(files), "guide_files": sum(n.startswith("lang/") for n in files),
               "parity_errors": errors, "dependencies": dependencies,
+              "protected_quran_index_sha256": protected,
+              "integrity_scope": "Byte preservation only; no Quran text authenticity, license, or expert approval certified",
               "review_required": True, "production_ready": False}
     print(json.dumps(report, indent=2, ensure_ascii=False))
     return 1 if errors or not dependencies["standalone_references_complete"] else 0
