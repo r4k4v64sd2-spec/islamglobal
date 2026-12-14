@@ -15,3 +15,19 @@ assert sum(d["verses"] for d in days)==6236
 assert len(m)==30
 for x in m: assert 1<=x["from"]<=x["to"]<=q[x["surah"]-1]["verses"]
 print("Content structure checks passed (not scholarly validation).")
+
+# KUR-01: verify every juz boundary and complete ordered coverage.
+juz=read("juz-index.json")
+assert [r["number"] for r in juz["juz"]]==list(range(1,31))
+assert juz["ayah_total"]==len(expected)==6236
+cursor=0
+for r in juz["juz"]:
+    assert r["verses"]>0
+    start=tuple(map(int,r["start"].split(":")))
+    end=tuple(map(int,r["end"].split(":")))
+    assert expected[cursor]==start
+    cursor+=r["verses"]
+    assert expected[cursor-1]==end
+    assert r["url"]==f'https://quran.com/juz/{r["number"]}'
+assert cursor==len(expected)
+assert all(f'href="{r["url"]}"' in (s/"kuran.html").read_text(encoding="utf-8") for r in juz["juz"])
