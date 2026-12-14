@@ -139,5 +139,33 @@ class ProtectedIndexTest(unittest.TestCase):
                 protected_index_hashes(root, ["kuran.json"])
 
 
+
+class MediaMarkupTest(unittest.TestCase):
+    def test_real_markup_and_boolean_attribute_semantics(self):
+        from assemble_review_candidate import audit_media_markup
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "safe.html").write_text('<audio controls></audio><video controls></video><!-- <audio autoplay> -->', encoding="utf-8")
+            self.assertEqual(audit_media_markup(root)["autoplay_attributes"], [])
+            (root / "unsafe.html").write_text('<AUDIO AUTOPLAY="false"></AUDIO>\n<video autoplay></video>', encoding="utf-8")
+            result = audit_media_markup(root)
+            self.assertEqual(result["pages_checked"], 2)
+            self.assertEqual(result["autoplay_attributes"], [
+                {"file": "unsafe.html", "tag": "audio", "line": 1},
+                {"file": "unsafe.html", "tag": "video", "line": 2},
+            ])
+
+    def test_empty_tree_and_symlink_are_not_a_pass(self):
+        from assemble_review_candidate import audit_media_markup
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            with self.assertRaisesRegex(ValueError, "No HTML"):
+                audit_media_markup(root)
+            (root / "asset").write_text("<audio controls></audio>", encoding="utf-8")
+            (root / "linked.html").symlink_to(root / "asset")
+            with self.assertRaisesRegex(ValueError, "unsafe HTML"):
+                audit_media_markup(root)
+
+
 if __name__ == "__main__":
     unittest.main()
