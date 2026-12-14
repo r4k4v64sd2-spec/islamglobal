@@ -169,3 +169,37 @@ for code in ('en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','u
     assert [a['lang'] for a in selector if a.get('aria-current')=='page']==[code], code
     assert 'href="/365-okuma-'+code+'"' in (site/f'kuran-{code}.html').read_text(encoding='utf-8'), code
 print('Eighteen localized 365-day reading plans preserve source URLs, day IDs, navigation and noindex.')
+
+
+# All additional reading interfaces must preserve the exact same canonical day and verse sequence.
+extra=json.loads((site/'locales/reading-extra.json').read_text(encoding='utf-8'))
+existing={'tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur','id','ms','fil','ja','ko','it'}
+assert set(extra['locales'])==locale_codes-existing
+assert len(extra['keys'])==13 and len(set(extra['keys']))==13
+all_days=json.loads((site/'365-okuma.json').read_text(encoding='utf-8'))
+assert [d['day'] for d in all_days]==list(range(1,366))
+expected_verses=[(s['number'],n) for s in source for n in range(1,s['verses']+1)]
+actual_verses=[]
+for d in all_days:
+    assert d['verses']==sum(p['to']-p['from']+1 for p in d['parts'])
+    for p in d['parts']:
+        actual_verses.extend((p['surah'],n) for n in range(p['from'],p['to']+1))
+assert actual_verses==expected_verses and len(actual_verses)==6236
+canonical_urls=[p['url'] for d in all_days for p in d['parts']]
+for code,values in extra['locales'].items():
+    assert len(values)==len(extra['keys']) and all(isinstance(v,str) and v.strip() for v in values)
+    labels=dict(zip(extra['keys'],values))
+    assert labels['progress'].count('{n}')==1 and labels['target'].count('{day}')==1
+    body=(site/f'365-okuma-{code}.html').read_text(encoding='utf-8')
+    parsed=QuranPage(body)
+    assert parsed.root.get('lang')==code and parsed.root.get('dir')==('rtl' if code=='fa' else 'ltr')
+    assert 'noindex,follow' in body and len(Page(body).ids)==len(set(Page(body).ids))
+    assert list(map(int,re.findall(r'data-day="(\d+)"',body)))==list(range(1,366))
+    assert re.findall(r'href="(https://quran\.com/[^"]+)"',body)==canonical_urls
+    assert len(parsed.languages)==33
+    assert {v['lang']:v['href'] for v in parsed.languages}=={c:('/365-okuma' if c=='tr' else '/365-okuma-'+c) for c in locale_codes}
+    assert [v['lang'] for v in parsed.languages if v.get('aria-current')=='page']==[code]
+    assert parsed.main.get('id')=='main' and parsed.main.get('tabindex')=='-1'
+    assert all('id="'+i+'"' in body for i in ('progress','reading-meter','reading-next','reading-target-status','reset','theme'))
+assert 'const planCodes=new Set(readRoutes.keys());' in (site/'locale.js').read_text(encoding='utf-8')
+print('All 33 reading-plan routes now exist; 14 new interface drafts preserve 365 days, 6236 numbered verses and 472 source links. Linguistic review remains pending.')
