@@ -35,3 +35,31 @@
 .ig-v4 .v4-dua-ar{font-size:clamp(24px,5vw,32px);line-height:1.8}
 .ig-v4 .v4-dua a{color:var(--ink);text-decoration:underline}
 .ig-v4 .v4-learning-return :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* Flagship refinement: quiet reading typography and robust narrow-screen navigation. */
+.ig-v4 .v4-lead{line-height:1.7;font-size:clamp(16px,1.55vw,19px)}
+.ig-v4 .v4-card h3{font-size:17px;line-height:1.4}
+.ig-v4 .v4-card p{font-size:14px;line-height:1.55}
+.ig-v4 .v4-card>div{min-width:0;overflow-wrap:anywhere}
+.ig-v4 .v4-card{min-height:112px}
+.ig-v4 .ig-shelf-intro,.ig-v4 .ig-entry span:not(.ig-arrow){font-size:14px;line-height:1.6}
+.ig-v4 .ig-shelf{min-width:0;overflow-wrap:anywhere;padding:20px}
+.ig-v4 .v4-outline{white-space:normal;max-width:100%;overflow-wrap:anywhere}
+.ig-v4 .v4-learning-return{border-inline-start:3px solid #54836a}
+.ig-v4 #home-reading-count{font-weight:700;font-variant-numeric:tabular-nums}
+.ig-v4 .v4-dua summary{display:list-item;padding-block:10px;text-underline-offset:4px}
+.ig-v4 .v4-dua-ar{text-align:start}
+.ig-v4 .v4-top .ig-language .ig-panel{z-index:60;max-height:min(60vh,420px);overscroll-behavior:contain}
+.ig-v4 .footer a{display:inline-block;padding:8px 2px;text-underline-offset:3px;text-decoration:underline}
+@media(max-width:760px){
+ .ig-v4 .v4-hero{padding-block:28px}
+ .ig-v4 .v4-card{min-height:94px;gap:12px;align-items:center;flex-wrap:nowrap;padding:14px}
+ .ig-v4 .v4-card h3{font-size:16px}
+ .ig-v4 .v4-card p{font-size:14px}
+ .ig-v4 .v4-cards{grid-template-columns:1fr}
+ .ig-v4 .v4-top .ig-language .ig-panel{position:fixed;inset-inline:14px;top:70px;width:auto;max-width:420px}
+ .ig-v4 .v4-top .ig-language .ig-panel a{min-height:44px}
+ .ig-v4 .footer a{min-height:44px;display:inline-flex;align-items:center}
+ .ig-v4 .v4-learning-return{margin-block:18px}
+}
+@media(prefers-reduced-motion:reduce){html:has(.ig-v4){scroll-behavior:auto}}
