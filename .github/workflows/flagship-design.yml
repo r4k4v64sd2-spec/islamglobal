@@ -64,6 +64,9 @@ on:
       - 'site/languages.html'
       - 'site/library.html'
       - 'site/library-search.js'
+      - 'site/en.html'
+      - 'site/research.html'
+      - 'site/research.js'
       - 'site/vesvese.html'
       - 'site/discover.html'
       - 'site/robots.txt'
@@ -104,6 +107,7 @@ jobs:
       - run: node scripts/check_audio_logic.mjs
       - run: node --check site/study.js
       - run: node --check site/library-search.js
+      - run: node --check site/research.js
       - run: node --check site/locale.js
       - name: Install pinned browser and accessibility tools
         run: |
