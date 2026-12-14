@@ -33,6 +33,31 @@ class SameOrigin(urllib.request.HTTPRedirectHandler):
             raise ValueError("cross-origin redirect refused")
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 
+def verify_identity_evidence(evidence, expected_ids):
+    records = evidence["records"]
+    assert len(records) == len(expected_ids) == 150
+    assert {r["id"] for r in records} == expected_ids
+    for r in records:
+        assert type(r["identity_verified"]) is bool
+        assert type(r["market_id_verified"]) is bool
+        assert r["primary_source_review"] in {"pending", "document_reviewed"}
+        gaps = []
+        if r["primary_source_review"] != "document_reviewed":
+            gaps.append("primary_document_review_pending")
+        if not r["identity_verified"]:
+            gaps.append("identity_verification_pending")
+        if not r["market_id_verified"]:
+            gaps.append("market_identifier_verification_pending")
+        if r["remaining_configured_networks"]:
+            gaps.append("configured_network_address_review_pending")
+        if any(m["live_chain_verification"] != "verified" for m in r["contract_matches"]):
+            gaps.append("live_chain_contract_verification_pending")
+        if r["publication_gate"] != "approved":
+            gaps.append("publication_review_pending")
+        assert r["verification_gaps"] == gaps, r["id"]
+        assert r["unverified_data"] is bool(gaps), r["id"]
+        assert r["missing_data_reason"] == ("; ".join(gaps) if gaps else None), r["id"]
+
 def validate():
     targets=json.loads((ROOT / "portfolio/target-sites.json").read_text(encoding="utf-8"))
     assets=targets["assets"]
@@ -62,6 +87,8 @@ def validate():
     assert len(shared)==targets.get("shared_homepages_verified",0)==targets["not_created"]
     assert {p["id"] for p in shared}=={a["requested_id"] for a in assets if a["publication"]=="not_created"}
     assert all(p["url"]=="https://global-research.kmh-intelligence.workers.dev/s/"+p["id"]+"/" for p in shared)
+    evidence=json.loads((ROOT / "portfolio/identity-evidence-v1.json").read_text(encoding="utf-8"))
+    verify_identity_evidence(evidence, {"btcglobal", "ethglobal"} | {a["requested_id"] for a in assets})
     q=Page()
     q.feed('<title>Example</title><div class="ig-language"><a lang="tr">TR</a></div><meta name="robots" content="noindex">')
     assert q.has_title and q.lang_menu_marker and q.langs=={"tr"} and q.noindex
