@@ -38,7 +38,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-02",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "live_chain_contract_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; live_chain_contract_verification_pending; publication_review_pending"
     },
     {
       "id": "bnbglobal",
@@ -55,7 +63,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "usdcglobal",
@@ -119,7 +135,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-02",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "live_chain_contract_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; live_chain_contract_verification_pending; publication_review_pending"
     },
     {
       "id": "xrpglobal",
@@ -134,7 +158,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "solglobal",
@@ -150,7 +181,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "trxglobal",
@@ -165,7 +203,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "hypeglobal",
@@ -180,7 +225,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "zecglobal",
@@ -195,7 +247,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "dogeglobal",
@@ -210,7 +269,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "leoglobal",
@@ -225,7 +291,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "xmrglobal",
@@ -240,7 +315,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "linkglobal",
@@ -299,7 +381,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-14",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "live_chain_contract_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; live_chain_contract_verification_pending; publication_review_pending"
     },
     {
       "id": "adaglobal",
@@ -314,7 +405,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "usdeglobal",
@@ -336,7 +434,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-14",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "xlmglobal",
@@ -351,7 +457,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "daiglobal",
@@ -366,7 +479,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "bchglobal",
@@ -382,7 +504,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "nearglobal",
@@ -398,7 +527,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-14",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "ltcglobal",
@@ -413,7 +549,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "uniglobal",
@@ -469,7 +612,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-14",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "live_chain_contract_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; live_chain_contract_verification_pending; publication_review_pending"
     },
     {
       "id": "ccglobal",
@@ -482,7 +633,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "avaxglobal",
@@ -497,7 +656,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "gramglobal",
@@ -512,7 +678,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "rlusdglobal",
@@ -553,7 +728,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-14",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "live_chain_contract_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; live_chain_contract_verification_pending; publication_review_pending"
     },
     {
       "id": "suiglobal",
@@ -569,7 +752,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-13"
+      "checked_at": "2026-12-13",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "xautglobal",
@@ -594,7 +784,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-02",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "live_chain_contract_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; live_chain_contract_verification_pending; publication_review_pending"
     },
     {
       "id": "usdgglobal",
@@ -611,7 +809,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "usd1global",
@@ -627,7 +834,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "pyusdglobal",
@@ -663,7 +879,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-14",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "live_chain_contract_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; live_chain_contract_verification_pending; publication_review_pending"
     },
     {
       "id": "hbarglobal",
@@ -678,7 +903,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-14",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "shibglobal",
@@ -693,7 +925,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "taoglobal",
@@ -709,7 +950,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-14",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "croglobal",
@@ -724,7 +972,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "okbglobal",
@@ -739,7 +996,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "qntglobal",
@@ -754,7 +1020,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "mglobal",
@@ -767,7 +1042,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "uglobal",
@@ -782,7 +1065,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "paxgglobal",
@@ -802,7 +1094,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-02",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "aaveglobal",
@@ -822,7 +1122,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "usddglobal",
@@ -837,7 +1146,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "enaglobal",
@@ -856,7 +1174,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "pepeglobal",
@@ -872,7 +1199,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "ondoglobal",
@@ -887,7 +1223,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "asterglobal",
@@ -900,7 +1245,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "pumpglobal",
@@ -915,7 +1268,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "jstglobal",
@@ -928,7 +1290,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "mntglobal",
@@ -943,7 +1313,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "skyglobal",
@@ -958,7 +1337,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "vvvglobal",
@@ -973,7 +1361,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "dotglobal",
@@ -986,7 +1383,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "icpglobal",
@@ -1002,7 +1407,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "bgbglobal",
@@ -1017,7 +1431,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "morphoglobal",
@@ -1034,7 +1457,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "wldglobal",
@@ -1050,7 +1482,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "etcglobal",
@@ -1063,7 +1504,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "pieverseglobal",
@@ -1078,7 +1527,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "nightglobal",
@@ -1091,7 +1549,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "zroglobal",
@@ -1110,7 +1576,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "kcsglobal",
@@ -1123,7 +1598,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "arbglobal",
@@ -1139,7 +1622,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "polglobal",
@@ -1155,7 +1647,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "jupglobal",
@@ -1170,7 +1671,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "gtglobal",
@@ -1185,7 +1695,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "algoglobal",
@@ -1198,7 +1717,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "kasglobal",
@@ -1211,7 +1738,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "litglobal",
@@ -1226,7 +1761,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "renderglobal",
@@ -1242,7 +1786,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "atomglobal",
@@ -1255,7 +1808,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "injglobal",
@@ -1271,7 +1832,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "xdcglobal",
@@ -1284,7 +1854,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "piglobal",
@@ -1297,7 +1875,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "stxglobal",
@@ -1310,7 +1896,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "cakeglobal",
@@ -1328,7 +1922,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "tusdglobal",
@@ -1343,7 +1946,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "币安人生global",
@@ -1356,7 +1968,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "dashglobal",
@@ -1369,7 +1989,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "filglobal",
@@ -1382,7 +2010,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "ethfiglobal",
@@ -1399,7 +2035,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "eurcglobal",
@@ -1417,7 +2062,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "flrglobal",
@@ -1430,7 +2084,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "stableglobal",
@@ -1443,7 +2105,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "vetglobal",
@@ -1456,7 +2126,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "nexoglobal",
@@ -1472,7 +2150,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "wlfiglobal",
@@ -1488,7 +2175,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "pythglobal",
@@ -1503,7 +2199,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "rayglobal",
@@ -1518,7 +2223,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "aptglobal",
@@ -1531,7 +2245,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "ffglobal",
@@ -1546,7 +2268,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "tiaglobal",
@@ -1559,7 +2290,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "aeroglobal",
@@ -1574,7 +2313,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "kiteglobal",
@@ -1589,7 +2337,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "fetglobal",
@@ -1604,7 +2361,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "bttglobal",
@@ -1619,7 +2385,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "seiglobal",
@@ -1632,7 +2407,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "bsvglobal",
@@ -1645,7 +2428,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "penguglobal",
@@ -1661,7 +2452,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "fdusdglobal",
@@ -1678,7 +2478,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "crvglobal",
@@ -1697,7 +2506,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "sunglobal",
@@ -1710,7 +2528,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "spxglobal",
@@ -1727,7 +2553,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "luncglobal",
@@ -1740,7 +2575,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "xtzglobal",
@@ -1753,7 +2596,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "trumpglobal",
@@ -1768,7 +2619,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "xplglobal",
@@ -1781,7 +2641,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "virtualglobal",
@@ -1798,7 +2666,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "gnoglobal",
@@ -1814,7 +2691,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "monglobal",
@@ -1827,7 +2713,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "strkglobal",
@@ -1843,7 +2737,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "telglobal",
@@ -1860,7 +2763,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "pendleglobal",
@@ -1878,7 +2790,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "beamglobal",
@@ -1894,7 +2815,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "ldoglobal",
@@ -1912,7 +2842,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "runeglobal",
@@ -1925,7 +2864,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "bonkglobal",
@@ -1943,7 +2890,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "imxglobal",
@@ -1958,7 +2914,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "sentglobal",
@@ -1973,7 +2938,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "kaiaglobal",
@@ -1986,7 +2960,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "dcrglobal",
@@ -1999,7 +2981,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "compglobal",
@@ -2017,7 +3007,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "grtglobal",
@@ -2034,7 +3033,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "nftglobal",
@@ -2049,7 +3057,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "cfxglobal",
@@ -2062,7 +3079,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "soonglobal",
@@ -2078,7 +3103,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "opglobal",
@@ -2093,7 +3127,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "zbcnglobal",
@@ -2108,7 +3151,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "flokiglobal",
@@ -2123,7 +3175,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "jasmyglobal",
@@ -2138,7 +3199,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "gominingglobal",
@@ -2154,7 +3224,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "arglobal",
@@ -2167,7 +3246,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "iotaglobal",
@@ -2180,7 +3267,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "aktglobal",
@@ -2193,7 +3288,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "ensglobal",
@@ -2208,7 +3311,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "capglobal",
@@ -2223,7 +3335,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "kmnoglobal",
@@ -2238,7 +3359,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "zamaglobal",
@@ -2254,7 +3384,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "vsnglobal",
@@ -2270,7 +3409,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "wifglobal",
@@ -2285,7 +3433,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "thetaglobal",
@@ -2298,7 +3455,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "twtglobal",
@@ -2311,7 +3476,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "mxglobal",
@@ -2326,7 +3499,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "fluidglobal",
@@ -2345,7 +3527,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "jtoglobal",
@@ -2360,7 +3551,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "tracglobal",
@@ -2376,7 +3576,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "xcnglobal",
@@ -2392,7 +3601,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "sglobal",
@@ -2405,7 +3623,15 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "axsglobal",
@@ -2420,7 +3646,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "cvxglobal",
@@ -2435,7 +3670,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "managlobal",
@@ -2451,7 +3695,16 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null
+      "checked_at": null,
+      "unverified_data": true,
+      "verification_gaps": [
+        "primary_document_review_pending",
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "configured_network_address_review_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "btcglobal",
@@ -2467,7 +3720,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-02",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "ethglobal",
@@ -2483,7 +3743,14 @@
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-02",
+      "unverified_data": true,
+      "verification_gaps": [
+        "identity_verification_pending",
+        "market_identifier_verification_pending",
+        "publication_review_pending"
+      ],
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     }
   ]
 }
