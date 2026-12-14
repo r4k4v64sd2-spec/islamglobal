@@ -99,6 +99,29 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+
+ await check(engine+' local library list and storage recovery',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/library');
+   const key='islamglobal-library-saved-v1',rows=tab.locator('#library-catalog li'),buttons=rows.locator('button'),total=await rows.count();
+   assert(total>=44);assert.equal(await buttons.count(),total);
+   await buttons.first().click();assert.equal(await buttons.first().getAttribute('aria-pressed'),'true');
+   assert.deepEqual(await tab.evaluate(k=>JSON.parse(localStorage.getItem(k)),key),['https://sunnah.com/bukhari']);
+   await tab.reload();assert.equal(await buttons.first().getAttribute('aria-pressed'),'true');
+   await tab.locator('#library-saved-only').check();assert.equal(await tab.locator('#library-catalog li:visible').count(),1);
+   await tab.locator('#library-query').fill('nonexistent-source-test');assert.equal(await tab.locator('#library-catalog li:visible').count(),0);
+   await tab.locator('#library-clear').click();assert.equal(await tab.locator('#library-catalog li:visible').count(),1);
+   await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),null);
+   assert.equal(await tab.locator('#library-catalog li:visible').count(),total);
+   await tab.evaluate(k=>localStorage.setItem(k,'invalid JSON'),key);await tab.reload();assert(await buttons.first().isDisabled());
+   assert.equal(await tab.locator('#library-catalog li:visible').count(),total);
+   await tab.locator('#library-reset').click();assert(!(await buttons.first().isDisabled()));
+   await tab.locator('#library-query').fill('البخاري');assert(await tab.locator('#library-catalog li:visible').count()>=1);
+   return {total,localOnly:true,recovery:true};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' Quran index thirty-three language routes',async()=>{for(const [lang,path,dir] of [['tr','/kuran','ltr'],['en','/kuran-en','ltr'],['es','/kuran-es','ltr'],['ar','/kuran-ar','rtl'],['fr','/kuran-fr','ltr'],['de','/kuran-de','ltr'],['pt','/kuran-pt','ltr'],['ru','/kuran-ru','ltr'],['zh-Hans','/kuran-zh-Hans','ltr'],['zh-Hant','/kuran-zh-Hant','ltr'],['hi','/kuran-hi','ltr'],['bn','/kuran-bn','ltr'],['ur','/kuran-ur','rtl'],['id','/kuran-id','ltr'],['ms','/kuran-ms','ltr'],['fil','/kuran-fil','ltr'],['ja','/kuran-ja','ltr'],['ko','/kuran-ko','ltr'],['it','/kuran-it','ltr'],['nl','/kuran-nl','ltr'],['pl','/kuran-pl','ltr'],['fa','/kuran-fa','rtl'],['sw','/kuran-sw','ltr'],['vi','/kuran-vi','ltr'],['th','/kuran-th','ltr'],['ta','/kuran-ta','ltr'],['te','/kuran-te','ltr'],['pa','/kuran-pa','ltr'],['ha','/kuran-ha','ltr'],['am','/kuran-am','ltr'],['so','/kuran-so','ltr'],['uz','/kuran-uz','ltr'],['uk','/kuran-uk','ltr']]){await go(page,path);assert.equal(await page.locator('html').getAttribute('lang'),lang);assert.equal(await page.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);assert.equal(await page.locator('[data-filter]').count(),114);assert.equal(await page.locator('.ig-language a[lang]').count(),33);await page.locator('.skip').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('main').evaluate(n=>document.activeElement===n),true);await page.locator('#filter').fill(({ar:'٢',fa:'۲',ur:'۲',hi:'२',bn:'২',pa:'੨',ta:'௨',te:'౨',th:'๒',ja:'２','zh-Hans':'２','zh-Hant':'２'})[lang]||'2');assert.equal(await page.locator('[data-filter]:visible').count(),1);assert.equal(await page.locator('[data-filter]:visible a').getAttribute('href'),'https://quran.com/2');assert.match(await page.locator('#filter-status').textContent(),/1 \/ 114/);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.locator('#filter').fill('');assert.equal(await page.locator('[data-filter]:visible').count(),114);}return {interfaceLocales:33,sourceLinks:114};});
  await check(engine+' Quran reference and locale transfer',async()=>{await go(page,'/kuran-ar');await page.locator('#read-reference').fill('٢:٢٥٥');await page.locator('#read-reference').press('Enter');assert.equal(await page.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255');const es=await page.locator('.ig-language a[lang="es"]').getAttribute('href');assert.match(es,/#verse=2%3A255$/);await page.goto(es);assert.equal(await page.locator('#read-reference').inputValue(),'2:255');await page.locator('#read-reference').fill('114:7');await page.locator('#read-reference').press('Enter');assert.equal(await page.locator('#read-reference').getAttribute('aria-invalid'),'true');assert.equal(await page.locator('#read-source-link').isHidden(),true);return {preserved:'2:255',invalid:'114:7'}});
  await check(engine+' transparent language routes and localized reading-plan labels',async()=>{
