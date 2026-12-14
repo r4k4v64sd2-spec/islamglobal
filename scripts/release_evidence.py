@@ -1,6 +1,8 @@
 """Structural, read-only release evidence gate. Not scholarly or security certification."""
 from pathlib import Path
 import json
+import hashlib
+import os
 import re
 import unicodedata
 from datetime import date
@@ -24,6 +26,31 @@ def https(v):
         return False
 def normalized(v):
     return unicodedata.normalize("NFKC",v).casefold().strip()
+
+def snapshot_manifest(root):
+    """Read-only inventory of regular files. Reject symbolic links; no live restore."""
+    root=Path(root)
+    check(root.is_dir() and not root.is_symlink(),"Missing or unsafe snapshot root")
+    manifest={}
+    for directory, folders, files in os.walk(root, followlinks=False):
+        base=Path(directory)
+        for name in folders:
+            check(not (base/name).is_symlink(),"Unsafe snapshot directory: "+name)
+        for name in files:
+            p=base/name
+            check(p.is_file() and not p.is_symlink(),"Unsafe snapshot file: "+name)
+            digest=hashlib.sha256()
+            count=0
+            with p.open("rb") as stream:
+                for chunk in iter(lambda: stream.read(65536),b""):
+                    digest.update(chunk)
+                    count+=len(chunk)
+            manifest[p.relative_to(root).as_posix()]={"bytes":count,"sha256":digest.hexdigest()}
+    check(bool(manifest),"Empty snapshot")
+    return manifest
+
+def verify_snapshot(root,expected):
+    check(snapshot_manifest(root)==expected,"Snapshot integrity or inventory mismatch")
 
 def validate(q,catalog,curriculum):
     tasks=q["epics"]+q["islam_areas"]+q["vaulta_modules"]+q["crypto_profiles"]
