@@ -22,3 +22,16 @@
 @media(prefers-reduced-motion:reduce){
   .ig-v4 .v4-card,.ig-v4 .v4-primary,.ig-v4 .v4-search .btn{animation:none;transition:none;transform:none}
 }
+
+/* Local reading continuity and optional sourced prayer: no animated effects. */
+.ig-v4 .v4-learning-return{margin:24px 0;padding:clamp(18px,4vw,30px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;overflow-wrap:anywhere}
+.ig-v4 .v4-learning-return h2{margin:0 0 12px;color:var(--ink)}
+.ig-v4 .v4-learning-return p,.ig-v4 .v4-learning-return small{color:var(--ink)}
+.ig-v4 #home-reading-meter{width:100%;accent-color:#137354;max-width:440px;height:16px}
+.ig-v4 #home-reading-meter[hidden]{display:none}
+.ig-v4 .v4-learning-link,.ig-v4 .v4-dua summary{display:flex;align-items:center;min-height:44px;font-weight:700;color:var(--ink);text-decoration:underline}
+.ig-v4 .v4-dua{margin-top:16px;border-top:1px solid var(--line);padding-top:8px}
+.ig-v4 .v4-dua summary{cursor:pointer}
+.ig-v4 .v4-dua-ar{font-size:clamp(24px,5vw,32px);line-height:1.8}
+.ig-v4 .v4-dua a{color:var(--ink);text-decoration:underline}
+.ig-v4 .v4-learning-return :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
