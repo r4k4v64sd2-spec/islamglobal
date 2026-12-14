@@ -9,6 +9,7 @@ import json
 import re
 from pathlib import Path
 from html import escape
+from html.parser import HTMLParser
 import shutil
 from recover_archived import PREVIEW_ORIGIN, recovery_items, LIMIT, inspect_guide, static_preview_candidate
 from check_legacy_locale_parity import problems, LOCALES, review_description_html, REVIEW_LINK_LABELS, review_link_direction, index_routes
@@ -91,6 +92,32 @@ def verify_protected_indexes(root, expected):
         raise ValueError("Quran index bytes changed during review assembly")
 
 
+class MediaMarkup(HTMLParser):
+    """Inspect actual HTML boolean attributes, not test-script text."""
+    def __init__(self):
+        super().__init__()
+        self.violations = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in {"audio", "video"} and any(key == "autoplay" for key, _ in attrs):
+            self.violations.append({"tag": tag, "line": self.getpos()[0]})
+
+def audit_media_markup(root):
+    paths = sorted(root.rglob("*.html"))
+    if not paths:
+        raise ValueError("No HTML pages to inspect")
+    violations = []
+    for p in paths:
+        if not p.is_file() or p.is_symlink() or not p.resolve().is_relative_to(root.resolve()):
+            raise ValueError("Missing or unsafe HTML: " + str(p))
+        parser = MediaMarkup()
+        parser.feed(p.read_text(encoding="utf-8"))
+        parser.close()
+        violations.extend({"file": p.relative_to(root).as_posix(), **row} for row in parser.violations)
+    return {"pages_checked": len(paths), "autoplay_attributes": violations,
+            "scope": "Static audio/video markup only; script-driven playback requires browser tests"}
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--artifact", type=Path, required=True)
@@ -120,13 +147,16 @@ def main():
     verify_protected_indexes(source, protected)
     verify_protected_indexes(out, protected)
     dependencies = audit(out)
+    media = audit_media_markup(out)
     report = {"replayed_files": len(files), "guide_files": sum(n.startswith("lang/") for n in files),
               "parity_errors": errors, "dependencies": dependencies,
               "protected_quran_index_sha256": protected,
+              "media_markup": media,
+              "publication_blockers": ["qualified_content_review_required", "license_review_required", "production_acceptance_required"],
               "integrity_scope": "Byte preservation only; no Quran text authenticity, license, or expert approval certified",
               "review_required": True, "production_ready": False}
     print(json.dumps(report, indent=2, ensure_ascii=False))
-    return 1 if errors or not dependencies["standalone_references_complete"] else 0
+    return 1 if errors or media["autoplay_attributes"] or not dependencies["standalone_references_complete"] else 0
 
 if __name__ == "__main__":
     raise SystemExit(main())
