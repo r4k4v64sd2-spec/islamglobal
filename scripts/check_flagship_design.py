@@ -204,3 +204,31 @@ for code,values in extra['locales'].items():
     assert all('id="'+i+'"' in body for i in ('progress','reading-meter','reading-next','reading-target-status','reset','theme'))
 assert 'const planCodes=new Set(readRoutes.keys());' in (site/'locale.js').read_text(encoding='utf-8')
 print('All 33 reading-plan routes now exist; 14 new interface drafts preserve 365 days, 6236 numbered verses and 472 source links. Linguistic review remains pending.')
+
+
+# Review-only ILM/MAR console: no generated surrogate curriculum or approvals.
+review_root=site.parent/'review'/'ilm-mar-console.html'
+review_html=review_root.read_text(encoding='utf-8')
+review_payload=re.search(r'<script type="application/json" id="inventory-data">([^<]+)</script>',review_html)
+assert review_payload
+review_data=json.loads(review_payload.group(1))
+assert review_data['schema']=='ig-ilm-mar-review/2'
+real_areas=json.loads((site/'curriculum.json').read_text(encoding='utf-8'))['areas']
+expected_areas=[{'id':a['id'],'title':a['title'],'group':a['group'],'topics':[{'id':f"{a['id']}.{i}",'title':t} for i,t in enumerate(a['topics'],1)]} for a in real_areas]
+assert review_data['areas']==expected_areas
+real_topics=[t['id'] for a in expected_areas for t in a['topics']]
+assert len(real_topics)==len(set(real_topics))==418
+assert re.findall(r'data-topic="([^"]+)"',review_html)==real_topics
+mar_html=(site/'marifetullah.html').read_text(encoding='utf-8')
+real_cards=[]
+for i,card in enumerate(re.findall(r'<article class="card">([\s\S]*?)</article>',mar_html),1):
+    real_cards.append({'day':i,'title':re.search(r'<h3>(.*?)</h3>',card).group(1),'reference':re.search(r'<span class="num">(.*?)</span>',card).group(1),'url':re.search(r'href="([^"]+)"',card).group(1),'status':'review_pending'})
+assert len(real_cards)==30 and review_data['cards']==real_cards
+assert review_data['days']==[{'day':i,'card_day':i if i<=30 else None,'lesson_id':None,'status':'starter_review_pending' if i<=30 else 'unassigned'} for i in range(1,366)]
+assert list(map(int,re.findall(r'data-day="(\d+)"',review_html)))==list(range(1,366))
+proposals=review_data['candidates']
+assert len(proposals)==len({p['id'] for p in proposals})==13
+assert all(p['topic_id'] in real_topics and p['status']=='unverified_proposal' and p['expert_review'] is None and p['license_review'] is None and p['lesson_body'] is None for p in proposals)
+assert 'noindex,nofollow' in review_html and not (site/'ilm-mar-console.html').exists()
+assert not re.search(r'<script[^>]+src=|<link[^>]+href=|AudioContext|localStorage',review_html,re.I)
+print('ILM/MAR review console: real 44/418 inventory, 30 original starters, 335 unassigned days, 13 unverified proposals, no approval claims.')
