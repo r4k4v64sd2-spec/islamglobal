@@ -110,5 +110,34 @@ class IndexIdentityTest(unittest.TestCase):
             index_routes(locales[:-1])
 
 
+class ProtectedIndexTest(unittest.TestCase):
+    def test_copy_preserves_exact_bytes_and_detects_tampering(self):
+        from assemble_review_candidate import protected_index_hashes, verify_protected_indexes
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            source, candidate = root / "source", root / "candidate"
+            source.mkdir()
+            candidate.mkdir()
+            for folder in (source, candidate):
+                (folder / "kuran.json").write_bytes(b'{"fixture":true}')
+                (folder / "kuran-ar.html").write_bytes(b'<html lang="ar"></html>')
+            expected = protected_index_hashes(source, ["kuran.json", "kuran-ar.html"])
+            verify_protected_indexes(candidate, expected)
+            (candidate / "kuran-ar.html").write_bytes(b'<html lang="en"></html>')
+            with self.assertRaisesRegex(ValueError, "bytes changed"):
+                verify_protected_indexes(candidate, expected)
+
+    def test_missing_and_symlink_fail_closed(self):
+        from assemble_review_candidate import protected_index_hashes
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "real").write_bytes(b"fixture")
+            with self.assertRaisesRegex(ValueError, "Missing or unsafe"):
+                protected_index_hashes(root, ["kuran.json"])
+            (root / "kuran.json").symlink_to(root / "real")
+            with self.assertRaisesRegex(ValueError, "Missing or unsafe"):
+                protected_index_hashes(root, ["kuran.json"])
+
+
 if __name__ == "__main__":
     unittest.main()
