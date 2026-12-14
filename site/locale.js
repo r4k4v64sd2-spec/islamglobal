@@ -6,4 +6,15 @@ document.getElementById('locale-academy').href=v.code==='en'?'/akademi-en':'/aka
 document.getElementById('locale-listen').href=({fr:'/dinle-fr',pt:'/dinle-pt',fa:'/dinle-fa',nl:'/dinle-nl',vi:'/dinle-vi',so:'/dinle-so',fil:'/dinle-fil',ta:'/dinle-ta',de:'/dinle-de',ru:'/dinle-ru',id:'/dinle-id',ms:'/dinle-ms',ur:'/dinle-ur',hi:'/dinle-hi',bn:'/dinle-bn','zh-Hans':'/dinle-zh-Hans','zh-Hant':'/dinle-zh-Hant','ja':'/dinle-ja','ko':'/dinle-ko','en':'/dinle-en','es':'/dinle-es','ar':'/dinle-ar','it':'/dinle-it','pl':'/dinle-pl','uk':'/dinle-uk','sw':'/dinle-sw','th':'/dinle-th','te':'/dinle-te','pa':'/dinle-pa','ha':'/dinle-ha','am':'/dinle-am','uz':'/dinle-uz'})[v.code]||'/dinle';
 document.getElementById('locale-quran').href=readRoute||'/kuran';
 document.getElementById('locale-quran-language').hidden=Boolean(readRoute);
+// Clearly identify links that leave the selected interface language.
+const planCodes=new Set(['tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur','id','ms','fil','ja','ko','it']);
+const link=(id,label,path,target)=>{const el=document.getElementById(id);el.href=path;el.hreflang=target;el.textContent=label+(target===v.code?'':' · '+v.labels.fallback);};
+link('locale-home',v.labels.home,v.code==='en'?'/en':'/','en'===v.code?'en':'tr');
+link('locale-academy',v.labels.academy,v.code==='en'?'/akademi-en':'/akademi',v.code==='en'?'en':'tr');
+link('locale-sources',v.labels.sources,'/kaynaklar','tr');
+const planCode=planCodes.has(v.code)?v.code:'tr';
+link('locale-plan',v.labels.plan,planCode==='tr'?'/365-okuma':'/365-okuma-'+planCode,planCode);
+const skip=document.querySelector('a.skip');skip.lang=v.code;skip.dir=v.direction;skip.textContent=v.labels.skip;
+document.getElementById('locale-quran').hreflang=v.code;
+document.getElementById('locale-listen').hreflang=v.code;
 const scope=document.getElementById('locale-scope');for(const [el,key] of [[scope,'scope'],[status,'review']]){el.lang=v.code;el.dir=v.direction;el.textContent=v.labels[key]};document.querySelector('nav.grid')?.setAttribute('aria-label',v.labels.language+' · '+v.labels.home);};picker.addEventListener('change',()=>{apply(picker.value);const u=new URL(location.href);u.searchParams.set('lang',picker.value);history.replaceState(null,'',u)});apply(new URLSearchParams(location.search).get('lang')||'en');picker.disabled=false}).catch(()=>{picker.disabled=true;picker.value='en';status.lang='en';status.dir='ltr';status.textContent='Localized navigation unavailable; English fallback shown. Reload to retry.'})})();
