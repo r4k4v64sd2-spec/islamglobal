@@ -3,3 +3,22 @@
 /* Compact header on narrow screens; no competing full-width menu rows. */
 @media(max-width:760px){.ig-v4 .v4-top{grid-template-columns:minmax(64px,auto) minmax(0,1fr) minmax(54px,auto)}.ig-v4 .v4-brand{min-width:0}.ig-v4 .v4-brand strong{overflow-wrap:anywhere}.ig-v4 .v4-top .ig-language details{max-width:100%}.ig-v4 .v4-top .ig-language summary{white-space:nowrap}.ig-v4 .v4-navigation{padding-bottom:1px}.ig-v4 .v4-search input{font-size:16px}.ig-v4 .v4-search>div{flex-wrap:nowrap}.ig-v4 .v4-search .btn{min-width:58px}.ig-v4 .v4-suggestions a{padding:0 9px}}
 .ig-v4 .v4-brand:focus-visible,.ig-v4 .v4-navigation a:focus-visible{outline-offset:-3px}
+
+/* Diamond visual review: scoped to the existing home. Opaque reading surfaces,
+   small decorative accents, no external assets or perpetual animation. */
+.ig-v4{--diamond-title:#16372b;--diamond-detail:#43574e;--diamond-focus:#634276;--diamond-depth:0 5px 18px #193b300d,0 1px 3px #63427612}
+.dark .ig-v4{--diamond-title:#eff7ef;--diamond-detail:#c8d8cb;--diamond-focus:#ead6ff;--diamond-depth:0 5px 18px #0003,0 1px 3px #ead6ff12}
+.ig-v4 .v4-card{background:var(--card);color:var(--diamond-title);border-radius:16px;box-shadow:var(--diamond-depth);transition:none}
+.ig-v4 .v4-card h3{color:var(--diamond-title)}
+.ig-v4 .v4-card p{color:var(--diamond-detail)}
+.ig-v4 .v4-reading{box-shadow:0 12px 30px #17382b1a,0 2px 4px #63427614}
+.ig-v4 .v4-reading .v4-primary{background:#f0ddb0;color:#173b2e}
+.ig-v4 .v4-search .btn{background:#164936;color:#fff}
+.ig-v4 .v4-card:focus-visible{outline:3px solid var(--diamond-focus);outline-offset:3px}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .ig-v4 .v4-card{transition:box-shadow .18s ease,border-color .18s ease}
+  .ig-v4 .v4-card:hover{box-shadow:0 8px 24px #63427622}
+}
+@media(prefers-reduced-motion:reduce){
+  .ig-v4 .v4-card,.ig-v4 .v4-primary,.ig-v4 .v4-search .btn{animation:none;transition:none;transform:none}
+}
