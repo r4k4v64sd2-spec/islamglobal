@@ -89,4 +89,51 @@ class GateTests(unittest.TestCase):
     def test_common_module_task_id_overlap(self):
         self.q["common_modules"].append({"id":"GW-001","title":"collision"})
         with self.assertRaisesRegex(ValueError,"IDs overlap"): self.run_gate()
+class SnapshotTests(unittest.TestCase):
+    def test_isolated_backup_restore_and_byte_integrity(self):
+        import shutil
+        import tempfile
+        from pathlib import Path
+        from release_evidence import snapshot_manifest, verify_snapshot
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            source=root/"source"
+            source.mkdir()
+            (source/"nested").mkdir()
+            (source/"queue.json").write_bytes(b'{"fixture":true}')
+            (source/"nested"/"content.txt").write_bytes(b"original")
+            expected=snapshot_manifest(source)
+            backup=root/"backup"
+            shutil.copytree(source,backup)
+            verify_snapshot(backup,expected)
+            restore=root/"restore"
+            shutil.copytree(backup,restore)
+            verify_snapshot(restore,expected)
+            (restore/"nested"/"content.txt").write_bytes(b"modified")
+            with self.assertRaisesRegex(ValueError,"integrity"):
+                verify_snapshot(restore,expected)
+            verify_snapshot(source,expected)
+            verify_snapshot(backup,expected)
+            (restore/"nested"/"content.txt").write_bytes(b"original")
+            (restore/"extra").write_bytes(b"unexpected")
+            with self.assertRaisesRegex(ValueError,"inventory"):
+                verify_snapshot(restore,expected)
+            (restore/"extra").unlink()
+            (restore/"queue.json").unlink()
+            with self.assertRaisesRegex(ValueError,"inventory"):
+                verify_snapshot(restore,expected)
+
+    def test_snapshot_rejects_symlink_and_empty_tree(self):
+        import tempfile
+        from pathlib import Path
+        from release_evidence import snapshot_manifest
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            with self.assertRaisesRegex(ValueError,"Empty snapshot"):
+                snapshot_manifest(root)
+            (root/"real").write_bytes(b"test")
+            (root/"link").symlink_to(root/"real")
+            with self.assertRaisesRegex(ValueError,"Unsafe snapshot file"):
+                snapshot_manifest(root)
+
 if __name__=="__main__": unittest.main()
