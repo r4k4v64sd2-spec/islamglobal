@@ -53,6 +53,24 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+ await check(engine+' flagship language menu and readable home cards',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/');
+   const menu=tab.locator('.v4-top .ig-language summary');
+   await menu.focus();await tab.keyboard.press('Enter');
+   const panel=tab.locator('.v4-top .ig-language .ig-panel');
+   assert.equal(await panel.locator('a[lang]').count(),33);
+   const bounds=await panel.boundingBox();assert(bounds&&bounds.x>=0&&bounds.x+bounds.width<=width+1,JSON.stringify(bounds));
+   const cards=await tab.locator('.v4-card').evaluateAll(nodes=>nodes.map(n=>({body:parseFloat(getComputedStyle(n.querySelector('p')).fontSize),height:n.getBoundingClientRect().height,width:n.getBoundingClientRect().width})));
+   assert(cards.length===6&&cards.every(n=>n.body>=14&&n.height>=44&&n.width>=44),JSON.stringify(cards));
+   await menu.focus();await tab.keyboard.press('Enter');
+   assert.equal(await panel.isVisible(),false);
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   return {languageChoices:33,cardCount:cards.length,viewport:width};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' home reading continuity and voluntary prayer',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{
