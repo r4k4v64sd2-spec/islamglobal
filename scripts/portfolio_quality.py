@@ -88,7 +88,26 @@ def validate():
     assert {p["id"] for p in shared}=={a["requested_id"] for a in assets if a["publication"]=="not_created"}
     assert all(p["url"]=="https://global-research.kmh-intelligence.workers.dev/s/"+p["id"]+"/" for p in shared)
     evidence=json.loads((ROOT / "portfolio/identity-evidence-v1.json").read_text(encoding="utf-8"))
-    verify_identity_evidence(evidence, {"btcglobal", "ethglobal"} | {a["requested_id"] for a in assets})
+    expected_ids = {"btcglobal", "ethglobal"} | {a["requested_id"] for a in assets}
+    verify_identity_evidence(evidence, expected_ids)
+    # Exercise the actual validator, including failures rather than only counting flags.
+    for field, value in (("unverified_data", None), ("verification_gaps", ["invented_gap"]), ("missing_data_reason", "N/A")):
+        changed = json.loads(json.dumps(evidence))
+        changed["records"][0][field] = value
+        try:
+            verify_identity_evidence(changed, expected_ids)
+        except AssertionError:
+            pass
+        else:
+            raise AssertionError("Identity gate accepted incorrect " + field)
+    changed = json.loads(json.dumps(evidence))
+    changed["records"][0]["id"] = "UNKNOWN_ASSET"
+    try:
+        verify_identity_evidence(changed, expected_ids)
+    except AssertionError:
+        pass
+    else:
+        raise AssertionError("Identity gate accepted synthetic identifier")
     q=Page()
     q.feed('<title>Example</title><div class="ig-language"><a lang="tr">TR</a></div><meta name="robots" content="noindex">')
     assert q.has_title and q.lang_menu_marker and q.langs=={"tr"} and q.noindex
