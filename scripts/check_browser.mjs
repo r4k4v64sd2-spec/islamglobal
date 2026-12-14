@@ -18,6 +18,41 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   if(engine==='chromium-desktop')await check('axe WCAG A/AA '+path,async()=>{await page.evaluate(axe.source);const result=await page.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));const violations=result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target).slice(0,5)}));assert.equal(violations.length,0,JSON.stringify(violations));return {passes:result.passes.length,incomplete:result.incomplete.length}});
  }
 
+ await check(engine+' diamond home computed contrast and reduced motion',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   await go(tab,'/');
+   const modes=[];
+   for(const mode of ['light','dark']){
+    const isDark=await tab.locator('html').evaluate(n=>n.classList.contains('dark'));
+    if(isDark!==(mode==='dark'))await tab.locator('#theme').click();
+    assert.equal(await tab.locator('html').evaluate(n=>n.classList.contains('dark')),mode==='dark');
+    const result=await tab.evaluate(()=>{
+     function luminance(color){
+      const m=/^rgb\((\d+),\s*(\d+),\s*(\d+)\)$/.exec(color);
+      if(!m)throw new Error('Expected opaque computed RGB: '+color);
+      const [r,g,b]=m.slice(1).map(Number).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4});
+      return .2126*r+.7152*g+.0722*b;
+     }
+     function pair(node,surface){const a=luminance(getComputedStyle(node).color),b=luminance(getComputedStyle(surface).backgroundColor);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)}
+     const cards=[...document.querySelectorAll('.v4-card')];
+     const ratios=cards.flatMap(c=>[pair(c.querySelector('h3'),c),pair(c.querySelector('p'),c)]);
+     for(const selector of ['.v4-primary','.v4-search .btn']){const n=document.querySelector(selector);ratios.push(pair(n,n))}
+     return {cards:cards.length,minContrast:Math.min(...ratios),motionDisabled:cards.every(c=>getComputedStyle(c).transitionDuration.split(',').every(t=>parseFloat(t)===0)),overflow:document.documentElement.scrollWidth>innerWidth+1};
+    });
+    assert(result.cards>=6,JSON.stringify(result));
+    assert(result.minContrast>=7,JSON.stringify(result));
+    assert(result.motionDisabled&&!result.overflow,JSON.stringify(result));
+    const card=tab.locator('.v4-card').first();
+    await card.focus();
+    assert(await card.evaluate(n=>document.activeElement===n));
+    modes.push({mode,...result});
+   }
+   return {scope:'Selected home card text and two controls only; not full WCAG AAA certification',modes};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' Quran index thirty-three language routes',async()=>{for(const [lang,path,dir] of [['tr','/kuran','ltr'],['en','/kuran-en','ltr'],['es','/kuran-es','ltr'],['ar','/kuran-ar','rtl'],['fr','/kuran-fr','ltr'],['de','/kuran-de','ltr'],['pt','/kuran-pt','ltr'],['ru','/kuran-ru','ltr'],['zh-Hans','/kuran-zh-Hans','ltr'],['zh-Hant','/kuran-zh-Hant','ltr'],['hi','/kuran-hi','ltr'],['bn','/kuran-bn','ltr'],['ur','/kuran-ur','rtl'],['id','/kuran-id','ltr'],['ms','/kuran-ms','ltr'],['fil','/kuran-fil','ltr'],['ja','/kuran-ja','ltr'],['ko','/kuran-ko','ltr'],['it','/kuran-it','ltr'],['nl','/kuran-nl','ltr'],['pl','/kuran-pl','ltr'],['fa','/kuran-fa','rtl'],['sw','/kuran-sw','ltr'],['vi','/kuran-vi','ltr'],['th','/kuran-th','ltr'],['ta','/kuran-ta','ltr'],['te','/kuran-te','ltr'],['pa','/kuran-pa','ltr'],['ha','/kuran-ha','ltr'],['am','/kuran-am','ltr'],['so','/kuran-so','ltr'],['uz','/kuran-uz','ltr'],['uk','/kuran-uk','ltr']]){await go(page,path);assert.equal(await page.locator('html').getAttribute('lang'),lang);assert.equal(await page.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);assert.equal(await page.locator('[data-filter]').count(),114);assert.equal(await page.locator('.ig-language a[lang]').count(),33);await page.locator('.skip').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('main').evaluate(n=>document.activeElement===n),true);await page.locator('#filter').fill(({ar:'٢',fa:'۲',ur:'۲',hi:'२',bn:'২',pa:'੨',ta:'௨',te:'౨',th:'๒',ja:'２','zh-Hans':'２','zh-Hant':'２'})[lang]||'2');assert.equal(await page.locator('[data-filter]:visible').count(),1);assert.equal(await page.locator('[data-filter]:visible a').getAttribute('href'),'https://quran.com/2');assert.match(await page.locator('#filter-status').textContent(),/1 \/ 114/);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.locator('#filter').fill('');assert.equal(await page.locator('[data-filter]:visible').count(),114);}return {interfaceLocales:33,sourceLinks:114};});
  await check(engine+' Quran reference and locale transfer',async()=>{await go(page,'/kuran-ar');await page.locator('#read-reference').fill('٢:٢٥٥');await page.locator('#read-reference').press('Enter');assert.equal(await page.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255');const es=await page.locator('.ig-language a[lang="es"]').getAttribute('href');assert.match(es,/#verse=2%3A255$/);await page.goto(es);assert.equal(await page.locator('#read-reference').inputValue(),'2:255');await page.locator('#read-reference').fill('114:7');await page.locator('#read-reference').press('Enter');assert.equal(await page.locator('#read-reference').getAttribute('aria-invalid'),'true');assert.equal(await page.locator('#read-source-link').isHidden(),true);return {preserved:'2:255',invalid:'114:7'}});
  await check(engine+' locale RTL and 33 switches',async()=>{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.documentElement.lang==='ar'&&document.querySelector('#locale-picker')?.value==='ar');for(const locale of locales){await page.locator('#locale-picker').selectOption(locale.code);assert.equal(await page.locator('html').getAttribute('dir'),locale.direction);assert.equal(await page.locator('#locale-quran-title').textContent(),locale.labels.quran);assert.equal(await page.locator('#locale-scope').textContent(),locale.labels.scope);assert.equal(await page.locator('#locale-status').textContent(),locale.labels.review);assert.equal(await page.locator('#locale-scope').getAttribute('lang'),locale.code);const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);assert(!overflow,locale.code+' horizontal overflow')}return {languages:33,rtl:['ar','fa','ur']}});
