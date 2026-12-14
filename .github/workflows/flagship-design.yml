@@ -62,6 +62,9 @@ on:
       - 'site/locale.js'
       - 'site/locales/**'
       - 'site/languages.html'
+      - 'site/world-languages.html'
+      - 'site/world-languages.js'
+      - 'scripts/check_world_languages.mjs'
       - 'site/library.html'
       - 'site/library-search.js'
       - 'site/en.html'
@@ -103,6 +106,8 @@ jobs:
           test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
       - run: python3 scripts/check_flagship_design.py
       - run: node scripts/check_discovery.mjs
+      - run: node --check site/world-languages.js
+      - run: node scripts/check_world_languages.mjs
       - run: node --check site/academy.js
       - run: node scripts/check_audio_logic.mjs
       - run: node --check site/study.js
