@@ -105,7 +105,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   const ctx=await browser.newContext(contextOptions);
   try{
    const tab=await ctx.newPage();await go(tab,'/locale?lang=tr');await tab.waitForFunction(()=>!document.getElementById('locale-picker').disabled);
-   const plans=new Set(['tr','en','es','ar','fr','de','pt','ru','zh-Hans','zh-Hant','hi','bn','ur','id','ms','fil','ja','ko','it']);
+   const plans=new Set(locales.map(v=>v.code));
    for(const locale of locales){
     await tab.locator('#locale-picker').selectOption(locale.code);
     const target=plans.has(locale.code)?locale.code:'tr';
@@ -235,6 +235,29 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    }
    return {languages:18,days:365,localProgress:true};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' fourteen added reading languages preserve progress and exact links',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/365-okuma');
+   await tab.evaluate(()=>localStorage.setItem('islamglobal-quran365-v1','[1]'));
+   const extra=JSON.parse(fs.readFileSync('site/locales/reading-extra.json','utf8'));
+   const plan=JSON.parse(fs.readFileSync('site/365-okuma.json','utf8'));
+   const urls=plan.flatMap(d=>d.parts.map(p=>p.url));
+   for(const [code,values] of Object.entries(extra.locales)){
+    await go(tab,'/365-okuma-'+code);
+    assert.equal(await tab.locator('html').getAttribute('lang'),code);
+    assert.equal(await tab.locator('html').getAttribute('dir'),code==='fa'?'rtl':'ltr');
+    assert.equal(await tab.locator('input[data-day]').count(),365);
+    assert(await tab.locator('input[data-day="1"]').isChecked());
+    assert.equal(await tab.locator('#progress').textContent(),values[extra.keys.indexOf('progress')].replace('{n}','1'));
+    assert.deepEqual(await tab.locator('.day a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),urls);
+    await tab.locator('#reading-next').click();
+    assert(await tab.locator('.day').filter({has:tab.locator('input[data-day="2"]')}).evaluate(n=>document.activeElement===n));
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   }
+   return {languages:14,days:365,sourceLinks:urls.length,localProgress:true,review:'pending'};
   }finally{await ctx.close()}
  });
  await check(engine+' next unread actual scroll and focus',async()=>{
