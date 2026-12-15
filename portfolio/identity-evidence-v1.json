@@ -831,9 +831,11 @@
       "id": "usd1global",
       "market_id_candidate": "usd1-wlfi",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The issuer provides a monthly reserve-report index and a separate proof-of-reserves dashboard. The retrieved index did not expose report values; current reserves, redemption, network contracts and balances are not verified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://worldlibertyfinancial.com/usd1/attestation-reports"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -841,16 +843,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "pyusdglobal",
@@ -1722,25 +1723,26 @@
       "id": "gtglobal",
       "market_id_candidate": "gatechain-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Gate describes GT as its platform utility and native GateChain asset, with cross-chain representations and bridge mechanisms. Neither the latest announced external network deployments nor current contracts, supply or cross-chain conservation have been independently confirmed.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.gate.com/gt"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "algoglobal",
@@ -2230,9 +2232,11 @@
       "id": "wlfiglobal",
       "market_id_candidate": "world-liberty-financial",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The project's governance page describes WLFI voting, proposal review and integrations on Ethereum, BNB Smart Chain and Solana. No live contract identity, governance execution or market mapping verified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://worldlibertyfinancial.com/governance"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2240,16 +2244,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "pythglobal",
@@ -2897,9 +2900,11 @@
       "id": "beamglobal",
       "market_id_candidate": "beam-2",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Beam documentation distinguishes its ERC-20 token from its use as native gas on Beam Network. The document describes validation changes after the Horizon upgrade; current deployment, configured Base representation and live contract state are not verified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.onbeam.com/token"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2907,16 +2912,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "ldoglobal",
