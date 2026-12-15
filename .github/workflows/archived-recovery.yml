@@ -59,11 +59,28 @@ jobs:
           python3 scripts/assemble_review_candidate.py --artifact recovery-quarantine --out review-candidate | tee review-audit.json
       - name: Check assembled locale links and HTTP identity
         run: python3 scripts/check_legacy_locale_parity.py review-candidate --http
-      - name: Install pinned browser and accessibility tools
+      - name: Install pinned JavaScript browser test tools
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright@1.59.1 axe-core@4.10.3
+      - name: Test assembled candidate in official isolated Playwright runtime
+        shell: bash
         run: |
-          npm install --no-save --ignore-scripts --package-lock=false playwright@1.59.1 axe-core@4.10.3
-          # Use the existing hosted-runner system libraries; do not retry the blocked apt repository.
-          npx playwright install chromium webkit
+          set -euo pipefail
+          image=mcr.microsoft.com/playwright:v1.59.1-noble
+          docker pull "$image"
+          image_id=$(docker image inspect --format '{{.Id}}' "$image")
+          docker image inspect --format '{{json .RepoDigests}}' "$image"
+          test -n "$image_id"
+          sandbox=$(mktemp -d)
+          mkdir -p "$sandbox/scripts"
+          cp -a review-candidate node_modules "$sandbox/"
+          cp scripts/serve.py scripts/check_http_routes.mjs scripts/check_assembled_guides.mjs scripts/check_read_jump.mjs "$sandbox/scripts/"
+          # No Git metadata, credentials, recovery originals, or external network in the browser runtime.
+          trap 'if [ -f "$sandbox/assembled-guide-browser-evidence.json" ]; then cp "$sandbox/assembled-guide-browser-evidence.json" .; fi' EXIT
+          docker run --rm -i --network none --shm-size=1g \
+            --user "$(id -u):$(id -g)" --security-opt no-new-privileges \
+            --mount "type=bind,src=$sandbox,dst=/work" --workdir /work \
+            -e HOME=/tmp -e PLAYWRIGHT_BROWSERS_PATH=/ms-playwright \
+            --entrypoint /bin/bash "$image_id" -seuo pipefail <<'BASH'
           node --input-type=module <<'JS'
           import {chromium, webkit} from 'playwright';
           for (const engine of [chromium, webkit]) {
@@ -75,16 +92,15 @@ jobs:
             } finally { await browser.close(); }
           }
           JS
-      - name: Test assembled language guides and Quran index in real browsers
-        run: |
-          set -eu
           python3 -c 'from scripts import serve; from pathlib import Path; serve.SITE=Path("review-candidate").resolve(); serve.ThreadingHTTPServer(("127.0.0.1",8000),serve.Handler).serve_forever()' > /tmp/ig-assembled-http.log 2>&1 &
           server=$!
           trap 'kill "$server" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          curl -fsS http://127.0.0.1:8000/ >/dev/null
           node scripts/check_http_routes.mjs http://127.0.0.1:8000
           node scripts/check_assembled_guides.mjs
           node scripts/check_read_jump.mjs
+          BASH
       - name: Save assembled guide browser evidence
         if: always()
         uses: actions/upload-artifact@v4

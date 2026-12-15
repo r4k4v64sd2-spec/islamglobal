@@ -48,3 +48,10 @@ const wrongParent=structuredClone(q);wrongParent.islam_areas[0].parent='GW-020';
 const missingParent=structuredClone(q);delete missingParent.islam_areas[0].parent;assert.throws(()=>context.buildModel(missingParent));
 const parentCycle=structuredClone(q);parentCycle.islam_areas[0].depends_on.push('GW-010');assert.throws(()=>context.buildModel(parentCycle));
 console.log('Child-task closure gate, blocked child and combined dependency cycles passed');
+
+// Verify the embedded queue is bound to the canonical Git blob, not a demo counter.
+assert.match(html,/const revision="[0-9a-f]{40,64}",q=JSON.parse/);
+const active=m.tasks.filter(t=>['in_progress','review','verified','done'].includes(t.status));
+assert.equal(new Set(active.map(t=>t.id)).size,active.length);
+assert.ok(active.every(t=>Array.isArray(t.evidence)&&t.evidence.length>0));
+assert.equal(m.tasks.length,257);
