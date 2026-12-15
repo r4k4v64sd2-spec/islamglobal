@@ -1320,25 +1320,26 @@
       "id": "mntglobal",
       "market_id_candidate": "mantle",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Official Mantle repository describes MNT as native token supporting its Ethereum scaling network and distinguishes mainnet and testnet chain IDs. Live RPC and configured addresses remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://github.com/mantlenetworkio/mantle/blob/main/README.md"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "skyglobal",
@@ -1958,9 +1959,11 @@
       "id": "cakeglobal",
       "market_id_candidate": "pancakeswap-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "PancakeSwap documentation describes CAKE emissions and burn mechanisms and distinguishes declared supply policy from independently observed supply. Current supply and contracts remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.pancakeswap.finance/protocol/cake-tokenomics"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -1970,16 +1973,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "tusdglobal",
@@ -2960,9 +2962,11 @@
       "id": "bonkglobal",
       "market_id_candidate": "bonk",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "BONK Foundation's official history describes BONK originating with Solana ecosystem builders in late 2022. Current wallet count, mint, supply and any other network representation remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.bonkcoin.com/about"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana",
@@ -2972,16 +2976,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "imxglobal",
@@ -3470,9 +3473,11 @@
       "id": "zamaglobal",
       "market_id_candidate": "zama",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Zama litepaper identifies ZAMA as the protocol token for fees and staking. Encrypted computation, access-control and key-management components are separate from token identity; actual deployment and configured addresses remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.zama.org/protocol/zama-protocol-litepaper"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -3480,16 +3485,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "vsnglobal",
@@ -3612,9 +3616,11 @@
       "id": "fluidglobal",
       "market_id_candidate": "instadapp",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The project's December 2024 governance proposal describes a planned rebrand of INST to FLUID and changes to tokenomics and governance. Proposal text alone is not evidence that migration, implementation, or current token contracts are verified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://gov.fluid.io/t/rebranding-and-growth-plan-for-fluid-protocol/985"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -3625,16 +3631,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "jtoglobal",
