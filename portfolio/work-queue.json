@@ -2752,8 +2752,15 @@
       ],
       "title": "DeFi/DEX",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.alcor.exchange/what-is-alcor-exchange",
+          "detail": "Independent documentary preparation; GW-002 dependency and module acceptance remain pending. Alcor documentation identifies its exchange as noncustodial; distinguish order-book and AMM mechanisms, and open token listing from verified token identity. For each Vaulta market record contract+symbol+precision, venue, pool ID, block/time, reserves, executable quote and source. No listing is a safety endorsement; no live market measured."
+        }
+      ]
     },
     {
       "id": "VA-37",
@@ -2781,8 +2788,15 @@
       ],
       "title": "GitHub commit/release/contributor",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/vaultafoundation/system-contracts/releases",
+          "detail": "Independent documentary preparation; GW-002 dependency and module acceptance remain pending. Release v3.10.0 documents transition of staking and reward actions to A via core.vaulta; v3.9.0 describes peer-key actions. Release references are historical source records, not proof of deployed versions. Require full commit hash, tag, release date, signed status, contributor role and deployment evidence; commit author is not ownership."
+        }
+      ]
     },
     {
       "id": "VA-39",
@@ -2839,8 +2853,15 @@
       ],
       "title": "Borsa giriş/çıkış",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.vaulta.com/docs/latest/node-operation/getting-started/plugins/state-history-plugin/",
+          "detail": "Independent documentary preparation; GW-002 dependency and module acceptance remain pending. Historical trace capture depends on node configuration and retained coverage. For exchange-flow estimates require a verified public venue-label registry, irreversible block range, action identity, token contract/symbol/precision and deduplication; internal movements and unidentified accounts must not be classified as exchange inflows. No private account attribution or actual flow observed."
+        }
+      ]
     },
     {
       "id": "VA-43",
@@ -2850,8 +2871,15 @@
       ],
       "title": "Tarihsel büyük bakiye",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.vaulta.com/docs/latest/node-operation/getting-started/plugins/state-history-plugin/",
+          "detail": "Independent documentary preparation; GW-002 dependency and module acceptance remain pending. Historical state retention can be incomplete; a current balance cannot reconstruct earlier large balances. Require documented start/end block, consistent token identity, complete state or replay history, and independent reconciliation. Do not fill missing rows with zero or infer wallet-owner identity."
+        }
+      ]
     },
     {
       "id": "VA-44",
@@ -2861,8 +2889,15 @@
       ],
       "title": "Likidite/maliyet",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.alcor.exchange/what-is-alcor-exchange",
+          "detail": "Independent documentary preparation; GW-002 dependency and module acceptance remain pending. For market liquidity separate available orders, pool reserve inventory and executable quote; record amount, quote currency, price impact, fees, slippage and time; compare only matched sizes and venue/chain. Platform descriptions are not a current spread, fee schedule or recommendation."
+        }
+      ]
     },
     {
       "id": "VA-45",
@@ -2872,8 +2907,15 @@
       ],
       "title": "Düzenleyiciler",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/targeted-updated-virtualassets-vasps-2026.html",
+          "detail": "Independent documentary preparation; GW-002 dependency and module acceptance remain pending. FATF's 16 July 2026 update reports ongoing gaps in risk assessment, registration/licensing and supervision. Maintain dated jurisdiction-specific regulator and licensed-entity records; international guidance is not local law and neither network membership nor a token listing is authorization. No individual license or legal compliance verified."
+        }
+      ]
     },
     {
       "id": "VA-46",
