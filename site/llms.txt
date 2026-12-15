@@ -3,7 +3,7 @@
 
 ## Project scope
 - 44 curriculum areas; 418 topic headings, not completed lessons.
-- 33 navigation languages in the candidate source; full content translations and expert review are incomplete.
+- 33 existing navigation/guide targets in the candidate source; the current language inventory contains 181 localization targets (167 distinct ISO 639-3 language identifiers, including script variants in the target count). Inventory entries are not completed translations or publication approvals. Full content translations and expert review remain unverified.
 - Cite original Qur'an text by surah and verse, hadith by collection and reference with authenticity assessment. Distinguish translation, interpretation, and scholarly disagreement.
 - Verify third-party rights independently; this directory grants no license to their works. Search access is not a blanket training license.
 
