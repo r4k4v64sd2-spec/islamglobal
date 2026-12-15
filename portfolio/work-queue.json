@@ -723,6 +723,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "34d38b8619dae06d97ca6e46c5992a903f1a5df0bdb1326b8d7acc1249f0299d",
           "detail": "Canonical 181 target catalogue rejects whitespace-only, padded, oversized, C0/C1 and bidi-control display names. 9 direct source validator checks passed in isolated JS execution, including actual 181 rows. No content translation or human review accepted. Exact-head CI at observation: [{\"id\":49652006559,\"name\":\"Archived source recovery\",\"status\":\"queued\",\"conclusion\":null},{\"id\":49652007135,\"name\":\"Web operations\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49652007292,\"name\":\"IslamGlobal flagship design checks\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49652007453,\"name\":\"Global portfolio quality\",\"status\":\"completed\",\"conclusion\":\"success\"}]"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "eb5fc0a2b75b79fa4bb3a209661ac9498c27cb257ac8abbf2f35a428425ebf47",
+          "detail": "Search normalizer now preserves non-Latin combining marks and uses NFC for recomposition, while retaining Latin accent-insensitive matching. Nine source-exact JavaScript checks passed, including Indic distinct word test. CI observed: [{\"id\":49652631702,\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49652631549,\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49652631759,\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49652631608,\"status\":\"completed\",\"conclusion\":\"success\"}]. No translation or production approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
