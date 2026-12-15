@@ -625,6 +625,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49608289263",
           "commit": "5842cb1a98b5db5a9b8b04bece1df7c22bd3e183ec6ecbdc0c6a919c738a9357",
           "detail": "All four exact-head workflows succeeded (49608289263, 49608289280, 49608289288, 49608289286), including 181 target catalogue validation, 33 new draft navigation sets and Hebrew RTL disclosure browser regression. Draft navigation does not establish full content translation, new localized routes, human review or production acceptance."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49609984050",
+          "commit": "8011f32d8bc7d3bd57f653a3bd5334b84af95e96891e7dbe0a7b1dbd9f2a8385",
+          "detail": "181-target catalogue evidence manifest updated; 4 additional draft navigation sets (37 total), functional draft-only filter and keyboard focus styling. Exact-head structural test step passed, browser regression pending. No qualified review, full translation or deployment."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -10294,8 +10301,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7a890a2ca4de2525f175d0c670f30026bc510e82404edde0f9920c0e3ca3e9c0/portfolio/identity-evidence-v1.json",
+          "commit": "7a890a2ca4de2525f175d0c670f30026bc510e82404edde0f9920c0e3ca3e9c0",
+          "detail": "Primary documents reviewed with unresolved migration/network uncertainty: https://superintelligence.io/about/ https://docs.superintelligence.io/artificial-superintelligence-alliance/archive/asi-alliance-token-merger-phase-1-complete-begins-integration-phase. Exact-head structural CI 49610071364 passed. No live-chain, market identity, full module or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-093",
@@ -11682,8 +11697,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7a890a2ca4de2525f175d0c670f30026bc510e82404edde0f9920c0e3ca3e9c0/portfolio/identity-evidence-v1.json",
+          "commit": "7a890a2ca4de2525f175d0c670f30026bc510e82404edde0f9920c0e3ca3e9c0",
+          "detail": "Primary documents reviewed with unresolved migration/network uncertainty: https://docs.telcoin.network/architecture/native-token.html https://telcoin.network/roadmap/. Exact-head structural CI 49610071364 passed. No live-chain, market identity, full module or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-110",
@@ -13062,8 +13085,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7a890a2ca4de2525f175d0c670f30026bc510e82404edde0f9920c0e3ca3e9c0/portfolio/identity-evidence-v1.json",
+          "commit": "7a890a2ca4de2525f175d0c670f30026bc510e82404edde0f9920c0e3ca3e9c0",
+          "detail": "Primary documents reviewed with unresolved migration/network uncertainty: https://docs.floki.com/floki-whitepaper/tokenomics/multi-chain-protocol. Exact-head structural CI 49610071364 passed. No live-chain, market identity, full module or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-127",
@@ -14518,8 +14549,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7a890a2ca4de2525f175d0c670f30026bc510e82404edde0f9920c0e3ca3e9c0/portfolio/identity-evidence-v1.json",
+          "commit": "7a890a2ca4de2525f175d0c670f30026bc510e82404edde0f9920c0e3ca3e9c0",
+          "detail": "Primary documents reviewed with unresolved migration/network uncertainty: https://docs.onyx.org/onyxcoin/about-xcn. Exact-head structural CI 49610071364 passed. No live-chain, market identity, full module or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-145",
