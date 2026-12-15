@@ -167,6 +167,19 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+ await check(engine+' Marifetullah study search preserves all 30 entries',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{const tab=await ctx.newPage();await go(tab,'/marifetullah');const q=tab.locator('#marifet-search'),cards=tab.locator('.ig-marifet article.card');assert.equal(await cards.count(),30);await q.fill('tevhid');assert(await cards.filter({visible:true}).count()>0);await q.fill('nonexistent-fixture-xyz');assert.equal(await cards.filter({visible:true}).count(),0);await tab.locator('#marifet-search-clear').click();assert.equal(await cards.filter({visible:true}).count(),30);return {entries:30};}finally{await ctx.close()}
+ });
+ await check(engine+' library reset cancellation preserves saved resources',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{const tab=await ctx.newPage();await go(tab,'/library');await tab.locator('#library-catalog li button').first().click();const key='islamglobal-library-saved-v1',before=await tab.evaluate(k=>localStorage.getItem(k),key);assert(before);tab.once('dialog',d=>d.dismiss());await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),before);return {preserved:true};}finally{await ctx.close()}
+ });
+ await check(engine+' malformed navigation data stays in static fallback',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{const tab=await ctx.newPage();for(const rows of [[...locales.slice(0,-1),locales[0]],[...locales.slice(0,-1),{...locales.at(-1),review:'approved'}]]){await tab.route('**/locales/navigation.json',r=>r.fulfill({json:{locales:rows}}));await go(tab,'/locale?lang=ar');await tab.waitForFunction(()=>document.getElementById('locale-status').textContent.includes('Reload to retry'));assert(await tab.locator('#locale-picker').isDisabled());assert.equal(await tab.locator('html').getAttribute('lang'),'en');await tab.unroute('**/locales/navigation.json')}return {invalidCatalogs:2};}finally{await ctx.close()}
+ });
+
  await check(engine+' local library list and storage recovery',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{
@@ -179,11 +192,11 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('#library-saved-only').check();assert.equal(await tab.locator('#library-catalog li:visible').count(),1);
    await tab.locator('#library-query').fill('nonexistent-source-test');assert.equal(await tab.locator('#library-catalog li:visible').count(),0);
    await tab.locator('#library-clear').click();assert.equal(await tab.locator('#library-catalog li:visible').count(),1);
-   await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),null);
+   tab.once('dialog',d=>d.accept());await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),null);
    assert.equal(await tab.locator('#library-catalog li:visible').count(),total);
    await tab.evaluate(k=>localStorage.setItem(k,'invalid JSON'),key);await tab.reload();assert(await buttons.first().isDisabled());
    assert.equal(await tab.locator('#library-catalog li:visible').count(),total);
-   await tab.locator('#library-reset').click();assert(!(await buttons.first().isDisabled()));
+   tab.once('dialog',d=>d.accept());await tab.locator('#library-reset').click();assert(!(await buttons.first().isDisabled()));
    await tab.locator('#library-query').fill('البخاري');assert(await tab.locator('#library-catalog li:visible').count()>=1);
    return {total,localOnly:true,recovery:true};
   }finally{await ctx.close()}

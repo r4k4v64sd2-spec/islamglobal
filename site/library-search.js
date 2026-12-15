@@ -42,7 +42,7 @@
     if(next.has(r.id))next.delete(r.id);else next.add(r.id);persist(next);
    });
   }
-  reset.addEventListener('click',()=>{only.checked=false;persist(new Set());});only.addEventListener('change',apply);
+  reset.addEventListener('click',()=>{if(!window.confirm('Bu cihazdaki kaynak listeniz temizlensin mi?'))return;only.checked=false;persist(new Set());});only.addEventListener('change',apply);
   window.addEventListener('storage',e=>{if(e.key===key||e.key===null)load();});
   window.addEventListener('pageshow',load);
   load();panel.hidden=false;

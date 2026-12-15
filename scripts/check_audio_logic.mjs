@@ -32,3 +32,9 @@ for(const [code,edition,prefix,invalid] of [['fr','french_rashid','Traduction au
  vals.ayah.value='8';vals.ayah.onchange();assert.equal(vals['audio-msg'].textContent,invalid+' test');
 }
 console.log('Thirty-two localized listening routes and localized audio logic regression passed (simulated audio, not playback).');
+
+// Even a malformed option injected into the DOM cannot become an audio URL.
+for(const value of ['../unknown','english_rwwad/../../other','evil','english_rwwad?x=1']){
+ vals.edition.options.push({value});vals.edition.value=value;vals.surah.value='1';vals.ayah.value='1';vals.edition.onchange();assert.equal(src,'');
+}
+console.log('4 unexpected audio-edition fixtures rejected.');
