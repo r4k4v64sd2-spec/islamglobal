@@ -327,6 +327,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49583793938",
           "commit": "9d422e17efa51ffaa40e6dc2e11e9619d811a6cb5f52e4b146978be80913a775",
           "detail": "Structural release gate now rejects missing, unknown, duplicate and malformed workflow states; three new regression tests authored and exact-head portfolio CI passed. Human and production approval remain separate."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49606079492",
+          "commit": "11bb72830a88678c7db1fe3090067613586b5797c643a8759ddcf0d53b564ac4",
+          "detail": "Reject unauthorized canonical task/module IDs and active review states without evidence; regression CI passed. Structural evidence gate only, no human identity certification or production approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
@@ -583,6 +590,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "d39776119b32b7c2b06a3f0f14549778da99cf68d0893b58d31bd98230d52372",
           "detail": "Archived recovery runner candidate avoids unnecessary apt metadata update after unrelated Microsoft apt 403; pinned Playwright browser downloads plus actual Chromium and WebKit launch smoke checks. Original 31-guide assembly, browser regression, artifact and publication gates preserved. Exact-head recovery and flagship browser CI still running at observation; no production approval."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49605527846",
+          "commit": "df73a4bb0b41a60c3045d82a62002957a4cf50c97675336f48b44260cd0bffd0",
+          "detail": "Isolated Playwright archive recovery CI succeeded: 31 assembled guides, 93 browser checks, 33 locale journeys, six HTTP contracts, verified review-only package artifact 16911432330. No production or qualified editorial approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -6515,8 +6529,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/93b5805f8b3711f37a379acae2c7021a45bc06ab313d980c613a57189f1333f8/portfolio/identity-evidence-v1.json",
+          "commit": "93b5805f8b3711f37a379acae2c7021a45bc06ab313d980c613a57189f1333f8",
+          "detail": "Primary project document reviewed for mntglobal; https://github.com/mantlenetworkio/mantle/blob/main/README.md. Exact-head structural CI 49606090902 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-048",
@@ -8657,8 +8679,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/93b5805f8b3711f37a379acae2c7021a45bc06ab313d980c613a57189f1333f8/portfolio/identity-evidence-v1.json",
+          "commit": "93b5805f8b3711f37a379acae2c7021a45bc06ab313d980c613a57189f1333f8",
+          "detail": "Primary project document reviewed for cakeglobal; https://docs.pancakeswap.finance/protocol/cake-tokenomics. Exact-head structural CI 49606090902 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-074",
@@ -11972,8 +12002,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/93b5805f8b3711f37a379acae2c7021a45bc06ab313d980c613a57189f1333f8/portfolio/identity-evidence-v1.json",
+          "commit": "93b5805f8b3711f37a379acae2c7021a45bc06ab313d980c613a57189f1333f8",
+          "detail": "Primary project document reviewed for bonkglobal; https://www.bonkcoin.com/about. Exact-head structural CI 49606090902 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-115",
@@ -13664,8 +13702,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/93b5805f8b3711f37a379acae2c7021a45bc06ab313d980c613a57189f1333f8/portfolio/identity-evidence-v1.json",
+          "commit": "93b5805f8b3711f37a379acae2c7021a45bc06ab313d980c613a57189f1333f8",
+          "detail": "Primary project document reviewed for zamaglobal; https://docs.zama.org/protocol/zama-protocol-litepaper. Exact-head structural CI 49606090902 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-136",
@@ -14136,8 +14182,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/93b5805f8b3711f37a379acae2c7021a45bc06ab313d980c613a57189f1333f8/portfolio/identity-evidence-v1.json",
+          "commit": "93b5805f8b3711f37a379acae2c7021a45bc06ab313d980c613a57189f1333f8",
+          "detail": "Primary project document reviewed for fluidglobal; https://gov.fluid.io/t/rebranding-and-growth-plan-for-fluid-protocol/985. Exact-head structural CI 49606090902 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-142",
