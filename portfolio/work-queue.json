@@ -576,6 +576,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "86b8d5a5b1d0f581d5a0d825344e571f2d189fa67f683562985f7a8dd0783bc8",
           "detail": "Navigation loader now checks all 33 expected unique codes, RTL directions, labels and unapproved review flags before rendering; two malformed-catalog browser fixtures authored. Exact-head flagship CI not yet confirmed. No production approval."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "d39776119b32b7c2b06a3f0f14549778da99cf68d0893b58d31bd98230d52372",
+          "detail": "Archived recovery runner candidate avoids unnecessary apt metadata update after unrelated Microsoft apt 403; pinned Playwright browser downloads plus actual Chromium and WebKit launch smoke checks. Original 31-guide assembly, browser regression, artifact and publication gates preserved. Exact-head recovery and flagship browser CI still running at observation; no production approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -5220,8 +5227,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/86ac0033b4724ee1f6fe48fbb0f682ae6eed7a5d6efaa4cb7e8aeb4408fcc1c0/portfolio/identity-evidence-v1.json",
+          "commit": "86ac0033b4724ee1f6fe48fbb0f682ae6eed7a5d6efaa4cb7e8aeb4408fcc1c0",
+          "detail": "Primary source page text read for shibglobal: https://docs.shib.io/bridge/token-compatibility. Exact-head structural CI 49604212516 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-032",
@@ -10661,8 +10676,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/86ac0033b4724ee1f6fe48fbb0f682ae6eed7a5d6efaa4cb7e8aeb4408fcc1c0/portfolio/identity-evidence-v1.json",
+          "commit": "86ac0033b4724ee1f6fe48fbb0f682ae6eed7a5d6efaa4cb7e8aeb4408fcc1c0",
+          "detail": "Primary source page text read for crvglobal: https://docs.curve.finance/user/curve-tokens/crv. Exact-head structural CI 49604212516 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-099",
@@ -13953,8 +13976,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/86ac0033b4724ee1f6fe48fbb0f682ae6eed7a5d6efaa4cb7e8aeb4408fcc1c0/portfolio/identity-evidence-v1.json",
+          "commit": "86ac0033b4724ee1f6fe48fbb0f682ae6eed7a5d6efaa4cb7e8aeb4408fcc1c0",
+          "detail": "Primary source page text read for twtglobal: https://trustwallet.com/blog/company/trust-wallet-token-twt-litepaper. Exact-head structural CI 49604212516 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-140",
@@ -14265,8 +14296,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/86ac0033b4724ee1f6fe48fbb0f682ae6eed7a5d6efaa4cb7e8aeb4408fcc1c0/portfolio/identity-evidence-v1.json",
+          "commit": "86ac0033b4724ee1f6fe48fbb0f682ae6eed7a5d6efaa4cb7e8aeb4408fcc1c0",
+          "detail": "Primary source page text read for tracglobal: https://origintrail.io/get-started/trac-token. Exact-head structural CI 49604212516 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-144",
@@ -14501,8 +14540,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/86ac0033b4724ee1f6fe48fbb0f682ae6eed7a5d6efaa4cb7e8aeb4408fcc1c0/portfolio/identity-evidence-v1.json",
+          "commit": "86ac0033b4724ee1f6fe48fbb0f682ae6eed7a5d6efaa4cb7e8aeb4408fcc1c0",
+          "detail": "Primary source page text read for axsglobal: https://axieinfinity.com/axs. Exact-head structural CI 49604212516 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-147",
