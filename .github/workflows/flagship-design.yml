@@ -57,6 +57,7 @@ on:
       - 'scripts/check_flagship_design.py'
       - 'review/globalwep-task-console.html'
       - 'scripts/check_task_console.mjs'
+      - 'scripts/check_task_console_browser.mjs'
       - 'scripts/audit_external_zip.py'
       - 'scripts/test_audit_external_zip.py'
       - 'scripts/check_browser.mjs'
@@ -132,6 +133,7 @@ jobs:
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
           node scripts/check_http_routes.mjs http://127.0.0.1:8000
           node scripts/check_browser.mjs
+          node scripts/check_task_console_browser.mjs
           node scripts/check_read_jump.mjs
       - name: Package exact tested static site
         run: |
