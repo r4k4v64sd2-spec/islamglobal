@@ -55,6 +55,8 @@ on:
       - 'site/marifetullah.html'
       - 'site/dinle.html'
       - 'scripts/check_flagship_design.py'
+      - 'scripts/audit_external_zip.py'
+      - 'scripts/test_audit_external_zip.py'
       - 'scripts/check_browser.mjs'
       - 'scripts/check_read_jump.mjs'
       - 'scripts/check_audio_logic.mjs'
@@ -104,6 +106,7 @@ jobs:
           git -c protocol.version=2 fetch --no-tags --depth=1 origin "$SOURCE_SHA"
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+      - run: python3 -m unittest discover -s scripts -p test_audit_external_zip.py
       - run: python3 scripts/check_flagship_design.py
       - run: node scripts/check_discovery.mjs
       - run: node --check site/world-languages.js
