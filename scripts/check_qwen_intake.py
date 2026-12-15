@@ -64,13 +64,14 @@ def validate(data, curriculum):
         require(candidate_ayah(row["ayah_candidate"]), "Invalid ayah reference syntax")
         require(isinstance(row["hadith_candidate_id"], str) and bool(re.fullmatch(r"H[0-9]{2}", row["hadith_candidate_id"])), "Invalid hadith candidate ID")
         require(safe_hadith_url(row["hadith_candidate_url"]), "Unsafe or invalid hadith candidate URL")
-        require(isinstance(row["possible_overlap"], list) and all(nonempty(x) for x in row["possible_overlap"]), "Invalid overlap candidates")
+        require(isinstance(row["possible_overlap"], list), "Invalid overlap candidates")
     for row in topics:
         require(row["task"] == f'IG-{row["area_id"]:02d}', "Task/area mismatch")
         require(row["source_relevance"] == "unverified", "Reference relevance not yet approved")
-        require(set(row["possible_overlap"]) <= areas[row["area_id"]], "Overlap outside existing area")
+        require(all(nonempty(x) for x in row["possible_overlap"]) and set(row["possible_overlap"]) <= areas[row["area_id"]], "Overlap outside existing area")
     for row in lessons:
         require(row["full_lesson"] is False and nonempty(row["editorial_summary"]), "Summary must not be counted as a complete lesson")
+        require(all(isinstance(x, dict) and set(x) == {"day", "title"} and type(x["day"]) is int and 1 <= x["day"] <= 30 and nonempty(x["title"]) for x in row["possible_overlap"]), "Invalid lesson overlap pointers")
     require({x["id"] for x in data["source_corrections"]} == {"H06", "H24"}, "Required correction records missing")
     for row in data["source_corrections"]:
         require(nonempty(row["issue"]) and len(row["urls"]) >= 2 and all(safe_hadith_url(x) for x in row["urls"]), "Invalid correction evidence")
@@ -96,6 +97,8 @@ def regression(data, curriculum):
     rejection(lambda x: x["counts"].update(approved=1))
     rejection(lambda x: x["topics"][1].update(id="QT-001"))
     rejection(lambda x: x["source_corrections"].pop())
+    rejection(lambda x: x["lessons"][0].update(possible_overlap=[{"day": 31, "title": "Invalid baseline day"}]))
+    rejection(lambda x: x["lessons"][0].update(possible_overlap=["Invalid lesson pointer"]))
 
 
 if __name__ == "__main__":
@@ -103,4 +106,4 @@ if __name__ == "__main__":
     curriculum = json.loads((ROOT / "site/curriculum.json").read_text(encoding="utf-8"))
     missing = validate(data, curriculum)
     regression(data, curriculum)
-    print(f"Qwen intake: 139 topic candidates, 24 lesson summaries; {missing} topics without ayah candidate; quarantine intact; 10 negative regressions passed. No scholarly approval.")
+    print(f"Qwen intake: 139 topic candidates, 24 lesson summaries; {missing} topics without ayah candidate; quarantine intact; 12 negative regressions passed. No scholarly approval.")
