@@ -11,6 +11,7 @@ on:
       - 'site/gelistirme.html'
       - 'site/progress.html'
       - 'scripts/check_progress.mjs'
+      - 'scripts/check_progress_browser.mjs'
       - 'site/istatistik.html'
       - 'site/kaynaklar.html'
       - 'site/privacy.html'
@@ -139,6 +140,7 @@ jobs:
           node scripts/check_http_routes.mjs http://127.0.0.1:8000
           node scripts/check_browser.mjs
           node scripts/check_task_console_browser.mjs
+          node scripts/check_progress_browser.mjs
           node scripts/check_read_jump.mjs
       - name: Package exact tested static site
         run: |
