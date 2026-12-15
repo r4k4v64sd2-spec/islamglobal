@@ -1808,7 +1808,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://thorchain.org/faq",
       "quality_status": "pending"
     },
     {
@@ -1872,7 +1872,7 @@
         "Resmî geliştirmeler ve güvenlik",
         "Piyasa likiditesi, risk ve kaynak doğrulama"
       ],
-      "official_docs": "https://docs.kaia.io/",
+      "official_docs": "https://docs.kaia.io/learn/token-economics/kaia-native-token/",
       "quality_status": "pending"
     },
     {
@@ -1888,7 +1888,7 @@
         "Resmî geliştirmeler ve güvenlik",
         "Piyasa likiditesi, risk ve kaynak doğrulama"
       ],
-      "official_docs": "https://docs.decred.org/",
+      "official_docs": "https://docs.decred.org/glossary/",
       "quality_status": "pending"
     },
     {
@@ -1952,7 +1952,7 @@
         "Resmî geliştirmeler ve güvenlik",
         "Piyasa likiditesi, risk ve kaynak doğrulama"
       ],
-      "official_docs": "https://doc.confluxnetwork.org/",
+      "official_docs": "https://doc.confluxnetwork.org/docs/general/conflux-basics/glossary/",
       "quality_status": "pending"
     },
     {
@@ -2080,7 +2080,7 @@
         "Resmî geliştirmeler ve güvenlik",
         "Piyasa likiditesi, risk ve kaynak doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.iota.org/about-iota/tokenomics",
       "quality_status": "pending"
     },
     {
@@ -2096,7 +2096,7 @@
         "Resmî geliştirmeler ve güvenlik",
         "Piyasa likiditesi, risk ve kaynak doğrulama"
       ],
-      "official_docs": "https://akash.network/docs/",
+      "official_docs": "https://akash.network/docs/getting-started/what-is-akash/",
       "quality_status": "pending"
     },
     {
@@ -2208,7 +2208,7 @@
         "Resmî geliştirmeler ve güvenlik",
         "Piyasa likiditesi, risk ve kaynak doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.thetatoken.org/docs/what-is-theta-network",
       "quality_status": "pending"
     },
     {

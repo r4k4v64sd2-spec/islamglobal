@@ -2146,14 +2146,16 @@
       "id": "stableglobal",
       "market_id_candidate": "stable-2",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Official developer homepage identifies USDT0 as native gas. STABLE governance token must not be treated as that gas asset; dedicated governance-token document review and live identity remain pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://docs.stable.xyz/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -2688,14 +2690,16 @@
       "id": "xplglobal",
       "market_id_candidate": "plasma",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Indexed issuer announcement describes XPL as Plasma's native token. Direct article open failed; full-document and live verification pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://www.plasma.to/insights/plasma-mainnet-beta-and-xpl"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -2760,14 +2764,16 @@
       "id": "monglobal",
       "market_id_candidate": "monad",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Official mainnet documentation lists Wrapped MON separately among canonical contracts. Rendered currency symbol and chain-ID values were unavailable; native identity and full relevant-field review pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://docs.monad.xyz/developer-essentials/network-information"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -2911,22 +2917,23 @@
       "id": "runeglobal",
       "market_id_candidate": "thorchain",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "RUNE is THORChain's gas and pool-settlement asset; TCY is a separate token. Live network and market identity remain pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://thorchain.org/faq"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "bonkglobal",
@@ -3007,43 +3014,45 @@
       "id": "kaiaglobal",
       "market_id_candidate": "kaia",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "KAIA is the native fee asset; 1 KAIA = 10^18 kei. Former KLAY/FNSA histories are separately documented.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.kaia.io/learn/token-economics/kaia-native-token/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "dcrglobal",
       "market_id_candidate": "decred",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "DCR uses integer atoms, with 100,000,000 atoms per DCR. Decred has its own genesis rather than sharing Bitcoin's ledger history.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.decred.org/glossary/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "compglobal",
@@ -3126,22 +3135,23 @@
       "id": "cfxglobal",
       "market_id_candidate": "conflux-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "CFX is Conflux's native currency; 1 CFX = 10^18 Drip. Core mainnet chain ID 1029 and eSpace mainnet 1030 must not be conflated.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://doc.confluxnetwork.org/docs/general/conflux-basics/glossary/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "soonglobal",
@@ -3293,14 +3303,16 @@
       "id": "arglobal",
       "market_id_candidate": "arweave",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Indexed official mining documentation indicates 10^12 Winston per AR. Direct access to both mining and HTTP API documentation was unavailable; full review pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://docs.arweave.org/developers/mining/overview/mining"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -3314,43 +3326,45 @@
       "id": "iotaglobal",
       "market_id_candidate": "iota",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "IOTA is the native asset used for computation and storage-related economics; the documentation describes validator and delegation roles. Current live denomination remains pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.iota.org/about-iota/tokenomics"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "aktglobal",
       "market_id_candidate": "akash-network",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "AKT is the native staking, governance and gas token, distinct from ACT compute credits. The indexed migration documentation also describes a Solana SPL representation; migration and live mint checks remain pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://akash.network/docs/getting-started/what-is-akash/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "ensglobal",
@@ -3502,22 +3516,23 @@
       "id": "thetaglobal",
       "market_id_candidate": "theta-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "THETA is the governance token; TFUEL is used for network operations and gas. Balances and supplies must be tracked separately.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.thetatoken.org/docs/what-is-theta-network"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "twtglobal",
