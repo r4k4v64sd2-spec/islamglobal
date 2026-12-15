@@ -10,7 +10,7 @@ class GateTests(unittest.TestCase):
         return validate(self.q,self.c,self.i)
     def test_current_inventory(self):
         v=self.run_gate()
-        self.assertGreaterEqual(v["task_count"],257)
+        self.assertEqual(v["task_count"],257)
         self.assertEqual(v["crypto_profiles"],len(self.c["assets"]))
     def test_missing_profile(self):
         self.q["crypto_profiles"].pop()
@@ -184,6 +184,28 @@ class GateTests(unittest.TestCase):
         t["completion"]={"scope":"fixture","reviewer":"fixture","review_date":date.today().isoformat(),"test_summary":"fixture","rollback_note":"fixture","source_url":"https://example.org/source","change_url":"https://example.org/change","test_url":"https://example.org/test","production_status":"not_applicable","production_explanation":"fixture"}
         with self.assertRaisesRegex(ValueError,"checkpoint incomplete"):
             self.run_gate()
+    def test_unauthorized_task_cannot_inflate_denominator(self):
+        for group in ("epics","islam_areas","vaulta_modules","crypto_profiles"):
+            with self.subTest(group=group):
+                row=copy.deepcopy(self.q[group][0])
+                row["id"]="EXTRA-001"
+                self.q[group].append(row)
+                try:
+                    with self.assertRaisesRegex(ValueError,"unauthorized task IDs"): self.run_gate()
+                finally: self.q[group].pop()
+    def test_active_without_evidence_rejected(self):
+        row=self.q["islam_areas"][0]
+        row["evidence"]=[]
+        for status in ("in_progress","review","verified"):
+            row["status"]=status
+            with self.subTest(status=status):
+                with self.assertRaisesRegex(ValueError,"active status without evidence"): self.run_gate()
+    def test_invalid_evidence_record_rejected(self):
+        self.q["islam_areas"][0]["evidence"]=[{"detail":" "}]
+        with self.assertRaisesRegex(ValueError,"invalid evidence records"): self.run_gate()
+    def test_unauthorized_common_module_rejected(self):
+        self.q["common_modules"].append({"id":"CM-51"})
+        with self.assertRaisesRegex(ValueError,"Unauthorized common module IDs"): self.run_gate()
 class SnapshotTests(unittest.TestCase):
     def test_isolated_backup_restore_and_byte_integrity(self):
         import shutil

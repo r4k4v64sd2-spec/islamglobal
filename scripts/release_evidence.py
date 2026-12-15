@@ -66,6 +66,8 @@ def validate(q,catalog,curriculum):
     for group, required in required_ids.items():
         missing=required-{t["id"] for t in q[group]}
         check(not missing,group+": original task IDs missing: "+", ".join(sorted(missing)))
+        extra={t["id"] for t in q[group]}-required
+        check(not extra,group+": unauthorized task IDs: "+", ".join(sorted(extra)))
     byid={t["id"]:t for t in tasks}
     raw_states=q["workflow"]["states"]
     allowed_states={"open","ready","in_progress","blocked","review","verified","done"}
@@ -140,6 +142,10 @@ def validate(q,catalog,curriculum):
         check(required_dependencies.get(t["id"],set())<=set(dependencies),
               t["id"]+": required dependency missing")
         check(t["status"] in states,t["id"]+": invalid status")
+        evidence=t.get("evidence",[])
+        check(isinstance(evidence,list) and all(isinstance(e,dict) and text(e.get("detail")) for e in evidence),t["id"]+": invalid evidence records")
+        if t["status"] in {"in_progress","review","verified"}:
+            check(bool(evidence),t["id"]+": active status without evidence")
         check(t["priority"] in {"P0","P1","P2","P3"},t["id"]+": invalid priority")
         check(all(d in byid and d!=t["id"] for d in t.get("depends_on",[])),t["id"]+": missing or self dependency")
         if "parent" in t:
@@ -182,6 +188,7 @@ def validate(q,catalog,curriculum):
     modules=[m["id"] for m in q["common_modules"]]
     check(len(modules)==len(set(modules)) and len(modules)>=50,"Common module inventory incomplete")
     check({f"CM-{i:02d}" for i in range(1,51)}<=set(modules),"Original common module IDs missing")
+    check(set(modules)=={f"CM-{i:02d}" for i in range(1,51)},"Unauthorized common module IDs")
     check(not set(modules)&set(ids),"Task and common module IDs overlap")
     amap={a["id"]:a for a in assets}
     for p in profiles:
