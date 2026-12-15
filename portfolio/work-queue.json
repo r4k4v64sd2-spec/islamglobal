@@ -794,6 +794,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "0cf6520c643950a16d38e060f6c793daddf12803c32d9cf3d7dd8a7f8e6343b7",
           "detail": "Catalog keyboard pagination now transfers focus to results and scrolls them into view; controls identify controlled results, constrained tablet columns, long label wrapping, visible focus and flexible pagination. Added exact-head Chromium viewport screenshot harness for homepage, catalog and RTL locale (1440x900, 768x1024, 360x800), planned 12 PNGs plus computed layout report, artifact upload in existing CI. Source changes verified by readback; browser execution and visual review not yet established. Local production browser access failed DNS; no paid browser or live deployment. CI observed: [{\"id\":49654979369,\"name\":\"Archived source recovery\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49654979328,\"name\":\"IslamGlobal flagship design checks\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49654979458,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49654979326,\"name\":\"Global portfolio quality\",\"status\":\"completed\",\"conclusion\":\"success\"}]"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49654979328/artifacts/16933618152",
+          "commit": "847364689ffff18326f96fd311f929c8ab8761f62a923ec5de0efa219454f6b1",
+          "detail": "Downloaded and visually inspected the twelve PNGs from previous exact revision 0cf6520c643950a16d38e060f6c793daddf12803c32d9cf3d7dd8a7f8e6343b7, artifact 16933618152. Its report.json has 9/9 PASS (1440x900, 768x1024, 360x800; homepage, catalogue, Arabic preview). Screenshot showed mobile catalogue methodology above search taking excessive vertical space. Fixed visible search shortcut, compact disclosure preserving sources and unverified warning, two-column compact metrics, and heading text spacing; authored browser checks of above-fold shortcut, target focus and preserved scope. Source readback verified. New exact-head CI pending: [{\"id\":49656157830,\"status\":\"in_progress\",\"conclusion\":null,\"name\":\"Web operations\"},{\"id\":49656157818,\"status\":\"in_progress\",\"conclusion\":null,\"name\":\"Archived source recovery\"},{\"id\":49656157809,\"status\":\"in_progress\",\"conclusion\":null,\"name\":\"IslamGlobal flagship design checks\"},{\"id\":49656157975,\"status\":\"completed\",\"conclusion\":\"success\",\"name\":\"Global portfolio quality\"}]. No approval of unreviewed translations or production publication."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
