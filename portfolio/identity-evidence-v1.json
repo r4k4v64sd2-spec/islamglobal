@@ -282,25 +282,27 @@
       "id": "leoglobal",
       "market_id_candidate": "leo-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "UNUS SED LEO is the Bitfinex ecosystem utility token. The operator documents Ethereum ERC-20 and Vaulta versions; the former EOS label was rebranded in June 2025. The configured Ethereum contract and market identifier still need verification; the Vaulta version is additional documented network scope, not verified chain data.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://support.bitfinex.com/hc/en-us/articles/360023342674-Unus-Sed-LEO-LEO",
+        "https://support.bitfinex.com/hc/en-us/articles/360023617554-Unus-Sed-LEO-Token-Conversion"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "xmrglobal",
@@ -470,25 +472,27 @@
       "id": "daiglobal",
       "market_id_candidate": "dai",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "DAI is the Ethereum ERC-20 stablecoin described in the Maker/Sky protocol documentation. Its ERC-20 contract supply does not represent all internal protocol Dai balances. No current peg, supply, contract address or market identifier is verified by this documentary review.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://github.com/sky-ecosystem/intro-docs/blob/main/overview/dai.md",
+        "https://github.com/sky-ecosystem/developerguides/blob/master/dai/dai-token/dai-token.md"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "bchglobal",
@@ -626,22 +630,24 @@
       "id": "ccglobal",
       "market_id_candidate": "canton-network",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Canton Coin is the native utility token for traffic fees on the Canton Global Synchronizer. Official project documents describe fee burning and participant minting. This establishes documentary scope only; no live balances, issuance or market identifier is verified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.canton.network/faq",
+        "https://www.canton.network/insights-and-resources/canton-coin-rewarding-utility"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "avaxglobal",
@@ -1380,7 +1386,7 @@
       "primary_source_review": "document_reviewed",
       "sources": [
         "https://polkadot.com/get-started/dot-token/",
-        "https://developers.polkadot.com/reference/parachains/networks/"
+        "https://developers.polkadot.com/platform/"
       ],
       "contract_matches": [],
       "remaining_configured_networks": [],
@@ -1716,7 +1722,8 @@
       "primary_source_review": "document_reviewed",
       "sources": [
         "https://dev.algorand.co/concepts/transactions/types/",
-        "https://dev.algorand.co/concepts/assets/overview/"
+        "https://dev.algorand.co/concepts/assets/overview/",
+        "https://dev.algorand.co/concepts/transactions/uri-scheme/"
       ],
       "contract_matches": [],
       "remaining_configured_networks": [],
