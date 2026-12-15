@@ -1112,8 +1112,16 @@
       ],
       "title": "Dua ve zikir",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-058, QT-059, QT-060 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-058, QT-059, QT-060; cross-area reused hadith URL: QT-058, QT-059, QT-060; null ayah: none. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-19",
@@ -1123,8 +1131,16 @@
       ],
       "title": "Kalp nefis tezkiye",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-061, QT-062, QT-063 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-063; cross-area reused hadith URL: QT-061, QT-062, QT-063; null ayah: none. These are editorial signals, not source relevance or expert approval. Qualified health/legal/safeguarding review as applicable remains required. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-20",
@@ -1134,8 +1150,16 @@
       ],
       "title": "İslam ahlakı",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-064, QT-065, QT-066 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-064, QT-065, QT-066; cross-area reused hadith URL: QT-064, QT-065, QT-066; null ayah: none. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-21",
@@ -1145,8 +1169,16 @@
       ],
       "title": "Peygamberler tarihi",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-067, QT-068, QT-069 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: none; cross-area reused hadith URL: QT-067, QT-068, QT-069; null ayah: none. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-22",
@@ -1156,8 +1188,16 @@
       ],
       "title": "Siyer ve şemâil",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-070, QT-071, QT-072 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-070, QT-071; cross-area reused hadith URL: QT-070, QT-071, QT-072; null ayah: QT-070, QT-071, QT-072. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-23",
@@ -1167,8 +1207,16 @@
       ],
       "title": "Sahâbe ve Ehl-i beyt",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-073, QT-074, QT-075 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-073, QT-074, QT-075; cross-area reused hadith URL: QT-073, QT-074, QT-075; null ayah: QT-075. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-24",
@@ -1178,8 +1226,16 @@
       ],
       "title": "Âlimler ve eserleri",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-076, QT-077, QT-078 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-077, QT-078; cross-area reused hadith URL: QT-076, QT-077, QT-078; null ayah: QT-076, QT-077, QT-078. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-25",
@@ -1189,8 +1245,16 @@
       ],
       "title": "İslam tarihi",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-079, QT-080, QT-081 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-079, QT-081; cross-area reused hadith URL: QT-079, QT-080, QT-081; null ayah: QT-079, QT-080, QT-081. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-26",
@@ -1200,8 +1264,16 @@
       ],
       "title": "Aile ve evlilik",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-082, QT-083, QT-084 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-082, QT-083, QT-084; cross-area reused hadith URL: QT-082, QT-083, QT-084; null ayah: none. These are editorial signals, not source relevance or expert approval. Qualified health/legal/safeguarding review as applicable remains required. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-27",
@@ -1211,8 +1283,16 @@
       ],
       "title": "Çocuk ve gençlik",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-085, QT-086, QT-087 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: QT-085; possible overlap: QT-085, QT-086, QT-087; cross-area reused hadith URL: QT-085, QT-086, QT-087; null ayah: none. These are editorial signals, not source relevance or expert approval. Qualified health/legal/safeguarding review as applicable remains required. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-28",
@@ -1222,8 +1302,16 @@
       ],
       "title": "Beyin ve psikoloji",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Structural triage of QT-088, QT-089, QT-090 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-088, QT-089, QT-090; cross-area reused hadith URL: QT-088, QT-089, QT-090; null ayah: none. These are editorial signals, not source relevance or expert approval. Qualified health/legal/safeguarding review as applicable remains required. No religious acceptance or publication."
+        }
+      ]
     },
     {
       "id": "IG-29",
