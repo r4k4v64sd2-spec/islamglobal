@@ -238,6 +238,9 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await q.fill('tevhİd');assert(await tab.locator('[data-research-item]:visible').count()>0);
    await q.fill('not-an-existing-research-record-123456');assert.equal(await tab.locator('[data-research-item]:visible').count(),0);
    await q.fill('');assert.equal(await tab.locator('[data-research-item]:visible').count(),n);
+   const group=tab.locator('[data-research-group]').first(),heading=await group.locator('h2').textContent(),groupCount=await group.locator('[data-research-item]').count();
+   await q.fill(heading);assert.equal(await group.locator('[data-research-item]:visible').count(),groupCount);
+   await tab.locator('#research-clear').click();assert.equal(await tab.locator('[data-research-item]:visible').count(),n);assert.equal(await q.inputValue(),'');
    return {localeChoices:33,researchRecords:n,localScript:true};
   }finally{await ctx.close()}
  });
@@ -421,6 +424,11 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {languages:14,days:365,sourceLinks:urls.length,localProgress:true,review:'pending'};
   }finally{await ctx.close()}
  });
+ await check(engine+' library search by source host',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{const tab=await ctx.newPage();await go(tab,'/library');const list=tab.locator('#library-catalog li');const expected=await list.evaluateAll(rows=>rows.filter(r=>{try{return new URL(r.querySelector('a[href]').getAttribute('href')).hostname==='sunnah.com'}catch{return false}}).length);assert(expected>0);await tab.locator('#library-query').fill('sunnah.com');assert.equal(await list.filter({visible:true}).count(),expected);await tab.locator('#library-clear').click();assert.equal(await list.filter({visible:true}).count(),await list.count());return {expected};}finally{await ctx.close()}
+ });
+
  await check(engine+' library search Turkish Arabic and no-result recovery',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{

@@ -44,7 +44,7 @@
   const toDigits = s => [...s].map(d => { const cp = d.codePointAt(0); const zero = digitZeros.find(z => cp >= z && cp <= z + 9); return zero === undefined ? d : String(cp - zero); }).join('');
   const rows = [...document.querySelectorAll('article[data-filter] .num')];
   const counts = new Map(rows.map(r => { const m = /^(\d+)\s*·\s*(\d+)/.exec(toDigits(r.textContent.trim())); return m ? [+m[1],+m[2]] : [0,0]; }));
-  if (counts.has(0) || counts.size !== 114 || [...counts.values()].reduce((a,v)=>a+v,0) !== 6236) return;
+  if (rows.length!==114 || counts.size !== 114 || [...counts].some(([s,n])=>!Number.isInteger(s)||s<1||s>114||!Number.isInteger(n)||n<1||n>286) || [...counts.values()].reduce((a,v)=>a+v,0) !== 6236) return;
   const node = (tag, text, props={}) => {const el=document.createElement(tag);el.textContent=text;for(const [k,v] of Object.entries(props))el.setAttribute(k,v);return el;};
   const form=node('form','',{class:'notice', id:'read-jump', novalidate:''});
   const heading=node('h2',labels[0]); const label=node('label',labels[1],{for:'read-reference'});
@@ -91,7 +91,7 @@
     const val=new URLSearchParams(location.hash.slice(1)).get('verse');
     const selection=val&&parse(val);input.value=selection?selection.join(':'):'';render(selection||null);
   }
-  input.addEventListener('input',()=>{render(null);saveHistory();});
+  input.addEventListener('input',()=>{render(null);});
   form.addEventListener('submit',e=>{
     e.preventDefault();const value=parse(input.value);
     if(!value){render(null);input.setAttribute('aria-invalid','true');state.textContent=labels[4];input.focus();saveHistory();return;}

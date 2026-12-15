@@ -35,6 +35,12 @@ try {
    assert.equal(await p.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255-257');
    assert.equal(await p.locator('#read-reference-status bdi').innerText(),'2:255-257');
    await p.reload();assert.equal(await p.locator('#read-reference').inputValue(),'2:255-257');
+   if(lang==='tr'){
+     await p.locator('#read-reference').fill('1:1');await p.locator('#read-reference').press('Enter');
+     assert.equal(await p.locator('#read-source-link').getAttribute('href'),'https://quran.com/1/1');
+     await p.goBack();await p.waitForFunction(()=>document.getElementById('read-reference').value==='2:255-257');
+     assert.equal(await p.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255-257');
+   }
    const rangeLink=await p.locator('.ig-language a[lang="tr"]').getAttribute('href');
    assert.match(rangeLink,/#verse=2%3A255-257$/);
    for(const invalid of ['2:257-255','2:285-287','114:1-7','2:255-3:1','2:0-1']){

@@ -3,7 +3,7 @@
  const list=$('library-catalog'),controls=$('library-controls'),query=$('library-query'),clear=$('library-clear'),count=$('library-count');
  if(!list||!controls||!query||!clear||!count)return;
  const norm=s=>s.toLocaleLowerCase('tr').normalize('NFKD').replace(/\p{M}/gu,'').replace(/[ı]/g,'i').replace(/[أإآ]/g,'ا').trim();
- const rows=Array.from(list.querySelectorAll('li'),el=>({el,key:norm(el.textContent),link:el.querySelector('a[href]')}));
+ const rows=Array.from(list.querySelectorAll('li'),el=>{const link=el.querySelector('a[href]');let domain='';try{const u=new URL(link?.getAttribute('href'));if(u.protocol==='https:'&&!u.username&&!u.password)domain=u.hostname}catch{}return {el,key:norm(el.textContent+' '+domain),link}});
  const panel=$('library-saved-controls'),only=$('library-saved-only'),reset=$('library-reset'),status=$('library-saved-status');
  const key='islamglobal-library-saved-v1';
  const valid=new Set(rows.map(r=>r.link?.getAttribute('href')).filter(x=>x&&x.startsWith('https://')));
