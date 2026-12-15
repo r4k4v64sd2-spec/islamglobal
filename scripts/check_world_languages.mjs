@@ -33,3 +33,10 @@ for(const tag of ['ar','fa','ur','he']){const r=targets.find(x=>x.tag===tag);if(
 for(const tag of ['en','tr','zh-Hans','zh-Hant'])assert.equal(targets.find(x=>x.tag===tag).direction,'ltr');
 for(const mutate of [x=>x.rows.pop(),x=>x.rows[0].tag=x.rows[1].tag,x=>x.rows[0].tag='EN',x=>x.rows[0].tag='en-u-ca-islamic',x=>x.rows[0].tag='en_US',x=>x.rows[0].translationStatus='verified']){const copy=JSON.parse(JSON.stringify(d));mutate(copy);assert.throws(()=>validate(copy));}
 console.log('181-target canonical locale, script and direction checks passed; full translations remain unverified.');
+
+const draftSource=browserSource.split('// NAV-DRAFTS-BEGIN')[1].split('// NAV-DRAFTS-END')[0];
+const drafts=runInNewContext(draftSource+'\nnavigationDrafts');
+assert.equal(Object.keys(drafts).length,16);
+for(const [tag,labels] of Object.entries(drafts)){const target=d.rows.find(x=>x.tag===tag);assert.ok(target&&!target.existingGuide&&target.translationStatus==='not_verified');assert.equal(labels.length,6);assert.ok(labels.every(x=>typeof x==='string'&&x.trim()));assert.equal(new Set(labels.slice(0,5)).size,5);}
+assert.ok(browserSource.includes('UI text only; not a new route or religious translation.'));
+console.log('16 new draft navigation label sets; no translation or publishing gate promoted.');

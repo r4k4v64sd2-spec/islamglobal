@@ -22,6 +22,138 @@ function validateTargetCatalog(d){
  });
 }
 // CATALOG-VALIDATOR-END
+// NAV-DRAFTS-BEGIN
+const navigationDrafts={
+  "az": [
+    "Ana səhifə",
+    "Quran",
+    "Dinlə",
+    "Akademiya",
+    "Mənbələr",
+    "Tərcümə layihəsi — yoxlama gözlənilir"
+  ],
+  "bg": [
+    "Начало",
+    "Коран",
+    "Слушане",
+    "Академия",
+    "Източници",
+    "Чернова на превода — очаква проверка"
+  ],
+  "ca": [
+    "Inici",
+    "Alcorà",
+    "Escolta",
+    "Acadèmia",
+    "Fonts",
+    "Esborrany de traducció — pendent de revisió"
+  ],
+  "cs": [
+    "Úvodní stránka",
+    "Korán",
+    "Poslech",
+    "Akademie",
+    "Zdroje",
+    "Návrh překladu — čeká na kontrolu"
+  ],
+  "da": [
+    "Forside",
+    "Koranen",
+    "Lyt",
+    "Akademi",
+    "Kilder",
+    "Oversættelsesudkast — afventer gennemgang"
+  ],
+  "el": [
+    "Αρχική σελίδα",
+    "Κοράνι",
+    "Ακρόαση",
+    "Ακαδημία",
+    "Πηγές",
+    "Προσχέδιο μετάφρασης — εκκρεμεί έλεγχος"
+  ],
+  "et": [
+    "Avaleht",
+    "Koraan",
+    "Kuula",
+    "Akadeemia",
+    "Allikad",
+    "Tõlkemustand — ootab ülevaatamist"
+  ],
+  "fi": [
+    "Etusivu",
+    "Koraani",
+    "Kuuntele",
+    "Akatemia",
+    "Lähteet",
+    "Käännösluonnos — odottaa tarkistusta"
+  ],
+  "hr": [
+    "Početna stranica",
+    "Kuran",
+    "Slušanje",
+    "Akademija",
+    "Izvori",
+    "Nacrt prijevoda — čeka pregled"
+  ],
+  "hu": [
+    "Kezdőlap",
+    "Korán",
+    "Hallgatás",
+    "Akadémia",
+    "Források",
+    "Fordítási tervezet — ellenőrzésre vár"
+  ],
+  "lt": [
+    "Pradžia",
+    "Koranas",
+    "Klausytis",
+    "Akademija",
+    "Šaltiniai",
+    "Vertimo juodraštis — laukiama peržiūros"
+  ],
+  "lv": [
+    "Sākumlapa",
+    "Korāns",
+    "Klausīties",
+    "Akadēmija",
+    "Avoti",
+    "Tulkojuma melnraksts — gaida pārskatīšanu"
+  ],
+  "ro": [
+    "Acasă",
+    "Coranul",
+    "Ascultă",
+    "Academie",
+    "Surse",
+    "Traducere provizorie — în așteptarea revizuirii"
+  ],
+  "sk": [
+    "Domov",
+    "Korán",
+    "Počúvanie",
+    "Akadémia",
+    "Zdroje",
+    "Návrh prekladu — čaká na kontrolu"
+  ],
+  "sl": [
+    "Domov",
+    "Koran",
+    "Poslušanje",
+    "Akademija",
+    "Viri",
+    "Osnutek prevoda — čaka na pregled"
+  ],
+  "sv": [
+    "Startsida",
+    "Koranen",
+    "Lyssna",
+    "Akademi",
+    "Källor",
+    "Översättningsutkast — väntar på granskning"
+  ]
+};
+// NAV-DRAFTS-END
 const route=tag=>tag==='tr'?'/':tag==='en'?'/en':'/locale?lang='+encodeURIComponent(tag);
 fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog unavailable');return r.json()}).then(d=>{
  const targets=validateTargetCatalog(d);
@@ -41,6 +173,14 @@ fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog 
    li.append(node('span',r.tag+' · ISO '+r.iso6393+' · '+r.script+' · '+r.direction.toUpperCase()+' · '+r.level,'world-code'));
    li.append(node('span',r.existingGuide?'Mevcut rehber / Existing guide':'Rehber bekliyor / Guide pending','world-state'));
    li.append(node('small','Tam çeviri doğrulanmadı / Full translation not verified'));
+   if(Object.hasOwn(navigationDrafts,r.tag)&&!r.existingGuide){
+    const values=navigationDrafts[r.tag],panel=node('details','','world-nav-draft');
+    panel.append(node('summary','Gezinme taslağı / Navigation draft'));
+    const text=node('p',values[5]);text.lang=r.tag;text.dir=r.direction;panel.append(text);
+    const labels=node('p',values.slice(0,5).join(' · '));labels.lang=r.tag;labels.dir=r.direction;panel.append(labels);
+    panel.append(node('small','Yalnızca arayüz metni; yeni rota veya dinî içerik çevirisi değildir. / UI text only; not a new route or religious translation.'));
+    li.append(panel);
+   }
    if(r.existingGuide){const a=node('a','Rehberi aç / Open guide');a.href=route(r.tag);li.append(a);}
    list.append(li);
   }
