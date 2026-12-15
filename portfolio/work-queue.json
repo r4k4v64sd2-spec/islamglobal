@@ -341,6 +341,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49606079492",
           "commit": "11bb72830a88678c7db1fe3090067613586b5797c643a8759ddcf0d53b564ac4",
           "detail": "Reject unauthorized canonical task/module IDs and active review states without evidence; regression CI passed. Structural evidence gate only, no human identity certification or production approval."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/pull/6",
+          "commit": "c041b55973d54082057a9261f6903020e1face87",
+          "detail": "DATAGLOBAL batch planner ranks executable tasks before dependency-blocked preparation and preserves explicitly selected eligible task; blocked and completed canonical tasks remain excluded. Added deterministic regression for selection, priority and blocked dependencies. CI observed: [{\"id\":49620112410,\"name\":\"DATAGLOBAL verification\",\"status\":\"completed\",\"conclusion\":\"success\"}]. No release approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
@@ -732,6 +739,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "fe1d78ba372b87c0227bb520b097054db933d3eb8139cf508fb4b28ba6a379fa",
           "detail": "HTTP release contract expanded from six to eight routes, including language catalogue and its JSON; added real Pages security header checks and negative synthetic fixtures. Exact-head CI and live endpoint tests not yet confirmed. Prior production and preview remain unchanged. Public web access failed during observation; no release gate promoted."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://islamglobal.pages.dev/world-languages",
+          "commit": "fe1d78ba372b87c0227bb520b097054db933d3eb8139cf508fb4b28ba6a379fa",
+          "detail": "Read-only public content check via TinyFish: production home returns current old home title, both /world-languages and /discover return generic older IslamGlobal development page rather than required distinct route. Pinned older preview /discover returns distinct directory. Extracted metadata only; raw edge headers, browser and production release unverified. Exact-head CI observed: [{\"id\":49619472613,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49619472323,\"name\":\"Global portfolio quality\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49619472454,\"name\":\"IslamGlobal flagship design checks\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49619472571,\"name\":\"Archived source recovery\",\"status\":\"completed\",\"conclusion\":\"success\"}]. No deployment or approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/21"
