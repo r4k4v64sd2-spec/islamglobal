@@ -147,6 +147,13 @@
           "type": "ci",
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/pull/21",
           "detail": "All 3 CI workflows successful; draft unmerged, provider conflicts unresolved."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "ci_diagnosis",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49514930105",
+          "commit": "5166ded755cfb8e16176e5d67ffb980ac4544a9c",
+          "detail": "Exact-head mobile Android and iOS build/test steps passed, artifact upload failed. Ubuntu log explicitly reports artifact storage quota hit; no quota bypass, deletion or new cost. Overall mobile CI failure remains; prior verified checkpoint represents historical evidence only."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/19",
@@ -218,6 +225,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49456969755",
           "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
           "detail": "Exact-head structural CI passed; 31 existing profile source-document review records matched by profile slug to canonical CR tasks. Source truth, live-chain identity, market identity and final profile acceptance remain pending."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/49580689823",
+          "commit": "c4b8ce3eaef7e8d227ba014adfa85323502fa3a1",
+          "detail": "Private DATAGLOBAL suggestion identity validator fails closed for missing, malformed or duplicate registry inputs; route rejects repeated slash segments. Eight source-exact JS assertions passed; regression CI succeeded. Public intake disabled; not production acceptance."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/14",
@@ -520,6 +534,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49487963547",
           "commit": "38abba7c7f0b18471a45dc40060c029c32b0facddf5ef53b1e1f466452532898",
           "detail": "Exact-head design, task console, progress, discovery, language catalog and browser/accessibility workflow steps passed. This is candidate verification, not completed translations or hosted release."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "e1c4f11a978726f40e512edcf372640168567113cc2d096095ea863be63871a6",
+          "detail": "World language catalog rejects malformed rows, case-insensitive duplicate tags, invalid level, empty name, invalid ISO639-3 shape, unsupported translation status. 181 existing target rows accepted, nine negative direct checks passed. Four additional browser cases authored; exact-head browser CI not yet confirmed. No translation approval or deployment."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
