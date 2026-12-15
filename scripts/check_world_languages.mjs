@@ -43,3 +43,6 @@ console.log('37 draft navigation label sets; no translation or publishing gate p
 
 assert.ok(catalogPage.includes('<option value="draft">'));
 assert.ok(browserSource.includes("guide.value==='draft'"));
+
+for(const mutate of [x=>x.rows[0].iso6393=x.rows[1].iso6393,x=>x.rows[0].existingGuide=!x.rows[0].existingGuide,x=>x.rows[0].level=x.rows[0].level==='basic'?'modern':'basic',x=>x.rows[0].tag='en-CA']){const copy=JSON.parse(JSON.stringify(d));mutate(copy);assert.throws(()=>validate(copy),/identity or guide mismatch/);}
+console.log('Canonical 181 locale identity and guide allowlist rejects mismatched records.');
