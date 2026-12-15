@@ -2134,8 +2134,15 @@
       ],
       "title": "Merkeziyetsizlik",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_review_artifact",
+          "url": "https://docs.vaulta.com/docs/latest/core-concepts/blockchain-basics/consensus/",
+          "detail": "Documented DPoS: elected 21 active producers, stake-weighted voting. Actual ownership, vote concentration and geographic distribution not checked. Documentary review only; GW-002 and module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-09",
@@ -2145,8 +2152,15 @@
       ],
       "title": "RPC ve kesinleşme",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_review_artifact",
+          "url": "https://docs.vaulta.com/docs/latest/node-operation/api-node/",
+          "detail": "API node roles and get_info chain identity and irreversible block time fields documented; require chain ID, same irreversible block hash and independent providers before comparison. No live RPC checked. Additional finality source: https://docs.vaulta.com/docs/latest/advanced-topics/introduction-finalizers-voting/ Documentary review only; GW-002 and module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-10",
@@ -2211,8 +2225,15 @@
       ],
       "title": "Stake/REX",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_review_artifact",
+          "url": "https://docs.vaulta.com/docs/latest/advanced-topics/upgrading-to-vaulta/",
+          "detail": "Migration guide describes legacy EOS stake conversion on withdrawal; current REX balances, rates, live contract and liquidity not verified. Security docs https://docs.vaulta.com/docs/latest/advanced-topics/staking/security/ describe privileged system contract control. Documentary review only; GW-002 and module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-16",
@@ -2222,8 +2243,15 @@
       ],
       "title": "CPU/NET/RAM",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_review_artifact",
+          "url": "https://docs.vaulta.com/docs/latest/core-concepts/resources/",
+          "detail": "Resource documentation distinguishes CPU execution, NET bandwidth and persistent RAM state; account allocation and live resource limits not measured. Documentary review only; GW-002 and module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-17",
@@ -2233,8 +2261,15 @@
       ],
       "title": "Native RAM piyasası",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_review_artifact",
+          "url": "https://docs.vaulta.com/docs/latest/core-concepts/resources/",
+          "detail": "Native RAM pricing uses Bancor algorithm in system contract; buy/sell actions documented separately from tokenized RAM. Live market quote, reserves, adapter and block evidence still pending. Documentary review only; GW-002 and module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-18",
@@ -2585,8 +2620,15 @@
       ],
       "title": "Kaynak ve hesap denetimi",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_review_artifact",
+          "url": "https://docs.vaulta.com/docs/latest/node-operation/api-node/",
+          "detail": "Source audit: snapshot-based state is not historical trace coverage; API node roles differ. Require history completeness, explicit observation time and same-chain/block checks. No source uptime or live balances tested. Documentary review only; GW-002 and module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-50",
@@ -7357,8 +7399,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82/portfolio/identity-evidence-v1.json",
+          "commit": "e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82",
+          "detail": "New official documentary review for zroglobal; https://www.layerzero.foundation/zro. Exact-head structural CI 49593241822 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-059",
@@ -8088,8 +8138,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82/portfolio/identity-evidence-v1.json",
+          "commit": "e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82",
+          "detail": "New official documentary review for renderglobal; https://know.rendernetwork.com/basics/the-render-spl-token https://know.rendernetwork.com/general-render-network/rndr-to-render-what-you-need-to-know/render-network-upgrade-portal-faq. Exact-head structural CI 49593241822 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-068",
@@ -8248,8 +8306,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82/portfolio/identity-evidence-v1.json",
+          "commit": "e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82",
+          "detail": "New official documentary review for injglobal; https://injective.com/inj. Exact-head structural CI 49593241822 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-070",
@@ -8979,8 +9045,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82/portfolio/identity-evidence-v1.json",
+          "commit": "e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82",
+          "detail": "New official documentary review for ethfiglobal; https://www.ether.fi/ethfi. Exact-head structural CI 49593241822 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-079",
@@ -9055,8 +9129,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82/portfolio/identity-evidence-v1.json",
+          "commit": "e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82",
+          "detail": "New official documentary review for eurcglobal; https://www.circle.com/eurc. Exact-head structural CI 49593241822 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-080",
@@ -11379,8 +11461,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82/portfolio/identity-evidence-v1.json",
+          "commit": "e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82",
+          "detail": "New official documentary review for strkglobal; https://www.starknet.io/faqs/ https://www.starknet.io/staking/. Exact-head structural CI 49593241822 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-109",
@@ -14487,8 +14577,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82/portfolio/identity-evidence-v1.json",
+          "commit": "e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82",
+          "detail": "New official documentary review for cvxglobal; https://docs.convexfinance.com/convexfinance/general-information/understanding-cvx. Exact-head structural CI 49593241822 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-148",
@@ -14563,8 +14661,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82/portfolio/identity-evidence-v1.json",
+          "commit": "e913eca5b1e42568865b522234c977c9359e51a116ed516a2ee6b315440d6f82",
+          "detail": "New official documentary review for managlobal; https://docs.decentraland.org/faqs/decentraland-101. Exact-head structural CI 49593241822 passed. No live-chain, market, identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-149",
