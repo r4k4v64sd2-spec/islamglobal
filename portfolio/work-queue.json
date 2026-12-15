@@ -154,6 +154,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49514930105",
           "commit": "5166ded755cfb8e16176e5d67ffb980ac4544a9c",
           "detail": "Exact-head mobile Android and iOS build/test steps passed, artifact upload failed. Ubuntu log explicitly reports artifact storage quota hit; no quota bypass, deletion or new cost. Overall mobile CI failure remains; prior verified checkpoint represents historical evidence only."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49618106905",
+          "commit": "1fe39c3c97f1b0608566979d9fee0ca6a3dcfdf8",
+          "detail": "Cloudflare research and web operations exact-head runs 49618106905 and 49618106980 passed for stale index timestamp validation. Mobile CI 49618106986 queued; prior Android outputs built but artifact quota prevented retention. No production or human review."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/19",
@@ -674,6 +681,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "011b11ef1a89f353a2f4afcd6689970d4047f1278a8b35fe9381d34bc7ae6003",
           "detail": "Seven additional review-only navigation sets, 91 total; added runtime validation and seven negative draft payload tests, including controls and unauthorized locale. 181 target inventory unchanged. Exact-head full CI and qualified review pending."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49617420360",
+          "commit": "011b11ef1a89f353a2f4afcd6689970d4047f1278a8b35fe9381d34bc7ae6003",
+          "detail": "Exact-head CI runs 49617420563, 49617420437, 49617420330, 49617420360 all passed. Artifact 16917691561 downloaded independently: ZIP SHA256 3fc500c0cd2fdebcb66fb1fcefee2612ecee11358b665ac3e1fb272c5ec62fb8 matches GitHub digest; all five internal checksums passed; 195 regular files, 156 HTML pages, no unsafe tar entries, 31 archived guide files, no reported local dependency errors. REVIEW ONLY. Qualified content review, license review and production acceptance remain required. Cloudflare canonical production deployment 3a7a3868-d1fe-411e-b753-e0c6de741662 (2026-12-02), latest preview 6134a66f-c69c-4d8b-be79-4d4c0f9d532f (2026-12-05), both unchanged. PR27 has no recorded reviews. No merge or deployment."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
