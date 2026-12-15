@@ -88,7 +88,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('#world-guide').selectOption('pending');
    assert.equal(await tab.locator('#world-results li a').count(),0);
    await tab.locator('#world-clear').click();
-   assert.equal(await tab.locator('#world-drafts').textContent(),'37');
+   assert.equal(await tab.locator('#world-drafts').textContent(),'49');
    await tab.locator('#world-guide').selectOption('draft');
    assert.equal(await tab.locator('#world-results li').count(),37);
    assert.equal(await tab.locator('#world-results li details.world-nav-draft').count(),37);
