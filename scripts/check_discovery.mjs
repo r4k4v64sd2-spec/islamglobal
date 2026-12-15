@@ -30,3 +30,13 @@ for(const name of ['akademi','dinle','gelistirme','index','istatistik','kaynakla
  assert.ok(!html.includes(base+'/curriculum-legacy'),name+' preview bypass');
 }
 console.log('Legacy curriculum information route and eight referrers verified; no claim of restoring the old curriculum.');
+
+// Verify the global static response policy; actual edge headers still need preview/production readback.
+const globalHeaders=h.split(/\r?\n/).slice(1).filter(line=>/^  \S/.test(line));
+assert.ok(h.startsWith('/*\n'));
+assert.ok(globalHeaders.includes('  X-Content-Type-Options: nosniff'));
+assert.ok(globalHeaders.includes('  X-Frame-Options: SAMEORIGIN'));
+assert.ok(globalHeaders.includes("  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'"));
+assert.ok(globalHeaders.includes('  X-Permitted-Cross-Domain-Policies: none'));
+assert.ok(!/^\s*!\s*(X-Frame-Options|Content-Security-Policy|X-Permitted-Cross-Domain-Policies)/im.test(h));
+console.log('Static anti-framing and base-URI policy verified; edge enforcement NOT tested.');
