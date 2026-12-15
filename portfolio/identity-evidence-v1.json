@@ -1446,25 +1446,26 @@
       "id": "bgbglobal",
       "market_id_candidate": "bitget-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Bitget identifies BGB as an ecosystem asset and lists Ethereum and Morph representations. Current supply, contract matches and cross-chain accounting remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.bitget.com/activity-hub/BGB/intro"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "morphoglobal",
@@ -2207,9 +2208,11 @@
       "id": "nexoglobal",
       "market_id_candidate": "nexo",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The platform describes NEXO as a loyalty utility asset and distinguishes it from ownership rights and separate yield or credit products. No endorsement, live network identity or market verification.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://nexo.com/en-us/wealth-club"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2217,16 +2220,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "wlfiglobal",
@@ -2522,9 +2524,11 @@
       "id": "penguglobal",
       "market_id_candidate": "pudgy-penguins",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The project's claim terms describe PENGU as an entertainment token, disclose significant company holdings and disclaim guarantees of bridge function. Current Solana/Ethereum representations and balances remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://claim.pudgypenguins.com/terms-of-use"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana",
@@ -2532,16 +2536,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "fdusdglobal",
@@ -3607,25 +3610,26 @@
       "id": "mxglobal",
       "market_id_candidate": "mx-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "MEXC describes MX as its platform utility token and publishes a buyback/burn policy. Historical issuer figures are not independently verified current circulating supply.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.mexc.com/announcements/mx-exclusives/spot-18"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "fluidglobal",
