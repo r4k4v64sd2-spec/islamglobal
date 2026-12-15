@@ -699,12 +699,80 @@ const navigationDrafts={
     "Akademi",
     "Metswedi",
     "Thanolo ya ntlha — e emetse tshekatsheko"
+  ],
+  "bho": [
+    "मुख पन्ना",
+    "कुरआन",
+    "सुनीं",
+    "अकादमी",
+    "स्रोत",
+    "अनुवाद के मसौदा — जाँच बाकी बा"
+  ],
+  "mai": [
+    "मुख्य पृष्ठ",
+    "कुरआन",
+    "सुनू",
+    "अकादमी",
+    "स्रोत",
+    "अनुवादक मसौदा — समीक्षा बाकी"
+  ],
+  "oc": [
+    "Acuèlh",
+    "Alcoran",
+    "Escotar",
+    "Acadèmia",
+    "Fonts",
+    "Borrolhon de traduccion — en espèra de revision"
+  ],
+  "rm": [
+    "Pagina iniziala",
+    "Coran",
+    "Tadlar",
+    "Academia",
+    "Funtaunas",
+    "Sboz da translaziun — en spetga da revisiun"
+  ],
+  "st": [
+    "Leqephe la lehae",
+    "Koran",
+    "Mamela",
+    "Akademi",
+    "Mehloli",
+    "Moralo oa phetolelo — o emetse tlhahlobo"
+  ],
+  "nso": [
+    "Letlakala la gae",
+    "Koran",
+    "Theeletša",
+    "Akademi",
+    "Methopo",
+    "Sengwalwa sa phetolelo — se emetše tekolo"
+  ],
+  "om": [
+    "Fuula jalqabaa",
+    "Qur'aana",
+    "Dhaggeeffadhu",
+    "Akkaadaamii",
+    "Maddoota",
+    "Wixinee hiikkaa — gamaaggama eeggata"
   ]
 };
 // NAV-DRAFTS-END
+ // DRAFT-VALIDATOR-BEGIN
+ function validateNavigationDrafts(drafts,targets){
+  if(!drafts||typeof drafts!=='object'||Array.isArray(drafts))throw Error('invalid navigation drafts');
+  const allowed=new Map(targets.map(r=>[r.tag,r]));
+  for(const [tag,labels] of Object.entries(drafts)){
+   const target=allowed.get(tag);
+   if(!target||target.existingGuide||target.translationStatus!=='not_verified'||!Array.isArray(labels)||labels.length!==6||labels.some(v=>typeof v!=='string'||!v.trim()||v.length>240||/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/u.test(v))||new Set(labels.slice(0,5)).size!==5)throw Error('invalid navigation draft: '+tag);
+  }
+  return drafts;
+ }
+ // DRAFT-VALIDATOR-END
 const route=tag=>tag==='tr'?'/':tag==='en'?'/en':'/locale?lang='+encodeURIComponent(tag);
 fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog unavailable');return r.json()}).then(d=>{
  const targets=validateTargetCatalog(d);
+ validateNavigationDrafts(navigationDrafts,targets);
  const rows=targets.map(row=>{const native=display(row.tag,row.tag),turkish=display(row.tag,'tr');return {row,native,turkish,key:norm([row.tag,row.name,row.iso6393,native,turkish].join(' '))};});
  $('world-total').textContent=String(rows.length);
  $('world-distinct').textContent=String(new Set(d.rows.map(r=>r.iso6393)).size);
