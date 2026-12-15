@@ -313,6 +313,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49512625256",
           "commit": "275a093674ba7adcf4f9e6afbe8f10e2a702518003cb0433d28c93ef0eaa615d",
           "detail": "Exact-head registry/parser and release-evidence CI passed. Eleven live route identities and noindex metadata independently observed in prior TinyFish read-only audit; production CI step skipped, MIME and new release acceptance not inferred. No expert/license approval or closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49583793938",
+          "commit": "9d422e17efa51ffaa40e6dc2e11e9619d811a6cb5f52e4b146978be80913a775",
+          "detail": "Structural release gate now rejects missing, unknown, duplicate and malformed workflow states; three new regression tests authored and exact-head portfolio CI passed. Human and production approval remain separate."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
@@ -594,8 +601,16 @@
       "repo": "r4k4v64sd2-spec/vaulta-intelligence",
       "scope": "Mevcut issue #2 #3 #4 ile ilerle; Flutter/FastAPI, imzalama ve mağaza incelemesi; IslamGlobal ve GlobalWeb için mobil erişim/PWA, yerel uygulama gereksinimleri.",
       "acceptance": "CI, cihaz, erişilebilirlik, güvenlik ve gerçek API testleri; imzalı yapı ve mağaza onayı olmadan yayında denmez; kullanıcı onayı olmadan ücret yok.",
-      "status": "open",
-      "evidence": [],
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49583793938",
+          "commit": "9d422e17efa51ffaa40e6dc2e11e9619d811a6cb5f52e4b146978be80913a775",
+          "detail": "PWA preparation inventory now rejects C0/DEL characters, embedded identifier controls and noncanonical raw URL forms. Two new test methods include four URL cases and one identifier case. Exact-head portfolio CI passed. Not native app signing, store approval or PWA production acceptance."
+        }
+      ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/3"
     }
   ],
@@ -938,6 +953,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-05 QT-017–020: Bukhari 5027 encourages Quran learning/teaching; it is not evidence for Kufa verse count, segmentation or translation categories. Bukhari 6464 supports steady deeds, not juz boundaries. Need authoritative mushaf edition/verse-index evidence. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "b5912e91687d27376853dfc8759cfe308f822c2de3cc6a3049e8eb83db9c64d0",
+          "detail": "Qur'an reading-plan UI now preserves malformed stored records, prevents unconfirmed writes, restores prior selections after save failure and shows an accessible storage warning. Browser regression added; exact-head browser CI pending at observation. No religious content changed or deployment."
         }
       ]
     },
