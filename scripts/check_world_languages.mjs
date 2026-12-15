@@ -53,3 +53,8 @@ for(const mutate of [x=>x.en=['a','b','c','d','e','f'],x=>x.zz=['a','b','c','d',
 
 // Reject hidden controls, deceptive bidirectional overrides and oversized names.
 for(const name of [' ', ' leading', 'trailing ', 'a'.repeat(201), 'x\u0000y', 'x\u0085y', 'x\u202ey','x\u2066y']){const copy=JSON.parse(JSON.stringify(d));copy.rows[0].name=name;assert.throws(()=>validate(copy),/invalid catalog row/);}
+
+const searchNorm=runInNewContext(browserSource.split('// SEARCH-NORMALIZER-BEGIN')[1].split('// SEARCH-NORMALIZER-END')[0]+'\nnorm');
+for(const [input,expected] of [["İSLÂM","islam"],["Québec","quebec"],["العَرَبِيَّة","العَرَبِيَّة"],["हिन्दी","हिन्दी"],["বাংলা","বাংলা"],["தமிழ்","தமிழ்"],["ภาษาไทย","ภาษาไทย"],["한국어","한국어"]])assert.equal(searchNorm(input),expected.normalize('NFC'));
+assert.notEqual(searchNorm('कल'),searchNorm('काल'));
+console.log('9 multilingual search normalization checks passed.');

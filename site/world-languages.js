@@ -2,7 +2,9 @@
 'use strict';
 const $=id=>document.getElementById(id),q=$('world-query'),type=$('world-type'),guide=$('world-guide'),clear=$('world-clear'),list=$('world-results'),status=$('world-status'),prev=$('world-prev'),next=$('world-next');
 if(!q||!type||!guide||!clear||!list||!status||!prev||!next)return;
-const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/ı/g,'i');
+// SEARCH-NORMALIZER-BEGIN
+const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/(\p{Script=Latin})\p{M}+/gu,'$1').replace(/ı/g,'i').normalize('NFC');
+// SEARCH-NORMALIZER-END
 const display=(tag,locale)=>{try{return new Intl.DisplayNames([locale],{type:'language',fallback:'none'}).of(tag)||'';}catch{return '';}};
 const node=(tag,content,cls)=>{const el=document.createElement(tag);el.textContent=content;if(cls)el.className=cls;return el;};
 // CATALOG-VALIDATOR-BEGIN
