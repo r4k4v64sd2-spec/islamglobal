@@ -903,8 +903,16 @@
       ],
       "title": "Tecvid ve kıraat",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-025, QT-026, QT-027; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-026; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-025(6 areas), QT-026(6 areas), QT-027(6 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-08",
@@ -914,8 +922,16 @@
       ],
       "title": "Hadis külliyatı",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-028, QT-029, QT-030; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-029, QT-030; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-028(2 areas), QT-029(16 areas), QT-030(2 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-09",
@@ -925,8 +941,16 @@
       ],
       "title": "Hadis usulü",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-031, QT-032, QT-033; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-031, QT-032; overlap labels not exact matches in own baseline: none; null ayah references: QT-032, QT-033; hadith URL reused across areas: QT-031(2 areas), QT-032(3 areas), QT-033(5 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-10",
@@ -936,8 +960,16 @@
       ],
       "title": "Sünnet",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-034, QT-035, QT-036; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-034, QT-035, QT-036; overlap labels not exact matches in own baseline: none; null ayah references: QT-035; hadith URL reused across areas: QT-034(18 areas), QT-035(18 areas), QT-036(16 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-11",
@@ -947,8 +979,16 @@
       ],
       "title": "Arapça",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-037, QT-038, QT-039; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-037, QT-038, QT-039; overlap labels not exact matches in own baseline: none; null ayah references: QT-039; hadith URL reused across areas: QT-037(6 areas), QT-038(6 areas), QT-039(5 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-12",
@@ -958,8 +998,16 @@
       ],
       "title": "Fıkıh ve usul",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-040, QT-041, QT-042; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-040, QT-041, QT-042; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-040(18 areas), QT-041(16 areas), QT-042(18 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-13",
@@ -969,8 +1017,16 @@
       ],
       "title": "Mezhepler",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-043, QT-044, QT-045; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-044, QT-045; overlap labels not exact matches in own baseline: none; null ayah references: QT-043, QT-045; hadith URL reused across areas: QT-043(16 areas), QT-044(18 areas), QT-045(16 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-14",
@@ -980,8 +1036,16 @@
       ],
       "title": "Taharet ve namaz",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-046, QT-047, QT-048; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-046, QT-048; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-046(6 areas), QT-047(6 areas), QT-048(6 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-15",
@@ -991,8 +1055,16 @@
       ],
       "title": "Oruç ve Ramazan",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-049, QT-050, QT-051; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-049, QT-051; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-049(6 areas), QT-050(6 areas), QT-051(6 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-16",
@@ -1002,8 +1074,16 @@
       ],
       "title": "Zekât sadaka vakıf",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-052, QT-053, QT-054; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-052, QT-054; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-052(4 areas), QT-053(4 areas), QT-054(18 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-17",
@@ -1013,8 +1093,16 @@
       ],
       "title": "Hac umre kurban",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent structural triage against pinned site/curriculum.json: QT-055, QT-056, QT-057; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-055, QT-056, QT-057; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-055(6 areas), QT-056(6 areas), QT-057(6 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        }
+      ]
     },
     {
       "id": "IG-18",
