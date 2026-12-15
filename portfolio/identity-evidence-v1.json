@@ -1666,10 +1666,11 @@
       "id": "polglobal",
       "market_id_candidate": "polygon-ecosystem-token",
       "market_id_verified": false,
-      "identity_statement": "Polygon describes POL as the successor to MATIC and the native gas and staking asset of Polygon PoS. Native and Ethereum representations remain separately scoped. Official indexed excerpt inspected; full-document review remains pending.",
-      "primary_source_review": "pending",
+      "identity_statement": "Polygon documents POL replacing MATIC for Polygon PoS gas and staking; Ethereum and native PoS representations must be scoped separately. No configured address or live chain verification in this review.",
+      "primary_source_review": "document_reviewed",
       "sources": [
-        "https://polygon.technology/blog/matic-to-pol-migration-is-now-live-everything-you-need-to-know"
+        "https://polygon.technology/blog/matic-to-pol-migration-is-now-live-everything-you-need-to-know",
+        "https://polygon.technology/blog/matic-to-pol-migration-is-99-complete-everything-you-need-to-know"
       ],
       "contract_matches": [],
       "remaining_configured_networks": [
@@ -1678,16 +1679,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "jupglobal",
@@ -2755,9 +2755,11 @@
       "id": "gnoglobal",
       "market_id_candidate": "gnosis",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "GNO is the Gnosis consensus protection and governance asset, distinct from xDai used for gas. Configured network addresses remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.gnosis.io/about/tokens"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2765,16 +2767,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "monglobal",
@@ -2854,9 +2855,11 @@
       "id": "pendleglobal",
       "market_id_candidate": "pendle",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "PENDLE originates on Ethereum; other network representations are bridged, with bridge-specific contracts. No configured address or live chain verification in this review.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.pendle.finance/pendle-v2/AppGuide/BridgePendle"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2866,16 +2869,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "beamglobal",
@@ -2983,25 +2985,26 @@
       "id": "imxglobal",
       "market_id_candidate": "immutable-x",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Official Immutable documentation lists separate Ethereum mainnet, Sepolia testnet and wrapped zkEVM IMX representations. No configured address or live chain verification in this review.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://devsupport.immutable.com/learn/platform/addresses/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "sentglobal",
@@ -3103,9 +3106,12 @@
       "id": "grtglobal",
       "market_id_candidate": "the-graph",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "GRT is used for indexing, delegation and query settlement in The Graph; protocol activity and gas are separately scoped on Arbitrum One. Configured network addresses are not yet independently checked.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://thegraph.com/docs/en/resources/tokenomics/",
+        "https://thegraph.com/docs/en/resources/getting-grt/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -3114,16 +3120,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "nftglobal",
@@ -3438,25 +3443,26 @@
       "id": "kmnoglobal",
       "market_id_candidate": "kamino",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Kamino's published terms identify KMNO as its ecosystem token and describe Solana-based governance participation. The mint, current supply and market identifier remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://kamino.com/terms"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "zamaglobal",
