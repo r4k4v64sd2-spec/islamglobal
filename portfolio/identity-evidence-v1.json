@@ -1376,22 +1376,24 @@
       "id": "dotglobal",
       "market_id_candidate": "polkadot",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "DOT is Polkadot's native token, used in governance, staking and coretime acquisition. The source documents do not verify live balances, current issuance or a third-party market identifier.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://polkadot.com/get-started/dot-token/",
+        "https://developers.polkadot.com/reference/parachains/networks/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "icpglobal",
@@ -1710,22 +1712,24 @@
       "id": "algoglobal",
       "market_id_candidate": "algorand",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "ALGO is Algorand's native currency; payment amounts use integer microAlgo (one ALGO equals 1,000,000 microAlgo). Algorand Standard Assets have separate identifiers and must not be treated as native balances.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://dev.algorand.co/concepts/transactions/types/",
+        "https://dev.algorand.co/concepts/assets/overview/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "kasglobal",
@@ -2003,22 +2007,24 @@
       "id": "filglobal",
       "market_id_candidate": "filecoin",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "FIL is the Filecoin currency used for network fees and storage-related payments. Actor balances are a distinct chain-state measurement; documentation does not establish current supply, holder coverage or a third-party market identifier.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.filecoin.io/reference/general/glossary",
+        "https://docs.filecoin.io/reference/built-in-actors"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "ethfiglobal",

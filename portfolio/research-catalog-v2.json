@@ -800,7 +800,7 @@
         "Treasury ve referandumlar / Governance",
         "Arz ve teşvik / Issuance"
       ],
-      "official_docs": null,
+      "official_docs": "https://polkadot.com/get-started/dot-token/",
       "quality_status": "pending"
     },
     {
@@ -1024,7 +1024,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://dev.algorand.co/concepts/transactions/types/",
       "quality_status": "pending"
     },
     {
@@ -1232,7 +1232,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.filecoin.io/reference/general/glossary",
       "quality_status": "pending"
     },
     {
