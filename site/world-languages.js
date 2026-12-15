@@ -287,6 +287,38 @@ const navigationDrafts={
     "Akademia",
     "Burimet",
     "Draft i përkthimit — në pritje të rishikimit"
+  ],
+  "fo": [
+    "Forsíða",
+    "Koranin",
+    "Lurta",
+    "Akademi",
+    "Keldur",
+    "Týðingaruppskot — bíðar eftir eftirkanning"
+  ],
+  "nn": [
+    "Framside",
+    "Koranen",
+    "Lytt",
+    "Akademi",
+    "Kjelder",
+    "Omsetjingsutkast — ventar på gjennomgang"
+  ],
+  "lb": [
+    "Startsäit",
+    "Koran",
+    "Lauschteren",
+    "Akademie",
+    "Quellen",
+    "Iwwersetzungsentworf — waart op Iwwerpréiwung"
+  ],
+  "sr-Latn": [
+    "Početna stranica",
+    "Kuran",
+    "Slušanje",
+    "Akademija",
+    "Izvori",
+    "Nacrt prevoda — čeka proveru"
   ]
 };
 // NAV-DRAFTS-END
@@ -301,7 +333,7 @@ fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog 
  let page=0;const size=50;
  function render(){
   const terms=norm(q.value).trim().split(/\s+/).filter(Boolean);
-  const hits=rows.filter(x=>(type.value==='all'||x.row.level===type.value)&&(guide.value==='all'||x.row.existingGuide===(guide.value==='available'))&&terms.every(t=>x.key.includes(t)));
+  const hits=rows.filter(x=>(type.value==='all'||x.row.level===type.value)&&(guide.value==='all'||(guide.value==='draft'?(!x.row.existingGuide&&Object.hasOwn(navigationDrafts,x.row.tag)):x.row.existingGuide===(guide.value==='available')))&&terms.every(t=>x.key.includes(t)));
   const max=Math.max(0,Math.ceil(hits.length/size)-1);page=Math.max(0,Math.min(page,max));list.replaceChildren();list.start=page*size+1;
   for(const {row:r,native,turkish} of hits.slice(page*size,(page+1)*size)){
    const li=node('li','','world-language'),title=node('strong',r.name,'world-name');title.dir='auto';li.append(title);

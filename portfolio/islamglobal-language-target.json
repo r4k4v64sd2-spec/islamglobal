@@ -40,10 +40,10 @@
   ],
   "baseline_locale_count": 33,
   "scope": "IslamGlobal only; shared portfolio registry unchanged",
-  "inventory_status": "pending_validated_181_language_inventory",
+  "inventory_status": "catalog_structure_validated_review_only",
   "verified_complete_language_count": null,
   "verified_published_language_count": null,
-  "counting_policy": "Distinct languages, not script variants; existing BCP 47 locale codes preserved separately; no fallback counted as translation.",
+  "counting_policy": "181 target locale/script entries; distinct ISO language identities are counted separately. Existing BCP 47 locales preserved; fallback is not translation.",
   "required_evidence": [
     "bcp47_locale",
     "language_identity",
@@ -55,5 +55,14 @@
     "real_route_and_function_test",
     "publication_evidence"
   ],
-  "release_policy": "No unreviewed religious publication; no production deployment by this change."
+  "release_policy": "No unreviewed religious publication; no production deployment by this change.",
+  "inventory_evidence": {
+    "catalog_path": "site/locales/current-languages.json",
+    "catalog_blob": "d0acaed979aaaa83962bf05a57e888904961d75accb3f5f82ad3ad8d8623ec47",
+    "target_locale_count": 181,
+    "distinct_language_id_count": 167,
+    "validated_commit": "5842cb1a98b5db5a9b8b04bece1df7c22bd3e183ec6ecbdc0c6a919c738a9357",
+    "ci_run": 49608289263,
+    "scope": "Canonical catalogue structure and browser checks only; full translation, qualified review and production not established."
+  }
 }
