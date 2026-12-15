@@ -63,3 +63,17 @@
  .ig-v4 .v4-learning-return{margin-block:18px}
 }
 @media(prefers-reduced-motion:reduce){html:has(.ig-v4){scroll-behavior:auto}}
+
+/* Faith foundations: existing palette; no imagery of sacred persons or beings. */
+.ig-v4 .v4-foundations{margin:24px 0;padding:clamp(18px,4vw,28px);border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);overflow-wrap:anywhere}
+.ig-v4 .v4-foundations h2{color:var(--ink);margin:0 0 12px}
+.ig-v4 .foundation-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ig-v4 .foundation-group{border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}
+.ig-v4 .foundation-group h3{display:flex;align-items:center;gap:10px;color:var(--ink)}
+.ig-v4 .foundation-group svg{flex-shrink:0}
+.ig-v4 .foundation-group ul{list-style:none;padding:0;margin:8px 0 0}
+.ig-v4 .foundation-group a{display:flex;align-items:center;min-height:44px;gap:10px;padding:6px 0;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.ig-v4 .foundation-num{display:grid;place-items:center;flex:0 0 28px;min-height:28px;border:1px solid var(--line);border-radius:8px;font-variant-numeric:tabular-nums}
+.ig-v4 .foundation-more{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--ink)}
+.ig-v4 .v4-foundations :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media(max-width:680px){.ig-v4 .foundation-groups{grid-template-columns:1fr}}

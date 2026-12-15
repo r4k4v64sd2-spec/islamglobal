@@ -41,3 +41,6 @@ Read portfolio/ISLAMGLOBAL-MISSION.md before any IslamGlobal change. It defines 
 
 ## ISLAMGLOBAL 30-area expansion (2026-12-15)
 Use `portfolio/islamglobal-expansion-30.json` as the approved subtask map under existing queue IDs; do not add duplicate top-level tasks or count source navigation as implementation. Each iteration selects a bounded unblocked acceptance criterion, verifies sources and actual tests, and preserves all existing release gates. `site/expansion.html` is the noindex review source directory. No deployment authorization or scholarly certification follows from this map.
+
+## Temel iman ve İslam öğrenme yolları (2026-12-15)
+`portfolio/islamglobal-faith-foundations.json` maps the five pillars and six articles of faith to existing GW-010 and IG area tasks. Prioritize these learning paths under the existing 30-area expansion; no duplicate task closure or count increase. Preserve every existing route. `site/iman-islam.html` is a review-only source and topic guide linked from the homepage; full lessons, historical manuscript provenance, redistribution rights, qualified review and release remain distinct gates. Do not infer unknown prophetic biographies or original earlier revelations from historical manuscript evidence.

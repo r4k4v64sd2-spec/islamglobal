@@ -285,3 +285,22 @@ for row in exp['areas']:
     assert row['sources'] and all(exp['sources'][key]['url'].startswith('https://') and exp['sources'][key]['url'] in exp_page.links and exp['sources'][key]['redistribution_rights'] is None for key in row['sources'])
 assert len(queue['epics'])+len(queue['islam_areas'])+len(queue['vaulta_modules'])+len(queue['crypto_profiles'])==257
 print('30 approved expansion subareas mapped; source navigation only, no implementation or publication claim.')
+
+# Foundations: exact five/six structure, existing area mapping, source scope and no completion claim.
+foundation=json.loads((site.parent/'portfolio/islamglobal-faith-foundations.json').read_text(encoding='utf-8'))
+faith_rows=foundation['entries']
+assert [sum(r['group']==g for r in faith_rows) for g in ('islam','iman')]==[5,6]
+assert len({r['id'] for r in faith_rows})==11
+faith_page_text=(site/'iman-islam.html').read_text(encoding='utf-8'); faith_page=Page(faith_page_text)
+assert 'noindex,nofollow' in faith_page_text and '<script' not in faith_page_text and not faith_page.forms
+for row in faith_rows:
+    assert row['anchor'] in faith_page.ids and '/iman-islam.html#'+row['anchor'] in h.links
+    assert all(a in queue_ids for a in row['area_tasks']) and row['parent'] in queue_ids
+    assert row['topics'] and all(src['url'] in faith_page.links for src in row['sources'])
+    assert row['status']=='planned_review' and all(row[k] is None for k in ('expert_review','license_review','implementation_verified','production_verified'))
+assert len(foundation['prophets']['named_traditional_list'])==25 and len(set(foundation['prophets']['named_traditional_list']))==25
+assert foundation['prophets']['individual_biographies_verified'] is None and foundation['prophets']['unknown'] in faith_page.links
+assert all(x['original_file_verified'] is None for x in foundation['books']['records'])
+assert all(x['url'] in faith_page.links for x in foundation['books']['historical_references'])
+assert '/iman-islam.html' in h.links and 'foundation-groups' in (site/'home-v4.css').read_text(encoding='utf-8')
+print('Faith foundation: 11 planned learning paths, 25 named prophet files and book provenance requirements; no scholarly or full-content approval.')
