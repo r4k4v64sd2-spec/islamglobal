@@ -797,6 +797,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "4 existing quarantined editorial candidates (QT-001, QT-002, QT-003, QT-004) matched to IG-01; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-01 QT-001–004: 102:5–7 contains ilme'l-yakin and ayne'l-yakin, but not hakka'l-yakin; add 69:51 as a candidate for that expression, preserve its revelation context and seek qualified tafsir review. Bukhari 7405 concerns remembrance and closeness, not a formal three-level taxonomy or fitrah argument. Bukhari 16 supports love and sweetness of faith; 7378 concerns Allah's patience/provision, not a complete method for avoiding anthropomorphism. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -816,6 +822,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "4 existing quarantined editorial candidates (QT-005, QT-006, QT-007, QT-008) matched to IG-02; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-02 QT-005–008: Bukhari 2856 supports exclusive worship, not detailed oath rules, theological history or political freedom. Bukhari 1 supports intention; distinguishing riya and shirk needs separate direct evidence and qualified review. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -835,6 +847,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "4 existing quarantined editorial candidates (QT-009, QT-010, QT-011, QT-012) matched to IG-03; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-03 QT-009–012: Muslim 35b concerns branches of faith; does not classify three schools or angels' duties. Tirmidhi 2344 concerns reliance and provision, not the causal theory of free will. Bukhari 6407 concerns remembrance, not unseen-report criticism. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -854,6 +872,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "4 existing quarantined editorial candidates (QT-013, QT-014, QT-015, QT-016) matched to IG-04; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-04 QT-013–016: Bukhari 2736 establishes the ninety-nine-names report but does not enumerate a list. Bukhari 7378 illustrates divine patience and provision, not the entire beauty/majesty taxonomy. Tirmidhi 3372 establishes supplication as worship, not numerical invocation prescriptions; retain wording and grading distinctions. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -873,6 +897,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "4 existing quarantined editorial candidates (QT-017, QT-018, QT-019, QT-020) matched to IG-05; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-05 QT-017–020: Bukhari 5027 encourages Quran learning/teaching; it is not evidence for Kufa verse count, segmentation or translation categories. Bukhari 6464 supports steady deeds, not juz boundaries. Need authoritative mushaf edition/verse-index evidence. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -892,6 +922,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "4 existing quarantined editorial candidates (QT-021, QT-022, QT-023, QT-024) matched to IG-06; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-06 QT-021–024: Muslim 2747a concerns repentance, not a methodology for occasions of revelation. Bukhari 2856 concerns monotheism, not Isra'iliyyat, abrogation criteria, or tafsir methodology. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -911,6 +947,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-025, QT-026, QT-027; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-026; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-025(6 areas), QT-026(6 areas), QT-027(6 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-07 QT-025–027: Bukhari 5027 motivates Quran education but does not define madd duration, stop/start rules or transmission status of ten readings. Qualified qira'at references required. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -930,6 +972,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-028, QT-029, QT-030; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-029, QT-030; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-028(2 areas), QT-029(16 areas), QT-030(2 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-08 QT-028–030: Bukhari 1 is a concrete example of edition numbering, not an authority on all collection numbering or commentary method. 2856 does not establish Muwatta/Musnad classification. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -949,6 +997,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-031, QT-032, QT-033; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-031, QT-032; overlap labels not exact matches in own baseline: none; null ayah references: QT-032, QT-033; hadith URL reused across areas: QT-031(2 areas), QT-032(3 areas), QT-033(5 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-09 QT-031–033: Bukhari 52 concerns doubtful matters, 6407 concerns remembrance and Muslim 2747a concerns repentance; none directly defines marfu/mawquf/maqtu, fabrication registers, tadlis or mursal acceptance. Preserve null ayah where no direct verse is required. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -968,6 +1022,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-034, QT-035, QT-036; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-034, QT-035, QT-036; overlap labels not exact matches in own baseline: none; null ayah references: QT-035; hadith URL reused across areas: QT-034(18 areas), QT-035(18 areas), QT-036(16 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-10 QT-034–036: Bukhari 6018 concerns neighbor/guest/speech duties, not the jurisprudential distinction between custom and sunnah or tacit approval. Bukhari 2856 does not teach salawat formulas; direct evidence needed. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -987,6 +1047,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-037, QT-038, QT-039; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-037, QT-038, QT-039; overlap labels not exact matches in own baseline: none; null ayah references: QT-039; hadith URL reused across areas: QT-037(6 areas), QT-038(6 areas), QT-039(5 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-11 QT-037–039: Bukhari 5027 encourages Quran learning but does not establish root morphology or translation-loss analysis. Muslim 2747a is not a hadith terminology source. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1006,6 +1072,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-040, QT-041, QT-042; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-040, QT-041, QT-042; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-040(18 areas), QT-041(16 areas), QT-042(18 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-12 QT-040–042: Bukhari 6018 provides interpersonal ethics, not the five necessities or istihsan/sadd al-dhara'i methodology; 2856 provides tawhid evidence, not fatwa versus scholarly preference. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1025,6 +1097,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-043, QT-044, QT-045; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-044, QT-045; overlap labels not exact matches in own baseline: none; null ayah references: QT-043, QT-045; hadith URL reused across areas: QT-043(16 areas), QT-044(18 areas), QT-045(16 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-13 QT-043–045: Bukhari 2856 does not establish madhhab-specific preference rules or Ja'fari usul; 6018 supports courteous speech but is not a complete takfir standard. Null ayah is not inherently an error. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1044,6 +1122,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-046, QT-047, QT-048; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-046, QT-048; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-046(6 areas), QT-047(6 areas), QT-048(6 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-14 QT-046–048: Bukhari 527 supports timely prayer; it does not specify astronomical algorithms, polar-region estimation, or disability accommodations. Qualified fiqh/astronomy review required. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1063,6 +1147,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-049, QT-050, QT-051; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-049, QT-051; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-049(6 areas), QT-050(6 areas), QT-051(6 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-15 QT-049–051: Bukhari 527 concerns prayer and parents, not medical fasting rules, moon sighting or fidya/kaffara. For QT-050 Bukhari 1909 directly addresses lunar sighting and completion of Sha'ban when obscured; modern calculation dispute remains for scholarly review. Candidate: https://sunnah.com/bukhari:1909. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1082,6 +1172,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-052, QT-053, QT-054; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-052, QT-054; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-052(4 areas), QT-053(4 areas), QT-054(18 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-16 QT-052–054: Muslim 223 mentions charity as proof, not gold/silver thresholds, shares, debts or jewelry calculation; 6018 does not establish waqf law. Preserve distinct fiqh views and dated pricing. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1101,6 +1197,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent structural triage against pinned site/curriculum.json: QT-055, QT-056, QT-057; area ID and title/explicit alias and quarantine flags passed; verse-reference syntax (not verse existence or relevance) and hadith URL syntax passed. Exact normalized title matches: none; declared possible overlaps: QT-055, QT-056, QT-057; overlap labels not exact matches in own baseline: none; null ayah references: none; hadith URL reused across areas: QT-055(6 areas), QT-056(6 areas), QT-057(6 areas). Reuse is a review signal, not proof of error. Next: semantic deduplication and qualified topic-specific source/rights review. No new teaching, religious validation or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-17 QT-055–057: Bukhari 527 does not establish Hajj rites, types or proxy-Hajj conditions. Separate authenticated Hajj sources and qualified review required. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1120,6 +1222,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-058, QT-059, QT-060 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-058, QT-059, QT-060; cross-area reused hadith URL: QT-058, QT-059, QT-060; null ayah: none. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-18 QT-058–060: Tirmidhi 3372 establishes supplication as worship (Tirmidhi hasan sahih, displayed Darussalam sahih), but not a complete Quran-dua index or ruqya conditions. Muslim 223 describes remembrance, not specific morning/evening counts. For QT-060 Muslim 2200 directly addresses ruqya without shirk; not a complete clinical/ethical protocol. Candidate: https://sunnah.com/muslim:2200. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1139,6 +1247,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-061, QT-062, QT-063 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-063; cross-area reused hadith URL: QT-061, QT-062, QT-063; null ayah: none. These are editorial signals, not source relevance or expert approval. Qualified health/legal/safeguarding review as applicable remains required. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-19 QT-061–063: Bukhari 52 discusses lawful/unlawful, doubtful matters and the heart, not diagnostic criteria for OCD; Muslim 2747a concerns repentance, not reassurance-seeking or compulsions. Bukhari 6018 supplies general ethics, not a safeguarding protocol. Clinical and qualified religious review; avoid advice that reinforces compulsive reassurance. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1158,6 +1272,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-064, QT-065, QT-066 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-064, QT-065, QT-066; cross-area reused hadith URL: QT-064, QT-065, QT-066; null ayah: none. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-20 QT-064–066: Bukhari 6018 supports good speech and neighborly conduct, not a complete digital privacy or corporate transparency standard; Muslim 223 not a direct consumption/waste standard. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1177,6 +1297,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-067, QT-068, QT-069 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: none; cross-area reused hadith URL: QT-067, QT-068, QT-069; null ayah: none. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-21 QT-067–069: Bukhari 2856 directly supports the tawhid theme for QT-068, not Isra'iliyyat criticism or archaeology. Distinguish revelation and archaeology. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1196,6 +1322,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-070, QT-071, QT-072 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-070, QT-071; cross-area reused hadith URL: QT-070, QT-071, QT-072; null ayah: QT-070, QT-071, QT-072. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-22 QT-070–072: Bukhari 2856 is not a historiographical source hierarchy or text of the Medina agreement; 6018 supplies ethical teaching, not a physical description of the Prophet. All three null ayah candidates retained pending relevance review. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1329,6 +1461,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-091, QT-092, QT-093 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-091, QT-092, QT-093; null ayah none; cross-area repeated hadith URL QT-091, QT-092, QT-093. Public reference landing pages inspected for collection/chapter identity: bukhari:6464 [Riqaq (heart-softening)]; bukhari:6018 [Adab (general conduct)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-29 QT-091–093: Bukhari 6464 regular moderate deeds, not sleep physiology; Bukhari 6018 interpersonal conduct, not first aid or medical consent. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1348,6 +1486,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-094, QT-095, QT-096 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-094, QT-095, QT-096; null ayah none; cross-area repeated hadith URL QT-094, QT-095, QT-096. Public reference landing pages inspected for collection/chapter identity: muslim:223 [Purification; virtue of wudu]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-30 QT-094–096: Muslim 223 purification/worship, not food certification or additives. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1367,6 +1511,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-097, QT-098, QT-099 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-097, QT-098, QT-099; null ayah none; cross-area repeated hadith URL QT-097, QT-098, QT-099. Public reference landing pages inspected for collection/chapter identity: bukhari:5027 [Virtues of Quran]; bukhari:2856 [Jihad and expeditions]; bukhari:6464 [Riqaq (heart-softening)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-31 QT-097–099: Bukhari 5027 Quran learning, not empirical spaced repetition; 2856 monotheism, not evidence methodology; 6464 regularity, not a time-management method. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1386,6 +1536,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-100, QT-101, QT-102 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-100, QT-101, QT-102; null ayah QT-102; cross-area repeated hadith URL QT-100, QT-101, QT-102. Public reference landing pages inspected for collection/chapter identity: tirmidhi:2344 [Zuhd; reliance on Allah]; bukhari:6018 [Adab (general conduct)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-32 QT-100–102: Tirmidhi 2344 reliance upon Allah (Tirmidhi hasan sahih, displayed Darussalam hasan), not financial-product classifications; 6018 is not a direct wage-law source. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1405,6 +1561,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-103, QT-104, QT-105 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles QT-105; declared possible overlap QT-104, QT-105; null ayah none; cross-area repeated hadith URL QT-103, QT-104, QT-105. Public reference landing pages inspected for collection/chapter identity: bukhari:6018 [Adab (general conduct)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-33 QT-103–105: 6018 not inheritance fractions, bequest limits or jurisdictional rules. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1424,6 +1586,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-106, QT-107, QT-108 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-106, QT-107, QT-108; null ayah none; cross-area repeated hadith URL QT-106, QT-107, QT-108. Public reference landing pages inspected for collection/chapter identity: bukhari:6018 [Adab (general conduct)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-34 QT-106–108: 6018 general ethics, not specific accessibility or institutional rights standards. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1443,6 +1611,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-109, QT-110, QT-111 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-109, QT-110, QT-111; null ayah none; cross-area repeated hadith URL QT-109, QT-110, QT-111. Public reference landing pages inspected for collection/chapter identity: bukhari:69 [Knowledge]; bukhari:2856 [Jihad and expeditions]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-35 QT-109–111: 69 supports ease in teaching, not a full conversion curriculum or comprehensive legal ruling; 2856 not comparative religion methodology. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1462,6 +1636,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-112, QT-113, QT-114 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-112, QT-113, QT-114; null ayah none; cross-area repeated hadith URL QT-112, QT-114. Public reference landing pages inspected for collection/chapter identity: bukhari:6018 [Adab (general conduct)]; muslim:1955 [Hunting/slaughter; displayed number 1955a]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-36 QT-112–114: 6018 not specific environmental standards; Muslim 1955 landing displays 1955a, directly relevant to humane slaughter but not a comprehensive welfare standard. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1481,6 +1661,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-115, QT-116, QT-117 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-115, QT-117; null ayah none; cross-area repeated hadith URL QT-115, QT-116, QT-117. Public reference landing pages inspected for collection/chapter identity: bukhari:7378 [Tawhid]; bukhari:2856 [Jihad and expeditions]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-37 QT-115–117: 7378 Allah's patience and provision, not cosmological models; 2856 not a scientific-miracle proof. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1500,6 +1686,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-118, QT-119, QT-120 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-118, QT-119, QT-120; null ayah none; cross-area repeated hadith URL QT-118, QT-119, QT-120. Public reference landing pages inspected for collection/chapter identity: bukhari:2856 [Jihad and expeditions]; bukhari:5027 [Virtues of Quran]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-38 QT-118–120: 2856 not causal inference or formal logic; 5027 not experimental history. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
@@ -1519,6 +1711,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Independent draft triage of QT-121, QT-122, QT-123 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-121, QT-122, QT-123; null ayah none; cross-area repeated hadith URL QT-121, QT-122, QT-123. Public reference landing pages inspected for collection/chapter identity: bukhari:2856 [Jihad and expeditions]; bukhari:6018 [Adab (general conduct)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
+          "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-39 QT-121–123: 2856 not direct AI governance; 6018 not data-minimization or cybersecurity specifications. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
         }
       ]
     },
