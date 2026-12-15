@@ -86,6 +86,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/46887863788",
           "commit": "0aef13d9a3fea027dff761ad93400d5f63e51099",
           "detail": "CI 5/5 passed. Persisted 403/429 cooldown, Retry-After support, separate holder network cooldown, row limits 55000 market/1000 holder (conservative application limits, not provider quota guarantees). Actual D1 file size 28672 bytes observed. No production deploy."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "cron",
+          "url": "https://global-research.kmh-intelligence.workers.dev/api/archive/status",
+          "detail": "Read-only production D1 inspection on 2026-12-16 (Manila): last collector_status checked_at 2026-12-15T21:00:37Z for both market and holders; market upstream_http_403; holders provider_unavailable, 0 rows in latest attempt. Stored history counts: 4 market records across 4 assets, latest 2026-12-02T12:00:51Z; 14 holder history records across 10 assets, latest 2026-12-15T11:00:41.189Z. Counts are stored record observations, not independently verified values or complete rankings. No writes, retries, quota bypass or deployment. Collector remains blocked."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1",
@@ -123,7 +129,7 @@
           "status": "pending"
         }
       ],
-      "blocker": "Taslak PR için insan incelemesi gerekli; üretimde piyasa sağlayıcısı 403, holder sağlayıcısı unavailable. İzinli veri erişimi ve gerçek toplama doğrulanmadan tamamlanamaz. Kaynak kota kuralı aşılmaz."
+      "blocker": "Production D1 checked 2026-12-16: latest market upstream_http_403 and holder provider_unavailable. Historical records exist but current successful paired collection not established. Human approval and production/rollback validation still required; no quota bypass."
     },
     {
       "id": "GW-002",
@@ -859,6 +865,12 @@
           "url": "https://islamglobal.pages.dev/world-languages",
           "commit": "fe1d78ba372b87c0227bb520b097054db933d3eb8139cf508fb4b28ba6a379fa",
           "detail": "Read-only public content check via TinyFish: production home returns current old home title, both /world-languages and /discover return generic older IslamGlobal development page rather than required distinct route. Pinned older preview /discover returns distinct directory. Extracted metadata only; raw edge headers, browser and production release unverified. Exact-head CI observed: [{\"id\":49619472613,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49619472323,\"name\":\"Global portfolio quality\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49619472454,\"name\":\"IslamGlobal flagship design checks\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49619472571,\"name\":\"Archived source recovery\",\"status\":\"completed\",\"conclusion\":\"success\"}]. No deployment or approval."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "production_observation",
+          "url": "https://islamglobal.pages.dev/",
+          "detail": "Cloudflare Pages production deployment metadata inspected read-only on 2026-12-16: most recent successful production deployment times for ISLAMGLOBAL, VAULTAGLOBAL, BTCGLOBAL and ETHGLOBAL all date to 2026-12-02 UTC. Current review branches have no proven production match. Deployment success metadata is not live content/HTTP verification. Keep publishing gates open."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/21"
