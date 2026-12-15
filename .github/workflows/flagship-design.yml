@@ -59,6 +59,10 @@ on:
       - 'site/dinle.html'
       - 'scripts/check_content.py'
       - 'scripts/check_flagship_design.py'
+      - 'scripts/check_requirement_crosswalk.py'
+      - 'portfolio/islamglobal-requirement-crosswalk.json'
+      - 'portfolio/islamglobal-2027-features.json'
+      - 'portfolio/islamglobal-expansion-30.json'
       - 'review/globalwep-task-console.html'
       - 'scripts/check_task_console.mjs'
       - 'scripts/check_task_console_browser.mjs'
@@ -119,6 +123,7 @@ jobs:
       - run: python3 -m unittest discover -s scripts -p test_serve.py
       - run: python3 scripts/check_content.py
       - run: python3 scripts/check_flagship_design.py
+      - run: python3 scripts/check_requirement_crosswalk.py
       - run: node scripts/check_task_console.mjs
       - run: node scripts/check_progress.mjs
       - run: node scripts/check_discovery.mjs
