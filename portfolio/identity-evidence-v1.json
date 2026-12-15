@@ -1295,14 +1295,17 @@
       "id": "jstglobal",
       "market_id_candidate": "just",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Indexed issuer report identifies JST as TRON TRC-20 governance and utility token. Direct report and forum unavailable; full review and actual TRON contract verification pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://support.just.network/hc/en-us/articles/63630673841945-JST-Q3-October-2026-Report-Now-Available",
+        "https://forum.just.network/t/introduction-about-just-dao/45"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1561,14 +1564,17 @@
       "id": "nightglobal",
       "market_id_candidate": "midnight-3",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Indexed issuer announcement describes NIGHT as native unshielded token generating non-transferable DUST fee resource. Direct blog unavailable; FAQ rendered questions but not relevant answers. Full relevant-document review pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://midnight.network/blog/first-year-of-night-from-launch-to-live-network",
+        "https://midnight.network/faq"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1612,22 +1618,23 @@
       "id": "kcsglobal",
       "market_id_candidate": "kucoin-shares",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "KuCoin's 2025 issuer documentation identifies KCS originally issued on Ethereum as ERC-20 and migration of some KCS to KCC as its fuel. Contract mapping, migration balance and live supply not independently verified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.kucoin.com/support/900003014523"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "arbglobal",
@@ -1905,22 +1912,24 @@
       "id": "piglobal",
       "market_id_candidate": "pi-network",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The opened 2023 Pi Network announcement distinguishes native Layer 1 Pi from historical IOUs and derivatives during Enclosed Mainnet. Indexed developer documentation also identifies Pi as native cryptocurrency. Historical distinction only; current Open Network status and market identity independently pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://minepi.com/blog/unauthorized-exchange-listings/",
+        "https://developers.minepi.com/docs/concepts/MainVsTest"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "stxglobal",
@@ -2476,14 +2485,17 @@
       "id": "bsvglobal",
       "market_id_candidate": "bitcoin-cash-sv",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Indexed official BSV documentation identifies transaction outputs in satoshis, 100 million satoshis per BSV. Direct transaction document access unavailable; full review and distinct live chain identity pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://bsvblockchain.com/docs/concepts/transactions/",
+        "https://docs.bsvblockchain.org/important-concepts/high-level/utxo-base-vs-account-based-systems"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -2623,22 +2635,23 @@
       "id": "luncglobal",
       "market_id_candidate": "terra-luna",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Terra migration guide explicitly distinguishes the original chain Terra Classic and its LUNC from the new Terra chain and LUNA. Historical migration evidence, not proof of current RPC or supply.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.terra.money/migration/exchange-migration/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "xtzglobal",
@@ -3685,14 +3698,17 @@
       "id": "sglobal",
       "market_id_candidate": "sonic-3",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Indexed Sonic documentation identifies S as native EVM chain fee token and describes FTM-to-S migration. Both direct documentation pages unavailable; full review, live chain identity and migration evidence pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://docs.soniclabs.com/migration/overview",
+        "https://docs.soniclabs.com/migration/app-token-migration"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
