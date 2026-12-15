@@ -19,3 +19,17 @@ for(const id of ['world-query','world-guide','world-clear','world-total','world-
 assert.ok(catalogPage.includes('href="/world-languages.css"'));
 assert.ok(fs.statSync('site/world-languages.css').size>0);
 assert.equal(new Set(d.rows.map(r=>r.iso6393)).size,167);
+
+// Exercise the exact validator used by the browser, not a separate implementation.
+const {runInNewContext}=await import('node:vm');
+const browserSource=fs.readFileSync('site/world-languages.js','utf8');
+const validatorSource=browserSource.split('// CATALOG-VALIDATOR-BEGIN')[1].split('// CATALOG-VALIDATOR-END')[0];
+const validate=runInNewContext(validatorSource+'\nvalidateTargetCatalog');
+const targets=validate(d);
+assert.equal(targets.length,181);
+assert.equal(new Set(targets.map(r=>r.tag)).size,181);
+for(const r of targets){assert.equal(r.tag,Intl.getCanonicalLocales(r.tag)[0]);assert.match(r.script,/^[A-Z][a-z]{3}$/);assert.ok(['rtl','ltr'].includes(r.direction));assert.equal(r.translationStatus,'not_verified');}
+for(const tag of ['ar','fa','ur','he']){const r=targets.find(x=>x.tag===tag);if(r)assert.equal(r.direction,'rtl');}
+for(const tag of ['en','tr','zh-Hans','zh-Hant'])assert.equal(targets.find(x=>x.tag===tag).direction,'ltr');
+for(const mutate of [x=>x.rows.pop(),x=>x.rows[0].tag=x.rows[1].tag,x=>x.rows[0].tag='EN',x=>x.rows[0].tag='en-u-ca-islamic',x=>x.rows[0].tag='en_US',x=>x.rows[0].translationStatus='verified']){const copy=JSON.parse(JSON.stringify(d));mutate(copy);assert.throws(()=>validate(copy));}
+console.log('181-target canonical locale, script and direction checks passed; full translations remain unverified.');

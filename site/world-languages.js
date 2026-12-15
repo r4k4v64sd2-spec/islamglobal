@@ -5,10 +5,27 @@ if(!q||!type||!guide||!clear||!list||!status||!prev||!next)return;
 const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/ı/g,'i');
 const display=(tag,locale)=>{try{return new Intl.DisplayNames([locale],{type:'language',fallback:'none'}).of(tag)||'';}catch{return '';}};
 const node=(tag,content,cls)=>{const el=document.createElement(tag);el.textContent=content;if(cls)el.className=cls;return el;};
+// CATALOG-VALIDATOR-BEGIN
+function validateTargetCatalog(d){
+ const rtlScripts=new Set(['Adlm','Arab','Hebr','Nkoo','Syrc']);
+ if(!d||!Array.isArray(d.rows)||d.rows.length!==181)throw Error('invalid target count');
+ const seen=new Set();
+ return d.rows.map(r=>{
+  if(!r||typeof r.tag!=='string'||typeof r.name!=='string'||!r.name.trim()||typeof r.iso6393!=='string'||!/^[a-z]{3}$/.test(r.iso6393)||!['modern','moderate','basic','existing'].includes(r.level)||typeof r.existingGuide!=='boolean'||r.translationStatus!=='not_verified')throw Error('invalid catalog row');
+  const [canonical]=Intl.getCanonicalLocales(r.tag);
+  const locale=new Intl.Locale(canonical);
+  if(canonical!==r.tag||locale.baseName!==canonical||seen.has(canonical))throw Error('noncanonical, duplicate or extended locale');
+  seen.add(canonical);
+  const script=locale.maximize().script;
+  if(!script||!/^[A-Z][a-z]{3}$/.test(script))throw Error('script unavailable');
+  return {...r,script,direction:rtlScripts.has(script)?'rtl':'ltr'};
+ });
+}
+// CATALOG-VALIDATOR-END
 const route=tag=>tag==='tr'?'/':tag==='en'?'/en':'/locale?lang='+encodeURIComponent(tag);
 fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog unavailable');return r.json()}).then(d=>{
- if(!d||!Array.isArray(d.rows)||!d.rows.length||!d.rows.every(r=>r&&typeof r.tag==='string'&&/^[a-zA-Z]{2,8}(?:-[a-zA-Z0-9]{1,8})*$/.test(r.tag)&&typeof r.name==='string'&&r.name.trim().length>0&&typeof r.iso6393==='string'&&/^[a-z]{3}$/.test(r.iso6393)&&['modern','moderate','basic','existing'].includes(r.level)&&typeof r.existingGuide==='boolean'&&r.translationStatus==='not_verified')||new Set(d.rows.map(r=>r.tag.toLowerCase())).size!==d.rows.length)throw Error('invalid catalog');
- const rows=d.rows.map(row=>{const native=display(row.tag,row.tag),turkish=display(row.tag,'tr');return {row,native,turkish,key:norm([row.tag,row.name,row.iso6393,native,turkish].join(' '))};});
+ const targets=validateTargetCatalog(d);
+ const rows=targets.map(row=>{const native=display(row.tag,row.tag),turkish=display(row.tag,'tr');return {row,native,turkish,key:norm([row.tag,row.name,row.iso6393,native,turkish].join(' '))};});
  $('world-total').textContent=String(rows.length);
  $('world-distinct').textContent=String(new Set(d.rows.map(r=>r.iso6393)).size);
  $('world-guides').textContent=String(d.rows.filter(r=>r.existingGuide).length);
@@ -19,9 +36,9 @@ fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog 
   const max=Math.max(0,Math.ceil(hits.length/size)-1);page=Math.max(0,Math.min(page,max));list.replaceChildren();list.start=page*size+1;
   for(const {row:r,native,turkish} of hits.slice(page*size,(page+1)*size)){
    const li=node('li','','world-language'),title=node('strong',r.name,'world-name');title.dir='auto';li.append(title);
-   if(native&&native!==r.name){const label=node('span',native,'world-native');label.lang=r.tag;label.dir='auto';li.append(label);}
+   if(native&&native!==r.name){const label=node('span',native,'world-native');label.lang=r.tag;label.dir=r.direction;li.append(label);}
    if(turkish&&turkish!==r.name&&turkish!==native)li.append(node('span',turkish,'world-native'));
-   li.append(node('span',r.tag+' · ISO '+r.iso6393+' · '+r.level,'world-code'));
+   li.append(node('span',r.tag+' · ISO '+r.iso6393+' · '+r.script+' · '+r.direction.toUpperCase()+' · '+r.level,'world-code'));
    li.append(node('span',r.existingGuide?'Mevcut rehber / Existing guide':'Rehber bekliyor / Guide pending','world-state'));
    li.append(node('small','Tam çeviri doğrulanmadı / Full translation not verified'));
    if(r.existingGuide){const a=node('a','Rehberi aç / Open guide');a.href=route(r.tag);li.append(a);}
