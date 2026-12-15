@@ -1040,7 +1040,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.kaspa.org/integrate/wallet",
       "quality_status": "pending"
     },
     {
@@ -1088,7 +1088,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://ida.interchain.io/academy/1-what-is-cosmos/4-atom-staking",
       "quality_status": "pending"
     },
     {
@@ -1120,7 +1120,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.xdc.network/learn/xdc-architecture/",
       "quality_status": "pending"
     },
     {
@@ -1280,7 +1280,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://dev.flare.network/network/overview",
       "quality_status": "pending"
     },
     {
@@ -1392,7 +1392,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://aptos.dev/build/guides/application-integration",
       "quality_status": "pending"
     },
     {
@@ -1424,7 +1424,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.celestia.org/learn/TIA/overview/",
       "quality_status": "pending"
     },
     {
@@ -1504,7 +1504,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://blog.sei.io/education/smart-contracts-getting-started-on-sei-in-30-minutes/",
       "quality_status": "pending"
     },
     {
@@ -1632,7 +1632,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.tezos.com/architecture/tokens",
       "quality_status": "pending"
     },
     {

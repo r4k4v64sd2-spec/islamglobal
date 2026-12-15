@@ -1760,10 +1760,11 @@
       "id": "kasglobal",
       "market_id_candidate": "kaspa",
       "market_id_verified": false,
-      "identity_statement": "Official indexed documentation describes Kaspa as a proof-of-work blockDAG; native KAS identity and live network remain independently unverified. Direct page open unavailable; indexed excerpt only. Official indexed excerpt inspected; full-document review remains pending.",
-      "primary_source_review": "pending",
+      "identity_statement": "Kaspa wallet API documents mainnet native value conversion to sompi; the wallet examples use kaspa_to_sompi. Native-chain observations remain pending.",
+      "primary_source_review": "document_reviewed",
       "sources": [
-        "https://www.kaspa.org/lore"
+        "https://www.kaspa.org/lore",
+        "https://docs.kaspa.org/integrate/wallet"
       ],
       "contract_matches": [],
       "remaining_configured_networks": [],
@@ -1772,12 +1773,11 @@
       "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "litglobal",
@@ -1834,8 +1834,8 @@
       "id": "atomglobal",
       "market_id_candidate": "cosmos",
       "market_id_verified": false,
-      "identity_statement": "Interchain Developer Academy identifies ATOM as the Cosmos Hub native token used for transactions and consensus participation, not a universal token for all Cosmos SDK chains. Official indexed excerpt inspected; full-document review remains pending.",
-      "primary_source_review": "pending",
+      "identity_statement": "ATOM is the native staking token of Cosmos Hub, not a universal token of all Cosmos SDK chains.",
+      "primary_source_review": "document_reviewed",
       "sources": [
         "https://ida.interchain.io/academy/1-what-is-cosmos/4-atom-staking"
       ],
@@ -1846,12 +1846,11 @@
       "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "injglobal",
@@ -1884,22 +1883,23 @@
       "id": "xdcglobal",
       "market_id_candidate": "xdce-crowd-sale",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "XDC is the documented native mainnet asset (chain ID 50); TXDC on testnet chain ID 51 is distinct.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.xdc.network/learn/xdc-architecture/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "piglobal",
@@ -1926,10 +1926,11 @@
       "id": "stxglobal",
       "market_id_candidate": "blockstack",
       "market_id_verified": false,
-      "identity_statement": "Official indexed documentation describes STX as the Stacks layer native asset used in its PoX consensus incentive system. Native chain identity still needs independent verification; direct page open was unavailable, so source review is indexed excerpt only. Official indexed excerpt inspected; full-document review remains pending.",
+      "identity_statement": "Indexed official documentation identifies STX as the native token of Stacks. Full page and alternate page could not be opened; full-document review remains pending.",
       "primary_source_review": "pending",
       "sources": [
-        "https://docs.stacks.co/learn/stacks-101/what-is-stacks"
+        "https://docs.stacks.co/learn/stacks-101/what-is-stacks",
+        "https://docs.stacks.co/learn/network-fundamentals/network-basics"
       ],
       "contract_matches": [],
       "remaining_configured_networks": [],
@@ -2021,14 +2022,16 @@
       "id": "dashglobal",
       "market_id_candidate": "dash",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Indexed Dash documentation distinguishes 100 million duffs per DASH and 100 billion platform credits per DASH. Full page and alternate page could not be opened; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://docs.dash.org/projects/platform/en/latest/docs/protocol-ref/protocol-constants.html"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -2120,10 +2123,11 @@
       "id": "flrglobal",
       "market_id_candidate": "flare-networks",
       "market_id_verified": false,
-      "identity_statement": "Flare Developer Hub identifies FLR as the native Flare network token. Do not conflate it with wrapped FLR or an ERC-20 contract. Official indexed excerpt inspected; full-document review remains pending.",
-      "primary_source_review": "pending",
+      "identity_statement": "Flare mainnet chain ID 14 uses FLR with 18 decimals; Songbird SGB and testnet C2FLR are different network assets.",
+      "primary_source_review": "document_reviewed",
       "sources": [
-        "https://dev.flare.network/support/flr"
+        "https://dev.flare.network/support/flr",
+        "https://dev.flare.network/network/overview"
       ],
       "contract_matches": [],
       "remaining_configured_networks": [],
@@ -2132,12 +2136,11 @@
       "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "stableglobal",
@@ -2164,14 +2167,16 @@
       "id": "vetglobal",
       "market_id_candidate": "vechain",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Indexed VeChain documentation distinguishes VET from VTHO, the gas asset. Full page and alternate page could not be opened; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://docs.vechain.org/developer-resources/evm-compatibility-for-developers/vechain-blockchain-specifications"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -2283,22 +2288,23 @@
       "id": "aptglobal",
       "market_id_candidate": "aptos",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "APT is the native asset; one APT is 100 million octas, not 10^18 EVM wei. Fees are denominated in APT.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://aptos.dev/build/guides/application-integration"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "ffglobal",
@@ -2328,22 +2334,23 @@
       "id": "tiaglobal",
       "market_id_candidate": "celestia",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "TIA is Celestia's native asset, used for data availability fees; one TIA corresponds to one million utia.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.celestia.org/learn/TIA/overview/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "aeroglobal",
@@ -2445,22 +2452,23 @@
       "id": "seiglobal",
       "market_id_candidate": "sei-network",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Official developer article identifies SEI as native gas asset and documents EVM mainnet chain ID 1329. Current migration and live network verification remain pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://blog.sei.io/education/smart-contracts-getting-started-on-sei-in-30-minutes/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "bsvglobal",
@@ -2634,22 +2642,23 @@
       "id": "xtzglobal",
       "market_id_candidate": "tezos",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Tez (XTZ) is the native Tezos fee asset. RPC balances are denominated in mutez, one millionth of a tez.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.tezos.com/architecture/tokens"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "trumpglobal",
