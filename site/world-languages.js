@@ -515,6 +515,126 @@ const navigationDrafts={
     "একাডেমী",
     "উৎসসমূহ",
     "অনুবাদৰ খচৰা — পৰ্যালোচনাৰ অপেক্ষাত"
+  ],
+  "ku": [
+    "Malper",
+    "Qur'an",
+    "Guhdarî bike",
+    "Akademî",
+    "Çavkanî",
+    "Pêşnûmeya wergerê — li benda nirxandinê"
+  ],
+  "ckb": [
+    "سەرەکی",
+    "قورئان",
+    "گوێ بگرە",
+    "ئەکادیمیا",
+    "سەرچاوەکان",
+    "ڕەشنووسی وەرگێڕان — چاوەڕوانی پێداچوونەوە"
+  ],
+  "or": [
+    "ମୂଳ ପୃଷ୍ଠା",
+    "କୁରଆନ",
+    "ଶୁଣନ୍ତୁ",
+    "ଏକାଡେମୀ",
+    "ଉତ୍ସ",
+    "ଅନୁବାଦ ଖସଡ଼ା — ସମୀକ୍ଷା ବାକି"
+  ],
+  "sd": [
+    "مکيه صفحو",
+    "قرآن",
+    "ٻڌو",
+    "اڪيڊمي",
+    "ذريعا",
+    "ترجمي جو مسودو — جائزو باقي"
+  ],
+  "sd-Deva": [
+    "मुख्य सफ़हो",
+    "क़ुरआन",
+    "ॿुधो",
+    "अकादमी",
+    "ज़रिया",
+    "तरिजमे जो मसौदो — जायज़ो बाक़ी"
+  ],
+  "tt": [
+    "Баш бит",
+    "Коръән",
+    "Тыңларга",
+    "Академия",
+    "Чыганаклар",
+    "Тәрҗемә проекты — тикшерү көтелә"
+  ],
+  "ba": [
+    "Баш бит",
+    "Ҡөрьән",
+    "Тыңлау",
+    "Академия",
+    "Сығанаҡтар",
+    "Тәржемә проекты — тикшереү көтөлә"
+  ],
+  "ug": [
+    "باش بەت",
+    "قۇرئان",
+    "ئاڭلاڭ",
+    "ئاكادېمىيە",
+    "مەنبەلەر",
+    "تەرجىمە دەسلەپكى نۇسخىسى — تەكشۈرۈشنى كۈتمەكتە"
+  ],
+  "ti": [
+    "መበገሲ ገጽ",
+    "ቁርኣን",
+    "ስማዕ",
+    "ኣካዳሚ",
+    "ምንጭታት",
+    "ረቂቕ ትርጉም — ገምጋም ይጽበ"
+  ],
+  "mi": [
+    "Kāinga",
+    "Te Kurāna",
+    "Whakarongo",
+    "Whare wānanga",
+    "Ngā puna",
+    "Hukihuki whakamāori — e tatari ana ki te arotake"
+  ],
+  "zu": [
+    "Ikhasi lasekhaya",
+    "IKhurani",
+    "Lalela",
+    "Isikhungo semfundo",
+    "Imithombo",
+    "Uhlaka lokuhumusha — lulinde ukubuyekezwa"
+  ],
+  "xh": [
+    "Iphepha lasekhaya",
+    "IKurani",
+    "Mamela",
+    "I-Akhademi",
+    "Imithombo",
+    "Uyilo loguqulelo — lulindele ukuphononongwa"
+  ],
+  "yo": [
+    "Ojú ìwé àkọ́kọ́",
+    "Al-Qur'ani",
+    "Tẹ́tí sí",
+    "Ilé ẹ̀kọ́",
+    "Àwọn orísun",
+    "Àkọ́kọ́ ìtumọ̀ — ń dúró de àyẹ̀wò"
+  ],
+  "ig": [
+    "Ibe mbụ",
+    "Koran",
+    "Gee ntị",
+    "Akademi",
+    "Isi mmalite",
+    "Ndepụta ntụgharị — na-eche nyocha"
+  ],
+  "pcm": [
+    "Home page",
+    "Quran",
+    "Listen",
+    "Academy",
+    "Sources",
+    "Translation draft — e dey wait for review"
   ]
 };
 // NAV-DRAFTS-END
