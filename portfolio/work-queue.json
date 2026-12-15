@@ -204,6 +204,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/23",
           "commit": "3914b05c1affe885c1e79cba16773534625b2b2df4ecb9e8ba923c585d0dd269",
           "detail": "Seven additional primary-document reviews (XRP, ADA, AVAX, TRX, XMR, DOGE, HYPE); 13/150 reviewed, 137 pending. Both files read back from exact head; 150 records preserved, no identity or market verification flag lifted. CI at observation: [{\"id\":49055633525,\"status\":\"completed\",\"conclusion\":\"success\"}]. No live-chain, full profile or production closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49455861796",
+          "commit": "9e9bb4c57d9813cb9dea4dc594a235f7d60bf7bd59f33f98862fb9efcb87cedd",
+          "detail": "PR #23 exact-head structural CI succeeded. Inventory contains 150 records with 31 document-review flags; 0 identity-verified and 0 market-verified. Flags and URLs are recorded claims; source truth and live-chain identity still require independent checks."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/14",
@@ -250,6 +257,20 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22",
           "commit": "24355dbfd7c46b9ee1c358e99578a4af7e1a6ebf17b9da2093f65181b9c44d50",
           "detail": "Structural release evidence validator, seven tests, controlled curriculum growth; portfolio CI passed. No security or scholarly certification, no deployment."
+        },
+        {
+          "type": "verified_review_artifact",
+          "date": "2026-12-13",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49055993324",
+          "commit": "cc7a7ccfb37d994509cec678cc170f7d0ca513a3a81d5073e6be2461f408b21b",
+          "detail": "PR #22 synchronized with main snapshot ded6e6361c1bfed2f389219b97a0a682896a1ee3b862f66dc9cf66814e946edf after verifying disjoint changes; GitHub mergeable=true. Exact-head quality CI passed (job 150896073042): 13/13 regression tests, 257 task records, 7500 planned module checks, content structure checks. Added six regression cases for malformed HTTPS links, missing states, wrong child parent, dependency/child deadlock, empty topics and incorrect area IDs. Production checks skipped by PR workflow; no human/license review, rollback or production approval. No task closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49455532005",
+          "commit": "8ae031d3b63a75571a1e86654cad8d39c2972c269dd44e4dcc18a4a4c831ccfc",
+          "detail": "PR #22 exact-head structural CI succeeded: mandatory prerequisite preservation, duplicate/invalid dependency rejection and future review-date tests. Not human, license, security or production approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
@@ -291,7 +312,15 @@
       "scope": "44 alan ve 418 başlığı koru; 2.000 özgün konu hedefi; 365 Mârifetullah (30 mevcut çalışma, 335 eksik); tamamlanmış ders ayrı ölçülür.",
       "acceptance": "44 alt görev kapsamı; konu başına delil, metin, açıklama, ihtilaf, uygulama, test, lisans ve ehil inceleme; kopya konu yok.",
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/46912878327",
+          "commit": "07574e5f9a15614111d0c2b1a13f4fbe114f434c1c6a4fc7145d2e003e9ee68a",
+          "detail": "PR #26 exact-head portfolio CI succeeded for draft Marifetullah source-review mapping. Editorial intake only, not completed lessons, source verification, scholarly approval or production release."
+        }
+      ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/16"
     },
     {
@@ -413,6 +442,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49053648394",
           "commit": "af1cba35208b0eb7fe0ca0b78ad7b300bb51f0d70eb517b2937713dea7df2e11",
           "detail": "33 listening interfaces (Turkish original plus 32 localized drafts), exact-head CI successful: 49053648378, 49053648384, 49053648394. Interface/source language distinguished; 11 existing source editions, no claim of 33-language audio or full lesson translations. Browser localized UI tests block media network for deterministic UI checks. Qualified review and hosted preview/production acceptance remain pending. English academy catalog later committed at d1c517bd6f99eafd5a46d79d72b52f03c9a5cb565e9a0fe3df90d6f5cbaccf92: 44 areas and 418 draft English headings with original ID parity; CI not yet accepted."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49456139891",
+          "commit": "7fd0b9e9530ad5723303e5e4c399cd1171e78475278b80e583ef97915c497240",
+          "detail": "PR #27 exact-head flagship CI succeeded including task-console structural checks, browser regression for site and release candidate packaging. Console uses 257 original tasks, 135/122 proposed allocation and 7500 planned module checks. No Qwen authentication, dedicated console browser test, complete translations, human approval or deployment certified."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -661,7 +697,15 @@
       "title": "Mârifetullah",
       "priority": "P1",
       "status": "open",
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/46912878327",
+          "commit": "07574e5f9a15614111d0c2b1a13f4fbe114f434c1c6a4fc7145d2e003e9ee68a",
+          "detail": "Draft intake mapping associated with GW-010; source and overlap review remain pending. Portfolio CI is structural, not religious content approval."
+        }
+      ]
     },
     {
       "id": "IG-02",
@@ -5488,7 +5532,15 @@
         "CM-50"
       ],
       "status": "open",
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49455861796",
+          "commit": "9e9bb4c57d9813cb9dea4dc594a235f7d60bf7bd59f33f98862fb9efcb87cedd",
+          "detail": "DOT identity document record updated in PR #23 and structural CI succeeded. No independent source truth, full 50-module evidence, live-chain, market or publication acceptance."
+        }
+      ]
     },
     {
       "id": "CR-051",
@@ -6552,7 +6604,15 @@
         "CM-50"
       ],
       "status": "open",
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49455861796",
+          "commit": "9e9bb4c57d9813cb9dea4dc594a235f7d60bf7bd59f33f98862fb9efcb87cedd",
+          "detail": "ALGO identity document record updated in PR #23 and structural CI succeeded. No independent source truth, full 50-module evidence, live-chain, market or publication acceptance."
+        }
+      ]
     },
     {
       "id": "CR-065",
@@ -7540,7 +7600,15 @@
         "CM-50"
       ],
       "status": "open",
-      "evidence": []
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49455861796",
+          "commit": "9e9bb4c57d9813cb9dea4dc594a235f7d60bf7bd59f33f98862fb9efcb87cedd",
+          "detail": "FIL identity document record updated in PR #23 and structural CI succeeded. No independent source truth, full 50-module evidence, live-chain, market or publication acceptance."
+        }
+      ]
     },
     {
       "id": "CR-078",
