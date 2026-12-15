@@ -2,9 +2,9 @@ name: Global portfolio quality
 on:
   push:
     branches: [main]
-    paths: ['portfolio/**', 'scripts/portfolio_quality.py', 'scripts/release_evidence.py', 'scripts/test_release_evidence.py', 'scripts/check_content.py', 'site/curriculum.json', '.github/workflows/portfolio-quality.yml']
+    paths: ['portfolio/**', 'scripts/portfolio_quality.py', 'scripts/release_evidence.py', 'scripts/test_release_evidence.py', 'scripts/pwa_readiness.py', 'scripts/test_pwa_readiness.py', 'scripts/check_content.py', 'site/curriculum.json', '.github/workflows/portfolio-quality.yml']
   pull_request:
-    paths: ['portfolio/**', 'scripts/portfolio_quality.py', 'scripts/release_evidence.py', 'scripts/test_release_evidence.py', 'scripts/check_content.py', 'site/curriculum.json', '.github/workflows/portfolio-quality.yml']
+    paths: ['portfolio/**', 'scripts/portfolio_quality.py', 'scripts/release_evidence.py', 'scripts/test_release_evidence.py', 'scripts/pwa_readiness.py', 'scripts/test_pwa_readiness.py', 'scripts/check_content.py', 'site/curriculum.json', '.github/workflows/portfolio-quality.yml']
   schedule:
     - cron: '17 3 * * *'
   workflow_dispatch:
@@ -37,6 +37,10 @@ jobs:
           python3 scripts/check_content.py
           python3 scripts/release_evidence.py
           python3 -m unittest discover -s scripts -p test_release_evidence.py
+      - name: PWA registry preparation and scope tests
+        run: |
+          python3 scripts/pwa_readiness.py > /tmp/pwa-readiness.json
+          python3 -m unittest discover -s scripts -p test_pwa_readiness.py
       - name: Read-only production homepage checks
         if: github.event_name != 'pull_request'
         run: python3 scripts/portfolio_quality.py --live
