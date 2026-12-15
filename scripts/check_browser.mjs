@@ -73,6 +73,33 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+ await check(engine+' world catalog search, guide filter and layout',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/world-languages');
+   await tab.locator('#world-query').waitFor();
+   await tab.waitForFunction(()=>!document.getElementById('world-query').disabled);
+   assert.equal(await tab.locator('#world-total').textContent(),'181');
+   assert.equal(await tab.locator('#world-distinct').textContent(),'167');
+   assert.equal(await tab.locator('#world-guides').textContent(),'33');
+   await tab.locator('#world-guide').selectOption('available');
+   assert.equal(await tab.locator('#world-results li').count(),33);
+   assert.equal(await tab.locator('#world-results li a').count(),33);
+   await tab.locator('#world-guide').selectOption('pending');
+   assert.equal(await tab.locator('#world-results li a').count(),0);
+   await tab.locator('#world-clear').click();
+   await tab.locator('#world-query').fill('nonexistent-language-test-123');
+   assert.equal(await tab.locator('#world-results li').count(),0);
+   assert(await tab.locator('#world-next').isDisabled());
+   await tab.locator('#world-clear').click();
+   assert.equal(await tab.locator('#world-results li').count(),50);
+   await tab.locator('#world-next').click();
+   assert.match(await tab.locator('#world-status').textContent(),/2 \/ 4/);
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   return {targets:181,distinctIds:167,guides:33,viewport:width};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' home reading continuity and voluntary prayer',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{

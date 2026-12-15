@@ -13,3 +13,9 @@ assert.deepEqual(Object.fromEntries(['modern','moderate','basic','existing'].map
 assert.ok(fs.readFileSync('site/languages.html','utf8').includes('href="/world-languages"'));
 assert.ok(fs.readFileSync('site/world-languages.html','utf8').includes('noindex,follow'));
 console.log('Current-world scope: 181 localization targets; all 33 existing guides preserved; no translation approval asserted.');
+
+const catalogPage=fs.readFileSync('site/world-languages.html','utf8');
+for(const id of ['world-query','world-guide','world-clear','world-total','world-distinct','world-guides','world-results','world-prev','world-next'])assert.ok(catalogPage.includes('id="'+id+'"'),id);
+assert.ok(catalogPage.includes('href="/world-languages.css"'));
+assert.ok(fs.statSync('site/world-languages.css').size>0);
+assert.equal(new Set(d.rows.map(r=>r.iso6393)).size,167);
