@@ -306,7 +306,25 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {languages:18,days:365,localProgress:true};
   }finally{await ctx.close()}
  });
- await check(engine+' fourteen added reading languages preserve progress and exact links',async()=>{
+ await check(engine+' reading progress sync across simultaneous language tabs',async()=>{
+   const ctx=await browser.newContext(contextOptions);
+   try{
+    const tr=await ctx.newPage(),en=await ctx.newPage();
+    await go(tr,'/365-okuma');await go(en,'/365-okuma-en');
+    const day=(page,n)=>page.locator('input[data-day="'+n+'"]');
+    const waitDay=(page,n,checked)=>page.waitForFunction(({n,checked})=>document.querySelector('input[data-day="'+n+'"]').checked===checked,{n,checked});
+    await day(tr,1).check();await waitDay(en,1,true);
+    await day(en,2).check();await waitDay(tr,2,true);
+    assert(await day(tr,1).isChecked());assert(await day(en,1).isChecked());
+    await day(tr,1).uncheck();await waitDay(en,1,false);
+    assert(await day(en,2).isChecked());
+    en.once('dialog',d=>d.accept());await en.locator('#reset').click();
+    await waitDay(tr,2,false);assert(!(await day(tr,1).isChecked()));
+    assert.equal(await tr.evaluate(()=>localStorage.getItem('islamglobal-quran365-v1')),null);
+    return {scope:'Same-origin tabs, sequential edits and reset; no cross-device sync'};
+   }finally{await ctx.close()}
+  });
+  await check(engine+' fourteen added reading languages preserve progress and exact links',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{
    const tab=await ctx.newPage();await go(tab,'/365-okuma');
