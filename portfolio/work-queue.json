@@ -653,6 +653,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "6ab18ba246ec0b65742678786ab378ecdc95cbcdce0a3ca3bda0ca64a6e74af0",
           "detail": "12 additional review-only navigation sets, 61 total new draft sets. Existing 181 target inventory and religious, route, review and deployment gates unchanged. Exact-head CI pending."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "63480b722e967e0c42b461d201d9383abe558f0969d8c41b05fd8fb3964b8487",
+          "detail": "15 additional review-only navigation sets, 76 total new draft sets. Existing 181 target inventory and religious, route, review and deployment gates unchanged. Exact-head CI pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -6396,8 +6403,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1/portfolio/identity-evidence-v1.json",
+          "commit": "1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1",
+          "detail": "Issuer or project document reviewed: https://www.asterdex.com/tr/apx-upgrade. Successful exact-head CI: 49616213959. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-045",
@@ -6800,8 +6815,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1/portfolio/identity-evidence-v1.json",
+          "commit": "1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1",
+          "detail": "Issuer or project document reviewed: https://venice.ai/faqs/all. Successful exact-head CI: 49616213959. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-050",
@@ -10309,8 +10332,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1/portfolio/identity-evidence-v1.json",
+          "commit": "1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1",
+          "detail": "Issuer or project document reviewed: https://gokite.ai/mica-whitepaper. Successful exact-head CI: 49616213959. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-092",
@@ -10973,8 +11004,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1/portfolio/identity-evidence-v1.json",
+          "commit": "1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1",
+          "detail": "Issuer or project document reviewed: https://docs.sun.io/ecosystem/governance/overview/. Successful exact-head CI: 49616213959. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-100",
@@ -12949,8 +12988,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1/portfolio/identity-evidence-v1.json",
+          "commit": "1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1",
+          "detail": "Issuer or project document reviewed: https://soo.network/Soon-MiCA-Whitepaper-20250912.pdf#page=9. Successful exact-head CI: 49616213959. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-124",
@@ -13109,8 +13156,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1/portfolio/identity-evidence-v1.json",
+          "commit": "1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1",
+          "detail": "Issuer or project document reviewed: https://zebec.io/blog/zebec-network-zbcn-tokenomics. Successful exact-head CI: 49616213959. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-126",
@@ -13269,8 +13324,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1/portfolio/identity-evidence-v1.json",
+          "commit": "1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1",
+          "detail": "Issuer or project document reviewed: https://www.jasmy.co.jp/news20220415_en.html. Successful exact-head CI: 49616213959. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-128",
@@ -13345,8 +13408,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1/portfolio/identity-evidence-v1.json",
+          "commit": "1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1",
+          "detail": "Issuer or project document reviewed: https://docs.gomining.com/en/product/gomining-token. Successful exact-head CI: 49616213959. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-129",
@@ -14001,8 +14072,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1/portfolio/identity-evidence-v1.json",
+          "commit": "1f68093783e05a3e29af61fbc0b2efd6bc6d829e33244b961a289a2c5b614eb1",
+          "detail": "Issuer or project document reviewed: https://vision.now/. Successful exact-head CI: 49616213959. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-137",
