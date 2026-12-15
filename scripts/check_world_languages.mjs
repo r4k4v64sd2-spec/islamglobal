@@ -50,3 +50,6 @@ console.log('Canonical 181 locale identity and guide allowlist rejects mismatche
 const validateDrafts=runInNewContext(browserSource.split('// DRAFT-VALIDATOR-BEGIN')[1].split('// DRAFT-VALIDATOR-END')[0]+'\nvalidateNavigationDrafts');
 assert.equal(Object.keys(validateDrafts(drafts,targets)).length,91);
 for(const mutate of [x=>x.en=['a','b','c','d','e','f'],x=>x.zz=['a','b','c','d','e','f'],x=>x.az[0]=' ',x=>x.az[0]='\u202eabc',x=>x.az[0]='a'.repeat(241),x=>x.az.pop(),x=>x.az[1]=x.az[0]]){const copy=JSON.parse(JSON.stringify(drafts));mutate(copy);assert.throws(()=>validateDrafts(copy,targets),/invalid navigation draft/);}
+
+// Reject hidden controls, deceptive bidirectional overrides and oversized names.
+for(const name of [' ', ' leading', 'trailing ', 'a'.repeat(201), 'x\u0000y', 'x\u0085y', 'x\u202ey','x\u2066y']){const copy=JSON.parse(JSON.stringify(d));copy.rows[0].name=name;assert.throws(()=>validate(copy),/invalid catalog row/);}

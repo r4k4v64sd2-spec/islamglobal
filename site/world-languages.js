@@ -13,7 +13,7 @@ function validateTargetCatalog(d){
  if(!d||!Array.isArray(d.rows)||d.rows.length!==181)throw Error('invalid target count');
  const seen=new Set();
  return d.rows.map(r=>{
-  if(!r||typeof r.tag!=='string'||typeof r.name!=='string'||!r.name.trim()||typeof r.iso6393!=='string'||!/^[a-z]{3}$/.test(r.iso6393)||!['modern','moderate','basic','existing'].includes(r.level)||typeof r.existingGuide!=='boolean'||r.translationStatus!=='not_verified')throw Error('invalid catalog row');
+  if(!r||typeof r.tag!=='string'||typeof r.name!=='string'||!r.name.trim()||r.name!==r.name.trim()||r.name.length>200||/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/u.test(r.name)||typeof r.iso6393!=='string'||!/^[a-z]{3}$/.test(r.iso6393)||!['modern','moderate','basic','existing'].includes(r.level)||typeof r.existingGuide!=='boolean'||r.translationStatus!=='not_verified')throw Error('invalid catalog row');
   const [canonical]=Intl.getCanonicalLocales(r.tag);
   const locale=new Intl.Locale(canonical);
   if(canonical!==r.tag||locale.baseName!==canonical||seen.has(canonical))throw Error('noncanonical, duplicate or extended locale');
