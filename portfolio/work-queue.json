@@ -1530,8 +1530,16 @@
       ],
       "title": "Felsefe ve bilgi güvenliği",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Compared QT-124, QT-125, QT-126 with pinned curriculum dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f; declared overlaps 3/3. Independently read public hadith landing-page text: Bukhari 2856 concerns tawhid and Allah's rights; it does not directly establish an epistemology taxonomy or a propaganda verification method (QT-124–126). https://sunnah.com/bukhari:2856 Editorial relevance flags only; ayah context, qualified scholarly/subject review and license still pending. No source text modified, no publication or final closure."
+        }
+      ]
     },
     {
       "id": "IG-41",
@@ -1541,8 +1549,16 @@
       ],
       "title": "Doğumdan yaşlılığa",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Compared QT-127, QT-128, QT-129 with pinned curriculum dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f; declared overlaps 3/3. Independently read public hadith landing-page text: Bukhari 6464 supports moderation and regular deeds, not a retirement plan; Bukhari 527 concerns timely prayer and dutifulness to parents, not clinical care; Bukhari 6018 concerns neighbor/guest/speech ethics, not pension rights. https://sunnah.com/bukhari:6464 https://sunnah.com/bukhari:527 https://sunnah.com/bukhari:6018 Editorial relevance flags only; ayah context, qualified scholarly/subject review and license still pending. No source text modified, no publication or final closure."
+        }
+      ]
     },
     {
       "id": "IG-42",
@@ -1552,8 +1568,16 @@
       ],
       "title": "Ölüm ve cenaze",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Compared QT-130, QT-131, QT-132 with pinned curriculum dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f; declared overlaps 3/3. Independently read public hadith landing-page text: Muslim 2956 concerns the believer's worldly constraints, not rules of wills; Bukhari 527 does not specify funeral procedure; Bukhari 6369 is a supplication against grief and other hardships, not a clinical treatment protocol. QT-131 lacks ayah candidate. https://sunnah.com/muslim:2956 https://sunnah.com/bukhari:527 https://sunnah.com/bukhari:6369 Editorial relevance flags only; ayah context, qualified scholarly/subject review and license still pending. No source text modified, no publication or final closure."
+        }
+      ]
     },
     {
       "id": "IG-43",
@@ -1563,8 +1587,16 @@
       ],
       "title": "Ahiret ve gayb",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Compared QT-133, QT-134, QT-135 with pinned curriculum dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f; declared overlaps 3/3. Independently read public hadith landing-page text: Muslim 2956 does not describe barzakh; Bukhari 6407 concerns remembrance, not predicting the Hour; the Muslim 2564 landing page identifies variant 2564a on social ethics, not the mechanics of weighing deeds. https://sunnah.com/muslim:2956 https://sunnah.com/bukhari:6407 https://sunnah.com/muslim:2564 Editorial relevance flags only; ayah context, qualified scholarly/subject review and license still pending. No source text modified, no publication or final closure."
+        }
+      ]
     },
     {
       "id": "IG-44",
@@ -1574,8 +1606,16 @@
       ],
       "title": "Çağdaş fıkıh",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Compared QT-136, QT-137, QT-138, QT-139 with pinned curriculum dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f; declared overlaps 4/4. Independently read public hadith landing-page text: Bukhari 6018 provides general interpersonal ethics, not transplant or privacy rulings; Bukhari 527 concerns prayer and parents, not a minority-fiqh framework; Tirmidhi 2344 concerns reliance on Allah, not financial-product approval. https://sunnah.com/bukhari:6018 https://sunnah.com/bukhari:527 https://sunnah.com/tirmidhi:2344 Editorial relevance flags only; ayah context, qualified scholarly/subject review and license still pending. No source text modified, no publication or final closure."
+        }
+      ]
     }
   ],
   "vaulta_modules": [
@@ -1587,8 +1627,15 @@
       ],
       "title": "EOS→Vaulta dönüşümü",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://docs.vaulta.com/docs/latest/advanced-topics/upgrading-to-vaulta/",
+          "detail": "Primary-source documentary review only (not live chain evidence). Official migration documentation identifies A as EOS replacement with four decimal places and matching maximum supply; issuer swap announcement https://www.vaulta.com/resources/vaulta-token-swap-live corroborates transition. Live contract and balances not checked. GW-002 dependency and full module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-02",
@@ -1598,8 +1645,15 @@
       ],
       "title": "Foundation ve kurumsal yapı",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://www.vaulta.com/protocol",
+          "detail": "Primary-source documentary review only (not live chain evidence). Issuer describes Foundation, Labs and Middleware Team as stewards and Foundation as Spring maintainer. Corporate legal registrations, ownership and independent governance evidence remain pending. GW-002 dependency and full module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-03",
@@ -1609,8 +1663,15 @@
       ],
       "title": "Yönetim ve yetkiler",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://www.vaulta.com/protocol",
+          "detail": "Primary-source documentary review only (not live chain evidence). Issuer describes upgrade authorization as 2/3+1 multisig of elected producers; system-contract documentation https://docs.vaulta.com/docs/latest/advanced-topics/staking/security/ describes public majority approval. Actual permission graph and live thresholds not verified. GW-002 dependency and full module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-04",
@@ -1631,8 +1692,15 @@
       ],
       "title": "Antelope",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/AntelopeIO/leap",
+          "detail": "Primary-source documentary review only (not live chain evidence). Upstream README identifies Leap as Antelope implementation and directs users to Spring; issuer https://www.vaulta.com/protocol describes Antelope evolution from EOSIO. Live node version and license applicability remain unverified. GW-002 dependency and full module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-06",
@@ -1642,8 +1710,15 @@
       ],
       "title": "Spring/Savanna",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/AntelopeIO/spring",
+          "detail": "Primary-source documentary review only (not live chain evidence). Upstream identifies C++ Antelope implementation with Savanna; issuer https://www.vaulta.com/protocol describes BLS-based finality and advertised timing. Actual finality measurement and exact deployed version not verified. GW-002 dependency and full module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-07",
@@ -1653,8 +1728,15 @@
       ],
       "title": "Blok üreticileri ve oylar",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://docs.vaulta.com/docs/latest/core-concepts/blockchain-basics/consensus/",
+          "detail": "Primary-source documentary review only (not live chain evidence). Official docs describe 21 active producers, up to 30 producer votes per holder and stake-weighted voting; issuer https://www.vaulta.com/protocol corroborates elected-producer governance. Live roster, stake and voting concentration not checked. GW-002 dependency and full module acceptance remain open."
+        }
+      ]
     },
     {
       "id": "VA-08",
