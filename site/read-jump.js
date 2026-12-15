@@ -48,7 +48,7 @@
   const node = (tag, text, props={}) => {const el=document.createElement(tag);el.textContent=text;for(const [k,v] of Object.entries(props))el.setAttribute(k,v);return el;};
   const form=node('form','',{class:'notice', id:'read-jump', novalidate:''});
   const heading=node('h2',labels[0]); const label=node('label',labels[1],{for:'read-reference'});
-  const input=node('input','',{id:'read-reference',type:'text',dir:'ltr',inputmode:'text',maxlength:'12',autocomplete:'off','aria-describedby':'read-reference-status read-source-note'});
+  const input=node('input','',{id:'read-reference',type:'text',dir:'ltr',inputmode:'text',maxlength:'24',placeholder:'2:255–257',autocomplete:'off','aria-describedby':'read-reference-status read-source-note'});
   const button=node('button',labels[2],{type:'submit',class:'btn'});
   const link=node('a',labels[3],{id:'read-source-link',class:'btn secondary',hidden:'',rel:'noreferrer'});
   const state=node('p','',{id:'read-reference-status',role:'status'});
@@ -57,10 +57,10 @@
   form.append(heading,label,document.createTextNode(' '),input,actions,state,destNote);
   field.closest('.tool')?.before(form);
   function parse(value) {
-    const m=/^(\d{1,3})\s*[:：]\s*(\d{1,3})$/.exec(toDigits(value.trim()));
+    const m=/^(\d{1,3})\s*[:：]\s*(\d{1,3})(?:\s*[-–—－]\s*(\d{1,3}))?$/.exec(toDigits(value.trim()));
     if (!m) return null;
-    const s=+m[1], a=+m[2];
-    return s>=1 && s<=114 && a>=1 && a<=counts.get(s) ? [s,a] : null;
+    const s=+m[1], a=+m[2], end=m[3]===undefined?a:+m[3];
+    return s>=1 && s<=114 && a>=1 && a<=end && end<=counts.get(s) ? [s,end===a?String(a):a+'-'+end] : null;
   }
   let verse=null;
   function saveHistory(push=false) {
@@ -98,6 +98,6 @@
     render(value);saveHistory(true);
   });
   if (location.hash.startsWith('#verse='))restore();
-  window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#verse='))restore();});
+  window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#verse=')||verse)restore();});
   window.addEventListener('popstate',restore);
 })();

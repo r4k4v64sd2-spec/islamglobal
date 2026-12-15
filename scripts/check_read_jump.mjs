@@ -29,6 +29,19 @@ try {
    assert.equal(await p.locator('#read-source-link').isHidden(),true);
    await p.locator('#read-reference').fill('114:6');await p.locator('#read-reference').press('Enter');
    assert.equal(await p.locator('#read-source-link').getAttribute('href'),'https://quran.com/114/6');
+   const range=({ar:'٢:٢٥٥–٢٥٧',fa:'۲:۲۵۵–۲۵۷',ur:'۲:۲۵۵–۲۵۷',hi:'२:२५५–२५७',bn:'২:২৫৫–২৫৭',ja:'２：２５５－２５７','zh-Hans':'２：２５５－２５７','zh-Hant':'２：２５５－２５７'})[lang]||'2:255–257';
+   await p.locator('#read-reference').fill(range);
+   await p.locator('#read-reference').press('Enter');
+   assert.equal(await p.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255-257');
+   assert.equal(await p.locator('#read-reference-status bdi').innerText(),'2:255-257');
+   await p.reload();assert.equal(await p.locator('#read-reference').inputValue(),'2:255-257');
+   const rangeLink=await p.locator('.ig-language a[lang="tr"]').getAttribute('href');
+   assert.match(rangeLink,/#verse=2%3A255-257$/);
+   for(const invalid of ['2:257-255','2:285-287','114:1-7','2:255-3:1','2:0-1']){
+     await p.locator('#read-reference').fill(invalid);await p.locator('#read-reference').press('Enter');
+     assert.equal(await p.locator('#read-source-link').isHidden(),true);
+     assert.equal(await p.locator('#read-reference').getAttribute('aria-invalid'),'true');
+   }
    await p.locator('#read-reference').fill('javascript:1');await p.locator('#read-reference').press('Enter');
    assert.equal(await p.locator('#read-source-link').isHidden(),true);
    console.log(lang+': passage, locale transfer, reload, invalid reference, boundary, overflow OK');counts++;

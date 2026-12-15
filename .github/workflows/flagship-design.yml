@@ -54,6 +54,7 @@ on:
       - 'site/365-okuma.html'
       - 'site/marifetullah.html'
       - 'site/dinle.html'
+      - 'scripts/check_content.py'
       - 'scripts/check_flagship_design.py'
       - 'review/globalwep-task-console.html'
       - 'scripts/check_task_console.mjs'
@@ -110,6 +111,7 @@ jobs:
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
       - run: python3 -m unittest discover -s scripts -p test_audit_external_zip.py
+      - run: python3 scripts/check_content.py
       - run: python3 scripts/check_flagship_design.py
       - run: node scripts/check_task_console.mjs
       - run: node scripts/check_discovery.mjs

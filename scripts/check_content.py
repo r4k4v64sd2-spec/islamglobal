@@ -31,3 +31,14 @@ for r in juz["juz"]:
     assert r["url"]==f'https://quran.com/juz/{r["number"]}'
 assert cursor==len(expected)
 assert all(f'href="{r["url"]}"' in (s/"kuran.html").read_text(encoding="utf-8") for r in juz["juz"])
+
+# Every reading-plan part must point to its exact canonical verse interval.
+# Counts alone would not detect swapped links or incorrect daily totals.
+assert [d["verses"] for d in days] == [18]*31 + [17]*334
+for d in days:
+    assert d["parts"] and d["verses"] == sum(p["to"]-p["from"]+1 for p in d["parts"])
+    for p in d["parts"]:
+        surah=q[p["surah"]-1]
+        assert p["name"]==surah["name"] and 1<=p["from"]<=p["to"]<=surah["verses"]
+        assert p["url"]==f'https://quran.com/{p["surah"]}/{p["from"]}-{p["to"]}' or (p["from"]==p["to"] and p["url"]==f'https://quran.com/{p["surah"]}/{p["from"]}')
+print("Exact daily totals and canonical reading-plan range links passed; no religious-text or remote availability certification.")
