@@ -211,6 +211,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49455861796",
           "commit": "9e9bb4c57d9813cb9dea4dc594a235f7d60bf7bd59f33f98862fb9efcb87cedd",
           "detail": "PR #23 exact-head structural CI succeeded. Inventory contains 150 records with 31 document-review flags; 0 identity-verified and 0 market-verified. Flags and URLs are recorded claims; source truth and live-chain identity still require independent checks."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49456969755",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Exact-head structural CI passed; 31 existing profile source-document review records matched by profile slug to canonical CR tasks. Source truth, live-chain identity, market identity and final profile acceptance remain pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/14",
@@ -271,6 +278,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49455532005",
           "commit": "8ae031d3b63a75571a1e86654cad8d39c2972c269dd44e4dcc18a4a4c831ccfc",
           "detail": "PR #22 exact-head structural CI succeeded: mandatory prerequisite preservation, duplicate/invalid dependency rejection and future review-date tests. Not human, license, security or production approval."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49459558492",
+          "commit": "e5d5fec95b956fe79cc7b34c5d34bfcec2ebd5f2307e27fdf103f42b3c4a78cc",
+          "detail": "Exact-head portfolio quality workflow passed; structural gate evidence only, no qualified-content review, security certification or production acceptance."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
@@ -311,7 +325,7 @@
       "repo": "r4k4v64sd2-spec/islamglobal",
       "scope": "44 alan ve 418 başlığı koru; 2.000 özgün konu hedefi; 365 Mârifetullah (30 mevcut çalışma, 335 eksik); tamamlanmış ders ayrı ölçülür.",
       "acceptance": "44 alt görev kapsamı; konu başına delil, metin, açıklama, ihtilaf, uygulama, test, lisans ve ehil inceleme; kopya konu yok.",
-      "status": "open",
+      "status": "in_progress",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -319,6 +333,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/46912878327",
           "commit": "07574e5f9a15614111d0c2b1a13f4fbe114f434c1c6a4fc7145d2e003e9ee68a",
           "detail": "PR #26 exact-head portfolio CI succeeded for draft Marifetullah source-review mapping. Editorial intake only, not completed lessons, source verification, scholarly approval or production release."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49459266677",
+          "commit": "26e112651887648c9777e9e30561b32b37d4f2b9fa8f6498ef664e3ddf58ee5e",
+          "detail": "Current PR #26 portfolio quality CI passed for draft editorial intake; structure tested, item-level scholarly/source/licensing and production acceptance pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/16"
@@ -333,8 +354,16 @@
       "repo": "r4k4v64sd2-spec/islamglobal",
       "scope": "114 sûre fihristi, 365 okuma planı, ayet bazlı arama, muteber meal/tefsir, sesli erişim ve tecvid; hadis tahriç/sıhhat; 14 âlimden genişletilmiş kitap kataloğu; yalnız resmî Hayalhanem ve Risale-i Nur video kaynakları.",
       "acceptance": "Metin/meal ayrımı, kaynak/numara, ses oynatma cihaz testleri, lisans ve erişilebilirlik; doğrulanmamış rivayet/kitap metni yayınlanmaz.",
-      "status": "open",
-      "evidence": [],
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49007230764",
+          "commit": "69ba02eaa4bdb5c195a726769cd516044f8579a96d350d3ea8b8445d6debe57e",
+          "detail": "Existing GW-040 verified technical artifact documents 33 Quran index routes, 31 guide routes and six HTTP contracts tested in CI; separate Quran/audio/content licensing, playback and production acceptance remain pending."
+        }
+      ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/17"
     },
     {
@@ -449,6 +478,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49456139891",
           "commit": "7fd0b9e9530ad5723303e5e4c399cd1171e78475278b80e583ef97915c497240",
           "detail": "PR #27 exact-head flagship CI succeeded including task-console structural checks, browser regression for site and release candidate packaging. Console uses 257 original tasks, 135/122 proposed allocation and 7500 planned module checks. No Qwen authentication, dedicated console browser test, complete translations, human approval or deployment certified."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49471550069",
+          "commit": "d7b44d8e68e3ef26f272225774394b448e399dfdecb5ee309e96854838f9946b",
+          "detail": "Canonical catalogue readback: 181 locale targets, 167 distinct ISO 639-3 identifiers, 33 existing guide targets, 0 verified catalogue translation records. llms.txt distinguishes target inventory from completed translation. Portfolio quality, Web operations and Archived source recovery CI passed; flagship design workflow not asserted complete; no deployment."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -464,8 +500,16 @@
       "repo": "r4k4v64sd2-spec/islamglobal",
       "scope": "Sitemap/canonical/hreflang, noindex kontrolü, açık kaynak lisansı ve yeniden üretilebilir dağıtım; toplu mahremiyetli analitik, merkezi envanter, geri dönüş.",
       "acceptance": "İndeksleme yalnız onaylı sayfalar, link ve başlık testleri, lisans kaydı, secret taraması; kişisel profil/ham IP yok; maliyet veya silme yok.",
-      "status": "open",
-      "evidence": [],
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49471550095",
+          "commit": "d7b44d8e68e3ef26f272225774394b448e399dfdecb5ee309e96854838f9946b",
+          "detail": "Web operations workflow passed after candidate llms.txt locale-target clarification; this is source/CI progress, not proof of production indexing, licenses or live deployment."
+        }
+      ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/21"
     },
     {
@@ -696,7 +740,7 @@
       ],
       "title": "Mârifetullah",
       "priority": "P1",
-      "status": "open",
+      "status": "in_progress",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -704,6 +748,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/46912878327",
           "commit": "07574e5f9a15614111d0c2b1a13f4fbe114f434c1c6a4fc7145d2e003e9ee68a",
           "detail": "Draft intake mapping associated with GW-010; source and overlap review remain pending. Portfolio CI is structural, not religious content approval."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49459266677",
+          "commit": "26e112651887648c9777e9e30561b32b37d4f2b9fa8f6498ef664e3ddf58ee5e",
+          "detail": "Existing Marifetullah editorial intake linked through GW-010; current PR #26 structural CI passed. No completed lesson or qualified review asserted."
         }
       ]
     },
@@ -1807,8 +1858,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for usdtglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-002",
@@ -1883,8 +1942,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for bnbglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-003",
@@ -1959,8 +2026,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for usdcglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-004",
@@ -2035,8 +2110,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for xrpglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-005",
@@ -2111,8 +2194,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for solglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-006",
@@ -2187,8 +2278,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for trxglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-007",
@@ -2263,8 +2362,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for hypeglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-008",
@@ -2339,8 +2446,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for zecglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-009",
@@ -2415,8 +2530,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for dogeglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-010",
@@ -2567,8 +2690,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for xmrglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-012",
@@ -2643,8 +2774,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for linkglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-013",
@@ -2719,8 +2858,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for adaglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-014",
@@ -2795,8 +2942,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for usdeglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-015",
@@ -2871,8 +3026,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for xlmglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-016",
@@ -3023,8 +3186,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for bchglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-018",
@@ -3099,8 +3270,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for nearglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-019",
@@ -3175,8 +3354,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for ltcglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-020",
@@ -3251,8 +3438,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for uniglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-021",
@@ -3403,8 +3598,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for avaxglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-023",
@@ -3555,8 +3758,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for rlusdglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-025",
@@ -3631,8 +3842,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for suiglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-026",
@@ -3707,8 +3926,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for xautglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-027",
@@ -3935,8 +4162,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for pyusdglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-030",
@@ -4011,8 +4246,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for hbarglobal; 1 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-031",
@@ -4163,8 +4406,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for taoglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-033",
@@ -4619,8 +4870,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for paxgglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-039",
@@ -5531,7 +5790,7 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
+      "status": "in_progress",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -5539,6 +5798,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49455861796",
           "commit": "9e9bb4c57d9813cb9dea4dc594a235f7d60bf7bd59f33f98862fb9efcb87cedd",
           "detail": "DOT identity document record updated in PR #23 and structural CI succeeded. No independent source truth, full 50-module evidence, live-chain, market or publication acceptance."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for dotglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
         }
       ]
     },
@@ -6603,7 +6869,7 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
+      "status": "in_progress",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -6611,6 +6877,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49455861796",
           "commit": "9e9bb4c57d9813cb9dea4dc594a235f7d60bf7bd59f33f98862fb9efcb87cedd",
           "detail": "ALGO identity document record updated in PR #23 and structural CI succeeded. No independent source truth, full 50-module evidence, live-chain, market or publication acceptance."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for algoglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
         }
       ]
     },
@@ -7599,7 +7872,7 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
+      "status": "in_progress",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -7607,6 +7880,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49455861796",
           "commit": "9e9bb4c57d9813cb9dea4dc594a235f7d60bf7bd59f33f98862fb9efcb87cedd",
           "detail": "FIL identity document record updated in PR #23 and structural CI succeeded. No independent source truth, full 50-module evidence, live-chain, market or publication acceptance."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for filglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
         }
       ]
     },
@@ -13079,8 +13359,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for btcglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "CR-150",
@@ -13155,8 +13443,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
+          "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
+          "detail": "Related GW-003 source-document review record present for ethglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        }
+      ]
     }
   ]
 }
