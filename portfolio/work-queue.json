@@ -168,6 +168,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/pull/21",
           "commit": "3cdbe06d7176b4a1bdd9c749e3c90602f10e8237",
           "detail": "Canonical Antelope account name encoding: reject trailing dots, invalid thirteenth character and empty name in both archive and dashboard; 91 source-exact JS assertions across BOX, V, BRAM and archived snapshot parser passed. Reference https://docs.vaulta.com/docs/latest/core-concepts/accounts/ . No live holdings, deployment or mobile quota resolution inferred. CI at observation: [{\"id\":49653172500,\"name\":\"Mobile CI\",\"status\":\"queued\",\"conclusion\":null},{\"id\":49653172490,\"name\":\"Cloudflare research checks\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49653172605,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"success\"}]"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/pull/21",
+          "commit": "0bcc33aa4297bf715a21b7b6d195ddd4df221ca7",
+          "detail": "Top333 movement comparison now requires strictly increasing index timestamps and suppresses entry/exit inference at ambiguous tied cutoffs. Five source-exact regression cases passed; API regression authored. No actual transfer or production observation inferred. CI at observation: [{\"id\":49653676478,\"name\":\"Mobile CI\",\"status\":\"pending\",\"conclusion\":null},{\"id\":49653676574,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"failure\"},{\"id\":49653676521,\"name\":\"Cloudflare research checks\",\"status\":\"completed\",\"conclusion\":\"failure\"}]"
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/19",
@@ -518,8 +525,16 @@
       "repo": "r4k4v64sd2-spec/vaulta-audit",
       "scope": "Native/UTXO, EVM, Solana ve diğer ağ adaptörleri; Monero/Zcash gizlilik sınırı; sıralama 333, blok sabitleme, rezerv/itfa, tedarikçi hatası, tarihsel kapsam; günlük gözlem OHLC değildir.",
       "acceptance": "Ağ ve varlık başına kanıtlı adapter, arşiv okuma-yazma testi, gerçek satır sayısı ve tazelik; iki tam kıyaslanabilir gözlem olmadan giriş/çıkış yok; sentetik veri yok.",
-      "status": "open",
-      "evidence": [],
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/blob/0bcc33aa4297bf715a21b7b6d195ddd4df221ca7/deploy/cloudflare/dashboard-worker.js",
+          "commit": "0bcc33aa4297bf715a21b7b6d195ddd4df221ca7",
+          "detail": "Independent implementation preparation of shared ranking comparison: two timestamp-ordered snapshots required; full 333-row rankings and strict boundary balance evidence required for entry/exit claims. Five direct synthetic regression fixtures passed; these are tests, not observations. GW-001/GW-003 dependencies and real archive acceptance remain pending."
+        }
+      ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/2"
     },
     {
@@ -744,6 +759,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "336cffd3f2918b9c88714e3be5a3308fab09fa3e935490646b26fa7ca5a389e8",
           "detail": "Eight additional unreviewed locale navigation drafts (bgc, doi, raj, scn, vec, sc, szl, pms), 48 UI strings, total 99 draft sets. Source-exact catalogue/draft validation passed against 181 locale entries. No full translation, new localized routes or qualified approval. CI at observation: [{\"id\":49653167735,\"name\":\"Archived source recovery\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49653167769,\"name\":\"Global portfolio quality\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49653167584,\"name\":\"IslamGlobal flagship design checks\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49653167586,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"success\"}]"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "e245c7323cf0327030cfb20b89485f7ea3f111f9d318910973bae64000912c7f",
+          "detail": "Ten additional unreviewed locale navigation drafts (hsb, dsb, cv, sah, to, wo, ki, kea, qu, tyv), 60 UI strings, total 109 draft sets. Source-exact catalogue/draft validation passed against 181 target locale entries. No full translation, new localized route or qualified approval. CI at observation: [{\"id\":49653667475,\"name\":\"IslamGlobal flagship design checks\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49653667451,\"name\":\"Archived source recovery\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49653667390,\"name\":\"Global portfolio quality\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49653667428,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"success\"}]"
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
