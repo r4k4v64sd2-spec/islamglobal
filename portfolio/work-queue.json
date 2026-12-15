@@ -161,6 +161,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49618106905",
           "commit": "1fe39c3c97f1b0608566979d9fee0ca6a3dcfdf8",
           "detail": "Cloudflare research and web operations exact-head runs 49618106905 and 49618106980 passed for stale index timestamp validation. Mobile CI 49618106986 queued; prior Android outputs built but artifact quota prevented retention. No production or human review."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/pull/21",
+          "commit": "3cdbe06d7176b4a1bdd9c749e3c90602f10e8237",
+          "detail": "Canonical Antelope account name encoding: reject trailing dots, invalid thirteenth character and empty name in both archive and dashboard; 91 source-exact JS assertions across BOX, V, BRAM and archived snapshot parser passed. Reference https://docs.vaulta.com/docs/latest/core-concepts/accounts/ . No live holdings, deployment or mobile quota resolution inferred. CI at observation: [{\"id\":49653172500,\"name\":\"Mobile CI\",\"status\":\"queued\",\"conclusion\":null},{\"id\":49653172490,\"name\":\"Cloudflare research checks\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49653172605,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"success\"}]"
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/19",
@@ -730,6 +737,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "eb5fc0a2b75b79fa4bb3a209661ac9498c27cb257ac8abbf2f35a428425ebf47",
           "detail": "Search normalizer now preserves non-Latin combining marks and uses NFC for recomposition, while retaining Latin accent-insensitive matching. Nine source-exact JavaScript checks passed, including Indic distinct word test. CI observed: [{\"id\":49652631702,\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49652631549,\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49652631759,\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49652631608,\"status\":\"completed\",\"conclusion\":\"success\"}]. No translation or production approval."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "336cffd3f2918b9c88714e3be5a3308fab09fa3e935490646b26fa7ca5a389e8",
+          "detail": "Eight additional unreviewed locale navigation drafts (bgc, doi, raj, scn, vec, sc, szl, pms), 48 UI strings, total 99 draft sets. Source-exact catalogue/draft validation passed against 181 locale entries. No full translation, new localized routes or qualified approval. CI at observation: [{\"id\":49653167735,\"name\":\"Archived source recovery\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49653167769,\"name\":\"Global portfolio quality\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49653167584,\"name\":\"IslamGlobal flagship design checks\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49653167586,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"success\"}]"
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -2509,8 +2523,16 @@
       ],
       "title": "BOX",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/blob/3cdbe06d7176b4a1bdd9c749e3c90602f10e8237/deploy/cloudflare/research.test.mjs",
+          "commit": "3cdbe06d7176b4a1bdd9c749e3c90602f10e8237",
+          "detail": "Independent code preparation for configured token.defi:BOX: direct tests of archive and dashboard holder validators with 5 canonical and 8 invalid name inputs per implementation passed (26 checks for this asset). Per-asset archived API regression authored, full CI pending. Configured contract identity not certified; GW-002 dependency, independent live source comparison and module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "VA-20",
@@ -2538,8 +2560,16 @@
       ],
       "title": "V",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/blob/3cdbe06d7176b4a1bdd9c749e3c90602f10e8237/deploy/cloudflare/research.test.mjs",
+          "commit": "3cdbe06d7176b4a1bdd9c749e3c90602f10e8237",
+          "detail": "Independent code preparation for configured token.rms:V: direct tests of archive and dashboard holder validators with 5 canonical and 8 invalid name inputs per implementation passed (26 checks for this asset). Per-asset archived API regression authored, full CI pending. Configured contract identity not certified; GW-002 dependency, independent live source comparison and module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "VA-22",
@@ -2549,8 +2579,16 @@
       ],
       "title": "BRAM",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/blob/3cdbe06d7176b4a1bdd9c749e3c90602f10e8237/deploy/cloudflare/research.test.mjs",
+          "commit": "3cdbe06d7176b4a1bdd9c749e3c90602f10e8237",
+          "detail": "Independent code preparation for configured ram.defi:BRAM: direct tests of archive and dashboard holder validators with 5 canonical and 8 invalid name inputs per implementation passed (26 checks for this asset). Per-asset archived API regression authored, full CI pending. Configured contract identity not certified; GW-002 dependency, independent live source comparison and module acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "VA-23",
