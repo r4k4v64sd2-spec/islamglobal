@@ -702,6 +702,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49617420360",
           "commit": "011b11ef1a89f353a2f4afcd6689970d4047f1278a8b35fe9381d34bc7ae6003",
           "detail": "Exact-head CI runs 49617420563, 49617420437, 49617420330, 49617420360 all passed. Artifact 16917691561 downloaded independently: ZIP SHA256 3fc500c0cd2fdebcb66fb1fcefee2612ecee11358b665ac3e1fb272c5ec62fb8 matches GitHub digest; all five internal checksums passed; 195 regular files, 156 HTML pages, no unsafe tar entries, 31 archived guide files, no reported local dependency errors. REVIEW ONLY. Qualified content review, license review and production acceptance remain required. Cloudflare canonical production deployment 3a7a3868-d1fe-411e-b753-e0c6de741662 (2026-12-02), latest preview 6134a66f-c69c-4d8b-be79-4d4c0f9d532f (2026-12-05), both unchanged. PR27 has no recorded reviews. No merge or deployment."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/43551d46892e3e499ecb4b58ca39ada9c4db6fcd8a4b8408fb01d818f7847ef5/portfolio/islamglobal-topic-locale-index.json",
+          "commit": "43551d46892e3e499ecb4b58ca39ada9c4db6fcd8a4b8408fb01d818f7847ef5",
+          "detail": "DIL-04: stable 418 topic IDs and 181 target locales independently matched against exact source readback (75658 review-only pairs); generator emits source-title hashes and unknown translation status, null lesson/translation revisions, review and production states. Six negative CI fixtures added; exact-head CI: [[49622306161,\"in_progress\",null],[49622305930,\"in_progress\",null],[49622305986,\"completed\",\"success\"],[49622305851,\"completed\",\"success\"]]. No actual translation, lesson or acceptance claimed. Previous crosswalk revision 638e2af5d50e7b68ec89fc7082cd3e5d577acc021a0e4ddd1b959414346e8552 four CI workflows passed."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
