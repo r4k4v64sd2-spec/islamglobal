@@ -1254,22 +1254,23 @@
       "id": "asterglobal",
       "market_id_candidate": "aster-2",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Aster's official APX exchange page distinguishes APX from ASTER and describes a migration mechanism. Exchange availability, conversion ratio and live token identity remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.asterdex.com/tr/apx-upgrade"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "pumpglobal",
@@ -1373,25 +1374,26 @@
       "id": "vvvglobal",
       "market_id_candidate": "venice-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Venice distinguishes VVV from DIEM, a separate compute-credit asset. The FAQ contains differing historical emission rates; no current supply or on-chain control verified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://venice.ai/faqs/all"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "base"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "dotglobal",
@@ -2403,25 +2405,26 @@
       "id": "kiteglobal",
       "market_id_candidate": "kite-2",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Kite's issuer whitepaper describes KITE as the network's utility, coordination and staking asset, not a redeemable or pegged currency. Current Ethereum representation and mainnet implementation remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://gokite.ai/mica-whitepaper"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "fetglobal",
@@ -2606,22 +2609,23 @@
       "id": "sunglobal",
       "market_id_candidate": "sun-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "SUN.io documentation describes SUN as the governance asset of its TRON-based protocol. No current balances, token contracts or live governance execution verified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.sun.io/ecosystem/governance/overview/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "spxglobal",
@@ -3202,9 +3206,11 @@
       "id": "soonglobal",
       "market_id_candidate": "soon-2",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The issuer's September 2025 whitepaper, page 9, describes SOON utility, governance and vesting. It is an issuer disclosure, not regulatory approval or proof of live Base/Solana representations.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://soo.network/Soon-MiCA-Whitepaper-20250912.pdf#page=9"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "base",
@@ -3212,16 +3218,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "opglobal",
@@ -3252,25 +3257,26 @@
       "id": "zbcnglobal",
       "market_id_candidate": "zebec-network",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The January 2026 Zebec tokenomics update describes the ZBC-to-ZBCN transition and product-fee/governance utility rather than base-layer gas. Its scheduled unlocks and supply claims need live verification.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://zebec.io/blog/zebec-network-zbcn-tokenomics"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "flokiglobal",
@@ -3301,33 +3307,36 @@
       "id": "jasmyglobal",
       "market_id_candidate": "jasmycoin",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Jasmy Incorporated's 2022 announcement identifies JasmyCoin (JASMY) as its cryptocurrency and describes a historical partial sponsorship payment. Current Ethereum contract and market identity remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.jasmy.co.jp/news20220415_en.html"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "gominingglobal",
       "market_id_candidate": "gmt-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "GoMining documentation identifies GOMINING as the ecosystem utility asset and describes fee, governance and burn/mint functions. Current contracts, supply and mining economics are not independently established.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.gomining.com/en/product/gomining-token"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -3335,16 +3344,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "arglobal",
@@ -3517,9 +3525,11 @@
       "id": "vsnglobal",
       "market_id_candidate": "vision-3",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Vision Web3 Foundation identifies VSN as its utility and governance token. Current configured network representations and cross-chain security claims remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://vision.now/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -3527,16 +3537,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "wifglobal",
