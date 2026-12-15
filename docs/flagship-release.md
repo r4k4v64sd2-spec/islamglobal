@@ -9,3 +9,7 @@ Added a narrow, same-origin framing policy (CSP frame-ancestors and legacy X-Fra
 
 ## Library list consistency
 The local saved-source list re-reads storage before each sequential toggle and on pageshow, preserving another tab's already committed update even if a storage event is delayed. Invalid storage is not silently overwritten by a toggle; explicit reset remains available. Three browser/viewport configurations exercise this behavior. This is not an atomic simultaneous-write or cross-device synchronization guarantee.
+
+
+## Qwen v9 decision console intake (2026-12-15)
+Adapted the submitted decision-ranking concept into the existing offline review panel rather than running the pasted HTML. Its hand-built CR list conflicts with canonical IDs (CR-001 USDT, CR-002 BNB); static EPICS evidence remains stale after refresh; URL escaping is not protocol validation; import and live response schemas are insufficiently constrained; completed work can be ranked and verified dependencies treated as closed. Existing canonical snapshot, exact revision, evidence links, local untrusted review inbox, noindex and no external network CSP are preserved. Added deterministic ranking scenarios, cycle/duplicate dependency rejection, transitive blockers, completed exclusion and remaining-count computation. Scores are heuristic, not approval/completion. Does not implement external live refresh, graph, decision lock or arbitrary imported settings. No public deployment or canonical task status mutation.

@@ -19,3 +19,14 @@ const revision='fixture',r={queue_blob:revision,task_id:'IG-23',reviewer:'Qwen',
 assert.ok(html.includes('connect-src \'none\''));assert.ok(html.includes('noindex,nofollow'));
 const plan=context.executionPlan(m);assert.ok(plan.every(p=>m.byId.get(p.id).status!=='done'));assert.ok(plan.every(p=>p.verified===(m.byId.get(p.id).checkpoints||[]).filter(c=>c.status==='verified').length));const fixture=structuredClone(q);fixture.epics.find(x=>x.id==='GW-004').status='in_progress';fixture.epics.find(x=>x.id==='GW-040').status='in_progress';const before=context.executionPlan(context.buildModel(fixture));assert.equal(before[0].id,'GW-004');assert.ok(before.find(x=>x.id==='GW-040').dependencies.includes('GW-004'));fixture.epics.find(x=>x.id==='GW-004').status='done';const after=context.executionPlan(context.buildModel(fixture));assert.equal(after[0].id,'GW-040');assert.ok(!after.find(x=>x.id==='GW-040').dependencies.includes('GW-004'));assert.equal(m.tasks.filter(t=>t.evidence?.length).length,q.epics.concat(q.islam_areas,q.vaulta_modules,q.crypto_profiles).filter(t=>t.evidence?.length).length);
 console.log('257 tasks, 135/122 allocation, 50 standards, 7500 checks and untrusted review gates passed');
+
+// v9 decision intake: canonical IDs, no fabricated titles, transitive closure gates.
+assert.equal(m.byId.get('CR-001').profile,'usdtglobal');
+assert.equal(m.byId.get('CR-002').profile,'bnbglobal');
+for(const mode of ['balanced','closure','priority']){const ranked=context.decisionRank(m,mode);assert.equal(ranked.length,m.tasks.length-m.counts.done);assert.equal(new Set(ranked.map(x=>x.id)).size,ranked.length);assert.ok(ranked.every(x=>Number.isInteger(x.score)&&x.score>=0&&x.score<=100));assert.equal(ranked[0].islam,true);assert.equal(ranked.find(x=>x.id==='GW-050').gate.state,'blocked');assert.ok(ranked.find(x=>x.id==='GW-050').gate.blocked.includes('GW-001'));}
+assert.throws(()=>context.decisionRank(m,'unknown'));
+const closed=structuredClone(q);closed.epics.find(t=>t.id==='GW-004').status='done';assert.ok(!context.decisionRank(context.buildModel(closed)).some(t=>t.id==='GW-004'));
+const verified=structuredClone(q);verified.epics.find(t=>t.id==='GW-004').status='verified';assert.equal(context.decisionRank(context.buildModel(verified)).find(t=>t.id==='GW-040').gate.state,'gated');
+const cyclic=structuredClone(q);cyclic.epics.find(t=>t.id==='GW-004').depends_on=['GW-040'];assert.throws(()=>context.buildModel(cyclic));
+const dup=structuredClone(q);dup.epics.find(t=>t.id==='GW-040').depends_on=['GW-004','GW-004'];assert.throws(()=>context.buildModel(dup));
+console.log('Decision rank scenarios, canonical identities, completed exclusion, transitive blocked dependencies and cycles passed.');
