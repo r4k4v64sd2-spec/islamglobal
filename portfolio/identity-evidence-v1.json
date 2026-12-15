@@ -675,25 +675,26 @@
       "id": "gramglobal",
       "market_id_candidate": "the-open-network",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "TON developer documentation identifies Gram as the native currency after the Toncoin rename vote. The configured Ethereum representation and market mapping are unresolved; do not conflate a wrapped asset or historical project with the native coin.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.ton.org/foundations/whitepapers/overview"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "rlusdglobal",
@@ -1047,14 +1048,16 @@
       "id": "mglobal",
       "market_id_candidate": "memecore",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "The indexed primary MemeCore documentation identifies M as the native chain asset for gas and staking. The direct page retrieval failed; the source excerpt is recorded as limited documentary evidence, not full document or deployment verification.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://docs.memecore.com/memecore/token/usdm"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1068,16 +1071,18 @@
       "id": "uglobal",
       "market_id_candidate": "united-stables",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Indexed issuer whitepaper describes U as intended to be backed by dollar reserves and discloses lack of authorization in named jurisdictions. Direct document retrieval failed; reserve amounts, contract and redemption remain unverified.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://u.tech/resources/white-paper/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1276,16 +1281,18 @@
       "id": "pumpglobal",
       "market_id_candidate": "pump-fun",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "The indexed issuer token page identifies PUMP as a protocol token. Direct page retrieval showed an age/terms gate, not the token document. Limited documentary evidence only; live Solana mint and supply not verified.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://pump.fun/pump-token"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1548,25 +1555,26 @@
       "id": "pieverseglobal",
       "market_id_candidate": "pieverse",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Pieverse whitepaper section 5 describes PIEVERSE governance and access functions, listing BNB Chain BEP-20 and Ethereum ERC-20 standards. Contract and live cross-chain supply remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.pieverse.io/whitepaper"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "nightglobal",
@@ -2334,16 +2342,18 @@
       "id": "ffglobal",
       "market_id_candidate": "falcon-finance-ff",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "The indexed Falcon Finance FAQ and governance documentation distinguish FF governance from staked sFF. Direct page retrieval failed, so this is limited source-excerpt evidence; live contract and current governance remain unverified.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://docs.falcon.finance/resources/frequently-asked-questions-faq/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -2701,25 +2711,26 @@
       "id": "trumpglobal",
       "market_id_candidate": "official-trump",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Issuer website lists Solana and TRON representations and describes the asset as a collectible, with issuer-related concentration and revenue interests. Configured Solana contract and cross-chain supply remain unverified; no investment endorsement.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://gettrumpmemes.com/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "xplglobal",
@@ -3036,25 +3047,26 @@
       "id": "sentglobal",
       "market_id_candidate": "sentient",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Sentient Foundation's January 29 2026 tokenomics article describes SENT as the coordination, governance and payments asset. Actual Ethereum contract, supply and implementation remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://sentient.foundation/news/sent-tokenomics"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "kaiaglobal",
