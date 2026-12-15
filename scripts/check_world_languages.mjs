@@ -62,3 +62,7 @@ console.log('9 multilingual search normalization checks passed.');
 for(const id of ['world-query','world-type','world-guide','world-clear','world-prev','world-next'])assert.ok(catalogPage.includes('id="'+id+'" aria-controls="world-results"'));
 assert.ok(catalogPage.includes('id="world-results" class="world-results" tabindex="-1"'));
 assert.ok(browserSource.includes('list.focus();list.scrollIntoView'));
+
+assert.ok(catalogPage.includes('class="world-search-jump" href="#world-query"'));
+assert.ok(catalogPage.includes('<details class="world-method">'));
+assert.ok(catalogPage.includes('Katalog kaydı, yayımlanmış çeviri veya ilmî onay değildir.'));

@@ -24,7 +24,11 @@ try{
      const layout=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,dir:getComputedStyle(document.documentElement).direction,heading:document.querySelector('h1')?.textContent?.trim(),title:document.title}));
      assert(layout.scroll<=layout.width+1,JSON.stringify(layout));assert(layout.heading&&layout.title);
      if(key==='rtl')assert.equal(layout.dir,'rtl');
+     if(key==='home')assert.equal(layout.heading.replace(/\s+/g,' '),'İslam’ı kaynağından öğren.');
      if(key==='catalog'){
+      assert.equal(await page.locator('.world-method').evaluate(n=>n.open),false);
+      const jump=page.locator('.world-search-jump');const bounds=await jump.boundingBox();assert(bounds&&bounds.y+bounds.height<=height,JSON.stringify(bounds));
+      await jump.click();assert.equal(await page.locator('#world-query').evaluate(n=>document.activeElement===n),true);
       const controls=await page.locator('.world-filters input,.world-filters select,.world-filters button').evaluateAll(nodes=>nodes.map(n=>({height:n.getBoundingClientRect().height,width:n.getBoundingClientRect().width})));
       assert(controls.length===4&&controls.every(x=>x.height>=44&&x.width>=44),JSON.stringify(controls));
       await page.locator('#world-next').focus();await page.keyboard.press('Enter');

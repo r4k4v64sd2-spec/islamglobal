@@ -5,3 +5,6 @@
 
 /* Keep long translated labels inside their columns and show the new page's keyboard focus. */
 .world-catalog .world-language,.world-catalog .world-metrics>div,.world-catalog .world-filters label{overflow-wrap:anywhere;min-inline-size:0}.world-catalog .world-filters select{min-inline-size:0;text-overflow:ellipsis}.world-catalog .world-results{scroll-margin-block-start:1rem}.world-catalog .world-results:focus{outline:3px solid #e2c17c;outline-offset:4px;border-radius:.5rem}.world-catalog .world-pagination button{flex:1 1 10rem}
+
+/* Screenshot review: make search reachable without scrolling through methodology. */
+.world-catalog .world-search-jump{display:inline-flex;align-items:center;min-height:44px;font-weight:700;padding:.35rem .85rem;color:#071d1b;background:#e2c17c;border-radius:.55rem}.world-catalog .world-method{margin-block-start:.5rem}.world-catalog .world-method summary{color:#e2c17c}.world-catalog #world-query{scroll-margin-block-start:1rem}.world-catalog .world-scope{max-width:72ch}@media(max-width:600px){.world-catalog .world-hero{padding:1rem}.world-catalog .world-hero p{margin-block:.45rem}.world-catalog .world-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.world-catalog .world-metrics>div{padding:.7rem}.world-catalog .world-metrics strong{font-size:1.6rem}}
