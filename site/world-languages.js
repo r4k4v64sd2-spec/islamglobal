@@ -7,7 +7,7 @@ const display=(tag,locale)=>{try{return new Intl.DisplayNames([locale],{type:'la
 const node=(tag,content,cls)=>{const el=document.createElement(tag);el.textContent=content;if(cls)el.className=cls;return el;};
 const route=tag=>tag==='tr'?'/':tag==='en'?'/en':'/locale?lang='+encodeURIComponent(tag);
 fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog unavailable');return r.json()}).then(d=>{
- if(!Array.isArray(d.rows)||!d.rows.length||!d.rows.every(r=>typeof r.tag==='string'&&typeof r.name==='string'&&typeof r.iso6393==='string'&&typeof r.existingGuide==='boolean'))throw Error('invalid catalog');
+ if(!d||!Array.isArray(d.rows)||!d.rows.length||!d.rows.every(r=>r&&typeof r.tag==='string'&&/^[a-zA-Z]{2,8}(?:-[a-zA-Z0-9]{1,8})*$/.test(r.tag)&&typeof r.name==='string'&&r.name.trim().length>0&&typeof r.iso6393==='string'&&/^[a-z]{3}$/.test(r.iso6393)&&['modern','moderate','basic','existing'].includes(r.level)&&typeof r.existingGuide==='boolean'&&r.translationStatus==='not_verified')||new Set(d.rows.map(r=>r.tag.toLowerCase())).size!==d.rows.length)throw Error('invalid catalog');
  const rows=d.rows.map(row=>{const native=display(row.tag,row.tag),turkish=display(row.tag,'tr');return {row,native,turkish,key:norm([row.tag,row.name,row.iso6393,native,turkish].join(' '))};});
  $('world-total').textContent=String(rows.length);
  $('world-distinct').textContent=String(new Set(d.rows.map(r=>r.iso6393)).size);

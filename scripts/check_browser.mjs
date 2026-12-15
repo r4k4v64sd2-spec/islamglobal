@@ -100,6 +100,23 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+ await check(engine+' world catalog rejects duplicate and invalid language rows',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   const row={tag:'en',name:'English',iso6393:'eng',level:'modern',existingGuide:true,translationStatus:'not_verified'};
+   for(const rows of [[row,{...row,tag:'EN'}],[{...row,level:'invalid'}],[{...row,translationStatus:'verified'}],[null]]){
+    await tab.route('**/locales/current-languages.json',route=>route.fulfill({json:{rows}}));
+    await go(tab,'/world-languages');
+    await tab.waitForFunction(()=>document.getElementById('world-status').textContent.includes('Catalog unavailable'));
+    assert(await tab.locator('#world-query').isDisabled());
+    assert.equal(await tab.locator('#world-results li a').count(),0);
+    await tab.unroute('**/locales/current-languages.json');
+   }
+   return {invalidCatalogs:4};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' home reading continuity and voluntary prayer',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{
