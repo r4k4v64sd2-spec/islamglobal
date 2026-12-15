@@ -195,6 +195,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49655503246",
           "commit": "c9338dce90c361585133ac50e434536fc5aa979c",
           "detail": "Exact-head live-rpc job 152939871000 and API job 152939871653 succeeded. This supersedes the earlier stale-source failure for this observation only. Combined mobile acceptance remains pending until platform jobs finish; no production or human approval inferred. Jobs: [{\"id\":152939871000,\"name\":\"live-rpc\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":152939871563,\"name\":\"mobile (ubuntu-24.04)\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":152939871653,\"name\":\"api\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":152939871775,\"name\":\"mobile (macos-latest)\",\"status\":\"in_progress\",\"conclusion\":null}]"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/pull/21",
+          "commit": "2a87f7c4e72f079feadca3f9491422b5e2f1b658",
+          "detail": "Corrected dashboard and archive ecosystem comparisons: differing pre-request heads never labeled matched; same-head matching values explicitly marked unpinned, not independent confirmation. Four direct comparison assertions passed; end-to-end dashboard/archive regression authored; readback passed. CI: [{\"id\":49658567641,\"status\":\"queued\",\"conclusion\":null,\"name\":\"Mobile CI\"},{\"id\":49658567705,\"status\":\"completed\",\"conclusion\":\"success\",\"name\":\"Web operations\"},{\"id\":49658567633,\"status\":\"in_progress\",\"conclusion\":null,\"name\":\"Cloudflare research checks\"}]. No production acceptance."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/19",
@@ -909,6 +916,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49655503246",
           "commit": "c9338dce90c361585133ac50e434536fc5aa979c",
           "detail": "macOS job 152939871775 passed platform build output verification then failed artifact upload with GitHub Actions artifact storage quota. Unsigned iOS build output existence confirmed by runner; retained artifact, signing, device test, store approval and combined CI remain unverified. API and live-rpc passed. No quota bypass, deletion or additional spending. Job statuses: [{\"id\":152939871000,\"name\":\"live-rpc\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":152939871563,\"name\":\"mobile (ubuntu-24.04)\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":152939871653,\"name\":\"api\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":152939871775,\"name\":\"mobile (macos-latest)\",\"status\":\"completed\",\"conclusion\":\"failure\"}]"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49655503246",
+          "commit": "c9338dce90c361585133ac50e434536fc5aa979c",
+          "detail": "Linux job 152939871563 now finished: web, APK and unsigned AAB build output verification passed, first artifact upload failed with storage quota. macOS output verification also passed and upload failed. Both platform jobs failed overall; no retained package, signing, store acceptance or device validation. No manual rerun, quota bypass, deletion or additional spending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/3"
