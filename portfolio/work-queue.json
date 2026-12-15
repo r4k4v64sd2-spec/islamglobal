@@ -1361,6 +1361,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-073, QT-074, QT-075 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-073, QT-074, QT-075; cross-area reused hadith URL: QT-073, QT-074, QT-075; null ayah: QT-075. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://sunnah.com/muslim:35b",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-073, QT-074, QT-075: QT-073: Muslim 35b lists branches of faith, not women companions' historical scholarship. QT-074: Bukhari 6018 supplies general speech ethics; Quran 49:6 directly supports verifying reports, not any specific historical account. QT-075: Muslim 2747a concerns repentance, not mursal transmission. References read: https://sunnah.com/muslim:35b https://sunnah.com/bukhari:6018 https://sunnah.com/muslim:2747a https://quran.com/49/6 No approval, release or closure; preserve quarantine."
         }
       ]
     },
@@ -1380,6 +1387,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-076, QT-077, QT-078 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-077, QT-078; cross-area reused hadith URL: QT-076, QT-077, QT-078; null ayah: QT-076, QT-077, QT-078. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://sunnah.com/bukhari:2856",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-076, QT-077, QT-078: QT-076–078: Bukhari 2856 concerns exclusive worship, not biographical source chains, editions, manuscript attribution or anonymous authorship; require actual bibliographic/edition evidence. Null ayah is not automatically a defect. References read: https://sunnah.com/bukhari:2856 No approval, release or closure; preserve quarantine."
         }
       ]
     },
@@ -1399,6 +1413,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-079, QT-080, QT-081 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-079, QT-081; cross-area reused hadith URL: QT-079, QT-080, QT-081; null ayah: QT-079, QT-080, QT-081. These are editorial signals, not source relevance or expert approval. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://sunnah.com/bukhari:2856",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-079, QT-080, QT-081: QT-079/081: Bukhari 2856 is not historical evidence for madrasas, waqf institutions or Andalusia. QT-080: Bukhari 5027 supports Quran learning, not a dated history of translation/scientific transmission. References read: https://sunnah.com/bukhari:2856 https://sunnah.com/bukhari:5027 No approval, release or closure; preserve quarantine."
         }
       ]
     },
@@ -1418,6 +1439,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-082, QT-083, QT-084 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-082, QT-083, QT-084; cross-area reused hadith URL: QT-082, QT-083, QT-084; null ayah: none. These are editorial signals, not source relevance or expert approval. Qualified health/legal/safeguarding review as applicable remains required. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://sunnah.com/bukhari:6018",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-082, QT-083, QT-084: QT-082: Bukhari 6018 supports good speech, not a complete family communication protocol. QT-083/084: same report does not establish domestic violence response, marriage contract, mahr or maintenance law. Require qualified legal/religious safeguarding review; do not derive a permission to abuse. References read: https://sunnah.com/bukhari:6018 No approval, release or closure; preserve quarantine."
         }
       ]
     },
@@ -1437,6 +1465,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-085, QT-086, QT-087 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: QT-085; possible overlap: QT-085, QT-086, QT-087; cross-area reused hadith URL: QT-085, QT-086, QT-087; null ayah: none. These are editorial signals, not source relevance or expert approval. Qualified health/legal/safeguarding review as applicable remains required. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://sunnah.com/bukhari:69",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-085, QT-086, QT-087: QT-085: Bukhari 69 supports facilitation and avoidance of alienation, not a full age-specific curriculum. QT-086: Bukhari 6018 is general ethics, not a digital child protection protocol. QT-087: Bukhari 16 addresses love and sweetness of faith, not empirical peer-pressure intervention. References read: https://sunnah.com/bukhari:69 https://sunnah.com/bukhari:6018 https://sunnah.com/bukhari:16 No approval, release or closure; preserve quarantine."
         }
       ]
     },
@@ -1456,6 +1491,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Structural triage of QT-088, QT-089, QT-090 against pinned curriculum: area identity and quarantine validated, reference syntax checked. Exact title matches: none; possible overlap: QT-088, QT-089, QT-090; cross-area reused hadith URL: QT-088, QT-089, QT-090; null ayah: none. These are editorial signals, not source relevance or expert approval. Qualified health/legal/safeguarding review as applicable remains required. No religious acceptance or publication."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://sunnah.com/bukhari:6369",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-088, QT-089, QT-090: QT-088–090: Bukhari 6369 is a supplication for relief from worry, grief and other hardships; not a clinical definition, diagnostic threshold, or proven psychological treatment. Distinguish spiritual support from clinical evidence; expert review required. References read: https://sunnah.com/bukhari:6369 No approval, release or closure; preserve quarantine."
         }
       ]
     },
@@ -1750,6 +1792,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Compared QT-124, QT-125, QT-126 with pinned curriculum dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f; declared overlaps 3/3. Independently read public hadith landing-page text: Bukhari 2856 concerns tawhid and Allah's rights; it does not directly establish an epistemology taxonomy or a propaganda verification method (QT-124–126). https://sunnah.com/bukhari:2856 Editorial relevance flags only; ayah context, qualified scholarly/subject review and license still pending. No source text modified, no publication or final closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://quran.com/49/6",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-124, QT-125, QT-126: QT-125: Quran 49:6 directly supports verification of reports to prevent unjust harm; not a complete modern misinformation methodology. Remaining verse and hadith context and expert review pending; prior hadith triage unchanged. References read: https://quran.com/49/6 No approval, release or closure; preserve quarantine."
         }
       ]
     },
@@ -1769,6 +1818,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Compared QT-127, QT-128, QT-129 with pinned curriculum dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f; declared overlaps 3/3. Independently read public hadith landing-page text: Bukhari 6464 supports moderation and regular deeds, not a retirement plan; Bukhari 527 concerns timely prayer and dutifulness to parents, not clinical care; Bukhari 6018 concerns neighbor/guest/speech ethics, not pension rights. https://sunnah.com/bukhari:6464 https://sunnah.com/bukhari:527 https://sunnah.com/bukhari:6018 Editorial relevance flags only; ayah context, qualified scholarly/subject review and license still pending. No source text modified, no publication or final closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://quran.com/59/18",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-127, QT-128, QT-129: QT-127: Quran 59:18 calls for God-consciousness and consideration of deeds sent ahead; do not convert it into a specific productivity technique. Other two verse contexts remain pending; prior hadith triage unchanged. References read: https://quran.com/59/18 No approval, release or closure; preserve quarantine."
         }
       ]
     },
@@ -1788,6 +1844,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Compared QT-130, QT-131, QT-132 with pinned curriculum dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f; declared overlaps 3/3. Independently read public hadith landing-page text: Muslim 2956 concerns the believer's worldly constraints, not rules of wills; Bukhari 527 does not specify funeral procedure; Bukhari 6369 is a supplication against grief and other hardships, not a clinical treatment protocol. QT-131 lacks ayah candidate. https://sunnah.com/muslim:2956 https://sunnah.com/bukhari:527 https://sunnah.com/bukhari:6369 Editorial relevance flags only; ayah context, qualified scholarly/subject review and license still pending. No source text modified, no publication or final closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://sunnah.com/bukhari:6369",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-130, QT-131, QT-132: QT-132: Bukhari 6369 supplies spiritual supplication for grief and worry; not clinical bereavement protocol. QT-131 null ayah is not itself invalid; no invented citation. Prior other hadith triage unchanged. References read: https://sunnah.com/bukhari:6369 No approval, release or closure; preserve quarantine."
         }
       ]
     },
@@ -1807,6 +1870,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Compared QT-133, QT-134, QT-135 with pinned curriculum dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f; declared overlaps 3/3. Independently read public hadith landing-page text: Muslim 2956 does not describe barzakh; Bukhari 6407 concerns remembrance, not predicting the Hour; the Muslim 2564 landing page identifies variant 2564a on social ethics, not the mechanics of weighing deeds. https://sunnah.com/muslim:2956 https://sunnah.com/bukhari:6407 https://sunnah.com/muslim:2564 Editorial relevance flags only; ayah context, qualified scholarly/subject review and license still pending. No source text modified, no publication or final closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://quran.com/23/100",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-133, QT-134, QT-135: QT-133/134: Quran 23:100 explicitly mentions a barrier until resurrection; 7:187 reserves knowledge of the Hour to Allah. These references support the topics within their context, not a license for speculative details or dates. Other context and prior hadith flags remain pending. References read: https://quran.com/23/100 https://quran.com/7/187 No approval, release or closure; preserve quarantine."
         }
       ]
     },
@@ -1826,6 +1896,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Compared QT-136, QT-137, QT-138, QT-139 with pinned curriculum dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f; declared overlaps 4/4. Independently read public hadith landing-page text: Bukhari 6018 provides general interpersonal ethics, not transplant or privacy rulings; Bukhari 527 concerns prayer and parents, not a minority-fiqh framework; Tirmidhi 2344 concerns reliance on Allah, not financial-product approval. https://sunnah.com/bukhari:6018 https://sunnah.com/bukhari:527 https://sunnah.com/tirmidhi:2344 Editorial relevance flags only; ayah context, qualified scholarly/subject review and license still pending. No source text modified, no publication or final closure."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://quran.com/2/275",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-136, QT-137, QT-138, QT-139: QT-139: Quran 2:275 distinguishes permitted trade and prohibited riba; it does not alone settle every contemporary product or certification. Contract-specific fiqh, legal and financial review required; other verse contexts and prior hadith flags remain pending. References read: https://quran.com/2/275 No approval, release or closure; preserve quarantine."
         }
       ]
     }
