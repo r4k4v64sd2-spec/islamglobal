@@ -152,6 +152,29 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
  });
 
 
+ await check(engine+' library stale tab preserves sequential writes and rejects invalid storage',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const a=await ctx.newPage(),b=await ctx.newPage();
+   // Model a delayed storage notification without relying on cross-tab event timing.
+   await b.addInitScript(()=>window.addEventListener('storage',e=>e.stopImmediatePropagation(),true));
+   await go(a,'/library');await go(b,'/library');
+   const key='islamglobal-library-saved-v1',buttons=p=>p.locator('#library-catalog li button');
+   const links=await a.locator('#library-catalog li a[href]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')).filter(x=>x.startsWith('https://')).slice(0,2));
+   assert.equal(new Set(links).size,2);
+   await buttons(a).nth(0).click();
+   await buttons(b).nth(1).click();
+   assert.deepEqual(await b.evaluate(k=>JSON.parse(localStorage.getItem(k)).sort(),key),links.slice().sort());
+   await b.evaluate(()=>window.dispatchEvent(new Event('pageshow')));
+   assert.equal(await buttons(b).nth(0).getAttribute('aria-pressed'),'true');
+   await a.evaluate(k=>localStorage.setItem(k,'invalid JSON'),key);
+   await buttons(b).nth(1).click();
+   assert.equal(await b.evaluate(k=>localStorage.getItem(k),key),'invalid JSON');
+   assert(await buttons(b).nth(1).isDisabled());
+   return {sequentialWrites:true,corruptStoragePreserved:true,localOnly:true};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' self-contained English locale routes and research search',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{

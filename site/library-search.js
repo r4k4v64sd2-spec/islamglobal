@@ -36,10 +36,15 @@
    r.id=r.link?.getAttribute('href');if(!valid.has(r.id))continue;
    const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',r.link.textContent.trim()+' — okuma listesi');
    b.style.marginInlineStart='.5rem';b.style.minHeight='44px';b.style.maxWidth='100%';b.style.whiteSpace='normal';r.button=b;r.el.append(' ',b);
-   b.addEventListener('click',()=>{if(!available)return;const next=new Set(saved);if(next.has(r.id))next.delete(r.id);else next.add(r.id);persist(next);});
+   b.addEventListener('click',()=>{
+    if(!available)return;
+    let next;try{next=read();}catch{available=false;notice('Liste okunamadı. Temizleyip yeniden deneyebilirsiniz.');refresh();return;}
+    if(next.has(r.id))next.delete(r.id);else next.add(r.id);persist(next);
+   });
   }
   reset.addEventListener('click',()=>{only.checked=false;persist(new Set());});only.addEventListener('change',apply);
   window.addEventListener('storage',e=>{if(e.key===key||e.key===null)load();});
+  window.addEventListener('pageshow',load);
   load();panel.hidden=false;
  }
  query.addEventListener('input',apply);clear.addEventListener('click',()=>{query.value='';apply();query.focus();});apply();controls.hidden=false;
