@@ -646,6 +646,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "19ba188d34088d39f540afe328ac7453fa14aa354b16af0b52a340018377f628",
           "detail": "49 new target UI navigation draft sets. Prior browser run 49613200240 failed three viewport checks due to stale expected count 37; fixed to compare rendered IDs with actual source inventory over all pages. New portfolio and web operations CI succeeded; full browser/recovery CI pending. No full translation, qualified review or release approval."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "6ab18ba246ec0b65742678786ab378ecdc95cbcdce0a3ca3bda0ca64a6e74af0",
+          "detail": "12 additional review-only navigation sets, 61 total new draft sets. Existing 181 target inventory and religious, route, review and deployment gates unchanged. Exact-head CI pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -7044,8 +7051,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/930372f6c1a08d178753f03efafaa219f164db3592eb2513f86d34ae162f5e4c/portfolio/identity-evidence-v1.json",
+          "commit": "930372f6c1a08d178753f03efafaa219f164db3592eb2513f86d34ae162f5e4c",
+          "detail": "Primary source page reviewed: https://www.bitget.com/activity-hub/BGB/intro. Successful exact-head CI run(s): 49615460550. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-053",
@@ -9630,8 +9645,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/930372f6c1a08d178753f03efafaa219f164db3592eb2513f86d34ae162f5e4c/portfolio/identity-evidence-v1.json",
+          "commit": "930372f6c1a08d178753f03efafaa219f164db3592eb2513f86d34ae162f5e4c",
+          "detail": "Primary source page reviewed: https://nexo.com/en-us/wealth-club. Successful exact-head CI run(s): 49615460550. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-084",
@@ -10698,8 +10721,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/930372f6c1a08d178753f03efafaa219f164db3592eb2513f86d34ae162f5e4c/portfolio/identity-evidence-v1.json",
+          "commit": "930372f6c1a08d178753f03efafaa219f164db3592eb2513f86d34ae162f5e4c",
+          "detail": "Primary source page reviewed: https://claim.pudgypenguins.com/terms-of-use. Successful exact-head CI run(s): 49615460550. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-097",
@@ -14290,8 +14321,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/930372f6c1a08d178753f03efafaa219f164db3592eb2513f86d34ae162f5e4c/portfolio/identity-evidence-v1.json",
+          "commit": "930372f6c1a08d178753f03efafaa219f164db3592eb2513f86d34ae162f5e4c",
+          "detail": "Primary source page reviewed: https://www.mexc.com/announcements/mx-exclusives/spot-18. Successful exact-head CI run(s): 49615460550. No live-chain, current supply, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-141",
