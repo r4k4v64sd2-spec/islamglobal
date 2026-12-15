@@ -348,6 +348,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/pull/6",
           "commit": "c041b55973d54082057a9261f6903020e1face87",
           "detail": "DATAGLOBAL batch planner ranks executable tasks before dependency-blocked preparation and preserves explicitly selected eligible task; blocked and completed canonical tasks remain excluded. Added deterministic regression for selection, priority and blocked dependencies. CI observed: [{\"id\":49620112410,\"name\":\"DATAGLOBAL verification\",\"status\":\"completed\",\"conclusion\":\"success\"}]. No release approval."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/638e2af5d50e7b68ec89fc7082cd3e5d577acc021a0e4ddd1b959414346e8552/portfolio/islamglobal-requirement-crosswalk.json",
+          "commit": "638e2af5d50e7b68ec89fc7082cd3e5d577acc021a0e4ddd1b959414346e8552",
+          "detail": "Accessible historical 100-operation tracker reconciled with canonical 44 area, 30 expansion and 105 feature IDs. Eleven refinements bind details to existing acceptance items, including private management control, hourly freshness, media ordering, optional prayer, six work roles, suggestions and permitted outreach. New CI guard and 8 negative fixtures; no new canonical task, no implementation/approval claim. Exact-head CI observed: [[49621536585,\"in_progress\",null],[49621536563,\"in_progress\",null],[49621536590,\"completed\",\"success\"],[49621536654,\"completed\",\"success\"]]. Complete private conversation history not guaranteed."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
