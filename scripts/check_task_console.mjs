@@ -35,3 +35,16 @@ const dec={kind:'globalwep.decision.review.v1',queue_blob:revision,ids:['GW-004'
 assert.equal(context.decisionRecord(dec,m,revision).publication_authorized,false);assert.throws(()=>context.decisionRecord({...dec,ids:['GW-004','GW-004']},m,revision));assert.throws(()=>context.decisionRecord({...dec,queue_blob:'wrong'},m,revision));assert.throws(()=>context.decisionRecord({...dec,ids:['CM-01']},m,revision));assert.throws(()=>context.decisionRecord({...dec,ids:[]},m,revision));assert.throws(()=>context.decisionRecord(dec,context.buildModel(closed),revision));
 assert.ok(context.dependencyPaths(m,'GW-050').some(e=>e.from==='GW-001'&&e.to==='GW-031'));assert.equal(context.compareMain(q,m).changes.length,0);const wrong=structuredClone(q);wrong.crypto_profiles[0].profile='btcglobal';assert.throws(()=>context.compareMain(wrong,m));const diff=context.compareMain(closed,m);assert.equal(diff.remaining,m.tasks.length-m.counts.done-1);assert.equal(diff.changes[0].id,'GW-004');
 console.log('Revision-bound local decisions, dependency edges and non-mutating main comparison passed');
+
+// Parent completion requires every child; a ready label must not conceal unfinished children.
+const childGate=structuredClone(q);childGate.epics.find(t=>t.id==='GW-004').status='done';
+const childModel=context.buildModel(childGate);const parent=context.decisionRank(childModel).find(t=>t.id==='GW-010');
+assert.equal(parent.gate.state,'gated');assert.equal(parent.gate.pending.filter(id=>id.startsWith('IG-')).length,44);
+assert.ok(context.executionPlan(childModel).find(t=>t.id==='GW-010').dependencies.includes('IG-44'));
+assert.ok(context.dependencyPaths(childModel,'GW-010').some(e=>e.from==='IG-44'&&e.to==='GW-010'));
+const blockedChild=structuredClone(childGate);blockedChild.islam_areas[0].status='blocked';assert.equal(context.decisionRank(context.buildModel(blockedChild)).find(t=>t.id==='GW-010').gate.state,'blocked');
+const doneChildren=structuredClone(childGate);for(const t of doneChildren.islam_areas)t.status='done';assert.equal(context.decisionRank(context.buildModel(doneChildren)).find(t=>t.id==='GW-010').gate.state,'ready');
+const wrongParent=structuredClone(q);wrongParent.islam_areas[0].parent='GW-020';assert.throws(()=>context.buildModel(wrongParent));
+const missingParent=structuredClone(q);delete missingParent.islam_areas[0].parent;assert.throws(()=>context.buildModel(missingParent));
+const parentCycle=structuredClone(q);parentCycle.islam_areas[0].depends_on.push('GW-010');assert.throws(()=>context.buildModel(parentCycle));
+console.log('Child-task closure gate, blocked child and combined dependency cycles passed');

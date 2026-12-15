@@ -12,11 +12,14 @@ function buildModel(q){
   if(new Set(t.depends_on||[]).size!==(t.depends_on||[]).length||!states.includes(t.status)||!["P0","P1","P2","P3"].includes(t.priority)||!Array.isArray(t.depends_on)||t.depends_on.some(x=>!ids.has(x)||x===t.id))throw Error("Geçersiz görev: "+t.id);
   if(t.group==="crypto_profiles"&&(!Array.isArray(t.required_module_ids)||t.required_module_ids.length!==50||new Set(t.required_module_ids).size!==50||modules.some(m=>!t.required_module_ids.includes(m))))throw Error("Modül kapsamı eksik: "+t.id);
  }
+ const parents={islam_areas:"GW-010",vaulta_modules:"GW-020",crypto_profiles:"GW-030"};
+ const children=new Map(tasks.map(t=>[t.id,[]]));
+ for(const t of tasks){if(parents[t.group]){if(t.parent!==parents[t.group])throw Error("Geçersiz üst görev: "+t.id);children.get(t.parent).push(t.id);}else if(t.parent!==undefined)throw Error("Beklenmeyen üst görev: "+t.id);}
  const visiting=new Set(),visited=new Set();
- function walk(id){if(visiting.has(id))throw Error("Döngüsel bağımlılık: "+id);if(visited.has(id))return;visiting.add(id);for(const dep of byId.get(id).depends_on)walk(dep);visiting.delete(id);visited.add(id);}
+ function walk(id){if(visiting.has(id))throw Error("Döngüsel bağımlılık: "+id);if(visited.has(id))return;visiting.add(id);for(const dep of [...byId.get(id).depends_on,...children.get(id)])walk(dep);visiting.delete(id);visited.add(id);}
  for(const t of tasks)walk(t.id);
  const counts=Object.fromEntries(states.map(s=>[s,tasks.filter(t=>t.status===s).length]));
- return {tasks,byId,counts,modules:q.common_modules,planned:150*50,owners:{ChatGPT:tasks.filter(t=>t.owner==="ChatGPT").length,Qwen:tasks.filter(t=>t.owner==="Qwen").length}};
+ return {tasks,byId,children,counts,modules:q.common_modules,planned:150*50,owners:{ChatGPT:tasks.filter(t=>t.owner==="ChatGPT").length,Qwen:tasks.filter(t=>t.owner==="Qwen").length}};
 }
 function moduleState(t,id){const m=t.module_evidence?.[id];if(m?.status==="verified"&&safeUrl(m.source_url)&&typeof m.evidence==="string"&&m.evidence.trim())return "recorded";if(m?.status==="not_applicable"&&typeof m.reason==="string"&&m.reason.trim())return "na";return "pending";}
 function safeUrl(value){if(typeof value!=="string"||/[\s\\\u0000-\u001f\u007f]/u.test(value))return null;try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password&&u.hostname?u.href:null}catch{return null}}
@@ -24,7 +27,7 @@ function validateReview(r,m,revision){if(!r||r.queue_blob!==revision||!m.byId.ha
 function executionPlan(m){
  const focus=["GW-004","GW-040","GW-011","GW-010","GW-041","GW-001","GW-002","GW-003","GW-020","GW-031","GW-030","GW-032","GW-050"];
  return focus.map(id=>m.byId.get(id)).filter(t=>t&&t.status!=="done").map(t=>{
-  const dependencies=t.depends_on.filter(id=>m.byId.get(id)?.status!=="done");
+  const dependencies=[...t.depends_on,...m.children.get(t.id)].filter(id=>m.byId.get(id)?.status!=="done");
   const checkpoints=Array.isArray(t.checkpoints)?t.checkpoints:[];
   const pending=checkpoints.find(c=>c.status!=="verified");
   return {id:t.id,title:t.title,status:t.status,dependencies,verified:checkpoints.filter(c=>c.status==="verified").length,total:checkpoints.length,latest:Array.isArray(t.evidence)?t.evidence.at(-1):null,next:pending?.name||null};
@@ -34,7 +37,7 @@ function decisionRank(m,mode="balanced"){
  const weights={balanced:[4,3,2],closure:[2,6,1],priority:[7,1,2]};
  if(!Object.hasOwn(weights,mode))throw Error("Bilinmeyen senaryo");
  const w=weights[mode],islam=t=>t.group==="islam_areas"||["GW-004","GW-010","GW-011","GW-040","GW-041"].includes(t.id);
- function closureGate(t){const pending=new Set(),blocked=new Set(),seen=new Set();function visit(x){if(seen.has(x.id))return;seen.add(x.id);if(x.status==="blocked")blocked.add(x.id);for(const id of x.depends_on){const d=m.byId.get(id);if(d.status!=="done")pending.add(id);visit(d);}}visit(t);return {pending:[...pending],blocked:[...blocked],state:blocked.size?"blocked":pending.size?"gated":"ready"};}
+ function closureGate(t){const pending=new Set(),blocked=new Set(),seen=new Set();function visit(x){if(seen.has(x.id))return;seen.add(x.id);if(x.status==="blocked")blocked.add(x.id);for(const id of [...x.depends_on,...m.children.get(x.id)]){const d=m.byId.get(id);if(d.status!=="done")pending.add(id);visit(d);}}visit(t);return {pending:[...pending],blocked:[...blocked],state:blocked.size?"blocked":pending.size?"gated":"ready"};}
  return m.tasks.filter(t=>t.status!=="done").map(t=>{
   const gate=closureGate(t),cp=Array.isArray(t.checkpoints)?t.checkpoints:[],verified=cp.filter(c=>c.status==="verified").length;
   const priority=({"P0":1,"P1":.75,"P2":.5,"P3":.25})[t.priority],proximity=cp.length?verified/cp.length:0,independent=gate.state==="ready"?1:gate.state==="gated"?.4:0;
@@ -45,7 +48,7 @@ function decisionRecord(value,m,revision){
  if(!value||value.kind!=="globalwep.decision.review.v1"||value.queue_blob!==revision||!Array.isArray(value.ids)||value.ids.length>12||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>typeof id!=="string"||!m.byId.has(id)||m.byId.get(id).status==="done")||typeof value.locked!=="boolean"||(value.locked&&!value.ids.length)||!["balanced","closure","priority"].includes(value.mode))throw Error("Geçersiz, eski veya kapanmış görev içeren karar");
  return {kind:"globalwep.decision.review.v1",queue_blob:revision,ids:[...value.ids],mode:value.mode,locked:value.locked,authenticated:false,publication_authorized:false};
 }
-function dependencyPaths(m,id){if(!m.byId.has(id))throw Error("Bilinmeyen görev");const seen=new Set(),edges=[];function visit(key){if(seen.has(key))return;seen.add(key);for(const dep of m.byId.get(key).depends_on){edges.push({from:dep,to:key,status:m.byId.get(dep).status});visit(dep)}}visit(id);return edges;}
+function dependencyPaths(m,id){if(!m.byId.has(id))throw Error("Bilinmeyen görev");const seen=new Set(),edges=[];function visit(key){if(seen.has(key))return;seen.add(key);for(const dep of [...m.byId.get(key).depends_on,...m.children.get(key)]){edges.push({from:dep,to:key,status:m.byId.get(dep).status});visit(dep)}}visit(id);return edges;}
 function compareMain(q,m){
  const fresh=buildModel(q);for(const t of fresh.tasks){const old=m.byId.get(t.id);if(!old||t.group!==old.group||(t.group==="crypto_profiles"&&t.profile!==old.profile))throw Error("Görev kimliği eşleşmiyor: "+t.id);}
  const changes=fresh.tasks.filter(t=>t.status!==m.byId.get(t.id).status).map(t=>({id:t.id,title:t.title||t.profile||t.id,main:t.status,review:m.byId.get(t.id).status}));
@@ -72,7 +75,7 @@ function showDecisions(){
  $("decision-summary").textContent=ranked.length+" kapanışı bekleyen kayıt · "+ranked.filter(t=>t.gate.state==="ready").length+" kapanmış bağımlılık açısından bağımsız (onay anlamına gelmez).";
  const nodes=[];for(const [label,rows] of [["Bağımlılığa takılmayan öncelikler",selected],["ISLAMGLOBAL · kapanış kapısı açık olan kayıtlar",gated]]){
   nodes.push(el("h3",label));if(!rows.length)nodes.push(el("p","Uygun kayıt yok.","muted"));
-  for(const r of rows){const n=el("div",undefined,"panel");n.append(el("strong",r.id+" · "+r.title),el("p","Öncelik tahmini: "+r.score+"/100 · "+r.priority+" · "+labels[r.status],"muted"));if(r.gate.pending.length)n.append(el("p","Kapanmamış bağımlılık: "+r.gate.pending.join(", ")));if(r.gate.blocked.length)n.append(el("p","Engel zinciri: "+r.gate.blocked.join(", "),"warn"));const issue=m.byId.get(r.id).issue;if(issue)addLink(n,"Mevcut görev kaydı",issue);nodes.push(n);}
+  for(const r of rows){const n=el("div",undefined,"panel");n.append(el("strong",r.id+" · "+r.title),el("p","Öncelik tahmini: "+r.score+"/100 · "+r.priority+" · "+labels[r.status],"muted"));if(r.gate.pending.length)n.append(el("p","Kapanmamış önkoşul / alt görev: "+r.gate.pending.join(", ")));if(r.gate.blocked.length)n.append(el("p","Engel zinciri: "+r.gate.blocked.join(", "),"warn"));const issue=m.byId.get(r.id).issue;if(issue)addLink(n,"Mevcut görev kaydı",issue);nodes.push(n);}
  }
  $("decision-list").replaceChildren(...nodes);
 }
@@ -109,7 +112,7 @@ $("main-refresh").onclick=async()=>{
  }catch(e){$("main-diff").replaceChildren();$("main-result").textContent="Ana dal yenilenemedi: "+e.message+". Önceki inceleme görüntüsü korundu.";}finally{clearTimeout(timer);btn.disabled=false;}
 };
 const nextActions={"GW-004":"Mevcut PR #22 exact-head CI ve bağımsız inceleme; lisans, güvenlik ve geri dönüş kanıtını topla.","GW-040":"PR #27 yayın adayının gerçek preview, 181 hedef dil/locale, RTL ve eski varlık uyumluluğunu denetle.","GW-011":"Kur’an/meal/ses kaynaklarını ve gerçek cihaz işlevini doğrula; uzman ve lisans kapısını koru.","GW-010":"Mevcut müfredat ve Qwen teslimlerini özgün ID, kaynak ve uzman incelemesine göre eşle.","GW-041":"Onaylı rotalar için canonical, hreflang, sitemap, noindex, MIME ve rollback kontrolü.","GW-001":"Sağlayıcı engelinin yetkili alternatifini kontrol et; 403/429 sınırını aşma.","GW-002":"Aynı blok, kesin birim ve çelişkili veri testleri.","GW-003":"Kaynak kayıtlarını gerçek zincir ve piyasa kimliğiyle doğrula.","GW-020":"Mevcut Vaulta modüllerini kaynak ve test kanıtıyla ilerlet.","GW-031":"Ağ adaptörleri ve arşiv bütünlüğünü doğrula.","GW-030":"Özgün profil modüllerini mevcut kabul kriterleriyle eşle.","GW-032":"Resmî kaynak ve tarih doğrulaması.","GW-050":"Mevcut PWA/mobil cihaz ve dağıtım kapılarını doğrula."};
-for(const p of executionPlan(m)){const box=el("details"),head=el("summary",p.id+" · "+p.title+" · "+labels[p.status]);box.append(head);box.append(el("p",nextActions[p.id]||p.next||"Mevcut kabul kriterini kontrol et."));if(p.total)box.append(el("p","Doğrulanmış kontrol: "+p.verified+" / "+p.total));if(p.next)box.append(el("p","İlk açık kayıtlı kontrol: "+p.next));if(p.dependencies.length)box.append(el("p","Nihai kapanış bağımlılığı: "+p.dependencies.join(", "),"muted"));if(p.latest){box.append(el("p",[p.latest.date,p.latest.detail].filter(Boolean).join(" · "),"muted"));addLink(box,"Son kayıtlı kanıt",p.latest.url||p.latest.source)}const t=m.byId.get(p.id);if(t.issue){box.append(el("p",""));addLink(box,"İlgili mevcut görev",t.issue)}$("next-plan").append(box)}
+for(const p of executionPlan(m)){const box=el("details"),head=el("summary",p.id+" · "+p.title+" · "+labels[p.status]);box.append(head);box.append(el("p",nextActions[p.id]||p.next||"Mevcut kabul kriterini kontrol et."));if(p.total)box.append(el("p","Doğrulanmış kontrol: "+p.verified+" / "+p.total));if(p.next)box.append(el("p","İlk açık kayıtlı kontrol: "+p.next));if(p.dependencies.length)box.append(el("p","Nihai kapanış önkoşulu / alt görev: "+p.dependencies.join(", "),"muted"));if(p.latest){box.append(el("p",[p.latest.date,p.latest.detail].filter(Boolean).join(" · "),"muted"));addLink(box,"Son kayıtlı kanıt",p.latest.url||p.latest.source)}const t=m.byId.get(p.id);if(t.issue){box.append(el("p",""));addLink(box,"İlgili mevcut görev",t.issue)}$("next-plan").append(box)}
 if($("next-plan").firstElementChild)$("next-plan").firstElementChild.open=true;
 function option(id,value,label){const o=el("option",label);o.value=value;$(id).append(o)}
 for(const [k,v] of Object.entries(groups))option("group",k,v);
