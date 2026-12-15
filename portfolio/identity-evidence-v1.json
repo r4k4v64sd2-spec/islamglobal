@@ -1806,16 +1806,18 @@
       "id": "litglobal",
       "market_id_candidate": "lighter",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "An exchange listing identifies Lighter as an Ethereum-based perpetuals protocol and links to an ERC-20 candidate. This is secondary listing evidence, not primary token documentation or verified live identity.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://bitmart.zendesk.com/hc/en-us/articles/44914458500379-Lighter-LIT"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -2641,9 +2643,11 @@
       "id": "spxglobal",
       "market_id_candidate": "spx6900",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "The retrieved SPX6900 site explicitly identifies itself as an unofficial fan page and disclaims any association with stocks. It cannot establish authoritative issuer identity; configured network contracts remain unresolved.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://www.spx6900.com/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2652,7 +2656,7 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -3172,25 +3176,26 @@
       "id": "nftglobal",
       "market_id_candidate": "apenft",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "APENFT developer security notice identifies NFT on TRON and describes historical approvals requiring review after a contract upgrade. The configured Ethereum representation and live balances are not verified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.apenft.io/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "cfxglobal",
@@ -3462,16 +3467,18 @@
       "id": "capglobal",
       "market_id_candidate": "cap-4",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Cap developer documentation distinguishes cUSD and stcUSD. This does not identify the separate CAP market candidate; token identity remains unresolved pending authoritative token-specific documentation.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://docs.cap.app/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -3563,16 +3570,18 @@
       "id": "wifglobal",
       "market_id_candidate": "dogwifcoin",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "The dogwifcoin website contains promotional descriptions but does not provide sufficient authoritative mint evidence in the retrieved text. No Solana identity, supply or ownership is verified.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://dogwifcoin.org/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
