@@ -61,6 +61,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await menu.focus();await tab.keyboard.press('Enter');
    const panel=tab.locator('.v4-top .ig-language .ig-panel');
    assert.equal(await panel.locator('a[lang]').count(),33);
+   assert.match(await menu.textContent(),/181 hedef/);
+   assert.equal(await panel.locator('a[href="/world-languages"]').count(),1);
    const bounds=await panel.boundingBox();assert(bounds&&bounds.x>=0&&bounds.x+bounds.width<=width+1,JSON.stringify(bounds));
    const cards=await tab.locator('.v4-card').evaluateAll(nodes=>nodes.map(n=>({body:parseFloat(getComputedStyle(n.querySelector('p')).fontSize),height:n.getBoundingClientRect().height,width:n.getBoundingClientRect().width})));
    assert(cards.length===6&&cards.every(n=>n.body>=14&&n.height>=44&&n.width>=44),JSON.stringify(cards));
@@ -84,7 +86,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.match(await count.textContent(),/3 \/ 365/);
    assert.equal(await meter.evaluate(e=>e.value),3);
    const before=await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
-   const summary=tab.locator('#home-dua summary');await summary.focus();await tab.keyboard.press('Enter');
+   const summary=tab.locator('#home-dua summary');assert.match(await summary.textContent(),/Kâni Mert Hürsev için dua gönder/);await summary.focus();await tab.keyboard.press('Enter');
    assert.equal(await tab.locator('#home-dua').evaluate(n=>n.open),true);
    assert.equal(await tab.locator('#home-dua a').getAttribute('href'),'https://quran.com/20/114');
    assert.equal(await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);

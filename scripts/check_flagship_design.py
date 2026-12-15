@@ -70,7 +70,15 @@ assert 'href="/home-v4.css"' in home
 assert len(re.findall(r'class="v4-card"',home))==6
 assert 'id="theme"' in h.ids or 'theme' in h.ids
 assert 'tabindex="-1"' in home
-assert 'Dil · 33' in home
+assert 'Dil · 181 hedef' in home
+assert 'href="/world-languages"' in home
+assert 'Kâni Mert Hürsev için dua gönder' in home
+assert 'mesaj göndermez' in home
+stats_page=(site/'istatistik.html').read_text(encoding='utf-8')
+assert 'Veri henüz doğrulanmadı.' in stats_page and 'Bilinmeyen değerler sıfır değildir.' in stats_page
+assert '181 hedef kayıt' in stats_page and '167 farklı ISO 639-3 dil kimliği' in stats_page
+assert '33 mevcut dil girişi' in stats_page and 'href="/world-languages"' in stats_page
+assert 'noindex,follow' in stats_page
 assert all(route in h.links for route in ['/kuran','/dinle','/akademi','/marifetullah','/library','/365-okuma','/kaynaklar','/discover'])
 assert (site/'home-v4.css').is_file()
 print('Homepage v4 structure passed; visual and browser gates remain separate.')
