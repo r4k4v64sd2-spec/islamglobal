@@ -996,49 +996,51 @@
       "id": "okbglobal",
       "market_id_candidate": "okb",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "X Layer identifies OKB as its native gas asset; Ethereum representations, configured contracts and live chain state require separate checks.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://web3.okx.com/xlayer"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "qntglobal",
       "market_id_candidate": "quant-network",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Quant service terms describe QNT as a utility token usable for its products and services including staking. This is a contractual description, not proof of live deployment or current supply.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://quant.network/terms-and-conditions/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "mglobal",
@@ -1694,10 +1696,11 @@
       "id": "jupglobal",
       "market_id_candidate": "jupiter-exchange-solana",
       "market_id_verified": false,
-      "identity_statement": "Jupiter's official governance portal describes JUP held in its governance contract. Solana mint, rights, and market identifier still require independent verification. Official indexed excerpt inspected; full-document review remains pending.",
-      "primary_source_review": "pending",
+      "identity_statement": "The Jupiter research forum DAO FAQ describes JUP as the governance token for Jupiter on Solana. Current voting rules, mint and live governance state are not independently verified.",
+      "primary_source_review": "document_reviewed",
       "sources": [
-        "https://vote.jup.ag/"
+        "https://vote.jup.ag/",
+        "https://discuss.jup.ag/t/jupiter-dao-faq/26635"
       ],
       "contract_matches": [],
       "remaining_configured_networks": [
@@ -1705,16 +1708,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "gtglobal",
@@ -1987,25 +1989,26 @@
       "id": "tusdglobal",
       "market_id_candidate": "true-usd",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The issuer documentation distinguishes native TUSD deployments from bridged representations and lists legacy BNB contracts. A later rebranding announcement surfaced in search but could not be retrieved in full; current migration, redemption and reserve status remain unresolved.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://tusd.io/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "币安人生global",
@@ -2443,25 +2446,26 @@
       "id": "bttglobal",
       "market_id_candidate": "bittorrent",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "BitTorrent Chain documentation lists BTT as the mainnet currency symbol and distinguishes mainnet chain ID 199 from testnet 1029. Live RPC and token representations remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://doc.bt.io/docs/networks/network/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "seiglobal",
@@ -2538,9 +2542,11 @@
       "id": "fdusdglobal",
       "market_id_candidate": "first-digital-usd",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "First Digital Labs describes FDUSD as intended to be backed by USD or equivalent value and redemption subject to eligibility checks. Issuer statements do not independently establish current reserves or redemption capacity.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.firstdigitallabs.com/fdusd"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2549,16 +2555,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "crvglobal",
@@ -2731,9 +2736,11 @@
       "id": "virtualglobal",
       "market_id_candidate": "virtual-protocol",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Virtuals Protocol whitepaper identifies VIRTUAL as the base liquidity and settlement currency of its agent ecosystem, distinct from individual agent tokens. Current contracts and market identity remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://whitepaper.virtuals.io/about-virtuals"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2742,16 +2749,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "gnoglobal",

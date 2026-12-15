@@ -544,7 +544,7 @@
         "OKX karşı taraf riski / Counterparty exposure",
         "Sequencer ve köprü güvenliği / Security"
       ],
-      "official_docs": null,
+      "official_docs": "https://web3.okx.com/xlayer",
       "quality_status": "pending"
     },
     {
@@ -560,7 +560,7 @@
         "Arz ve saklama / Supply and custody",
         "Ağ geçitleri ve yetkiler / Access controls"
       ],
-      "official_docs": null,
+      "official_docs": "https://quant.network/terms-and-conditions/",
       "quality_status": "pending"
     },
     {
@@ -992,7 +992,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://discuss.jup.ag/t/jupiter-dao-faq/26635",
       "quality_status": "pending"
     },
     {
@@ -1184,7 +1184,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://tusd.io/",
       "quality_status": "pending"
     },
     {
@@ -1488,7 +1488,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://doc.bt.io/docs/networks/network/",
       "quality_status": "pending"
     },
     {
@@ -1552,7 +1552,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://www.firstdigitallabs.com/fdusd",
       "quality_status": "pending"
     },
     {
@@ -1680,7 +1680,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://whitepaper.virtuals.io/about-virtuals",
       "quality_status": "pending"
     },
     {
