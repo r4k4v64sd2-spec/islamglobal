@@ -23,3 +23,6 @@ Implemented a bounded safe improvement in existing reader: localized same-surah 
 
 ## Static security-header scope regression
 Corrected the prior test which accidentally pooled indented header lines from all route blocks. Validate the unique global block, exact protected header values, case-insensitive duplicate/override detection, and the single ordered production discovery robots exception. Eight negative cases exercised against the current file in the maintenance session; full CI and real edge response checks remain separate. No runtime policy or live release changed.
+
+## 2026-12-15 local browser cache regression
+Exact-head run 49482356830 job 152328711930 failed at WebKit mobile Qur'an 33-language routes: /kuran HTTP 304. Other exact-head flagship run 49482349952 passed. The static checks, including header scope, passed in the failed job. Local Python preview server now disables caching and ignores conditional request validators for deterministic full-content browser assertions. Added GET/conditional GET/HEAD regression for extensionless route. Production headers and browser assertions unchanged; this is not a claim of a production caching bug. New full CI required before packaging.

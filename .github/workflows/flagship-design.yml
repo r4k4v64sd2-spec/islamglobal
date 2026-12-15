@@ -65,6 +65,8 @@ on:
       - 'scripts/audit_external_zip.py'
       - 'scripts/test_audit_external_zip.py'
       - 'scripts/check_browser.mjs'
+      - 'scripts/serve.py'
+      - 'scripts/test_serve.py'
       - 'scripts/check_read_jump.mjs'
       - 'scripts/check_audio_logic.mjs'
       - 'site/locale.html'
@@ -114,6 +116,7 @@ jobs:
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
       - run: python3 -m unittest discover -s scripts -p test_audit_external_zip.py
+      - run: python3 -m unittest discover -s scripts -p test_serve.py
       - run: python3 scripts/check_content.py
       - run: python3 scripts/check_flagship_design.py
       - run: node scripts/check_task_console.mjs
