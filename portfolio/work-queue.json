@@ -611,6 +611,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "202de3fb5789b1a29810461b67371caa8102cd692e987bf72dc416072880cda1",
           "detail": "Sixteen new target locale navigation label drafts (az,bg,ca,cs,da,el,et,fi,hr,hu,lt,lv,ro,sk,sl,sv), 96 strings including review disclaimer. Catalog displays non-linked review-only text. No new functioning localized routes, full translations, expert review or deployment. Structural and browser CI pending."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "5842cb1a98b5db5a9b8b04bece1df7c22bd3e183ec6bdc0c6a919c738a9357",
+          "detail": "17 additional unreviewed navigation label sets; total new draft sets 33, 198 strings including localized review disclaimers. Catalog counts draft UI separately; real browser test authored for Hebrew RTL disclosure and absence of false links. No full content/route, qualified review or deployment approval. Exact-head CI pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
