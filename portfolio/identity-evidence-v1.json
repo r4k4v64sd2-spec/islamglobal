@@ -923,25 +923,26 @@
       "id": "shibglobal",
       "market_id_candidate": "shiba-inu",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Official bridge documentation distinguishes SHIB from BONE, which pays Shibarium gas. Ethereum and Shibarium representations require separate contract checks. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.shib.io/bridge/token-compatibility"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "taoglobal",
@@ -2561,9 +2562,11 @@
       "id": "crvglobal",
       "market_id_candidate": "curve-dao-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Curve documentation describes CRV as its Ethereum-origin ecosystem token and distinguishes locked veCRV governance from liquid CRV. Dynamic issuance not independently measured. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.curve.finance/user/curve-tokens/crv"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2574,16 +2577,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "sunglobal",
@@ -3564,22 +3566,23 @@
       "id": "twtglobal",
       "market_id_candidate": "trust-wallet-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Trust Wallet's litepaper updated July 2026 describes TWT as a BEP-20 utility token on BNB Chain; it does not confer equity or corporate voting rights. Proposed benefits are not verified as operational. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://trustwallet.com/blog/company/trust-wallet-token-twt-litepaper"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "mxglobal",
@@ -3662,9 +3665,11 @@
       "id": "tracglobal",
       "market_id_candidate": "origintrail",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "OriginTrail describes TRAC as the Ethereum-origin utility token used for DKG publishing and node collateral, with multiple network representations. Supply claims not independently measured. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://origintrail.io/get-started/trac-token"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -3672,16 +3677,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "xcnglobal",
@@ -3736,25 +3740,26 @@
       "id": "axsglobal",
       "market_id_candidate": "axie-infinity",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Axie Infinity describes AXS as its ERC-20 ecosystem governance token, distinct from its NFTs. Current voting and staking operation not independently tested. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://axieinfinity.com/axs"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "cvxglobal",
