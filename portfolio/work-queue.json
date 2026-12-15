@@ -725,6 +725,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49512625256",
           "commit": "275a093674ba7adcf4f9e6afbe8f10e2a702518003cb0433d28c93ef0eaa615d",
           "detail": "Exact-head registry/parser and release-evidence CI passed. Eleven live route identities and noindex metadata independently observed in prior TinyFish read-only audit; production CI step skipped, MIME and new release acceptance not inferred. No expert/license approval or closure."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "fe1d78ba372b87c0227bb520b097054db933d3eb8139cf508fb4b28ba6a379fa",
+          "detail": "HTTP release contract expanded from six to eight routes, including language catalogue and its JSON; added real Pages security header checks and negative synthetic fixtures. Exact-head CI and live endpoint tests not yet confirmed. Prior production and preview remain unchanged. Public web access failed during observation; no release gate promoted."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/21"
