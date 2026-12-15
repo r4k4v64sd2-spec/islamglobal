@@ -639,6 +639,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49610743747",
           "commit": "601623ae0b1ca753fa7c1c4fa1215a690289ef9d6a8f442e5a7bb6618471f2e4",
           "detail": "181-target runtime validator bound to exact authorized locale/ISO/guide/category inventory. Negative mutation tests pass on exact-head structural step. Browser CI, full translation, qualified review and production still pending."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "19ba188d34088d39f540afe328ac7453fa14aa354b16af0b52a340018377f628",
+          "detail": "49 new target UI navigation draft sets. Prior browser run 49613200240 failed three viewport checks due to stale expected count 37; fixed to compare rendered IDs with actual source inventory over all pages. New portfolio and web operations CI succeeded; full browser/recovery CI pending. No full translation, qualified review or release approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -5062,8 +5069,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/43410338a1ac1188d73dad5842e59d92e6b95a6094f50b8ee436b62fca74dd89/portfolio/identity-evidence-v1.json",
+          "commit": "43410338a1ac1188d73dad5842e59d92e6b95a6094f50b8ee436b62fca74dd89",
+          "detail": "Primary source page reviewed: https://worldlibertyfinancial.com/usd1/attestation-reports. Successful exact-head CI run(s): 49614883051. No live-chain, current reserve, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-029",
@@ -7937,8 +7952,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/43410338a1ac1188d73dad5842e59d92e6b95a6094f50b8ee436b62fca74dd89/portfolio/identity-evidence-v1.json",
+          "commit": "43410338a1ac1188d73dad5842e59d92e6b95a6094f50b8ee436b62fca74dd89",
+          "detail": "Primary source page reviewed: https://www.gate.com/gt. Successful exact-head CI run(s): 49614883051. No live-chain, current reserve, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-064",
@@ -9683,8 +9706,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/43410338a1ac1188d73dad5842e59d92e6b95a6094f50b8ee436b62fca74dd89/portfolio/identity-evidence-v1.json",
+          "commit": "43410338a1ac1188d73dad5842e59d92e6b95a6094f50b8ee436b62fca74dd89",
+          "detail": "Primary source page reviewed: https://worldlibertyfinancial.com/governance. Successful exact-head CI run(s): 49614883051. No live-chain, current reserve, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-085",
@@ -11895,8 +11926,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/43410338a1ac1188d73dad5842e59d92e6b95a6094f50b8ee436b62fca74dd89/portfolio/identity-evidence-v1.json",
+          "commit": "43410338a1ac1188d73dad5842e59d92e6b95a6094f50b8ee436b62fca74dd89",
+          "detail": "Primary source page reviewed: https://docs.onbeam.com/token. Successful exact-head CI run(s): 49614883051. No live-chain, current reserve, market identity or publication approval."
+        }
+      ]
     },
     {
       "id": "CR-112",
