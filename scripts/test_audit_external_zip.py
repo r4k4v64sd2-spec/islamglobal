@@ -36,11 +36,34 @@ class ExternalZipTests(unittest.TestCase):
         result = audit(self.path)
         self.assertEqual(result["files_verified"], 2)
         self.assertEqual(result["archive_sha256"], hashlib.sha256(original).hexdigest())
+        self.assertFalse(result["expected_archive_sha256_matched"])
         self.assertFalse(result["production_ready"])
         self.assertFalse(result["origin_authenticated"])
         self.assertFalse(result["content_approved"])
         self.assertEqual(self.path.read_bytes(), original)
         self.assertEqual(list(Path(self.tmp.name).iterdir()), [self.path])
+
+    def test_independent_archive_digest(self):
+        self.pack()
+        digest = hashlib.sha256(self.path.read_bytes()).hexdigest()
+        result = audit(self.path, expected_archive_sha256=digest.upper())
+        self.assertTrue(result["expected_archive_sha256_matched"])
+        self.assertFalse(result["origin_authenticated"])
+        self.assertFalse(result["production_ready"])
+
+    def test_repacked_consistent_manifest_rejected_by_independent_digest(self):
+        self.pack({"index.html": b"original"})
+        original_digest = hashlib.sha256(self.path.read_bytes()).hexdigest()
+        self.pack({"index.html": b"replacement"})
+        self.assertTrue(audit(self.path)["manifest_verified"])
+        with self.assertRaisesRegex(ValueError, "independent archive SHA-256 mismatch"):
+            audit(self.path, expected_archive_sha256=original_digest)
+
+    def test_invalid_independent_digest(self):
+        self.pack()
+        for value in ("", "0"*63, "z"*64, 42):
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, "invalid independent"):
+                audit(self.path, expected_archive_sha256=value)
 
     def test_missing_entry(self):
         with self.assertRaises(ValueError):

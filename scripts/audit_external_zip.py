@@ -31,7 +31,12 @@ def path_key(name):
         raise ValueError("non-NFC member path")
     return name.casefold()
 
-def audit(path, entry="index.html"):
+def audit(path, entry="index.html", expected_archive_sha256=None):
+    if expected_archive_sha256 is not None:
+        if not isinstance(expected_archive_sha256, str) or not re.fullmatch(
+                r"[0-9a-fA-F]{64}", expected_archive_sha256):
+            raise ValueError("invalid independent archive SHA-256")
+        expected_archive_sha256 = expected_archive_sha256.lower()
     path = Path(path)
     path_key(entry)
     if path.is_symlink() or not path.is_file() or path.stat().st_size > MAX_ARCHIVE:
@@ -39,6 +44,8 @@ def audit(path, entry="index.html"):
     # Open once; compute the identity from the same open descriptor.
     with path.open("rb") as source:
         before = hashlib.file_digest(source, "sha256").hexdigest()
+        if expected_archive_sha256 is not None and before != expected_archive_sha256:
+            raise ValueError("independent archive SHA-256 mismatch")
         source.seek(0)
         with zipfile.ZipFile(source) as archive:
             members = archive.infolist()
@@ -107,6 +114,7 @@ def audit(path, entry="index.html"):
         if before != after:
             raise ValueError("archive changed during audit")
     return {"archive_sha256": before, "manifest_verified": True,
+            "expected_archive_sha256_matched": expected_archive_sha256 is not None,
             "files_verified": len(expected), "entrypoint": entry,
             "extracted": False, "executed": False,
             "origin_authenticated": False, "content_approved": False,
@@ -117,9 +125,12 @@ def main():
     parser.add_argument("archive", type=Path)
     parser.add_argument("--entry", default="index.html",
                         help="Exact archive-relative HTML entrypoint, e.g. site-v30/index.html")
+    parser.add_argument("--expected-archive-sha256",
+                        help="SHA-256 obtained independently from the package")
     args = parser.parse_args()
     try:
-        print(json.dumps(audit(args.archive, args.entry), indent=2))
+        print(json.dumps(audit(args.archive, args.entry,
+                               args.expected_archive_sha256), indent=2))
     except (ValueError, OSError, RuntimeError, zipfile.BadZipFile,
             NotImplementedError) as exc:
         parser.exit(1, f"REJECTED: {exc}\n")
