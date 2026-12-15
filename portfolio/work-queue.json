@@ -8956,8 +8956,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Partial official-source evidence; full relevant-document review pending. Official developer homepage identifies USDT0 as native gas. STABLE governance token must not be treated as that gas asset; dedicated governance-token document review and live identity remain pending. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-082",
@@ -10744,8 +10752,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Partial official-source evidence; full relevant-document review pending. Indexed issuer announcement describes XPL as Plasma's native token. Direct article open failed; full-document and live verification pending. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-105",
@@ -10972,8 +10988,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Partial official-source evidence; full relevant-document review pending. Official mainnet documentation lists Wrapped MON separately among canonical contracts. Rendered currency symbol and chain-ID values were unavailable; native identity and full relevant-field review pending. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-108",
@@ -11428,8 +11452,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Relevant primary-document content reviewed. RUNE is THORChain's gas and pool-settlement asset; TCY is a separate token. Live network and market identity remain pending. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-114",
@@ -11732,8 +11764,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Relevant primary-document content reviewed. KAIA is the native fee asset; 1 KAIA = 10^18 kei. Former KLAY/FNSA histories are separately documented. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-118",
@@ -11808,8 +11848,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Relevant primary-document content reviewed. DCR uses integer atoms, with 100,000,000 atoms per DCR. Decred has its own genesis rather than sharing Bitcoin's ledger history. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-119",
@@ -12112,8 +12160,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Relevant primary-document content reviewed. CFX is Conflux's native currency; 1 CFX = 10^18 Drip. Core mainnet chain ID 1029 and eSpace mainnet 1030 must not be conflated. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-123",
@@ -12644,8 +12700,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Partial official-source evidence; full relevant-document review pending. Indexed official mining documentation indicates 10^12 Winston per AR. Direct access to both mining and HTTP API documentation was unavailable; full review pending. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-130",
@@ -12720,8 +12784,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Relevant primary-document content reviewed. IOTA is the native asset used for computation and storage-related economics; the documentation describes validator and delegation roles. Current live denomination remains pending. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-131",
@@ -12796,8 +12868,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Relevant primary-document content reviewed. AKT is the native staking, governance and gas token, distinct from ACT compute credits. The indexed migration documentation also describes a Solana SPL representation; migration and live mint checks remain pending. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-132",
@@ -13328,8 +13408,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79/portfolio/identity-evidence-v1.json",
+          "commit": "0aaaff7ec770a835c1e945b084bd0dc36db8832bfdb8fdd8aa4cc671843edf79",
+          "detail": "Relevant primary-document content reviewed. THETA is the governance token; TFUEL is used for network operations and gas. Balances and supplies must be tracked separately. No production acceptance."
+        }
+      ]
     },
     {
       "id": "CR-139",
