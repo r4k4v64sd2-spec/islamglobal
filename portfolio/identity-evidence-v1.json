@@ -1588,8 +1588,8 @@
       "id": "zroglobal",
       "market_id_candidate": "layerzero",
       "market_id_verified": false,
-      "identity_statement": "The Foundation describes ZRO as a fee token for LayerZero and fee/staking asset for Zero. Configured multi-network addresses, actual implementation and market mapping remain unverified. Official indexed excerpt inspected; full-document review remains pending.",
-      "primary_source_review": "pending",
+      "identity_statement": "LayerZero Foundation identifies ZRO as a fee asset of its protocol and as the fee and staking asset of Zero. This is documentary evidence only. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
       "sources": [
         "https://www.layerzero.foundation/zro"
       ],
@@ -1603,16 +1603,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "kcsglobal",
@@ -1814,10 +1813,11 @@
       "id": "renderglobal",
       "market_id_candidate": "render-token",
       "market_id_verified": false,
-      "identity_statement": "Official indexed documentation distinguishes legacy Ethereum RNDR from upgraded Solana SPL RENDER. Do not aggregate these as interchangeable observed supplies. Direct page open unavailable; indexed excerpt only. Official indexed excerpt inspected; full-document review remains pending.",
-      "primary_source_review": "pending",
+      "identity_statement": "Render Network documents the migration from legacy Ethereum and Polygon RNDR to Solana RENDER; legacy representations are not equivalent for current governance. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
       "sources": [
-        "https://know.rendernetwork.com/basics/the-render-spl-token"
+        "https://know.rendernetwork.com/basics/the-render-spl-token",
+        "https://know.rendernetwork.com/general-render-network/rndr-to-render-what-you-need-to-know/render-network-upgrade-portal-faq"
       ],
       "contract_matches": [],
       "remaining_configured_networks": [
@@ -1826,16 +1826,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "atomglobal",
@@ -1863,8 +1862,8 @@
       "id": "injglobal",
       "market_id_candidate": "injective-protocol",
       "market_id_verified": false,
-      "identity_statement": "Injective identifies INJ as its native token. Configured Ethereum and Solana representations and bridge identity require separate address verification. Official indexed excerpt inspected; full-document review remains pending.",
-      "primary_source_review": "pending",
+      "identity_statement": "Injective identifies INJ as its native asset used for network security and governance; dynamic supply and market claims not independently verified. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
       "sources": [
         "https://injective.com/inj"
       ],
@@ -1875,16 +1874,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "xdcglobal",
@@ -2077,9 +2075,11 @@
       "id": "ethfiglobal",
       "market_id_candidate": "ether-fi",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Ether.fi describes ETHFI governance and token allocation; membership benefits are distinct from protocol identity and not independently verified. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.ether.fi/ethfi"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2088,23 +2088,22 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "eurcglobal",
       "market_id_candidate": "euro-coin",
       "market_id_verified": false,
-      "identity_statement": "Circle identifies EURC as its euro-denominated stablecoin issued by Circle Internet Financial Europe SAS. Independent reserves, redemption and chain-specific contract matching remain pending. Official indexed excerpt inspected; full-document review remains pending.",
-      "primary_source_review": "pending",
+      "identity_statement": "Circle identifies EURC as a euro-denominated stablecoin issued under its full-reserve model; redemption and reserve claims are issuer statements, not independent reserve verification. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
       "sources": [
         "https://www.circle.com/eurc"
       ],
@@ -2117,16 +2116,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "flrglobal",
@@ -2804,9 +2802,12 @@
       "id": "strkglobal",
       "market_id_candidate": "starknet",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Starknet identifies STRK as its native token for fees and governance; its current staking page describes active STRK delegation and validator participation. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.starknet.io/faqs/",
+        "https://www.starknet.io/staking/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2814,16 +2815,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "telglobal",
@@ -3760,33 +3760,36 @@
       "id": "cvxglobal",
       "market_id_candidate": "convex-finance",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Convex documentation identifies CVX as its platform token, with staking and vote-locking mechanisms; not a yield or investment endorsement. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.convexfinance.com/convexfinance/general-information/understanding-cvx"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "managlobal",
       "market_id_candidate": "decentraland",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Decentraland identifies MANA as a fungible ERC-20 token used in its ecosystem, distinct from nonfungible LAND. Configured addresses and market identifiers remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.decentraland.org/faqs/decentraland-101"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -3794,16 +3797,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "btcglobal",
