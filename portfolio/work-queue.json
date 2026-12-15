@@ -604,6 +604,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49607065974",
           "commit": "66721b9f925c57c03d4ef3b18980b8bdbe6e3002f427b7b28ff219144cb4f28a",
           "detail": "Exact-head world-language structural test step succeeded for 181 target locale identities, canonical tags, unique base locales, scripts and direction, with negative cases. Full browser workflow still pending at observation. No full translation, editorial approval or production release inferred."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "202de3fb5789b1a29810461b67371caa8102cd692e987bf72dc416072880cda1",
+          "detail": "Sixteen new target locale navigation label drafts (az,bg,ca,cs,da,el,et,fi,hr,hu,lt,lv,ro,sk,sl,sv), 96 strings including review disclaimer. Catalog displays non-linked review-only text. No new functioning localized routes, full translations, expert review or deployment. Structural and browser CI pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
