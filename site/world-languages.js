@@ -635,6 +635,70 @@ const navigationDrafts={
     "Academy",
     "Sources",
     "Translation draft — e dey wait for review"
+  ],
+  "ast": [
+    "Páxina principal",
+    "Corán",
+    "Escuchar",
+    "Academia",
+    "Fontes",
+    "Borrador de traducción — pendiente de revisión"
+  ],
+  "br": [
+    "Degemer",
+    "Koran",
+    "Selaou",
+    "Akademiezh",
+    "Mammennoù",
+    "Brouillon an droidigezh — o c'hortoz adweladenn"
+  ],
+  "fy": [
+    "Thússide",
+    "Koran",
+    "Harkje",
+    "Akademy",
+    "Boarnen",
+    "Oersettingsûntwerp — wachtet op beoardieling"
+  ],
+  "gd": [
+    "Duilleag-dhachaigh",
+    "An Qur'an",
+    "Èist",
+    "Acadamaidh",
+    "Tùsan",
+    "Dreach eadar-theangachaidh — a' feitheamh ri lèirmheas"
+  ],
+  "nds": [
+    "Startsiet",
+    "Koran",
+    "Tohören",
+    "Akademie",
+    "Borns",
+    "Översetten-Entworp — töövt op Pröven"
+  ],
+  "rw": [
+    "Ahabanza",
+    "Korowani",
+    "Umva",
+    "Ishuri",
+    "Amasoko",
+    "Umushinga w'ubuhinduzi — utegereje isuzuma"
+  ],
+  "kk-Arab": [
+    "باستى بەت",
+    "قۇران",
+    "تىڭداۋ",
+    "اكادەميا",
+    "دەرەككٶزدەر",
+    "اۋدارما نوبايى — تەكسەرۋدى كٷتۋدە"
+  ],
+  "tn": [
+    "Tsebe ya gae",
+    "Koran",
+    "Reetsa",
+    "Akademi",
+    "Metswedi",
+    "Thanolo ya ntlha — e emetse tshekatsheko"
   ]
 };
 // NAV-DRAFTS-END
