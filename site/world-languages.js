@@ -821,6 +821,86 @@ const navigationDrafts={
     "Academia",
     "Sorgiss",
     "Bòssa ëd tradussion — an atèisa ëd revision"
+  ],
+  "hsb": [
+    "Startowa strona",
+    "Koran",
+    "Słuchać",
+    "Akademija",
+    "Žórła",
+    "Naćisk přełožka — přepruwowanje hišće poběži"
+  ],
+  "dsb": [
+    "Startowy bok",
+    "Koran",
+    "Słuchaś",
+    "Akademija",
+    "Žrědła",
+    "Pśełožkowy nacer — pśeglěd se hyšći wócakujo"
+  ],
+  "cv": [
+    "Тĕп страница",
+    "Коран",
+    "Итле",
+    "Академи",
+    "Ҫăлкуҫсем",
+    "Куҫару проектне тĕрĕслемелле"
+  ],
+  "sah": [
+    "Сүрүн сирэй",
+    "Коран",
+    "Иһит",
+    "Академия",
+    "Төрүт хаһаайыстыбалар",
+    "Тылбаас бырайыага — тургутуу кэтэһиллэр"
+  ],
+  "to": [
+    "Peesi kamata",
+    "Ko e Kōlani",
+    "Fanongo",
+    "Akoʻanga",
+    "Ngaahi maʻuʻanga",
+    "Fakaangaanga ʻo e liliu lea — tatali ki hono vakaiʻi"
+  ],
+  "wo": [
+    "Xët wu njëkk",
+    "Alxuraan",
+    "Déglu",
+    "Akademi",
+    "Gongikuwaay",
+    "Sàrtu tekki — seetlu des na"
+  ],
+  "ki": [
+    "Mũno wa mbere",
+    "Kurani",
+    "Thikĩrĩria",
+    "Akademĩ",
+    "Thĩna wa ũhoro",
+    "Mũhango wa gũtafsiri — ũrĩkũrũmaga kũhũthĩrĩrio"
+  ],
+  "kea": [
+    "Pájina prinsipal",
+    "Alkoron",
+    "Skuta",
+    "Akademia",
+    "Fontis",
+    "Ras kunhu di traduson — ta spera revizon"
+  ],
+  "qu": [
+    "Qallariy p'anqa",
+    "Qur'an",
+    "Uyariy",
+    "Yachay wasi",
+    "Pukyu",
+    "T'ikraypa ñawpaq qillqan — qhawarisqa kananpaq"
+  ],
+  "tyv": [
+    "Кол арын",
+    "Коран",
+    "Тыӊна",
+    "Академия",
+    "Эге булактар",
+    "Очулганыӊ черновиги — хынап көөрү манап турар"
   ]
 };
 // NAV-DRAFTS-END

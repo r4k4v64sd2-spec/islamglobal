@@ -36,10 +36,10 @@ console.log('181-target canonical locale, script and direction checks passed; fu
 
 const draftSource=browserSource.split('// NAV-DRAFTS-BEGIN')[1].split('// NAV-DRAFTS-END')[0];
 const drafts=runInNewContext(draftSource+'\nnavigationDrafts');
-assert.equal(Object.keys(drafts).length,99);
+assert.equal(Object.keys(drafts).length,109);
 for(const [tag,labels] of Object.entries(drafts)){const target=d.rows.find(x=>x.tag===tag);assert.ok(target&&!target.existingGuide&&target.translationStatus==='not_verified');assert.equal(labels.length,6);assert.ok(labels.every(x=>typeof x==='string'&&x.trim()));assert.equal(new Set(labels.slice(0,5)).size,5);}
 assert.ok(browserSource.includes('UI text only; not a new route or religious translation.'));
-console.log('99 draft navigation label sets; no translation or publishing gate promoted.');
+console.log('109 draft navigation label sets; no translation or publishing gate promoted.');
 
 assert.ok(catalogPage.includes('<option value="draft">'));
 assert.ok(browserSource.includes("guide.value==='draft'"));
@@ -48,7 +48,7 @@ for(const mutate of [x=>x.rows[0].iso6393=x.rows[1].iso6393,x=>x.rows[0].existin
 console.log('Canonical 181 locale identity and guide allowlist rejects mismatched records.');
 
 const validateDrafts=runInNewContext(browserSource.split('// DRAFT-VALIDATOR-BEGIN')[1].split('// DRAFT-VALIDATOR-END')[0]+'\nvalidateNavigationDrafts');
-assert.equal(Object.keys(validateDrafts(drafts,targets)).length,99);
+assert.equal(Object.keys(validateDrafts(drafts,targets)).length,109);
 for(const mutate of [x=>x.en=['a','b','c','d','e','f'],x=>x.zz=['a','b','c','d','e','f'],x=>x.az[0]=' ',x=>x.az[0]='\u202eabc',x=>x.az[0]='a'.repeat(241),x=>x.az.pop(),x=>x.az[1]=x.az[0]]){const copy=JSON.parse(JSON.stringify(drafts));mutate(copy);assert.throws(()=>validateDrafts(copy,targets),/invalid navigation draft/);}
 
 // Reject hidden controls, deceptive bidirectional overrides and oversized names.
