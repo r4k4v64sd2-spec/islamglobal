@@ -122,6 +122,58 @@ class GateTests(unittest.TestCase):
     def test_common_module_task_id_overlap(self):
         self.q["common_modules"].append({"id":"GW-001","title":"collision"})
         with self.assertRaisesRegex(ValueError,"IDs overlap"): self.run_gate()
+    def test_baseline_checkpoints_cannot_disappear(self):
+        for task_id in ("GW-001","GW-002","GW-003","GW-004"):
+            with self.subTest(task_id=task_id):
+                self.q=read("portfolio/work-queue.json")
+                t=next(t for t in self.q["epics"] if t["id"]==task_id)
+                t.pop("checkpoints")
+                with self.assertRaisesRegex(ValueError,"required checkpoint missing"):
+                    self.run_gate()
+    def test_individual_checkpoint_cannot_be_removed(self):
+        self.q["epics"][0]["checkpoints"].pop()
+        with self.assertRaisesRegex(ValueError,"required checkpoint missing"):
+            self.run_gate()
+    def test_checkpoint_invalid_container(self):
+        self.q["epics"][0]["checkpoints"]={}
+        with self.assertRaisesRegex(ValueError,"invalid checkpoint list"):
+            self.run_gate()
+    def test_checkpoint_invalid_record(self):
+        self.q["epics"][0]["checkpoints"][0]="not a record"
+        with self.assertRaisesRegex(ValueError,"invalid checkpoint record"):
+            self.run_gate()
+    def test_checkpoint_blank_name(self):
+        self.q["epics"][0]["checkpoints"][0]["name"]=" "
+        with self.assertRaisesRegex(ValueError,"invalid checkpoint record"):
+            self.run_gate()
+    def test_checkpoint_invalid_state(self):
+        self.q["epics"][0]["checkpoints"][0]["status"]="done"
+        with self.assertRaisesRegex(ValueError,"invalid checkpoint record"):
+            self.run_gate()
+    def test_checkpoint_duplicate(self):
+        t=self.q["epics"][0]
+        t["checkpoints"].append(copy.deepcopy(t["checkpoints"][0]))
+        with self.assertRaisesRegex(ValueError,"duplicate checkpoint"):
+            self.run_gate()
+    def test_checkpoint_normalized_duplicate(self):
+        t=self.q["epics"][0]
+        t["checkpoints"].append({"name":" "+t["checkpoints"][0]["name"]+" ","status":"pending"})
+        with self.assertRaisesRegex(ValueError,"duplicate checkpoint"):
+            self.run_gate()
+    def test_checkpoint_rename_cannot_hide_required_check(self):
+        self.q["epics"][0]["checkpoints"][0]["name"]="replacement"
+        with self.assertRaisesRegex(ValueError,"required checkpoint missing"):
+            self.run_gate()
+    def test_additional_checkpoint_allowed(self):
+        self.q["epics"][0]["checkpoints"].append({"name":"Additional regression check","status":"pending"})
+        self.run_gate()
+    def test_pending_checkpoint_prevents_closure(self):
+        from datetime import date
+        t=next(t for t in self.q["epics"] if t["id"]=="GW-004")
+        t["status"]="done"
+        t["completion"]={"scope":"fixture","reviewer":"fixture","review_date":date.today().isoformat(),"test_summary":"fixture","rollback_note":"fixture","source_url":"https://example.org/source","change_url":"https://example.org/change","test_url":"https://example.org/test","production_status":"not_applicable","production_explanation":"fixture"}
+        with self.assertRaisesRegex(ValueError,"checkpoint incomplete"):
+            self.run_gate()
 class SnapshotTests(unittest.TestCase):
     def test_isolated_backup_restore_and_byte_integrity(self):
         import shutil

@@ -84,7 +84,52 @@ def validate(q,catalog,curriculum):
                             ("crypto_profiles", {"GW-003", "GW-004"})):
         for task in q[group]:
             required_dependencies[task["id"]] = required
+    # Preserve the four existing prerequisite epics' 27 baseline checks.
+    # Additional named checks may be added, but baseline checks cannot disappear.
+    required_checkpoints = {
+        "GW-001": [
+            "Üretim teşhisi",
+            "Sınırlı kod düzeltmesi ve açık PR",
+            "Regresyon CI (5/5)",
+            "403/429 bekleme ve arşiv kapasitesi koruma testleri",
+            "Gerçek cron çağrısı gözlemi",
+            "İnsan incelemesi ve onay",
+            "Üretim dağıtımı, rollback ve gerçek kapasite kontrolü",
+            "Başarılı gerçek piyasa ve holder arşiv gözlemi"
+        ],
+        "GW-002": [
+            "12 varlık ve legacy arşiv kodu teşhisi",
+            "Kesin atomik birim doğrulaması ve taslak PR",
+            "Web, Cloudflare ve mobil CI",
+            "İnsan incelemesi",
+            "XSAT, USDT/USDC, EOS/CHEX kaynak uyuşmazlıkları",
+            "Native RAM adaptörü",
+            "Canlı üretim doğrulaması"
+        ],
+        "GW-003": [
+            "150 varlık kanıt envanteri",
+            "İlk altı kaynak belgesi ve dokuz sözleşme eşleşmesi",
+            "PR ve yapısal CI",
+            "Kalan varlık ve tüm ağ kimlikleri",
+            "Piyasa kimliği, canlı zincir ve Top333 uyumu",
+            "İnceleme ve yayın"
+        ],
+        "GW-004": [
+            "Mevcut yayın ve içerik kontrolü",
+            "Görev kanıtı ve modül bütünlüğü denetim kodu",
+            "Yedi regresyon testi ve müfredat büyüme kontrolü CI",
+            "Lisans ve insan/uzman incelemesi",
+            "Güvenlik, erişilebilirlik ve yayın geri dönüş testi",
+            "Üretim kabulü"
+        ]
+    }
     for t in tasks:
+        checkpoints = t.get("checkpoints", [])
+        check(isinstance(checkpoints,list),t["id"]+": invalid checkpoint list")
+        check(all(isinstance(c,dict) and text(c.get("name")) and c.get("status") in {"verified","pending"} for c in checkpoints),t["id"]+": invalid checkpoint record")
+        names=[normalized(c["name"]) for c in checkpoints]
+        check(len(names)==len(set(names)),t["id"]+": duplicate checkpoint")
+        check(set(required_checkpoints.get(t["id"],[])) <= {c["name"] for c in checkpoints},t["id"]+": required checkpoint missing")
         dependencies = t.get("depends_on", [])
         check(isinstance(dependencies, list) and all(text(v) for v in dependencies),
               t["id"]+": invalid dependency list")
