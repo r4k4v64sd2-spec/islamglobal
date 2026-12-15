@@ -780,6 +780,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/pull/6",
           "commit": "574f12398da62e6f290366a2e5a5d475663f32ab",
           "detail": "Authorized scope expansion of DATAGLOBAL ignition to V13.0 OMNI EXECUTION MAX: registered site/repository routing, actual desktop/tablet/mobile visual and interaction inspection, site-specific fixes, test/readback, parallel bounded execution, no duplicated tasks. Existing source, license, qualified review, security, cost, quota and production acceptance gates retained. Ten direct command assertions passed. CI at observation: [{\"id\":49654307327,\"status\":\"in_progress\",\"conclusion\":null}]. This is orchestration code, not evidence that all website defects were repaired."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "0cf6520c643950a16d38e060f6c793daddf12803c32d9cf3d7dd8a7f8e6343b7",
+          "detail": "Catalog keyboard pagination now transfers focus to results and scrolls them into view; controls identify controlled results, constrained tablet columns, long label wrapping, visible focus and flexible pagination. Added exact-head Chromium viewport screenshot harness for homepage, catalog and RTL locale (1440x900, 768x1024, 360x800), planned 12 PNGs plus computed layout report, artifact upload in existing CI. Source changes verified by readback; browser execution and visual review not yet established. Local production browser access failed DNS; no paid browser or live deployment. CI observed: [{\"id\":49654979369,\"name\":\"Archived source recovery\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49654979328,\"name\":\"IslamGlobal flagship design checks\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49654979458,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49654979326,\"name\":\"Global portfolio quality\",\"status\":\"completed\",\"conclusion\":\"success\"}]"
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
