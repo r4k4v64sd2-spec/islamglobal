@@ -667,6 +667,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "b79976e46f01373903e0c13e36b1bafc71e508054e6d9ea2ccbed42734808238",
           "detail": "Eight additional review-only navigation sets, 84 total new draft sets; 181 target inventory unchanged. Exact-head browser and editorial review pending."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "011b11ef1a89f353a2f4afcd6689970d4047f1278a8b35fe9381d34bc7ae6003",
+          "detail": "Seven additional review-only navigation sets, 91 total; added runtime validation and seven negative draft payload tests, including controls and unauthorized locale. 181 target inventory unchanged. Exact-head full CI and qualified review pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -2512,8 +2519,15 @@
       ],
       "title": "B1/Block.one",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/vaulta-bp-meeting-recap-august-2025",
+          "detail": "Documentary preparation only; GW-002 dependency and implementation gates remain pending. The foundation's August 2025 meeting recap includes legal matters concerning Block.one and Bullish. Record as foundation-reported historical discussion, not a court finding or proof of current ownership. Obtain court and corporate records before quantifying holdings or obligations."
+        }
+      ]
     },
     {
       "id": "VA-26",
@@ -2744,8 +2758,15 @@
       ],
       "title": "Günlük zincir hareketleri",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.vaulta.com/docs/latest/core-concepts/blockchain-basics/transactions-and-blocks/",
+          "detail": "Documentary preparation only; GW-002 dependency and implementation gates remain pending. Developer documentation distinguishes actions, transactions and blocks. Daily movement metrics must deduplicate by transaction/action identity and specify finalized block interval; transaction count must not be substituted for token transfer count. No daily chain measurement collected."
+        }
+      ]
     },
     {
       "id": "VA-42",
@@ -2850,8 +2871,15 @@
       ],
       "title": "Vaulta Akademisi",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.vaulta.com/docs/latest/quick-start/introduction/",
+          "detail": "Documentary preparation only; GW-002 dependency and implementation gates remain pending. Developer introduction and local development pages provide a starting curriculum for contract development. Academy preparation: separate concepts, local sandbox, deployment permissions and production risk; do not publish operational credentials or claim a completed course."
+        }
+      ]
     }
   ],
   "crypto_profiles": [
@@ -8394,8 +8422,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/c2df2ab0aef1b99aa81d5fc2fbd7aed458fa5ee856d5e883d8f8b26559292950/portfolio/identity-evidence-v1.json",
+          "commit": "c2df2ab0aef1b99aa81d5fc2fbd7aed458fa5ee856d5e883d8f8b26559292950",
+          "detail": "An exchange listing identifies Lighter as an Ethereum-based perpetuals protocol and links to an ERC-20 candidate. This is secondary listing evidence, not primary token documentation or verified live identity. Exact-head structural CI: 49617432277."
+        }
+      ]
     },
     {
       "id": "CR-067",
@@ -11241,8 +11277,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/c2df2ab0aef1b99aa81d5fc2fbd7aed458fa5ee856d5e883d8f8b26559292950/portfolio/identity-evidence-v1.json",
+          "commit": "c2df2ab0aef1b99aa81d5fc2fbd7aed458fa5ee856d5e883d8f8b26559292950",
+          "detail": "The retrieved SPX6900 site explicitly identifies itself as an unofficial fan page and disclaims any association with stocks. It cannot establish authoritative issuer identity; configured network contracts remain unresolved. Exact-head structural CI: 49617432277."
+        }
+      ]
     },
     {
       "id": "CR-101",
@@ -12997,8 +13041,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/c2df2ab0aef1b99aa81d5fc2fbd7aed458fa5ee856d5e883d8f8b26559292950/portfolio/identity-evidence-v1.json",
+          "commit": "c2df2ab0aef1b99aa81d5fc2fbd7aed458fa5ee856d5e883d8f8b26559292950",
+          "detail": "APENFT developer security notice identifies NFT on TRON and describes historical approvals requiring review after a contract upgrade. The configured Ethereum representation and live balances are not verified. Exact-head structural CI: 49617432277."
+        }
+      ]
     },
     {
       "id": "CR-122",
@@ -13997,8 +14049,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/c2df2ab0aef1b99aa81d5fc2fbd7aed458fa5ee856d5e883d8f8b26559292950/portfolio/identity-evidence-v1.json",
+          "commit": "c2df2ab0aef1b99aa81d5fc2fbd7aed458fa5ee856d5e883d8f8b26559292950",
+          "detail": "Cap developer documentation distinguishes cUSD and stcUSD. This does not identify the separate CAP market candidate; token identity remains unresolved pending authoritative token-specific documentation. Exact-head structural CI: 49617432277."
+        }
+      ]
     },
     {
       "id": "CR-134",
@@ -14325,8 +14385,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/c2df2ab0aef1b99aa81d5fc2fbd7aed458fa5ee856d5e883d8f8b26559292950/portfolio/identity-evidence-v1.json",
+          "commit": "c2df2ab0aef1b99aa81d5fc2fbd7aed458fa5ee856d5e883d8f8b26559292950",
+          "detail": "The dogwifcoin website contains promotional descriptions but does not provide sufficient authoritative mint evidence in the retrieved text. No Solana identity, supply or ownership is verified. Exact-head structural CI: 49617432277."
+        }
+      ]
     },
     {
       "id": "CR-138",
