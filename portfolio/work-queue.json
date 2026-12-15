@@ -632,6 +632,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49609984050",
           "commit": "8011f32d8bc7d3bd57f653a3bd5334b84af95e96891e7dbe0a7b1dbd9f2a8385",
           "detail": "181-target catalogue evidence manifest updated; 4 additional draft navigation sets (37 total), functional draft-only filter and keyboard focus styling. Exact-head structural test step passed, browser regression pending. No qualified review, full translation or deployment."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49610743747",
+          "commit": "601623ae0b1ca753fa7c1c4fa1215a690289ef9d6a8f442e5a7bb6618471f2e4",
+          "detail": "181-target runtime validator bound to exact authorized locale/ISO/guide/category inventory. Negative mutation tests pass on exact-head structural step. Browser CI, full translation, qualified review and production still pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -2215,6 +2222,13 @@
           "type": "verified_review_artifact",
           "url": "https://docs.vaulta.com/docs/latest/node-operation/api-node/",
           "detail": "API node roles and get_info chain identity and irreversible block time fields documented; require chain ID, same irreversible block hash and independent providers before comparison. No live RPC checked. Additional finality source: https://docs.vaulta.com/docs/latest/advanced-topics/introduction-finalizers-voting/ Documentary review only; GW-002 and module acceptance remain open."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49610757300",
+          "commit": "ee613a9ed3e7aeb8750b185e6d3378b5ede75ede",
+          "detail": "Finality height validity enforced in Top333 collector; regression passed. No same-block hash verification or live RPC measurement."
         }
       ]
     },
@@ -2237,8 +2251,16 @@
       ],
       "title": "Toplam/maksimum arz",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49610757300",
+          "commit": "ee613a9ed3e7aeb8750b185e6d3378b5ede75ede",
+          "detail": "Legacy network archive now rejects excess or malformed A supply, max supply below supply, and wrong issuer. Synthetic regression cases passed; no actual live supply measurement. GW-002 and independent live acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "VA-12",
@@ -2335,8 +2357,16 @@
       ],
       "title": "A Top 333",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49610757300",
+          "commit": "ee613a9ed3e7aeb8750b185e6d3378b5ede75ede",
+          "detail": "Top333 archive collector now rejects nonpositive or above-head irreversible block heights before accepting ranking observations. Synthetic regression passed, not actual 333-row coverage. GW-002 and independent live acceptance remain pending."
+        }
+      ]
     },
     {
       "id": "VA-19",
