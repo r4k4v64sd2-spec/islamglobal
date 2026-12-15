@@ -31,12 +31,41 @@ for(const name of ['akademi','dinle','gelistirme','index','istatistik','kaynakla
 }
 console.log('Legacy curriculum information route and eight referrers verified; no claim of restoring the old curriculum.');
 
-// Verify the global static response policy; actual edge headers still need preview/production readback.
-const globalHeaders=h.split(/\r?\n/).slice(1).filter(line=>/^  \S/.test(line));
-assert.ok(h.startsWith('/*\n'));
-assert.ok(globalHeaders.includes('  X-Content-Type-Options: nosniff'));
-assert.ok(globalHeaders.includes('  X-Frame-Options: SAMEORIGIN'));
-assert.ok(globalHeaders.includes("  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'"));
-assert.ok(globalHeaders.includes('  X-Permitted-Cross-Domain-Policies: none'));
-assert.ok(!/^\s*!\s*(X-Frame-Options|Content-Security-Policy|X-Permitted-Cross-Domain-Policies)/im.test(h));
-console.log('Static anti-framing and base-URI policy verified; edge enforcement NOT tested.');
+// Static rule scoping, not a test of actual Cloudflare edge behavior.
+function validateHeaderPolicy(source){
+ const blocks=new Map();let route=null;
+ for(const raw of source.split(/\r?\n/)){
+  const line=raw.trim();if(!line||line.startsWith('#'))continue;
+  if(!/^\s/.test(raw)){if(blocks.has(line))throw Error('Duplicate route: '+line);route=line;blocks.set(route,[]);continue;}
+  if(route===null)throw Error('Header outside route');
+  const removal=line.match(/^!\s+([A-Za-z0-9-]+)$/),assignment=line.match(/^([A-Za-z0-9-]+):\s*(.+)$/);
+  if(!removal&&!assignment)throw Error('Invalid header line: '+line);
+  blocks.get(route).push({name:(removal||assignment)[1].toLowerCase(),value:removal?null:assignment[2].trim()});
+ }
+ const expected={'x-content-type-options':'nosniff','x-frame-options':'SAMEORIGIN','content-security-policy':"frame-ancestors 'self'; base-uri 'self'",'x-permitted-cross-domain-policies':'none','referrer-policy':'strict-origin-when-cross-origin','x-robots-tag':'noindex, follow'};
+ const global=blocks.get('/*');if(!global)throw Error('Missing global rule');
+ for(const [name,value] of Object.entries(expected)){
+  const matches=global.filter(x=>x.name===name);
+  if(matches.length!==1||matches[0].value!==value)throw Error('Invalid global '+name);
+ }
+ const discovery='https://islamglobal.pages.dev/discover';
+ for(const [path,rows] of blocks){
+  if(path==='/*')continue;
+  for(const r of rows)if(Object.hasOwn(expected,r.name)&&!(path===discovery&&r.name==='x-robots-tag'))throw Error('Protected header override: '+path+' '+r.name);
+ }
+ const robots=blocks.get(discovery)?.filter(x=>x.name==='x-robots-tag')||[];
+ if(robots.length!==2||robots[0].value!==null||robots[1].value!=='index, follow')throw Error('Invalid discovery indexing exception');
+}
+validateHeaderPolicy(h);
+const badPolicies = [
+ h.replace('  X-Frame-Options: SAMEORIGIN\n','')+'\n  X-Frame-Options: SAMEORIGIN\n',
+ h+'\n/other\n  x-frame-options: DENY\n',
+ h+'\n/other\n  ! content-security-policy\n',
+ h+'\n/other\n  X-Robots-Tag: index, follow\n',
+ h.replace('  X-Content-Type-Options: nosniff','  X-Content-Type-Options: nosniff\n  x-content-type-options: nosniff'),
+ h.replace('  ! X-Robots-Tag\n',''),
+ h+'\n/*\n  X-Frame-Options: SAMEORIGIN\n',
+ h.replace('  Referrer-Policy: strict-origin-when-cross-origin','  Referrer-Policy: unsafe-url')
+];
+for(const bad of badPolicies)assert.throws(()=>validateHeaderPolicy(bad));
+console.log('Static global header scope and discovery exception; 8 negative regressions passed. Edge enforcement NOT tested.');
