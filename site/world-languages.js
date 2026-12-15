@@ -757,6 +757,70 @@ const navigationDrafts={
     "Akkaadaamii",
     "Maddoota",
     "Wixinee hiikkaa — gamaaggama eeggata"
+  ],
+  "bgc": [
+    "मुख पन्ना",
+    "कुरआन",
+    "सुणो",
+    "अकादमी",
+    "स्रोत",
+    "अनुवाद का मसौदा — जाँच बाकी सै"
+  ],
+  "doi": [
+    "मुख पन्ना",
+    "कुरआन",
+    "सुनो",
+    "अकादमी",
+    "स्रोत",
+    "अनुवाद दा मसौदा — समीक्षा बाकी ऐ"
+  ],
+  "raj": [
+    "मुख पन्नो",
+    "कुरआन",
+    "सुणो",
+    "अकादमी",
+    "स्रोत",
+    "अनुवाद रो मसौदो — जाँच बाकी है"
+  ],
+  "scn": [
+    "Pàggina principali",
+    "Curanu",
+    "Ascutta",
+    "Accademia",
+    "Fonti",
+    "Bozza di traduzzioni — n attisa di rivisioni"
+  ],
+  "vec": [
+    "Pàjina prinsipałe",
+    "Coràn",
+    "Scolta",
+    "Academia",
+    "Fonti",
+    "Boza de tradusion — in atesa de revixion"
+  ],
+  "sc": [
+    "Pàgina printzipale",
+    "Coranu",
+    "Ascurta",
+    "Academia",
+    "Fontes",
+    "Bògia de tradutzione — in atesa de revisione"
+  ],
+  "szl": [
+    "Strōna gŏwno",
+    "Koran",
+    "Słuchej",
+    "Akademijo",
+    "Źrōdła",
+    "Szkic przekładu — czeko na sprawdzynie"
+  ],
+  "pms": [
+    "Pàgina prinsipàl",
+    "Coran",
+    "Scota",
+    "Academia",
+    "Sorgiss",
+    "Bòssa ëd tradussion — an atèisa ëd revision"
   ]
 };
 // NAV-DRAFTS-END
