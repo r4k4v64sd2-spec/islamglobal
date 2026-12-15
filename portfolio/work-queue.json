@@ -508,9 +508,9 @@
       "depends_on": [
         "GW-004"
       ],
-      "title": "33 dil, erişilebilirlik ve tasarım",
+      "title": "ISLAMGLOBAL 181 locale hedefi, erişilebilirlik ve tasarım",
       "repo": "r4k4v64sd2-spec/islamglobal",
-      "scope": "TR/EN tam olmayan kapsam, diğer 31 dil kısa rehber; Vaulta 2/34 tam ana etiket, diğerleri 10/56; GlobalWeb 33 etiket, müfredat TR. Sol üst dil seçici, RTL, klavye, mobil, düşük bant.",
+      "scope": "ISLAMGLOBAL nihai 181 hedef dil/yazı sistemi envanteri; 33 mevcut dil rotası yalnız korunacak uyumluluk tabanıdır. Diğer GLOBALWEP sitelerinin mevcut dil kapsamı değişmez. Sol üst dil seçici, RTL, klavye, mobil, düşük bant.",
       "acceptance": "Dil/anahtar/ders bazında gerçek çeviri oranı, uzman/çevirmen onayı; WCAG testleri; dinî metin ve çeviri lisansı; fallback açık.",
       "status": "in_progress",
       "evidence": [
@@ -597,6 +597,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49605527846",
           "commit": "df73a4bb0b41a60c3045d82a62002957a4cf50c97675336f48b44260cd0bffd0",
           "detail": "Isolated Playwright archive recovery CI succeeded: 31 assembled guides, 93 browser checks, 33 locale journeys, six HTTP contracts, verified review-only package artifact 16911432330. No production or qualified editorial approval."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49607065974",
+          "commit": "66721b9f925c57c03d4ef3b18980b8bdbe6e3002f427b7b28ff219144cb4f28a",
+          "detail": "Exact-head world-language structural test step succeeded for 181 target locale identities, canonical tags, unique base locales, scripts and direction, with negative cases. Full browser workflow still pending at observation. No full translation, editorial approval or production release inferred."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
