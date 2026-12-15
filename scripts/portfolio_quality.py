@@ -5,6 +5,7 @@ import pathlib
 import sys
 import urllib.parse
 import urllib.request
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -15,15 +16,27 @@ class Page(HTMLParser):
         self.langs=set()
         self.lang_menu_marker=False
         self.has_title=False
+        self._in_title=False
+        self._title_parts=[]
         self.noindex=False
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
-        if tag=="title": self.has_title=True
+        if tag=="title":
+            self._in_title=True
+            self._title_parts=[]
         if tag=="a" and a.get("lang"): self.langs.add(a["lang"])
         if "ig-language" in a.get("class","").split() or a.get("id") in {"language-select","lang-select"}:
             self.lang_menu_marker=True
         if tag=="meta" and a.get("name","").lower()=="robots" and "noindex" in a.get("content","").lower():
             self.noindex=True
+
+    def handle_data(self, data):
+        if self._in_title:
+            self._title_parts.append(data)
+    def handle_endtag(self, tag):
+        if tag=="title" and self._in_title:
+            self.has_title=bool("".join(self._title_parts).strip())
+            self._in_title=False
 
 class SameOrigin(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
@@ -112,21 +125,69 @@ def validate():
     q.feed('<title>Example</title><div class="ig-language"><a lang="tr">TR</a></div><meta name="robots" content="noindex">')
     assert q.has_title and q.lang_menu_marker and q.langs=={"tr"} and q.noindex
 
+MAX_HTML_BYTES=2*1024*1024
+
+def inspect_response(project_url, final_url, status, content_type, body, robots=""):
+    """Only assess the observed response; do not equate availability with feature quality."""
+    requested=urllib.parse.urlsplit(project_url)
+    actual=urllib.parse.urlsplit(final_url)
+    if actual.scheme!="https" or actual.netloc!=requested.netloc:
+        raise ValueError("unexpected response origin")
+    if requested.path.startswith("/s/") and actual.path.rstrip("/")!=requested.path.rstrip("/"):
+        raise ValueError("shared profile redirected outside its exact route")
+    if status!=200:
+        raise ValueError("unexpected HTTP status")
+    if content_type.split(";",1)[0].strip().lower() not in {"text/html","application/xhtml+xml"}:
+        raise ValueError("response is not HTML")
+    if len(body)>MAX_HTML_BYTES:
+        raise ValueError("HTML exceeds bounded audit size")
+    page=Page()
+    page.feed(body.decode("utf-8",errors="replace"))
+    page.close()
+    if not page.has_title:
+        raise ValueError("missing nonempty closed title")
+    return dict(http_status=status,homepage_accessible=True,
+                language_links_observed=len(page.langs.intersection(REG["locales"])),
+                language_menu_marker_observed=page.lang_menu_marker,
+                noindex=page.noindex or "noindex" in robots.lower(),https=True,
+                final_url=final_url)
+
+def response_tests():
+    url="https://global-research.kmh-intelligence.workers.dev/s/example/"
+    valid=b"<html><title>Example</title><a lang='tr'>TR</a></html>"
+    assert inspect_response(url,url,200,"text/html; charset=utf-8",valid)["homepage_accessible"]
+    for args in (
+        (url,url,200,"text/html",b"<title> </title>"),
+        (url,url,200,"text/html",b"<title>unclosed"),
+        (url,url,200,"application/json",valid),
+        (url,url,403,"text/html",valid),
+        (url,url,200,"text/html",b"x"*(MAX_HTML_BYTES+1)),
+        (url,"https://global-research.kmh-intelligence.workers.dev/s/other/",200,"text/html",valid),
+        (url,"https://example.org/",200,"text/html",valid),
+    ):
+        try:
+            inspect_response(*args)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("invalid homepage response accepted")
+    assert inspect_response(url,url,200,"text/html",valid,"noindex")["noindex"]
+
 def probe(p):
-    row={"id":p["id"],"url":p["url"],"homepage_accessible":False,"language_links_observed":None,"all_33_translations_verified":None,"upper_left_position_verified":None}
+    row={"id":p["id"],"url":p["url"],"observed_at":datetime.now(timezone.utc).isoformat(),"homepage_accessible":False,"language_links_observed":None,"all_33_translations_verified":None,"upper_left_position_verified":None}
     try:
         req=urllib.request.Request(p["url"], headers={"User-Agent":"GlobalProjectsQualityAudit/1.0"})
         with urllib.request.build_opener(SameOrigin()).open(req,timeout=15) as r:
-            body=r.read(2*1024*1024)
-            q=Page()
-            q.feed(body.decode("utf-8",errors="replace"))
-            row.update(http_status=r.status,homepage_accessible=r.status==200 and q.has_title,language_links_observed=len(q.langs.intersection(REG["locales"])),language_menu_marker_observed=q.lang_menu_marker,noindex=q.noindex or "noindex" in r.headers.get("X-Robots-Tag","").lower(),https=True)
+            row["http_status"]=r.status
+            body=r.read(MAX_HTML_BYTES+1)
+            row.update(inspect_response(p["url"],r.geturl(),r.status,r.headers.get("Content-Type",""),body,r.headers.get("X-Robots-Tag","")))
     except Exception as e:
         row["error"]=str(e)[:200]
     return row
 
 if __name__=="__main__":
     validate()
+    response_tests()
     if "--live" not in sys.argv:
         print("Registry and parser checks passed; no live checks performed.")
         sys.exit(0)
