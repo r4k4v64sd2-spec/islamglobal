@@ -62,7 +62,19 @@ jobs:
       - name: Install pinned browser and accessibility tools
         run: |
           npm install --no-save --ignore-scripts --package-lock=false playwright@1.59.1 axe-core@4.10.3
-          npx playwright install --with-deps chromium webkit
+          # Use the existing hosted-runner system libraries; do not retry the blocked apt repository.
+          npx playwright install chromium webkit
+          node --input-type=module <<'JS'
+          import {chromium, webkit} from 'playwright';
+          for (const engine of [chromium, webkit]) {
+            const browser = await engine.launch({headless:true});
+            try {
+              const page = await browser.newPage();
+              await page.setContent('<title>browser smoke</title>');
+              if (await page.title() !== 'browser smoke') throw Error('Browser smoke failed');
+            } finally { await browser.close(); }
+          }
+          JS
       - name: Test assembled language guides and Quran index in real browsers
         run: |
           set -eu

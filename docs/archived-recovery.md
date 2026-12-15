@@ -17,3 +17,8 @@ Run 48360533392 passed five unit tests and preserved 31 rejected guide byte stre
 ## Isolated assembly from verified recovery artifact
 
 Run 48361065938 produced 31 static review candidates and nine accepted assets; eight unit tests passed, but original active-source acceptance stayed failed as designed. Artifact 16310899713 is now reused instead of repeating network recovery. The workflow checks its exact run/head and artifact identity, recomputes hashes, replays each guide transformation, refuses source collisions and runs existing language/RTL/asset parity and strict dependency checks against an isolated candidate. The candidate itself is not deployed or uploaded; only its audit is retained. The previous recovery command remains available for explicit manual execution. Expired or inaccessible artifacts fail closed. No religious review or publication is implied by a passing assembly.
+
+
+## Hosted runner browser prerequisite check
+
+Run 49587870062 failed at apt metadata retrieval (Microsoft package repository returned HTTP 403); assembly and locale parity had already passed. The review job now uses the runner's existing system libraries and installs the same pinned Playwright browser binaries without an unrelated apt update. Both Chromium and WebKit must actually launch and load a test page before the unchanged assembled-browser checks. Missing libraries or failed launch fail the job; no repository authentication, signature checks, browser assertions, artifact integrity or release gates are disabled. This is a candidate fix pending exact-head CI; it does not authorize deployment.
