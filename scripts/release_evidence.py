@@ -188,8 +188,8 @@ def validate(q,catalog,curriculum):
     modules=[m["id"] for m in q["common_modules"]]
     check(len(modules)==len(set(modules)) and len(modules)>=50,"Common module inventory incomplete")
     check({f"CM-{i:02d}" for i in range(1,51)}<=set(modules),"Original common module IDs missing")
-    check(set(modules)=={f"CM-{i:02d}" for i in range(1,51)},"Unauthorized common module IDs")
     check(not set(modules)&set(ids),"Task and common module IDs overlap")
+    check(set(modules)=={f"CM-{i:02d}" for i in range(1,51)},"Unauthorized common module IDs")
     amap={a["id"]:a for a in assets}
     for p in profiles:
         a=amap[p["profile"]]
