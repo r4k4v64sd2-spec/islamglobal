@@ -71,7 +71,26 @@ def validate(q,catalog,curriculum):
     check({"open","ready","in_progress","blocked","review","verified","done"}<=states,"Required workflow states missing")
     for group,parent in (("islam_areas","GW-010"),("vaulta_modules","GW-020"),("crypto_profiles","GW-030")):
         check(all(t.get("parent")==parent for t in q[group]),group+": incorrect parent")
+    # Baseline prerequisite gates cannot be removed to manufacture completion.
+    required_dependencies = {
+        "GW-010": {"GW-004"}, "GW-011": {"GW-004"},
+        "GW-020": {"GW-002"}, "GW-030": {"GW-003", "GW-004"},
+        "GW-031": {"GW-001", "GW-003"}, "GW-032": {"GW-003", "GW-004"},
+        "GW-040": {"GW-004"}, "GW-041": {"GW-003", "GW-004"},
+        "GW-050": {"GW-004", "GW-031", "GW-040"},
+    }
+    for group, required in (("islam_areas", {"GW-004"}),
+                            ("vaulta_modules", {"GW-002"}),
+                            ("crypto_profiles", {"GW-003", "GW-004"})):
+        for task in q[group]:
+            required_dependencies[task["id"]] = required
     for t in tasks:
+        dependencies = t.get("depends_on", [])
+        check(isinstance(dependencies, list) and all(text(v) for v in dependencies),
+              t["id"]+": invalid dependency list")
+        check(len(dependencies)==len(set(dependencies)),t["id"]+": duplicate dependency")
+        check(required_dependencies.get(t["id"],set())<=set(dependencies),
+              t["id"]+": required dependency missing")
         check(t["status"] in states,t["id"]+": invalid status")
         check(t["priority"] in {"P0","P1","P2","P3"},t["id"]+": invalid priority")
         check(all(d in byid and d!=t["id"] for d in t.get("depends_on",[])),t["id"]+": missing or self dependency")
@@ -85,7 +104,9 @@ def validate(q,catalog,curriculum):
             check(all(text(r.get(k)) for k in ("scope","reviewer","review_date","test_summary","rollback_note")),t["id"]+": missing completion record")
             check(all(https(r.get(k)) for k in ("source_url","change_url","test_url")),t["id"]+": missing evidence links")
             try:
-                date.fromisoformat(r["review_date"])
+                review_date=date.fromisoformat(r["review_date"]) 
+                check(review_date.isoformat()==r["review_date"] and review_date<=date.today(),
+                      t["id"]+": invalid review date")
             except (KeyError,ValueError,TypeError):
                 raise ValueError(t["id"]+": invalid review date")
             check(r.get("production_status") in {"verified","not_applicable"},t["id"]+": production status missing")

@@ -22,6 +22,39 @@ class GateTests(unittest.TestCase):
     def test_unproven_done(self):
         self.q["crypto_profiles"][0]["status"]="done"
         with self.assertRaisesRegex(ValueError,"completion record"): self.run_gate()
+    def test_required_epic_dependency_cannot_be_removed(self):
+        task=next(t for t in self.q["epics"] if t["id"]=="GW-050")
+        task["depends_on"].remove("GW-040")
+        with self.assertRaisesRegex(ValueError,"GW-050: required dependency missing"): self.run_gate()
+    def test_required_child_dependencies_cannot_be_removed(self):
+        for group in ("islam_areas","vaulta_modules","crypto_profiles"):
+            with self.subTest(group=group):
+                original=self.q[group][0]["depends_on"]
+                self.q[group][0]["depends_on"]=[]
+                try:
+                    with self.assertRaisesRegex(ValueError,"required dependency missing"): self.run_gate()
+                finally:
+                    self.q[group][0]["depends_on"]=original
+    def test_duplicate_dependency(self):
+        task=self.q["islam_areas"][0]
+        task["depends_on"].append("GW-004")
+        with self.assertRaisesRegex(ValueError,"duplicate dependency"): self.run_gate()
+    def test_invalid_dependency_list(self):
+        self.q["islam_areas"][0]["depends_on"]="GW-004"
+        with self.assertRaisesRegex(ValueError,"invalid dependency list"): self.run_gate()
+    def test_future_review_date_rejected(self):
+        from datetime import date, timedelta
+        task=next(t for t in self.q["epics"] if t["id"]=="GW-004")
+        task["status"]="done"
+        task["completion"]={
+            "scope":"test fixture", "reviewer":"test fixture",
+            "review_date":(date.today()+timedelta(days=1)).isoformat(),
+            "test_summary":"fixture", "rollback_note":"fixture",
+            "source_url":"https://example.org/source", "change_url":"https://example.org/change",
+            "test_url":"https://example.org/test", "production_status":"not_applicable",
+            "production_explanation":"fixture"
+        }
+        with self.assertRaisesRegex(ValueError,"invalid review date"): self.run_gate()
     def test_missing_module(self):
         self.q["crypto_profiles"][0]["required_module_ids"].pop()
         with self.assertRaisesRegex(ValueError,"module coverage"): self.run_gate()

@@ -7,3 +7,5 @@ For each closed task record completion.scope, source_url, change_url, test_url, 
 Run python3 scripts/release_evidence.py and python3 -m unittest discover -s scripts -p test_release_evidence.py. Keep all sensitive content unreviewed until actual qualified review. Existing site, free quotas and rollback are preserved.
 
 The gate also checks required workflow states, exact curriculum-area IDs, required child-task parents, combined child/dependency deadlocks, nonempty topic inventories, and syntactically valid HTTPS evidence links without credentials. URL syntax does not establish the truth, accessibility or authorization of evidence.
+
+Baseline prerequisites for all 257 original task records are enforced; adding prerequisites is allowed, removing mandatory ones is rejected. Dependency lists must be unique arrays of nonblank IDs. Review dates must be canonical YYYY-MM-DD and cannot be in the future. These remain structural checks and cannot authenticate a review.
