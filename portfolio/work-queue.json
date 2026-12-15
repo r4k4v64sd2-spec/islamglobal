@@ -814,6 +814,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49654979328/artifacts/16933618152",
           "commit": "847364689ffff18326f96fd311f929c8ab8761f62a923ec5de0efa219454f6b1",
           "detail": "Downloaded and visually inspected the twelve PNGs from previous exact revision 0cf6520c643950a16d38e060f6c793daddf12803c32d9cf3d7dd8a7f8e6343b7, artifact 16933618152. Its report.json has 9/9 PASS (1440x900, 768x1024, 360x800; homepage, catalogue, Arabic preview). Screenshot showed mobile catalogue methodology above search taking excessive vertical space. Fixed visible search shortcut, compact disclosure preserving sources and unverified warning, two-column compact metrics, and heading text spacing; authored browser checks of above-fold shortcut, target focus and preserved scope. Source readback verified. New exact-head CI pending: [{\"id\":49656157830,\"status\":\"in_progress\",\"conclusion\":null,\"name\":\"Web operations\"},{\"id\":49656157818,\"status\":\"in_progress\",\"conclusion\":null,\"name\":\"Archived source recovery\"},{\"id\":49656157809,\"status\":\"in_progress\",\"conclusion\":null,\"name\":\"IslamGlobal flagship design checks\"},{\"id\":49656157975,\"status\":\"completed\",\"conclusion\":\"success\",\"name\":\"Global portfolio quality\"}]. No approval of unreviewed translations or production publication."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49656157809",
+          "commit": "847364689ffff18326f96fd311f929c8ab8761f62a923ec5de0efa219454f6b1",
+          "detail": "All four exact-head workflows succeeded. Downloaded artifact 16934768319: inspected all 12 actual PNGs and report.json 9/9 PASS across desktop 1440x900, tablet 768x1024 and mobile 360x800 for home, world catalog and Arabic RTL. Search shortcut now visible in mobile viewport; method disclosure preserves warning and sources; page 2 focus and heading spacing regression passed. This is review build evidence only, not human translation review or production acceptance."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -895,6 +902,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49583793938",
           "commit": "9d422e17efa51ffaa40e6dc2e11e9619d811a6cb5f52e4b146978be80913a775",
           "detail": "PWA preparation inventory now rejects C0/DEL characters, embedded identifier controls and noncanonical raw URL forms. Two new test methods include four URL cases and one identifier case. Exact-head portfolio CI passed. Not native app signing, store approval or PWA production acceptance."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49655503246",
+          "commit": "c9338dce90c361585133ac50e434536fc5aa979c",
+          "detail": "macOS job 152939871775 passed platform build output verification then failed artifact upload with GitHub Actions artifact storage quota. Unsigned iOS build output existence confirmed by runner; retained artifact, signing, device test, store approval and combined CI remain unverified. API and live-rpc passed. No quota bypass, deletion or additional spending. Job statuses: [{\"id\":152939871000,\"name\":\"live-rpc\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":152939871563,\"name\":\"mobile (ubuntu-24.04)\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":152939871653,\"name\":\"api\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":152939871775,\"name\":\"mobile (macos-latest)\",\"status\":\"completed\",\"conclusion\":\"failure\"}]"
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/3"
