@@ -382,6 +382,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "Exact-head quarantined editorial intake validation passed; 139 candidate topic entries and 24 editorial lesson summaries, not approved content. Source relevance, semantic deduplication, rights and expert review pending."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "9a9e89f390cc459f8599bb3ddf16914c07c9ee7edb0d7b53b0b029bc13806086",
+          "detail": "Research search now matches group headings and individual topic text; accessible clear button added; browser regression authored. Exact-head flagship CI not yet confirmed. No production approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/16"
@@ -411,6 +418,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49487963382",
           "commit": "38abba7c7f0b18471a45dc40060c029c32b0facddf5ef53b1e1f466452532898",
           "detail": "Exact-head assembled language-guide and Quran-index browser test step passed; audio logic also passed in flagship workflow 49487963547. Real hosted playback, religious review and licensing remain pending."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "9a9e89f390cc459f8599bb3ddf16914c07c9ee7edb0d7b53b0b029bc13806086",
+          "detail": "Library search includes source hostnames, preserving current reading list and source links; host-filter browser regression authored. Exact-head flagship CI not yet confirmed. No production approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/17"
@@ -974,6 +988,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "b5912e91687d27376853dfc8759cfe308f822c2de3cc6a3049e8eb83db9c64d0",
           "detail": "Qur'an reading-plan UI now preserves malformed stored records, prevents unconfirmed writes, restores prior selections after save failure and shows an accessible storage warning. Browser regression added; exact-head browser CI pending at observation. No religious content changed or deployment."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "9a9e89f390cc459f8599bb3ddf16914c07c9ee7edb0d7b53b0b029bc13806086",
+          "detail": "Verse-navigation preserves previous valid selection in browser history while editing and rejects malformed surah row sets before initializing; back-navigation regression authored. Exact-head flagship CI not yet confirmed. No production approval."
         }
       ]
     },
@@ -9379,8 +9400,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28/portfolio/identity-evidence-v1.json",
+          "commit": "bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28",
+          "detail": "Relevant primary document reviewed. The developer hub distinguishes PYTH governance staking and oracle integrity staking. The Solana mint and live supply require separate verification. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-086",
@@ -9455,8 +9484,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28/portfolio/identity-evidence-v1.json",
+          "commit": "bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28",
+          "detail": "Relevant primary document reviewed. Official Raydium FAQ describes RAY as the protocol SPL token, distinct from SOL and pool LP tokens. Canonical live mint verification and market identity remain pending. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-087",
@@ -9775,8 +9812,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28/portfolio/identity-evidence-v1.json",
+          "commit": "bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28",
+          "detail": "Relevant primary document reviewed. The official contract specification identifies AERO as the protocol ERC-20 token issued by the Minter, distinct from vote-escrow positions. Base contract mapping and live observations remain pending. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-091",
@@ -11495,8 +11540,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28/portfolio/identity-evidence-v1.json",
+          "commit": "bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28",
+          "detail": "Relevant primary document reviewed. LDO is an ERC-20 governance token with historical balance queries, separate from stETH, wstETH and unstETH. Network-specific contracts and market identity remain pending. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-113",
@@ -12051,8 +12104,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28/portfolio/identity-evidence-v1.json",
+          "commit": "bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28",
+          "detail": "Relevant primary document reviewed. Compound V2 documentation distinguishes COMP governance from Governor Bravo, Timelock and market cTokens. Each configured network representation must be verified separately. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-120",
@@ -12439,8 +12500,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28/portfolio/identity-evidence-v1.json",
+          "commit": "bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28",
+          "detail": "Relevant primary document reviewed. OP governance specification documents ERC-20 decimals 18 and address 0x4200000000000000000000000000000000000042. This is a documented specification, not live chain verification. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-125",
@@ -13071,8 +13140,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28/portfolio/identity-evidence-v1.json",
+          "commit": "bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28",
+          "detail": "Relevant primary document reviewed. ENS documentation identifies token.ensdao.eth on Ethereum mainnet as the ENS DAO governance token. Names and token balances are distinct; live contract and market identity remain pending. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-133",
@@ -13839,8 +13916,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28/portfolio/identity-evidence-v1.json",
+          "commit": "bd0c2c9b2fbdd7afee1308ddc2e325634befd1e67bfc52a87fe0844e86cd9d28",
+          "detail": "Relevant primary document reviewed. JTO governs Jito protocol parameters and treasury; it is distinct from JitoSOL liquid staking tokens. Live Solana mint and market identity pending. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-143",
