@@ -24,16 +24,16 @@ def inventory(registry):
         require(isinstance(projects, list), "invalid registry collection")
         for p in projects:
             ident = p["id"]
-            require(isinstance(ident, str) and bool(ident) and ident == ident.strip(),
+            require(isinstance(ident, str) and bool(ident) and not any(c.isspace() or ord(c) < 32 or ord(c) == 127 for c in ident),
                     "invalid project id")
             require(ident not in ids, "duplicate project id")
             url = p["url"]
-            require(isinstance(url, str) and not any(c.isspace() for c in url)
+            require(isinstance(url, str) and not any(c.isspace() or ord(c) < 32 or ord(c) == 127 for c in url)
                     and not any(c in url for c in ("%", chr(92), "?", "#")),
                     "unsafe URL")
             u = urlsplit(url)
             require(u.scheme == "https" and u.netloc == u.hostname and
-                    bool(u.hostname) and not u.query and not u.fragment,
+                    bool(u.hostname) and not u.query and not u.fragment and url == "https://" + u.hostname + u.path,
                     "noncanonical HTTPS URL")
             if shared:
                 require(all(c not in ident for c in ("/", ".", "%", chr(92), "?", "#"))

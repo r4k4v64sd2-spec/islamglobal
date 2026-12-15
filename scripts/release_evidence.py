@@ -67,8 +67,11 @@ def validate(q,catalog,curriculum):
         missing=required-{t["id"] for t in q[group]}
         check(not missing,group+": original task IDs missing: "+", ".join(sorted(missing)))
     byid={t["id"]:t for t in tasks}
-    states=set(q["workflow"]["states"])
-    check({"open","ready","in_progress","blocked","review","verified","done"}<=states,"Required workflow states missing")
+    raw_states=q["workflow"]["states"]
+    allowed_states={"open","ready","in_progress","blocked","review","verified","done"}
+    check(isinstance(raw_states,list) and all(isinstance(s,str) for s in raw_states),"Invalid workflow states")
+    states=set(raw_states)
+    check(states==allowed_states and len(raw_states)==len(states),"Invalid workflow states: missing, unknown or duplicate state")
     for group,parent in (("islam_areas","GW-010"),("vaulta_modules","GW-020"),("crypto_profiles","GW-030")):
         check(all(t.get("parent")==parent for t in q[group]),group+": incorrect parent")
     # Baseline prerequisite gates cannot be removed to manufacture completion.

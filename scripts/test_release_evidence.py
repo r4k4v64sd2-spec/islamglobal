@@ -74,6 +74,16 @@ class GateTests(unittest.TestCase):
     def test_missing_required_state(self):
         self.q["workflow"]["states"].remove("done")
         with self.assertRaisesRegex(ValueError,"workflow states"): self.run_gate()
+    def test_unknown_workflow_state_rejected(self):
+        self.q["workflow"]["states"].append("unrecognized")
+        self.q["crypto_profiles"][0]["status"]="unrecognized"
+        with self.assertRaisesRegex(ValueError,"workflow states"): self.run_gate()
+    def test_duplicate_workflow_state_rejected(self):
+        self.q["workflow"]["states"].append("open")
+        with self.assertRaisesRegex(ValueError,"workflow states"): self.run_gate()
+    def test_invalid_workflow_state_type(self):
+        self.q["workflow"]["states"].append({})
+        with self.assertRaisesRegex(ValueError,"workflow states"): self.run_gate()
     def test_wrong_profile_parent(self):
         self.q["crypto_profiles"][0]["parent"]="GW-010"
         with self.assertRaisesRegex(ValueError,"incorrect parent"): self.run_gate()

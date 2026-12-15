@@ -56,6 +56,24 @@ class ReadinessTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     inventory(reg)
 
+    def test_control_characters_and_noncanonical_urls(self):
+        for prefix in ("\x00", "\x1f", "\x7f"):
+            with self.subTest(prefix=prefix):
+                reg = copy.deepcopy(self.reg)
+                reg["projects"][0]["url"] = prefix + reg["projects"][0]["url"]
+                with self.assertRaisesRegex(ValueError, "unsafe URL"):
+                    inventory(reg)
+        reg = copy.deepcopy(self.reg)
+        reg["projects"][0]["url"] = "HTTPS://islamglobal.pages.dev/"
+        with self.assertRaisesRegex(ValueError, "noncanonical HTTPS URL"):
+            inventory(reg)
+
+    def test_embedded_control_in_shared_id(self):
+        p = self.reg["shared_profiles"][0]
+        p.update(id="bad\x00id", url="https://global-research.kmh-intelligence.workers.dev/s/bad\x00id/")
+        with self.assertRaisesRegex(ValueError, "invalid project id"):
+            inventory(self.reg)
+
     def test_unknown_platform(self):
         self.reg["projects"][0]["platform"] = "unknown"
         with self.assertRaisesRegex(ValueError, "unknown platform"):
