@@ -304,3 +304,29 @@ assert all(x['original_file_verified'] is None for x in foundation['books']['rec
 assert all(x['url'] in faith_page.links for x in foundation['books']['historical_references'])
 assert '/iman-islam.html' in h.links and 'foundation-groups' in (site/'home-v4.css').read_text(encoding='utf-8')
 print('Faith foundation: 11 planned learning paths, 25 named prophet files and book provenance requirements; no scholarly or full-content approval.')
+
+# 2027 scope: refinements of existing queue; not extra completed jobs.
+future=json.loads((site.parent/'portfolio/islamglobal-2027-features.json').read_text(encoding='utf-8'))
+features=future['features']
+assert len(future['centers'])==15 and len(features)==105
+assert [r['id'] for r in features]==[f'IG27-{i:03d}' for i in range(1,106)]
+assert len({r['title'] for r in features})==105
+old={r['id']:r for r in exp['areas']}
+road=(site/'roadmap-2027.html').read_text(encoding='utf-8')
+rp=Page(road)
+assert 'noindex,nofollow' in road and not rp.forms and '<script' not in road
+assert '/roadmap-2027.html' in Page((site/'gelistirme.html').read_text(encoding='utf-8')).links
+for r in features:
+    assert r['id'] in rp.ids and r['parent']==old[r['expansion']]['parent'] and r['parent'] in queue_ids
+    assert r['area_tasks']==old[r['expansion']]['area_tasks'] and r['acceptance']
+    assert r['status']=='planned_review' and all(r[k] is None for k in ('implementation_verified','expert_review','license_review','production_verified'))
+for center in future['centers']:
+    assert sum(r['center']==center['id'] for r in features)==7
+media=future['media_exception']
+v=(site/'videolar.html').read_text(encoding='utf-8')
+vp=Page(v)
+assert media['parent']=='GW-011' and media['production_verified'] is None
+assert 'elfabex' in vp.ids and 'noindex,follow' in v and '<iframe' not in v and '<audio' not in v
+assert all(c['url'] in vp.links for c in media['channels'])
+assert 'UCBswj54kWtaTec4j7rqL5BQ' in v and 'UCrVP5ajXdOU-NuQbBpKJDsA' in v
+print('2027: 105 mapped acceptance subitems; two external media links, no embedded playback, no production claim.')
