@@ -240,3 +240,16 @@ assert all(p['topic_id'] in real_topics and p['status']=='unverified_proposal' a
 assert 'noindex,nofollow' in review_html and not (site/'ilm-mar-console.html').exists()
 assert not re.search(r'<script[^>]+src=|<link[^>]+href=|AudioContext|localStorage',review_html,re.I)
 print('ILM/MAR review console: real 44/418 inventory, 30 original starters, 335 unassigned days, 13 unverified proposals, no approval claims.')
+
+# Vesvese research guide: preserve original topics; sources and review boundaries.
+vesvese=(site/'vesvese.html').read_text(encoding='utf-8')
+assert 'noindex,nofollow' in vesvese
+for marker in ('vesvese-kaynak','vesvese-genisletme','vesvese-yardim'):
+    assert marker in Page(vesvese).ids
+for link in ('https://quran.com/114','https://sunnah.com/bukhari/83/42','https://iocdf.org/faith-ocd/living-with-ocd-religious-traditions/islam-and-ocd/','https://www.nice.org.uk/guidance/cg31/chapter/Recommendations','/akademi#a19','/akademi#a28','/world-languages'):
+    assert link in Page(vesvese).links
+assert len(re.findall(r'<li>',re.search(r'<h2>Alt başlıklar</h2><ul>(.*?)</ul>',vesvese).group(1)))==20
+assert len(re.findall(r'<li>',re.search(r'<ul id="vesvese-extra-topics">(.*?)</ul>',vesvese).group(1)))==10
+assert 'uzman onayı beklenir' in vesvese and 'kişiye özel fetva veya tanı testi sunmaz' in vesvese
+assert not Page(vesvese).forms and '<script' not in vesvese
+print('Vesvese review guide: 20 existing and 10 proposed topics, source links and no personal data form; no clinical or scholarly certification.')
