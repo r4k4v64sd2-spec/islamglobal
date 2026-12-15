@@ -151,6 +151,142 @@ const navigationDrafts={
     "Akademi",
     "Källor",
     "Översättningsutkast — väntar på granskning"
+  ],
+  "af": [
+    "Tuisblad",
+    "Koran",
+    "Luister",
+    "Akademie",
+    "Bronne",
+    "Vertaalontwerp — wag op hersiening"
+  ],
+  "be": [
+    "Галоўная старонка",
+    "Каран",
+    "Слухаць",
+    "Акадэмія",
+    "Крыніцы",
+    "Чарнавы пераклад — чакае праверкі"
+  ],
+  "bs": [
+    "Početna stranica",
+    "Kur'an",
+    "Slušanje",
+    "Akademija",
+    "Izvori",
+    "Nacrt prijevoda — čeka pregled"
+  ],
+  "cy": [
+    "Hafan",
+    "Y Coran",
+    "Gwrando",
+    "Academi",
+    "Ffynonellau",
+    "Drafft cyfieithu — yn aros am adolygiad"
+  ],
+  "eu": [
+    "Hasiera",
+    "Korana",
+    "Entzun",
+    "Akademia",
+    "Iturriak",
+    "Itzulpen-zirriborroa — berrikuspenaren zain"
+  ],
+  "ga": [
+    "Baile",
+    "An Córán",
+    "Éist",
+    "Acadamh",
+    "Foinsí",
+    "Dréacht aistriúcháin — ag feitheamh le hathbhreithniú"
+  ],
+  "gl": [
+    "Inicio",
+    "Corán",
+    "Escoitar",
+    "Academia",
+    "Fontes",
+    "Borrador de tradución — pendente de revisión"
+  ],
+  "he": [
+    "דף הבית",
+    "הקוראן",
+    "האזנה",
+    "אקדמיה",
+    "מקורות",
+    "טיוטת תרגום — ממתינה לבדיקה"
+  ],
+  "hy": [
+    "Գլխավոր էջ",
+    "Ղուրան",
+    "Լսել",
+    "Ակադեմիա",
+    "Աղբյուրներ",
+    "Թարգմանության սևագիր — սպասում է ստուգման"
+  ],
+  "is": [
+    "Forsíða",
+    "Kóraninn",
+    "Hlusta",
+    "Akademía",
+    "Heimildir",
+    "Þýðingardrög — bíða yfirferðar"
+  ],
+  "ka": [
+    "მთავარი გვერდი",
+    "ყურანი",
+    "მოსმენა",
+    "აკადემია",
+    "წყაროები",
+    "თარგმანის მონახაზი — ელოდება შემოწმებას"
+  ],
+  "kk": [
+    "Басты бет",
+    "Құран",
+    "Тыңдау",
+    "Академия",
+    "Дереккөздер",
+    "Аударма нобайы — тексеруді күтуде"
+  ],
+  "mk": [
+    "Почетна страница",
+    "Куран",
+    "Слушање",
+    "Академија",
+    "Извори",
+    "Нацрт-превод — чека проверка"
+  ],
+  "mt": [
+    "Paġna ewlenija",
+    "Il-Koran",
+    "Isma’",
+    "Akkademja",
+    "Sorsi",
+    "Abbozz ta’ traduzzjoni — qed jistenna reviżjoni"
+  ],
+  "no": [
+    "Forside",
+    "Koranen",
+    "Lytt",
+    "Akademi",
+    "Kilder",
+    "Oversettelsesutkast — venter på gjennomgang"
+  ],
+  "sr": [
+    "Почетна страница",
+    "Куран",
+    "Слушање",
+    "Академија",
+    "Извори",
+    "Нацрт превода — чека проверу"
+  ],
+  "sq": [
+    "Faqja kryesore",
+    "Kurani",
+    "Dëgjo",
+    "Akademia",
+    "Burimet",
+    "Draft i përkthimit — në pritje të rishikimit"
   ]
 };
 // NAV-DRAFTS-END
@@ -161,6 +297,7 @@ fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog 
  $('world-total').textContent=String(rows.length);
  $('world-distinct').textContent=String(new Set(d.rows.map(r=>r.iso6393)).size);
  $('world-guides').textContent=String(d.rows.filter(r=>r.existingGuide).length);
+ $('world-drafts').textContent=String(targets.filter(r=>!r.existingGuide&&Object.hasOwn(navigationDrafts,r.tag)).length);
  let page=0;const size=50;
  function render(){
   const terms=norm(q.value).trim().split(/\s+/).filter(Boolean);

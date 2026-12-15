@@ -88,6 +88,15 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('#world-guide').selectOption('pending');
    assert.equal(await tab.locator('#world-results li a').count(),0);
    await tab.locator('#world-clear').click();
+   assert.equal(await tab.locator('#world-drafts').textContent(),'33');
+   await tab.locator('#world-query').fill('Hebrew');
+   const draft=tab.locator('#world-results li details.world-nav-draft');
+   assert.equal(await draft.count(),1);
+   await draft.locator('summary').click();
+   assert.equal(await draft.evaluate(e=>e.open),true);
+   assert.equal(await draft.locator('p[lang="he"][dir="rtl"]').count(),2);
+   assert.equal(await draft.locator('a').count(),0);
+   await tab.locator('#world-clear').click();
    await tab.locator('#world-query').fill('nonexistent-language-test-123');
    assert.equal(await tab.locator('#world-results li').count(),0);
    assert(await tab.locator('#world-next').isDisabled());

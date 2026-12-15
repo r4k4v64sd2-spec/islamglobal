@@ -36,7 +36,7 @@ console.log('181-target canonical locale, script and direction checks passed; fu
 
 const draftSource=browserSource.split('// NAV-DRAFTS-BEGIN')[1].split('// NAV-DRAFTS-END')[0];
 const drafts=runInNewContext(draftSource+'\nnavigationDrafts');
-assert.equal(Object.keys(drafts).length,16);
+assert.equal(Object.keys(drafts).length,33);
 for(const [tag,labels] of Object.entries(drafts)){const target=d.rows.find(x=>x.tag===tag);assert.ok(target&&!target.existingGuide&&target.translationStatus==='not_verified');assert.equal(labels.length,6);assert.ok(labels.every(x=>typeof x==='string'&&x.trim()));assert.equal(new Set(labels.slice(0,5)).size,5);}
 assert.ok(browserSource.includes('UI text only; not a new route or religious translation.'));
-console.log('16 new draft navigation label sets; no translation or publishing gate promoted.');
+console.log('33 draft navigation label sets; no translation or publishing gate promoted.');
