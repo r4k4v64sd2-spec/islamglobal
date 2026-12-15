@@ -2422,25 +2422,27 @@
       "id": "fetglobal",
       "market_id_candidate": "fetch-ai",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The current alliance about page identifies FET as its unified token and names Fetch.ai, SingularityNET and CUDOS. Earlier 2024 merger announcements included Ocean and proposed a ticker change; those historical plans do not establish current implementation.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://superintelligence.io/about/",
+        "https://docs.superintelligence.io/artificial-superintelligence-alliance/archive/asi-alliance-token-merger-phase-1-complete-begins-integration-phase"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "bttglobal",
@@ -2839,9 +2841,12 @@
       "id": "telglobal",
       "market_id_candidate": "telcoin-2",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Network documentation distinguishes native TEL gas from Ethereum ERC-20 TEL and wrapped TEL. The official roadmap still describes mainnet release work as in progress; do not infer live mainnet availability.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.telcoin.network/architecture/native-token.html",
+        "https://telcoin.network/roadmap/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2850,16 +2855,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "pendleglobal",
@@ -3265,25 +3269,26 @@
       "id": "flokiglobal",
       "market_id_candidate": "floki",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The draft project whitepaper describes FLOKI representations on Ethereum and BNB Smart Chain and a 1:1 exchange-mediated transfer model. Current contracts, bridge availability and cross-chain supply remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.floki.com/floki-whitepaper/tokenomics/multi-chain-protocol"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "jasmyglobal",
@@ -3702,9 +3707,11 @@
       "id": "xcnglobal",
       "market_id_candidate": "chain-2",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Onyx documentation identifies XCN as the ecosystem utility and governance token and native gas asset for its ledger. Actual chain identity, deployed contracts and supply remain unverified.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.onyx.org/onyxcoin/about-xcn"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -3712,16 +3719,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "sglobal",
