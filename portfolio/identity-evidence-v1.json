@@ -1582,9 +1582,11 @@
       "id": "zroglobal",
       "market_id_candidate": "layerzero",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "The Foundation describes ZRO as a fee token for LayerZero and fee/staking asset for Zero. Configured multi-network addresses, actual implementation and market mapping remain unverified. Official indexed excerpt inspected; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://www.layerzero.foundation/zro"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -1595,7 +1597,7 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1631,9 +1633,11 @@
       "id": "arbglobal",
       "market_id_candidate": "arbitrum",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "ARB is an ERC-20 governance token minted on Arbitrum One. The conceptual overview is public preview; Ethereum bridge representation and exact configured addresses still require verification.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.arbitrum.foundation/concepts/arb-token"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "arbitrum-one",
@@ -1641,24 +1645,25 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "polglobal",
       "market_id_candidate": "polygon-ecosystem-token",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Polygon describes POL as the successor to MATIC and the native gas and staking asset of Polygon PoS. Native and Ethereum representations remain separately scoped. Official indexed excerpt inspected; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://polygon.technology/blog/matic-to-pol-migration-is-now-live-everything-you-need-to-know"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -1666,7 +1671,7 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1681,16 +1686,18 @@
       "id": "jupglobal",
       "market_id_candidate": "jupiter-exchange-solana",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Jupiter's official governance portal describes JUP held in its governance contract. Solana mint, rights, and market identifier still require independent verification. Official indexed excerpt inspected; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://vote.jup.ag/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1753,14 +1760,16 @@
       "id": "kasglobal",
       "market_id_candidate": "kaspa",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Official indexed documentation describes Kaspa as a proof-of-work blockDAG; native KAS identity and live network remain independently unverified. Direct page open unavailable; indexed excerpt only. Official indexed excerpt inspected; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://www.kaspa.org/lore"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1798,9 +1807,11 @@
       "id": "renderglobal",
       "market_id_candidate": "render-token",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Official indexed documentation distinguishes legacy Ethereum RNDR from upgraded Solana SPL RENDER. Do not aggregate these as interchangeable observed supplies. Direct page open unavailable; indexed excerpt only. Official indexed excerpt inspected; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://know.rendernetwork.com/basics/the-render-spl-token"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -1808,7 +1819,7 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1823,14 +1834,16 @@
       "id": "atomglobal",
       "market_id_candidate": "cosmos",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Interchain Developer Academy identifies ATOM as the Cosmos Hub native token used for transactions and consensus participation, not a universal token for all Cosmos SDK chains. Official indexed excerpt inspected; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://ida.interchain.io/academy/1-what-is-cosmos/4-atom-staking"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1844,9 +1857,11 @@
       "id": "injglobal",
       "market_id_candidate": "injective-protocol",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Injective identifies INJ as its native token. Configured Ethereum and Solana representations and bridge identity require separate address verification. Official indexed excerpt inspected; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://injective.com/inj"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -1854,7 +1869,7 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -1911,14 +1926,16 @@
       "id": "stxglobal",
       "market_id_candidate": "blockstack",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Official indexed documentation describes STX as the Stacks layer native asset used in its PoX consensus incentive system. Native chain identity still needs independent verification; direct page open was unavailable, so source review is indexed excerpt only. Official indexed excerpt inspected; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://docs.stacks.co/learn/stacks-101/what-is-stacks"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -2074,9 +2091,11 @@
       "id": "eurcglobal",
       "market_id_candidate": "euro-coin",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Circle identifies EURC as its euro-denominated stablecoin issued by Circle Internet Financial Europe SAS. Independent reserves, redemption and chain-specific contract matching remain pending. Official indexed excerpt inspected; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://www.circle.com/eurc"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2086,7 +2105,7 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
@@ -2101,14 +2120,16 @@
       "id": "flrglobal",
       "market_id_candidate": "flare-networks",
       "market_id_verified": false,
-      "identity_statement": null,
+      "identity_statement": "Flare Developer Hub identifies FLR as the native Flare network token. Do not conflate it with wrapped FLR or an ERC-20 contract. Official indexed excerpt inspected; full-document review remains pending.",
       "primary_source_review": "pending",
-      "sources": [],
+      "sources": [
+        "https://dev.flare.network/support/flr"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-15",
       "unverified_data": true,
       "verification_gaps": [
         "primary_document_review_pending",
