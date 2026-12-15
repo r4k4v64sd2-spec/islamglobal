@@ -71,6 +71,8 @@ on:
       - 'scripts/audit_external_zip.py'
       - 'scripts/test_audit_external_zip.py'
       - 'scripts/check_browser.mjs'
+      - 'scripts/check_visual_evidence.mjs'
+      - 'site/world-languages.css'
       - 'scripts/serve.py'
       - 'scripts/test_serve.py'
       - 'scripts/check_read_jump.mjs'
@@ -148,11 +150,20 @@ jobs:
           server=$!
           trap 'kill "$server" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/check_visual_evidence.mjs
           node scripts/check_http_routes.mjs http://127.0.0.1:8000
           node scripts/check_browser.mjs
           node scripts/check_task_console_browser.mjs
           node scripts/check_progress_browser.mjs
           node scripts/check_read_jump.mjs
+      - name: Upload viewport screenshots and computed layout evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: islamglobal-visual-${{ github.event.pull_request.head.sha || github.sha }}
+          path: visual-evidence/
+          if-no-files-found: warn
+          retention-days: 3
       - name: Package exact tested static site
         run: |
           set -eu

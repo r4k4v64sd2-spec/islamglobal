@@ -954,6 +954,7 @@ fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog 
  q.addEventListener('input',()=>{page=0;render()});
  [type,guide].forEach(el=>el.addEventListener('change',()=>{page=0;render()}));
  clear.addEventListener('click',()=>{q.value='';type.value='all';guide.value='all';page=0;render();q.focus();});
- prev.addEventListener('click',()=>{page--;render()});next.addEventListener('click',()=>{page++;render()});render();
+ function turnPage(delta){page+=delta;render();list.focus();list.scrollIntoView({block:'start',behavior:'instant'});}
+ prev.addEventListener('click',()=>turnPage(-1));next.addEventListener('click',()=>turnPage(1));render();
 }).catch(()=>{status.textContent='Katalog yüklenemedi. JSON bağlantısını deneyin. / Catalog unavailable. Try the JSON link.'});
 })();

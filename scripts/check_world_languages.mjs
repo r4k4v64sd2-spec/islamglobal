@@ -58,3 +58,7 @@ const searchNorm=runInNewContext(browserSource.split('// SEARCH-NORMALIZER-BEGIN
 for(const [input,expected] of [["İSLÂM","islam"],["Québec","quebec"],["العَرَبِيَّة","العَرَبِيَّة"],["हिन्दी","हिन्दी"],["বাংলা","বাংলা"],["தமிழ்","தமிழ்"],["ภาษาไทย","ภาษาไทย"],["한국어","한국어"]])assert.equal(searchNorm(input),expected.normalize('NFC'));
 assert.notEqual(searchNorm('कल'),searchNorm('काल'));
 console.log('9 multilingual search normalization checks passed.');
+
+for(const id of ['world-query','world-type','world-guide','world-clear','world-prev','world-next'])assert.ok(catalogPage.includes('id="'+id+'" aria-controls="world-results"'));
+assert.ok(catalogPage.includes('id="world-results" class="world-results" tabindex="-1"'));
+assert.ok(browserSource.includes('list.focus();list.scrollIntoView'));
