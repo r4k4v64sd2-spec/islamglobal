@@ -2251,49 +2251,51 @@
       "id": "pythglobal",
       "market_id_candidate": "pyth-network",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The developer hub distinguishes PYTH governance staking and oracle integrity staking. The Solana mint and live supply require separate verification.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.pyth.network/pyth-token"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "rayglobal",
       "market_id_candidate": "raydium",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Official Raydium FAQ describes RAY as the protocol SPL token, distinct from SOL and pool LP tokens. Canonical live mint verification and market identity remain pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://github.com/raydium-io/raydium-docs-v1/blob/main/getting-started/faq.mdx"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "aptglobal",
@@ -2367,25 +2369,26 @@
       "id": "aeroglobal",
       "market_id_candidate": "aero",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "The official contract specification identifies AERO as the protocol ERC-20 token issued by the Minter, distinct from vote-escrow positions. Base contract mapping and live observations remain pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://github.com/aerodrome-finance/contracts/blob/main/SPECIFICATION.md"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "base"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "kiteglobal",
@@ -2903,9 +2906,11 @@
       "id": "ldoglobal",
       "market_id_candidate": "lido-dao",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "LDO is an ERC-20 governance token with historical balance queries, separate from stETH, wstETH and unstETH. Network-specific contracts and market identity remain pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.lido.fi/guides/lido-tokens-integration-guide/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -2915,16 +2920,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "runeglobal",
@@ -3071,9 +3075,11 @@
       "id": "compglobal",
       "market_id_candidate": "compound-governance-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Compound V2 documentation distinguishes COMP governance from Governor Bravo, Timelock and market cTokens. Each configured network representation must be verified separately.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.compound.finance/v2/governance/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -3083,16 +3089,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "grtglobal",
@@ -3195,25 +3200,26 @@
       "id": "opglobal",
       "market_id_candidate": "optimism",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "OP governance specification documents ERC-20 decimals 18 and address 0x4200000000000000000000000000000000000042. This is a documented specification, not live chain verification.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://specs.optimism.io/governance/gov-token.html"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "optimistic-ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "zbcnglobal",
@@ -3383,25 +3389,26 @@
       "id": "ensglobal",
       "market_id_candidate": "ethereum-name-service",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "ENS documentation identifies token.ensdao.eth on Ethereum mainnet as the ENS DAO governance token. Names and token balances are distinct; live contract and market identity remain pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://docs.ens.domains/dao/token/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "capglobal",
@@ -3624,25 +3631,26 @@
       "id": "jtoglobal",
       "market_id_candidate": "jito-governance-token",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "JTO governs Jito protocol parameters and treasury; it is distinct from JitoSOL liquid staking tokens. Live Solana mint and market identity pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.jito.network/docs/governance/the-jito-governance-token-jto/"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "solana"
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "tracglobal",

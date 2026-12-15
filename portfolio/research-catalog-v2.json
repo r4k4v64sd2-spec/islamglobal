@@ -1360,7 +1360,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.pyth.network/pyth-token",
       "quality_status": "pending"
     },
     {
@@ -1376,7 +1376,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://github.com/raydium-io/raydium-docs-v1/blob/main/getting-started/faq.mdx",
       "quality_status": "pending"
     },
     {
@@ -1440,7 +1440,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://github.com/aerodrome-finance/contracts/blob/main/SPECIFICATION.md",
       "quality_status": "pending"
     },
     {
@@ -1792,7 +1792,7 @@
         "Piyasa, likidite ve risk",
         "Resmî kaynaklar, tarihsel veri ve doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.lido.fi/guides/lido-tokens-integration-guide/",
       "quality_status": "pending"
     },
     {
@@ -1904,7 +1904,7 @@
         "Resmî geliştirmeler ve güvenlik",
         "Piyasa likiditesi, risk ve kaynak doğrulama"
       ],
-      "official_docs": "https://docs.compound.xyz/",
+      "official_docs": "https://docs.compound.finance/v2/governance/",
       "quality_status": "pending"
     },
     {
@@ -1984,7 +1984,7 @@
         "Resmî geliştirmeler ve güvenlik",
         "Piyasa likiditesi, risk ve kaynak doğrulama"
       ],
-      "official_docs": "https://docs.optimism.io/",
+      "official_docs": "https://specs.optimism.io/governance/gov-token.html",
       "quality_status": "pending"
     },
     {
@@ -2112,7 +2112,7 @@
         "Resmî geliştirmeler ve güvenlik",
         "Piyasa likiditesi, risk ve kaynak doğrulama"
       ],
-      "official_docs": "https://docs.ens.domains/",
+      "official_docs": "https://docs.ens.domains/dao/token/",
       "quality_status": "pending"
     },
     {
@@ -2272,7 +2272,7 @@
         "Resmî geliştirmeler ve güvenlik",
         "Piyasa likiditesi, risk ve kaynak doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://www.jito.network/docs/governance/the-jito-governance-token-jto/",
       "quality_status": "pending"
     },
     {
