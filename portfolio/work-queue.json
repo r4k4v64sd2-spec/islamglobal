@@ -355,6 +355,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/638e2af5d50e7b68ec89fc7082cd3e5d577acc021a0e4ddd1b959414346e8552/portfolio/islamglobal-requirement-crosswalk.json",
           "commit": "638e2af5d50e7b68ec89fc7082cd3e5d577acc021a0e4ddd1b959414346e8552",
           "detail": "Accessible historical 100-operation tracker reconciled with canonical 44 area, 30 expansion and 105 feature IDs. Eleven refinements bind details to existing acceptance items, including private management control, hourly freshness, media ordering, optional prayer, six work roles, suggestions and permitted outreach. New CI guard and 8 negative fixtures; no new canonical task, no implementation/approval claim. Exact-head CI observed: [[49621536585,\"in_progress\",null],[49621536563,\"in_progress\",null],[49621536590,\"completed\",\"success\"],[49621536654,\"completed\",\"success\"]]. Complete private conversation history not guaranteed."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/pull/6",
+          "commit": "ebb661389de0c04cf8ede7cdf63c6d5b706578ec",
+          "detail": "DATAGLOBAL planner preserves higher canonical/review urgency; 1 direct source regression passed, source readback verified. No task closure or production approval. Exact-head CI at observation: [{\"id\":49651997123,\"name\":\"DATAGLOBAL verification\",\"status\":\"in_progress\",\"conclusion\":null}]"
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
@@ -709,6 +716,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/43551d46892e3e499ecb4b58ca39ada9c4db6fcd8a4b8408fb01d818f7847ef5/portfolio/islamglobal-topic-locale-index.json",
           "commit": "43551d46892e3e499ecb4b58ca39ada9c4db6fcd8a4b8408fb01d818f7847ef5",
           "detail": "DIL-04: stable 418 topic IDs and 181 target locales independently matched against exact source readback (75658 review-only pairs); generator emits source-title hashes and unknown translation status, null lesson/translation revisions, review and production states. Six negative CI fixtures added; exact-head CI: [[49622306161,\"in_progress\",null],[49622305930,\"in_progress\",null],[49622305986,\"completed\",\"success\"],[49622305851,\"completed\",\"success\"]]. No actual translation, lesson or acceptance claimed. Previous crosswalk revision 638e2af5d50e7b68ec89fc7082cd3e5d577acc021a0e4ddd1b959414346e8552 four CI workflows passed."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "34d38b8619dae06d97ca6e46c5992a903f1a5df0bdb1326b8d7acc1249f0299d",
+          "detail": "Canonical 181 target catalogue rejects whitespace-only, padded, oversized, C0/C1 and bidi-control display names. 9 direct source validator checks passed in isolated JS execution, including actual 181 rows. No content translation or human review accepted. Exact-head CI at observation: [{\"id\":49652006559,\"name\":\"Archived source recovery\",\"status\":\"queued\",\"conclusion\":null},{\"id\":49652007135,\"name\":\"Web operations\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49652007292,\"name\":\"IslamGlobal flagship design checks\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49652007453,\"name\":\"Global portfolio quality\",\"status\":\"completed\",\"conclusion\":\"success\"}]"
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
