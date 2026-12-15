@@ -146,6 +146,27 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
  });
 
 
+ await check(engine+' reading progress preserves corrupt data and failed writes',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage(),key='islamglobal-quran365-v1';
+   await go(tab,'/365-okuma');
+   await tab.locator('input[data-day="1"]').check();
+   await tab.evaluate(k=>{localStorage.setItem(k,'invalid JSON');window.dispatchEvent(new Event('pageshow'))},key);
+   assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),'invalid JSON');
+   assert(await tab.locator('input[data-day="2"]').isDisabled());
+   assert(await tab.locator('#reading-storage-status').isVisible());
+   await tab.evaluate(k=>{localStorage.setItem(k,'[1]');window.dispatchEvent(new Event('pageshow'))},key);
+   assert(!(await tab.locator('input[data-day="2"]').isDisabled()));
+   await tab.evaluate(()=>{const original=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(k==='islamglobal-quran365-v1')throw new Error('fixture storage denied');return original.call(this,k,v)}});
+   await tab.locator('input[data-day="2"]').click();
+   assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),'[1]');
+   assert(!(await tab.locator('input[data-day="2"]').isChecked()));
+   assert(await tab.locator('#reading-storage-status').isVisible());
+   return {corruptDataPreserved:true,failedWriteRolledBack:true};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' local library list and storage recovery',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{
