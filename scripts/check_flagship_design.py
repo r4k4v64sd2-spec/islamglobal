@@ -246,7 +246,7 @@ vesvese=(site/'vesvese.html').read_text(encoding='utf-8')
 assert 'noindex,nofollow' in vesvese
 for marker in ('vesvese-kaynak','vesvese-genisletme','vesvese-yardim'):
     assert marker in Page(vesvese).ids
-for link in ('https://quran.com/114','https://sunnah.com/bukhari/83/42','https://iocdf.org/faith-ocd/living-with-ocd-religious-traditions/islam-and-ocd/','https://www.nice.org.uk/guidance/cg31/chapter/Recommendations','/akademi#a19','/akademi#a28','/world-languages'):
+for link in ('https://quran.com/114','https://sunnah.com/bukhari:6664','https://iocdf.org/faith-ocd/living-with-ocd-religious-traditions/islam-and-ocd/','https://www.nice.org.uk/guidance/cg31/chapter/Recommendations','/akademi#a19','/akademi#a28','/world-languages'):
     assert link in Page(vesvese).links
 assert len(re.findall(r'<li>',re.search(r'<h2>Alt başlıklar</h2><ul>(.*?)</ul>',vesvese).group(1)))==20
 assert len(re.findall(r'<li>',re.search(r'<ul id="vesvese-extra-topics">(.*?)</ul>',vesvese).group(1)))==10
@@ -265,3 +265,23 @@ assert 'noindex,follow' in lib and 'tam metin dosyaları yerelde bulunmaz' in li
 assert all(url in Page(lib).links for url in ["https://islamansiklopedisi.org.tr/mefatihul-gayb--razi","https://islamansiklopedisi.org.tr/el-muvafakat","https://islamansiklopedisi.org.tr/el-mufredat--ragib","https://islamansiklopedisi.org.tr/kitabut-tevhid--maturidi","https://islamansiklopedisi.org.tr/el-itkan","https://islamansiklopedisi.org.tr/el-ezkar","https://islamansiklopedisi.org.tr/minhacut-talibin","https://islamansiklopedisi.org.tr/el-minhac","https://islamansiklopedisi.org.tr/menazilus-sairin","https://islamansiklopedisi.org.tr/safii","https://islamansiklopedisi.org.tr/ibn-kayyim-el-cevziyye","https://www.loc.gov/item/2021667384/","https://www.loc.gov/item/2021667288/","https://www.loc.gov/item/2015377135/","https://www.loc.gov/item/2014371007/","https://www.loc.gov/item/2016496618/","https://openiti.org/projects/OpenITI%20Corpus.html"])
 assert 'href="/library"' in (site/'alimler.html').read_text(encoding='utf-8')
 print('Library: 44 existing records + 17 discovery references preserved; no local text or redistribution certification.')
+
+# Approved subtask map and noindex review navigation; not a completion claim.
+exp=json.loads((site.parent/'portfolio/islamglobal-expansion-30.json').read_text(encoding='utf-8'))
+queue=json.loads((site.parent/'portfolio/work-queue.json').read_text(encoding='utf-8'))
+queue_ids={x['id'] for x in queue['epics']+queue['islam_areas']}
+assert len(exp['areas'])==30 and [x['id'] for x in exp['areas']]==[f'IGX-{i:02d}' for i in range(1,31)]
+assert len({x['title'] for x in exp['areas']})==30
+exp_html=(site/'expansion.html').read_text(encoding='utf-8'); exp_page=Page(exp_html)
+assert 'noindex,nofollow' in exp_html and not exp_page.forms and '<script' not in exp_html
+assert '/expansion.html' in Page((site/'gelistirme.html').read_text(encoding='utf-8')).links
+for row in exp['areas']:
+    assert row['parent'] in queue_ids and all(a in queue_ids for a in row['area_tasks'])
+    assert row['id'] in exp_page.ids and row['route'] in exp_page.links and row['acceptance']
+    route,_,anchor=row['route'].partition('#'); path=site/route.lstrip('/'); path=path if path.suffix else path.with_suffix('.html')
+    assert path.is_file(), route
+    if anchor: assert anchor in Page(path.read_text(encoding='utf-8')).ids, row['route']
+    assert row['status']=='source_navigation_prepared' and all(row[k] is None for k in ('implementation_verified','expert_review','license_review','production_verified'))
+    assert row['sources'] and all(exp['sources'][key]['url'].startswith('https://') and exp['sources'][key]['url'] in exp_page.links and exp['sources'][key]['redistribution_rights'] is None for key in row['sources'])
+assert len(queue['epics'])+len(queue['islam_areas'])+len(queue['vaulta_modules'])+len(queue['crypto_profiles'])==257
+print('30 approved expansion subareas mapped; source navigation only, no implementation or publication claim.')

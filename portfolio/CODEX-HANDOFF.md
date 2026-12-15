@@ -38,3 +38,6 @@ Inspect current PRs #3/#21/#22/#23 and their acceptance gates. Obtain needed qua
 
 ## IslamGlobal flagship — binding mission
 Read portfolio/ISLAMGLOBAL-MISSION.md before any IslamGlobal change. It defines the permanent goal of one accessible source-backed Islamic knowledge center, source hierarchy, user-submitted information intake, curriculum mapping and review, ongoing audit, and priority. Keep queue evidence and no unreviewed production publication; preserve other projects. This is a mission, not a claim of completeness.
+
+## ISLAMGLOBAL 30-area expansion (2026-12-15)
+Use `portfolio/islamglobal-expansion-30.json` as the approved subtask map under existing queue IDs; do not add duplicate top-level tasks or count source navigation as implementation. Each iteration selects a bounded unblocked acceptance criterion, verifies sources and actual tests, and preserves all existing release gates. `site/expansion.html` is the noindex review source directory. No deployment authorization or scholarly certification follows from this map.
