@@ -7677,8 +7677,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Primary document content reviewed for kasglobal; native identity/denomination evidence recorded. Exact-head source CI not yet verified; independent live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-066",
@@ -7905,8 +7913,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Primary document content reviewed for atomglobal; native identity/denomination evidence recorded. Exact-head source CI not yet verified; independent live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-069",
@@ -8057,8 +8073,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Primary document content reviewed for xdcglobal; native identity/denomination evidence recorded. Exact-head source CI not yet verified; independent live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-071",
@@ -8209,8 +8233,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Indexed primary-source excerpt recorded for stxglobal; direct and alternate full-page access unavailable. Document review remains pending; live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-073",
@@ -8513,8 +8545,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Indexed primary-source excerpt recorded for dashglobal; direct and alternate full-page access unavailable. Document review remains pending; live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-077",
@@ -8832,8 +8872,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Primary document content reviewed for flrglobal; native identity/denomination evidence recorded. Exact-head source CI not yet verified; independent live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-081",
@@ -8984,8 +9032,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Indexed primary-source excerpt recorded for vetglobal; direct and alternate full-page access unavailable. Document review remains pending; live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-083",
@@ -9364,8 +9420,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Primary document content reviewed for aptglobal; native identity/denomination evidence recorded. Exact-head source CI not yet verified; independent live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-088",
@@ -9516,8 +9580,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Primary document content reviewed for tiaglobal; native identity/denomination evidence recorded. Exact-head source CI not yet verified; independent live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-090",
@@ -9896,8 +9968,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Primary document content reviewed for seiglobal; native identity/denomination evidence recorded. Exact-head source CI not yet verified; independent live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-095",
@@ -10504,8 +10584,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479/portfolio/identity-evidence-v1.json",
+          "commit": "5bb6967ce664484a3c8c9f5fabd2f0d694bf7a4d0de9a3e531501fe31bb55479",
+          "detail": "Primary document content reviewed for xtzglobal; native identity/denomination evidence recorded. Exact-head source CI not yet verified; independent live-chain, market identity, review and profile acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-103",
