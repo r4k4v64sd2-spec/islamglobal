@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const html=fs.readFileSync('review/globalwep-task-console.html','utf8');
+const q=JSON.parse(html.match(/<script type="application\/json" id="queue-data">([\s\S]*?)<\/script>/)[1]);
+const src=html.split('/* MODEL-BEGIN */')[1].split('/* MODEL-END */')[0];
+const context=vm.createContext({URL});
+vm.runInContext(src,context);
+const m=context.buildModel(q);
+assert.equal(m.tasks.length,257);assert.equal(m.owners.ChatGPT,135);assert.equal(m.owners.Qwen,122);assert.equal(m.planned,7500);
+assert.equal(m.tasks.filter(t=>t.group==='vaulta_modules').length,50);assert.equal(m.tasks.filter(t=>t.id.startsWith('CM-')).length,0);
+assert.equal(m.byId.get('IG-22').owner,'ChatGPT');assert.equal(m.byId.get('IG-23').owner,'Qwen');assert.equal(m.byId.get('VA-25').owner,'ChatGPT');assert.equal(m.byId.get('VA-26').owner,'Qwen');assert.equal(m.byId.get('CR-075').owner,'ChatGPT');assert.equal(m.byId.get('CR-076').owner,'Qwen');
+for(const group of ['epics','islam_areas','vaulta_modules','crypto_profiles','common_modules']){const c=structuredClone(q);c[group].pop();assert.throws(()=>context.buildModel(c));}
+const bad=structuredClone(q);bad.crypto_profiles[0].required_module_ids[0]='CM-99';assert.throws(()=>context.buildModel(bad));
+assert.equal(context.moduleState({module_evidence:{'CM-01':{status:'verified'}}},'CM-01'),'pending');
+assert.equal(context.moduleState({module_evidence:{'CM-01':{status:'not_applicable',reason:'documented'}}},'CM-01'),'na');
+assert.equal(context.safeUrl('javascript:alert(1)'),null);assert.equal(context.safeUrl('https://user:pass@example.org'),null);
+const revision='fixture',r={queue_blob:revision,task_id:'IG-23',reviewer:'Qwen',verdict:'approve',summary:'fixture',artifact_url:'https://example.org/review'};assert.equal(context.validateReview(r,m,revision).authenticated,false);assert.throws(()=>context.validateReview({...r,queue_blob:'other'},m,revision));assert.throws(()=>context.validateReview({...r,task_id:'CM-01'},m,revision));assert.throws(()=>context.validateReview({...r,artifact_url:'javascript:alert(1)'},m,revision));
+assert.ok(html.includes('connect-src \'none\''));assert.ok(html.includes('noindex,nofollow'));
+console.log('257 tasks, 135/122 allocation, 50 standards, 7500 checks and untrusted review gates passed');
