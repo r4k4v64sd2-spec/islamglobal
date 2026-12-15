@@ -548,6 +548,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "e1c4f11a978726f40e512edcf372640168567113cc2d096095ea863be63871a6",
           "detail": "World language catalog rejects malformed rows, case-insensitive duplicate tags, invalid level, empty name, invalid ISO639-3 shape, unsupported translation status. 181 existing target rows accepted, nine negative direct checks passed. Four additional browser cases authored; exact-head browser CI not yet confirmed. No translation approval or deployment."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "86b8d5a5b1d0f581d5a0d825344e571f2d189fa67f683562985f7a8dd0783bc8",
+          "detail": "Navigation loader now checks all 33 expected unique codes, RTL directions, labels and unapproved review flags before rendering; two malformed-catalog browser fixtures authored. Exact-head flagship CI not yet confirmed. No production approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -853,6 +860,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-01 QT-001–004: 102:5–7 contains ilme'l-yakin and ayne'l-yakin, but not hakka'l-yakin; add 69:51 as a candidate for that expression, preserve its revelation context and seek qualified tafsir review. Bukhari 7405 concerns remembrance and closeness, not a formal three-level taxonomy or fitrah argument. Bukhari 16 supports love and sweetness of faith; 7378 concerns Allah's patience/provision, not a complete method for avoiding anthropomorphism. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "86b8d5a5b1d0f581d5a0d825344e571f2d189fa67f683562985f7a8dd0783bc8",
+          "detail": "Added local text search and clear action for the existing 30 Marifetullah study cards, preserving all content; browser regression authored. Exact-head flagship CI not yet confirmed. No production approval."
         }
       ]
     },
@@ -1010,6 +1024,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-07 QT-025–027: Bukhari 5027 motivates Quran education but does not define madd duration, stop/start rules or transmission status of ten readings. Qualified qira'at references required. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "86b8d5a5b1d0f581d5a0d825344e571f2d189fa67f683562985f7a8dd0783bc8",
+          "detail": "Audio edition restricted to 11 existing documented page options; four injected-option negative regressions authored; no live audio claim. Exact-head flagship CI not yet confirmed. No production approval."
         }
       ]
     },
@@ -1437,6 +1458,13 @@
           "url": "https://sunnah.com/bukhari:2856",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-076, QT-077, QT-078: QT-076–078: Bukhari 2856 concerns exclusive worship, not biographical source chains, editions, manuscript attribution or anonymous authorship; require actual bibliographic/edition evidence. Null ayah is not automatically a defect. References read: https://sunnah.com/bukhari:2856 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "86b8d5a5b1d0f581d5a0d825344e571f2d189fa67f683562985f7a8dd0783bc8",
+          "detail": "Added explicit confirmation before clearing the local library reading list; cancellation preservation regression authored. Exact-head flagship CI not yet confirmed. No production approval."
         }
       ]
     },
@@ -6246,8 +6274,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1/portfolio/identity-evidence-v1.json",
+          "commit": "aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1",
+          "detail": "Partial indexed source evidence only. Indexed issuer report identifies JST as TRON TRC-20 governance and utility token. Direct report and forum unavailable; full review and actual TRON contract verification pending. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-047",
@@ -7097,8 +7133,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1/portfolio/identity-evidence-v1.json",
+          "commit": "aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1",
+          "detail": "Partial indexed source evidence only. Indexed issuer announcement describes NIGHT as native unshielded token generating non-transferable DUST fee resource. Direct blog unavailable; FAQ rendered questions but not relevant answers. Full relevant-document review pending. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-058",
@@ -7249,8 +7293,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1/portfolio/identity-evidence-v1.json",
+          "commit": "aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1",
+          "detail": "Relevant primary document reviewed. KuCoin's 2025 issuer documentation identifies KCS originally issued on Ethereum as ERC-20 and migration of some KCS to KCC as its fuel. Contract mapping, migration balance and live supply not independently verified. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-060",
@@ -8200,8 +8252,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1/portfolio/identity-evidence-v1.json",
+          "commit": "aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1",
+          "detail": "Relevant primary document reviewed. The opened 2023 Pi Network announcement distinguishes native Layer 1 Pi from historical IOUs and derivatives during Enclosed Mainnet. Indexed developer documentation also identifies Pi as native cryptocurrency. Historical distinction only; current Open Network status and market identity independently pending. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-072",
@@ -10103,8 +10163,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1/portfolio/identity-evidence-v1.json",
+          "commit": "aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1",
+          "detail": "Partial indexed source evidence only. Indexed official BSV documentation identifies transaction outputs in satoshis, 100 million satoshis per BSV. Direct transaction document access unavailable; full review and distinct live chain identity pending. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-096",
@@ -10559,8 +10627,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1/portfolio/identity-evidence-v1.json",
+          "commit": "aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1",
+          "detail": "Relevant primary document reviewed. Terra migration guide explicitly distinguishes the original chain Terra Classic and its LUNC from the new Terra chain and LUNA. Historical migration evidence, not proof of current RPC or supply. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-102",
@@ -13991,8 +14067,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1/portfolio/identity-evidence-v1.json",
+          "commit": "aeb310866fba5f47f045e1b2044050524f9c2b829d681ea0e5bed207a434b0d1",
+          "detail": "Partial indexed source evidence only. Indexed Sonic documentation identifies S as native EVM chain fee token and describes FTM-to-S migration. Both direct documentation pages unavailable; full review, live chain identity and migration evidence pending. Structural CI passed. Identity and production acceptance pending."
+        }
+      ]
     },
     {
       "id": "CR-146",
