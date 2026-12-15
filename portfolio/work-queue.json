@@ -376,6 +376,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/pull/6",
           "commit": "ebb661389de0c04cf8ede7cdf63c6d5b706578ec",
           "detail": "DATAGLOBAL planner preserves higher canonical/review urgency; 1 direct source regression passed, source readback verified. No task closure or production approval. Exact-head CI at observation: [{\"id\":49651997123,\"name\":\"DATAGLOBAL verification\",\"status\":\"in_progress\",\"conclusion\":null}]"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/pull/6",
+          "commit": "574f12398da62e6f290366a2e5a5d475663f32ab",
+          "detail": "Authorized scope expansion of DATAGLOBAL ignition to V13.0 OMNI EXECUTION MAX: registered site/repository routing, actual desktop/tablet/mobile visual and interaction inspection, site-specific fixes, test/readback, parallel bounded execution, no duplicated tasks. Existing source, license, qualified review, security, cost, quota and production acceptance gates retained. Ten direct command assertions passed. CI at observation: [{\"id\":49654307327,\"status\":\"in_progress\",\"conclusion\":null}]. This is orchestration code, not evidence that all website defects were repaired."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
@@ -766,6 +773,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "e245c7323cf0327030cfb20b89485f7ea3f111f9d318910973bae64000912c7f",
           "detail": "Ten additional unreviewed locale navigation drafts (hsb, dsb, cv, sah, to, wo, ki, kea, qu, tyv), 60 UI strings, total 109 draft sets. Source-exact catalogue/draft validation passed against 181 target locale entries. No full translation, new localized route or qualified approval. CI at observation: [{\"id\":49653667475,\"name\":\"IslamGlobal flagship design checks\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49653667451,\"name\":\"Archived source recovery\",\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49653667390,\"name\":\"Global portfolio quality\",\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49653667428,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"success\"}]"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/pull/6",
+          "commit": "574f12398da62e6f290366a2e5a5d475663f32ab",
+          "detail": "Authorized scope expansion of DATAGLOBAL ignition to V13.0 OMNI EXECUTION MAX: registered site/repository routing, actual desktop/tablet/mobile visual and interaction inspection, site-specific fixes, test/readback, parallel bounded execution, no duplicated tasks. Existing source, license, qualified review, security, cost, quota and production acceptance gates retained. Ten direct command assertions passed. CI at observation: [{\"id\":49654307327,\"status\":\"in_progress\",\"conclusion\":null}]. This is orchestration code, not evidence that all website defects were repaired."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
