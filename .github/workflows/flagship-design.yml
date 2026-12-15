@@ -60,6 +60,8 @@ on:
       - 'scripts/check_content.py'
       - 'scripts/check_flagship_design.py'
       - 'scripts/check_requirement_crosswalk.py'
+      - 'scripts/check_topic_locale_index.py'
+      - 'portfolio/islamglobal-topic-locale-index.json'
       - 'portfolio/islamglobal-requirement-crosswalk.json'
       - 'portfolio/islamglobal-2027-features.json'
       - 'portfolio/islamglobal-expansion-30.json'
@@ -124,6 +126,7 @@ jobs:
       - run: python3 scripts/check_content.py
       - run: python3 scripts/check_flagship_design.py
       - run: python3 scripts/check_requirement_crosswalk.py
+      - run: python3 scripts/check_topic_locale_index.py
       - run: node scripts/check_task_console.mjs
       - run: node scripts/check_progress.mjs
       - run: node scripts/check_discovery.mjs

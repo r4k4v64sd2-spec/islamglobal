@@ -1047,7 +1047,13 @@
         "GW-040"
       ],
       "baseline_status": "Açık",
-      "acceptance_state": "unverified"
+      "acceptance_state": "unverified",
+      "implementation_note": {
+        "status": "review_only_inventory",
+        "artifact": "portfolio/islamglobal-topic-locale-index.json",
+        "test": "scripts/check_topic_locale_index.py",
+        "scope": "418 baseline topic IDs × 181 target locales. Translation status unknown; title hash is not full lesson hash. Full translation and expert review remain pending."
+      }
     },
     {
       "id": "DIL-05",
