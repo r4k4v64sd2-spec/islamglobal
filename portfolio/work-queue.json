@@ -285,6 +285,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49459558492",
           "commit": "e5d5fec95b956fe79cc7b34c5d34bfcec2ebd5f2307e27fdf103f42b3c4a78cc",
           "detail": "Exact-head portfolio quality workflow passed; structural gate evidence only, no qualified-content review, security certification or production acceptance."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49487963382",
+          "commit": "38abba7c7f0b18471a45dc40060c029c32b0facddf5ef53b1e1f466452532898",
+          "detail": "Exact-head isolated review assembly, dependency/HTTP identity and browser regression steps passed. Production approval, qualified review and live checks remain pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/15",
@@ -340,6 +347,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49459266677",
           "commit": "26e112651887648c9777e9e30561b32b37d4f2b9fa8f6498ef664e3ddf58ee5e",
           "detail": "Current PR #26 portfolio quality CI passed for draft editorial intake; structure tested, item-level scholarly/source/licensing and production acceptance pending."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Exact-head quarantined editorial intake validation passed; 139 candidate topic entries and 24 editorial lesson summaries, not approved content. Source relevance, semantic deduplication, rights and expert review pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/16"
@@ -362,6 +376,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49007230764",
           "commit": "69ba02eaa4bdb5c195a726769cd516044f8579a96d350d3ea8b8445d6debe57e",
           "detail": "Existing GW-040 verified technical artifact documents 33 Quran index routes, 31 guide routes and six HTTP contracts tested in CI; separate Quran/audio/content licensing, playback and production acceptance remain pending."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49487963382",
+          "commit": "38abba7c7f0b18471a45dc40060c029c32b0facddf5ef53b1e1f466452532898",
+          "detail": "Exact-head assembled language-guide and Quran-index browser test step passed; audio logic also passed in flagship workflow 49487963547. Real hosted playback, religious review and licensing remain pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/17"
@@ -485,6 +506,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49471550069",
           "commit": "d7b44d8e68e3ef26f272225774394b448e399dfdecb5ee309e96854838f9946b",
           "detail": "Canonical catalogue readback: 181 locale targets, 167 distinct ISO 639-3 identifiers, 33 existing guide targets, 0 verified catalogue translation records. llms.txt distinguishes target inventory from completed translation. Portfolio quality, Web operations and Archived source recovery CI passed; flagship design workflow not asserted complete; no deployment."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49487963547",
+          "commit": "38abba7c7f0b18471a45dc40060c029c32b0facddf5ef53b1e1f466452532898",
+          "detail": "Exact-head design, task console, progress, discovery, language catalog and browser/accessibility workflow steps passed. This is candidate verification, not completed translations or hosted release."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -508,6 +536,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49471550095",
           "commit": "d7b44d8e68e3ef26f272225774394b448e399dfdecb5ee309e96854838f9946b",
           "detail": "Web operations workflow passed after candidate llms.txt locale-target clarification; this is source/CI progress, not proof of production indexing, licenses or live deployment."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49487963412",
+          "commit": "38abba7c7f0b18471a45dc40060c029c32b0facddf5ef53b1e1f466452532898",
+          "detail": "Exact-head source verification, recovered links/dependencies and monitoring validation passed; production job skipped. No live indexing or deployment claimed."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/21"
@@ -755,6 +790,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49459266677",
           "commit": "26e112651887648c9777e9e30561b32b37d4f2b9fa8f6498ef664e3ddf58ee5e",
           "detail": "Existing Marifetullah editorial intake linked through GW-010; current PR #26 structural CI passed. No completed lesson or qualified review asserted."
+        },
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "4 existing quarantined editorial candidates (QT-001, QT-002, QT-003, QT-004) matched to IG-01; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
         }
       ]
     },
@@ -766,8 +808,16 @@
       ],
       "title": "Tevhid",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "4 existing quarantined editorial candidates (QT-005, QT-006, QT-007, QT-008) matched to IG-02; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        }
+      ]
     },
     {
       "id": "IG-03",
@@ -777,8 +827,16 @@
       ],
       "title": "Akaid ve kelâm",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "4 existing quarantined editorial candidates (QT-009, QT-010, QT-011, QT-012) matched to IG-03; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        }
+      ]
     },
     {
       "id": "IG-04",
@@ -788,8 +846,16 @@
       ],
       "title": "Esmâ-i Hüsnâ",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "4 existing quarantined editorial candidates (QT-013, QT-014, QT-015, QT-016) matched to IG-04; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        }
+      ]
     },
     {
       "id": "IG-05",
@@ -799,8 +865,16 @@
       ],
       "title": "Kur'ân-ı Kerîm",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "4 existing quarantined editorial candidates (QT-017, QT-018, QT-019, QT-020) matched to IG-05; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        }
+      ]
     },
     {
       "id": "IG-06",
@@ -810,8 +884,16 @@
       ],
       "title": "Kur'an ilimleri ve tefsir",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49482116471",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "4 existing quarantined editorial candidates (QT-021, QT-022, QT-023, QT-024) matched to IG-06; structural intake CI passed. No source relevance, content, license or expert acceptance inferred."
+        }
+      ]
     },
     {
       "id": "IG-07",
