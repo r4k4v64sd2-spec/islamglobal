@@ -88,11 +88,24 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('#world-guide').selectOption('pending');
    assert.equal(await tab.locator('#world-results li a').count(),0);
    await tab.locator('#world-clear').click();
-   assert.equal(await tab.locator('#world-drafts').textContent(),'49');
+   // Derive the expected draft count from the source inventory; structural tests independently validate all entries.
+   const source=fs.readFileSync('site/world-languages.js','utf8');
+   const draftData=JSON.parse(source.split('const navigationDrafts=')[1].split(';\n// NAV-DRAFTS-END')[0]);
+   const expectedTags=Object.keys(draftData).sort();
+   assert.equal(await tab.locator('#world-drafts').textContent(),String(expectedTags.length));
    await tab.locator('#world-guide').selectOption('draft');
-   assert.equal(await tab.locator('#world-results li').count(),37);
-   assert.equal(await tab.locator('#world-results li details.world-nav-draft').count(),37);
-   assert.equal(await tab.locator('#world-results li a').count(),0);
+   const seen=[];
+   for(let pageIndex=0;pageIndex<Math.ceil(expectedTags.length/50);pageIndex++){
+    const entries=tab.locator('#world-results li');
+    const count=await entries.count();
+    assert.equal(count,Math.min(50,expectedTags.length-pageIndex*50));
+    assert.equal(await tab.locator('#world-results li details.world-nav-draft').count(),count);
+    assert.equal(await tab.locator('#world-results li a').count(),0);
+    seen.push(...await entries.locator('.world-nav-draft p[lang]').evaluateAll(nodes=>nodes.filter((_,i)=>i%2===0).map(n=>n.lang)));
+    if(pageIndex+1<Math.ceil(expectedTags.length/50)){assert.equal(await tab.locator('#world-next').isDisabled(),false);await tab.locator('#world-next').click();}
+   }
+   assert.deepEqual(seen.sort(),expectedTags);
+   assert.equal(await tab.locator('#world-next').isDisabled(),true);
    await tab.locator('#world-clear').click();
    await tab.locator('#world-query').fill('Hebrew');
    const draft=tab.locator('#world-results li details.world-nav-draft');
