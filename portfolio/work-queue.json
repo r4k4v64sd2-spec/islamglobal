@@ -660,6 +660,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "63480b722e967e0c42b461d201d9383abe558f0969d8c41b05fd8fb3964b8487",
           "detail": "15 additional review-only navigation sets, 76 total new draft sets. Existing 181 target inventory and religious, route, review and deployment gates unchanged. Exact-head CI pending."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "b79976e46f01373903e0c13e36b1bafc71e508054e6d9ea2ccbed42734808238",
+          "detail": "Eight additional review-only navigation sets, 84 total new draft sets; 181 target inventory unchanged. Exact-head browser and editorial review pending."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -2261,8 +2268,15 @@
       ],
       "title": "A token ekonomisi",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/vaulta-token-swap-a-begins-may-14",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Issuer's May 2025 migration FAQ identifies core.vaulta and a 1:1 EOS-to-A swap with no new chain. Model the old and new representations as migration-linked, not additive independent capitalization. Actual current issuance, swaps and total supply require block-specific evidence."
+        }
+      ]
     },
     {
       "id": "VA-11",
@@ -2291,8 +2305,15 @@
       ],
       "title": "Dolaşım metodolojisi",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.vaulta.com/docs/latest/smart-contracts/token-standard/",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Indexed developer documentation distinguishes token-stat supply and maximum supply. Direct retrieval failed. Treat token-stat supply as contract-issued supply, not verified free float; independently classify reserve, locked and migrated balances at the same block before calculating circulating supply."
+        }
+      ]
     },
     {
       "id": "VA-13",
@@ -2302,8 +2323,15 @@
       ],
       "title": "Günlük rezerv transferleri",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.vaulta.com/docs/latest/advanced-topics/staking/token-flows/",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Indexed developer documentation describes the 2024 transition to distributions from preallocated rewards reserves. Direct retrieval failed. Daily archive should distinguish internal reserve allocations from transfers to external accounts and reconcile opening/closing balances without treating both as emissions. No actual daily transfers observed."
+        }
+      ]
     },
     {
       "id": "VA-14",
@@ -2313,8 +2341,15 @@
       ],
       "title": "Vesting",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/vaulta-token-swap-a-begins-may-14",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Issuer says original EOS vesting schedules were retained through A rebranding. Keep original unlock schedules and migration separate; require specific vesting contracts, beneficiaries, dates and observed executions before publishing unlock amounts."
+        }
+      ]
     },
     {
       "id": "VA-15",
@@ -2408,8 +2443,15 @@
       ],
       "title": "XSAT/exSat",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/vaulta-evm-end-of-support",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Issuer's 2025 sunset notice directs original Vaulta EVM users toward exSat EVM. Distinguish legacy EVM and exSat network identities; migration recommendation does not prove XSAT token contract or live interoperability."
+        }
+      ]
     },
     {
       "id": "VA-21",
@@ -2441,8 +2483,15 @@
       ],
       "title": "Stablecoin sözleşmeleri",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/final-call-eos-usdt-migration",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. 2025 notice gives a historical EOS-USDT support cutoff and names exSat USDT and planned USD1 integration. Treat the legacy token as a historical representation pending issuer/RPC verification. No assertion of current redemption, USDC support or conversion availability."
+        }
+      ]
     },
     {
       "id": "VA-24",
@@ -2496,8 +2545,15 @@
       ],
       "title": "ABD kurumları",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/world-liberty-financial-vaulta-partnership-web3-banking",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Issuer announcement dated July 23 2025 reports a US-focused collaboration with WLFI. Classify as announced, not proof of completed reserve purchase, deployed service or US banking license. Independent counterparty evidence and actual deployment pending."
+        }
+      ]
     },
     {
       "id": "VA-29",
@@ -2518,8 +2574,15 @@
       ],
       "title": "Hong Kong tokenizasyon",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/vaulta-bitcoin-2025-recap",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. May 29 2025 Fosun partnership recap describes planned Hong Kong FinChain issuance and payments infrastructure. Require identifiable legal entity, offering documents, regulator scope and actual settlement evidence; do not infer legal authorization from an issuer recap."
+        }
+      ]
     },
     {
       "id": "VA-31",
@@ -2529,8 +2592,15 @@
       ],
       "title": "Resmî ortaklıklar",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/resource-type/partnerships",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Issuer's partnership index lists dated announcements for Fosun, WLFI, OKX Wallet, Ultra and Virgo. Maintain separate announcement and implementation states; validate each counterparty and current operational status before claiming active partnerships."
+        }
+      ]
     },
     {
       "id": "VA-32",
@@ -2551,8 +2621,15 @@
       ],
       "title": "Web3 bankacılık",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/opening-the-gateway-to-web3-banking",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Issuer's strategy describes four functional pillars: wealth, payments, portfolio services and insurance. Categorize service providers by actual function; network positioning is not a banking license, deposit guarantee or proof of product availability."
+        }
+      ]
     },
     {
       "id": "VA-34",
@@ -2562,8 +2639,15 @@
       ],
       "title": "BTC entegrasyonu",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/vaulta-bitcoin-2025-recap",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Conference recap links exSat EVM to Vaulta and BTC integration. Historical TVL/validator/hashrate claims are not current measurements. Require Bitcoin block reference, synchronization proof and chain-specific balances for independent integration metrics."
+        }
+      ]
     },
     {
       "id": "VA-35",
@@ -2573,8 +2657,15 @@
       ],
       "title": "RWA",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/opening-the-gateway-to-web3-banking",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Strategy article describes exploration of real estate and commodity tokenization with Spirit Blockchain mentioned. Distinguish planned issuance from legally enforceable ownership: require asset identifier, issuer, rights, custody, redemption and observed issuance before totals."
+        }
+      ]
     },
     {
       "id": "VA-36",
@@ -2595,8 +2686,15 @@
       ],
       "title": "Köprü/kontrat riski",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/vaulta-evm-end-of-support",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Original EVM retirement announcement is a bridge lifecycle risk signal. Do not reuse historical bridge routes as currently supported. Require active chain ID, bridge code/upgrade authority, redemption test and matching locked/minted balances."
+        }
+      ]
     },
     {
       "id": "VA-38",
@@ -2628,8 +2726,15 @@
       ],
       "title": "Anchor/cüzdan güvenliği",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.vaulta.com/docs/latest/core-concepts/accounts/",
+          "detail": "Independent documentary preparation only; GW-002 dependency and full implementation gates remain pending. Developer documentation describes hierarchical owner/active permissions, action-specific custom permissions and weighted multisignature thresholds. Proposed wallet security audit checks authority graph, action scope and threshold without signing or collecting keys. Anchor-specific version review remains pending."
+        }
+      ]
     },
     {
       "id": "VA-41",
@@ -4671,8 +4776,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf/portfolio/identity-evidence-v1.json",
+          "commit": "bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf",
+          "detail": "Primary document reviewed. TON developer documentation identifies Gram as the native currency after the Toncoin rename vote. The configured Ethereum representation and market mapping are unresolved; do not conflate a wrapped asset or historical project with the native coin. Exact-head structural CI: 49616760468."
+        }
+      ]
     },
     {
       "id": "CR-024",
@@ -5755,8 +5868,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf/portfolio/identity-evidence-v1.json",
+          "commit": "bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf",
+          "detail": "Indexed primary excerpt only; full document review remains pending. The indexed primary MemeCore documentation identifies M as the native chain asset for gas and staking. The direct page retrieval failed; the source excerpt is recorded as limited documentary evidence, not full document or deployment verification. Exact-head structural CI: 49616760468."
+        }
+      ]
     },
     {
       "id": "CR-037",
@@ -5831,8 +5952,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf/portfolio/identity-evidence-v1.json",
+          "commit": "bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf",
+          "detail": "Indexed primary excerpt only; full document review remains pending. Indexed issuer whitepaper describes U as intended to be backed by dollar reserves and discloses lack of authorization in named jurisdictions. Direct document retrieval failed; reserve amounts, contract and redemption remain unverified. Exact-head structural CI: 49616760468."
+        }
+      ]
     },
     {
       "id": "CR-038",
@@ -6487,8 +6616,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf/portfolio/identity-evidence-v1.json",
+          "commit": "bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf",
+          "detail": "Indexed primary excerpt only; full document review remains pending. The indexed issuer token page identifies PUMP as a protocol token. Direct page retrieval showed an age/terms gate, not the token document. Limited documentary evidence only; live Solana mint and supply not verified. Exact-head structural CI: 49616760468."
+        }
+      ]
     },
     {
       "id": "CR-046",
@@ -7410,8 +7547,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf/portfolio/identity-evidence-v1.json",
+          "commit": "bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf",
+          "detail": "Primary document reviewed. Pieverse whitepaper section 5 describes PIEVERSE governance and access functions, listing BNB Chain BEP-20 and Ethereum ERC-20 standards. Contract and live cross-chain supply remain unverified. Exact-head structural CI: 49616760468."
+        }
+      ]
     },
     {
       "id": "CR-057",
@@ -10088,8 +10233,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf/portfolio/identity-evidence-v1.json",
+          "commit": "bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf",
+          "detail": "Indexed primary excerpt only; full document review remains pending. The indexed Falcon Finance FAQ and governance documentation distinguish FF governance from staked sFF. Direct page retrieval failed, so this is limited source-excerpt evidence; live contract and current governance remain unverified. Exact-head structural CI: 49616760468."
+        }
+      ]
     },
     {
       "id": "CR-089",
@@ -11332,8 +11485,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf/portfolio/identity-evidence-v1.json",
+          "commit": "bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf",
+          "detail": "Primary document reviewed. Issuer website lists Solana and TRON representations and describes the asset as a collectible, with issuer-related concentration and revenue interests. Configured Solana contract and cross-chain supply remain unverified; no investment endorsement. Exact-head structural CI: 49616760468."
+        }
+      ]
     },
     {
       "id": "CR-104",
@@ -12416,8 +12577,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf/portfolio/identity-evidence-v1.json",
+          "commit": "bd9936e6c66409fec02c6f054558caa75468518f3f31adbe95d7b43b209524bf",
+          "detail": "Primary document reviewed. Sentient Foundation's January 29 2026 tokenomics article describes SENT as the coordination, governance and payments asset. Actual Ethereum contract, supply and implementation remain unverified. Exact-head structural CI: 49616760468."
+        }
+      ]
     },
     {
       "id": "CR-117",
