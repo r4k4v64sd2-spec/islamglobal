@@ -175,6 +175,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/pull/21",
           "commit": "0bcc33aa4297bf715a21b7b6d195ddd4df221ca7",
           "detail": "Top333 movement comparison now requires strictly increasing index timestamps and suppresses entry/exit inference at ambiguous tied cutoffs. Five source-exact regression cases passed; API regression authored. No actual transfer or production observation inferred. CI at observation: [{\"id\":49653676478,\"name\":\"Mobile CI\",\"status\":\"pending\",\"conclusion\":null},{\"id\":49653676574,\"name\":\"Web operations\",\"status\":\"completed\",\"conclusion\":\"failure\"},{\"id\":49653676521,\"name\":\"Cloudflare research checks\",\"status\":\"completed\",\"conclusion\":\"failure\"}]"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/pull/21",
+          "commit": "c9338dce90c361585133ac50e434536fc5aa979c",
+          "detail": "Current mobile run 49653886526 live-rpc job 152934020907 failed: one source returned stale_or_future_head; other source returned an unverified fresh response. Previous combined CI checkpoint returned to pending for current revision, not erased from history. Python API now rejects zero/nonpositive finality and labels matching or conflicting unpinned observations without claiming corroboration; 8 additional parametrized regression cases authored. Source readback passed; latest CI observed: [{\"id\":49655503246,\"status\":\"pending\",\"conclusion\":null,\"name\":\"Mobile CI\"},{\"id\":49655503230,\"status\":\"in_progress\",\"conclusion\":null,\"name\":\"Cloudflare research checks\"},{\"id\":49655503254,\"status\":\"in_progress\",\"conclusion\":null,\"name\":\"Web operations\"}]. No weakened freshness checks, production deployment, or independent live confirmation."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/19",
@@ -189,7 +196,7 @@
         },
         {
           "name": "Web, Cloudflare ve mobil CI",
-          "status": "verified"
+          "status": "pending"
         },
         {
           "name": "İnsan incelemesi",
