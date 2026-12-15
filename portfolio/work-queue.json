@@ -1321,8 +1321,16 @@
       ],
       "title": "Sağlık ve beden",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-091, QT-092, QT-093 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-091, QT-092, QT-093; null ayah none; cross-area repeated hadith URL QT-091, QT-092, QT-093. Public reference landing pages inspected for collection/chapter identity: bukhari:6464 [Riqaq (heart-softening)]; bukhari:6018 [Adab (general conduct)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-30",
@@ -1332,8 +1340,16 @@
       ],
       "title": "Beslenme ve helal gıda",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-094, QT-095, QT-096 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-094, QT-095, QT-096; null ayah none; cross-area repeated hadith URL QT-094, QT-095, QT-096. Public reference landing pages inspected for collection/chapter identity: muslim:223 [Purification; virtue of wudu]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-31",
@@ -1343,8 +1359,16 @@
       ],
       "title": "Eğitim ve hayat yönetimi",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-097, QT-098, QT-099 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-097, QT-098, QT-099; null ayah none; cross-area repeated hadith URL QT-097, QT-098, QT-099. Public reference landing pages inspected for collection/chapter identity: bukhari:5027 [Virtues of Quran]; bukhari:2856 [Jihad and expeditions]; bukhari:6464 [Riqaq (heart-softening)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-32",
@@ -1354,8 +1378,16 @@
       ],
       "title": "Rızık ve helal ekonomi",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-100, QT-101, QT-102 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-100, QT-101, QT-102; null ayah QT-102; cross-area repeated hadith URL QT-100, QT-101, QT-102. Public reference landing pages inspected for collection/chapter identity: tirmidhi:2344 [Zuhd; reliance on Allah]; bukhari:6018 [Adab (general conduct)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-33",
@@ -1365,8 +1397,16 @@
       ],
       "title": "Muamelat miras hukuk",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-103, QT-104, QT-105 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles QT-105; declared possible overlap QT-104, QT-105; null ayah none; cross-area repeated hadith URL QT-103, QT-104, QT-105. Public reference landing pages inspected for collection/chapter identity: bukhari:6018 [Adab (general conduct)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-34",
@@ -1376,8 +1416,16 @@
       ],
       "title": "Toplum ve insan hakları",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-106, QT-107, QT-108 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-106, QT-107, QT-108; null ayah none; cross-area repeated hadith URL QT-106, QT-107, QT-108. Public reference landing pages inspected for collection/chapter identity: bukhari:6018 [Adab (general conduct)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-35",
@@ -1387,8 +1435,16 @@
       ],
       "title": "Davet ve dinler",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-109, QT-110, QT-111 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-109, QT-110, QT-111; null ayah none; cross-area repeated hadith URL QT-109, QT-110, QT-111. Public reference landing pages inspected for collection/chapter identity: bukhari:69 [Knowledge]; bukhari:2856 [Jihad and expeditions]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-36",
@@ -1398,8 +1454,16 @@
       ],
       "title": "Doğa ve çevre",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-112, QT-113, QT-114 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-112, QT-113, QT-114; null ayah none; cross-area repeated hadith URL QT-112, QT-114. Public reference landing pages inspected for collection/chapter identity: bukhari:6018 [Adab (general conduct)]; muslim:1955 [Hunting/slaughter; displayed number 1955a]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-37",
@@ -1409,8 +1473,16 @@
       ],
       "title": "Evren ve yaratılış",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-115, QT-116, QT-117 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-115, QT-117; null ayah none; cross-area repeated hadith URL QT-115, QT-116, QT-117. Public reference landing pages inspected for collection/chapter identity: bukhari:7378 [Tawhid]; bukhari:2856 [Jihad and expeditions]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-38",
@@ -1420,8 +1492,16 @@
       ],
       "title": "Bilim ve mantık",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-118, QT-119, QT-120 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-118, QT-119, QT-120; null ayah none; cross-area repeated hadith URL QT-118, QT-119, QT-120. Public reference landing pages inspected for collection/chapter identity: bukhari:2856 [Jihad and expeditions]; bukhari:5027 [Virtues of Quran]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-39",
@@ -1431,8 +1511,16 @@
       ],
       "title": "Teknoloji ve dijital dünya",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "verified_review_artifact",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1/portfolio/intake/qwen-v2-20261215.json",
+          "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
+          "detail": "Independent draft triage of QT-121, QT-122, QT-123 against pinned 44-area/418-topic curriculum blob dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f: exact titles none; declared possible overlap QT-121, QT-122, QT-123; null ayah none; cross-area repeated hadith URL QT-121, QT-122, QT-123. Public reference landing pages inspected for collection/chapter identity: bukhari:2856 [Jihad and expeditions]; bukhari:6018 [Adab (general conduct)]. Chapter identity is not source relevance, grading, or qualified approval. Verify full text, direct relevance, ayah context, applicable clinical/legal/technical subject review and license before integration; draft remains quarantined. No publication or task closure."
+        }
+      ]
     },
     {
       "id": "IG-40",
