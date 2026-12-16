@@ -32,6 +32,8 @@ jobs:
           test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
       - name: Registry and parser tests
         run: python3 scripts/portfolio_quality.py
+      - name: Validate quarantined Qwen intake
+        run: python3 scripts/check_qwen_intake.py
       - name: Read-only production homepage checks
         if: github.event_name != 'pull_request'
         run: python3 scripts/portfolio_quality.py --live

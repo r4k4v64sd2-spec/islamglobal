@@ -1,0 +1,2618 @@
+{
+  "status": "draft_not_for_publication",
+  "date": "2026-12-15",
+  "provenance": "User-provided Qwen v2.0 console excerpt; manually transcribed topic titles and reference candidates; lesson editorial summaries only. Not a byte-identical archive or independently authenticated Qwen output.",
+  "baseline": {
+    "curriculum_blob": "dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f",
+    "marifetullah_blob": "f57ad2df9f8791ca0c709477051e3872afc26b9c55dd9afff2f0fe5591cf38eb",
+    "areas": 44,
+    "topics": 418,
+    "study_starters": 30
+  },
+  "counts": {
+    "header_topic_claim": 154,
+    "observed_topic_rows": 139,
+    "lesson_candidates": 24,
+    "areas": 44,
+    "approved": 0
+  },
+  "topics": [
+    {
+      "id": "QT-001",
+      "task": "IG-01",
+      "area_id": 1,
+      "title": "Marifetin mertebeleri: ilme’l-yakîn, ayne’l-yakîn, hakka’l-yakîn",
+      "ayah_candidate": "102:5-7",
+      "hadith_candidate_id": "H02",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:7405",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-002",
+      "task": "IG-01",
+      "area_id": 1,
+      "title": "Allah’ı tanımanın fıtrî delili ve itirazları",
+      "ayah_candidate": "30:30",
+      "hadith_candidate_id": "H02",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:7405",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Allah’ı tanımak",
+        "Allah sevgisi",
+        "Allah’a yakınlık"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-003",
+      "task": "IG-01",
+      "area_id": 1,
+      "title": "Marifet–muhabbet–itaat üçgeni",
+      "ayah_candidate": "3:31",
+      "hadith_candidate_id": "H15",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:16",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-004",
+      "task": "IG-01",
+      "area_id": 1,
+      "title": "Marifette vehim ve teşbih tehlikesi",
+      "ayah_candidate": "42:11",
+      "hadith_candidate_id": "H22",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:7378",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-005",
+      "task": "IG-02",
+      "area_id": 2,
+      "title": "Tevhidin dilî yansıması: yemin ve dua kalıpları",
+      "ayah_candidate": "16:36",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-006",
+      "task": "IG-02",
+      "area_id": 2,
+      "title": "Rubûbiyet–ulûhiyet ayrımının kelâm tarihindeki yeri",
+      "ayah_candidate": "21:25",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Rubûbiyet ve ulûhiyet"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-007",
+      "task": "IG-02",
+      "area_id": 2,
+      "title": "Gizli şirk olarak riya: amel–niyet ilişkisi",
+      "ayah_candidate": "98:5",
+      "hadith_candidate_id": "H01",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:1",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Riya",
+        "Şirk kavramı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-008",
+      "task": "IG-02",
+      "area_id": 2,
+      "title": "Tevhid ve özgürlük: kul korkusundan kurtuluş",
+      "ayah_candidate": "2:256",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-009",
+      "task": "IG-03",
+      "area_id": 3,
+      "title": "İman–amel ilişkisinde üç ekolün konumu",
+      "ayah_candidate": "2:285",
+      "hadith_candidate_id": "H06",
+      "hadith_candidate_url": "https://sunnah.com/muslim:35b",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "İman amel ilişkisi",
+        "İman esasları",
+        "Peygamberlere iman",
+        "Ahirete iman"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-010",
+      "task": "IG-03",
+      "area_id": 3,
+      "title": "Kader ve cüz’î irade: illetlendirme tartışması",
+      "ayah_candidate": "54:49",
+      "hadith_candidate_id": "H11",
+      "hadith_candidate_url": "https://sunnah.com/tirmidhi:2344",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Kader ve irade"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-011",
+      "task": "IG-03",
+      "area_id": 3,
+      "title": "Gayb bilgisinde rivayet tenkidi",
+      "ayah_candidate": "72:26-27",
+      "hadith_candidate_id": "H16",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6407",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Gayb bilgisi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-012",
+      "task": "IG-03",
+      "area_id": 3,
+      "title": "Meleklere iman: görev tasnifi ve itirazlar",
+      "ayah_candidate": "2:285",
+      "hadith_candidate_id": "H06",
+      "hadith_candidate_url": "https://sunnah.com/muslim:35b",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "İman esasları",
+        "Peygamberlere iman",
+        "Ahirete iman"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-013",
+      "task": "IG-04",
+      "area_id": 4,
+      "title": "Esmâ listelerinin rivayet tenkidi",
+      "ayah_candidate": "7:180",
+      "hadith_candidate_id": "H03",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2736",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-014",
+      "task": "IG-04",
+      "area_id": 4,
+      "title": "Kur’ân’da lafzen geçmeyen isimlerin delil durumu",
+      "ayah_candidate": "20:8",
+      "hadith_candidate_id": "H03",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2736",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "İsimlerin Kur’an ve sünnetteki delilleri"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-015",
+      "task": "IG-04",
+      "area_id": 4,
+      "title": "Cemâl ve celâl isimlerinin ahlâkî karşılığı",
+      "ayah_candidate": "11:90",
+      "hadith_candidate_id": "H22",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:7378",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-016",
+      "task": "IG-04",
+      "area_id": 4,
+      "title": "Esmâ ile dua âdâbı ve delilsiz adetler",
+      "ayah_candidate": "17:110",
+      "hadith_candidate_id": "H24",
+      "hadith_candidate_url": "https://sunnah.com/tirmidhi:3372",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Dua ile bağlantısı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-017",
+      "task": "IG-05",
+      "area_id": 5,
+      "title": "Kûfe sayımında 6.236 âyet bütünlük denetimi",
+      "ayah_candidate": "1:1",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-018",
+      "task": "IG-05",
+      "area_id": 5,
+      "title": "Âyet parçası–tam âyet ayrımı ve işaretleme",
+      "ayah_candidate": "2:255",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-019",
+      "task": "IG-05",
+      "area_id": 5,
+      "title": "Meal–tefsir–asıl metin katman ayrımı",
+      "ayah_candidate": "39:2",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Meal ve tercüme"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-020",
+      "task": "IG-05",
+      "area_id": 5,
+      "title": "Hatim planında âyet dağılımı ve cüz sınırı",
+      "ayah_candidate": "1:1",
+      "hadith_candidate_id": "H08",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6464",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Ayet ve cüz fihristi",
+        "Hatim ve mukabele"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-021",
+      "task": "IG-06",
+      "area_id": 6,
+      "title": "Esbâb-ı nüzûl rivayetlerinin sıhhat tenkidi",
+      "ayah_candidate": "2:186",
+      "hadith_candidate_id": "H12",
+      "hadith_candidate_url": "https://sunnah.com/muslim:2747",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Esbâb-ı nüzûl",
+        "Vahiy ve nüzul"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-022",
+      "task": "IG-06",
+      "area_id": 6,
+      "title": "İsrâiliyyât: nakil kaynağı ve hüküm değeri",
+      "ayah_candidate": "2:67",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-023",
+      "task": "IG-06",
+      "area_id": 6,
+      "title": "Nesih iddialarında kapsam ihtilafı",
+      "ayah_candidate": "2:106",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Nesih tartışmaları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-024",
+      "task": "IG-06",
+      "area_id": 6,
+      "title": "Rivayet ve dirayet tefsirinde yöntem sınırı",
+      "ayah_candidate": "3:7",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Rivayet ve dirayet tefsiri"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-025",
+      "task": "IG-07",
+      "area_id": 7,
+      "title": "Med miktarları ve kıraat farklarının etkisi",
+      "ayah_candidate": "1:1",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-026",
+      "task": "IG-07",
+      "area_id": 7,
+      "title": "Vakf–ibtidâ’da anlam bütünlüğü ölçütü",
+      "ayah_candidate": "2:255",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Vakf ve ibtidâ"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-027",
+      "task": "IG-07",
+      "area_id": 7,
+      "title": "Kıraat-i aşere ve mütevâtirlik iddiası",
+      "ayah_candidate": "112:1",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-028",
+      "task": "IG-08",
+      "area_id": 8,
+      "title": "Kütüb-i Sitte numaralandırma farkları",
+      "ayah_candidate": "1:1",
+      "hadith_candidate_id": "H01",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:1",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-029",
+      "task": "IG-08",
+      "area_id": 8,
+      "title": "Muvatta ve Müsned’in külliyat içindeki yeri",
+      "ayah_candidate": "1:1",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Muvatta",
+        "Müsned"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-030",
+      "task": "IG-08",
+      "area_id": 8,
+      "title": "Hadis şerhlerinde ihtilaf aktarımı",
+      "ayah_candidate": "1:1",
+      "hadith_candidate_id": "H01",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:1",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Hadis şerhleri"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-031",
+      "task": "IG-09",
+      "area_id": 9,
+      "title": "Merfû–mevkuf–maktû ayrımı ve hükmen merfû",
+      "ayah_candidate": "2:152",
+      "hadith_candidate_id": "H13",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:52",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Merfû mevkuf maktû"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-032",
+      "task": "IG-09",
+      "area_id": 9,
+      "title": "Mevzû rivayet sicili ve yaygın örnekler",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H16",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6407",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Zayıf ve mevzû",
+        "Rivayet farklılıkları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-033",
+      "task": "IG-09",
+      "area_id": 9,
+      "title": "Tedlis ve mürselin kabul şartları",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H12",
+      "hadith_candidate_url": "https://sunnah.com/muslim:2747",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-034",
+      "task": "IG-10",
+      "area_id": 10,
+      "title": "Sünnet–örf ayrımı ve bağlamsal okuma",
+      "ayah_candidate": "16:90",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Sünnet ile örf ayrımı",
+        "İbadette sünnet"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-035",
+      "task": "IG-10",
+      "area_id": 10,
+      "title": "Takrirî sünnetin delil değeri",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Sünnetin delil değeri",
+        "Sünnetin bağlamı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-036",
+      "task": "IG-10",
+      "area_id": 10,
+      "title": "Salavat kalıpları ve kaynakları",
+      "ayah_candidate": "33:56",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Salavat"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-037",
+      "task": "IG-11",
+      "area_id": 11,
+      "title": "Kur’ân kök sözlüğü: r-ḥ-m, ʿ-b-d, h-d-y",
+      "ayah_candidate": "1:1",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Kur’an sözlüğü"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-038",
+      "task": "IG-11",
+      "area_id": 11,
+      "title": "Tercümede anlam kaybı: örnek kelime analizi",
+      "ayah_candidate": "2:255",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Tercümede anlam kaybı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-039",
+      "task": "IG-11",
+      "area_id": 11,
+      "title": "Hadis ıstılahı sözlüğü ve Türkçe karşılık",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H12",
+      "hadith_candidate_url": "https://sunnah.com/muslim:2747",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Kur’an sözlüğü",
+        "Hadis terminolojisi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-040",
+      "task": "IG-12",
+      "area_id": 12,
+      "title": "Makâsıd: zarûriyyât beşlisi ve çağdaş uygulama",
+      "ayah_candidate": "5:32",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Makâsıd"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-041",
+      "task": "IG-12",
+      "area_id": 12,
+      "title": "Fetva ile ilmî tercih ayrımı",
+      "ayah_candidate": "16:43",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Fetva adabı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-042",
+      "task": "IG-12",
+      "area_id": 12,
+      "title": "İstihsan ve sedd-i zerâi karşılaştırması",
+      "ayah_candidate": "5:2",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "İstihsan ve maslahat"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-043",
+      "task": "IG-13",
+      "area_id": 13,
+      "title": "Mezhep içi tercih (tercihât) katmanı",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-044",
+      "task": "IG-13",
+      "area_id": 13,
+      "title": "İhtilaf adabı ve tekfir sınırı",
+      "ayah_candidate": "49:13",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "İhtilaf adabı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-045",
+      "task": "IG-13",
+      "area_id": 13,
+      "title": "Caferî fıkhına giriş: usul farkları",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Caferî fıkhına giriş"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-046",
+      "task": "IG-14",
+      "area_id": 14,
+      "title": "Namaz vakitleri: astronomik hesap ve temkin",
+      "ayah_candidate": "17:78",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Namaz vakitleri"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-047",
+      "task": "IG-14",
+      "area_id": 14,
+      "title": "Kutup bölgelerinde vakit takdiri",
+      "ayah_candidate": "2:185",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-048",
+      "task": "IG-14",
+      "area_id": 14,
+      "title": "Engellilikte ibadet ruhsatları",
+      "ayah_candidate": "2:286",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Engellilikte kolaylıklar"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-049",
+      "task": "IG-15",
+      "area_id": 15,
+      "title": "Tıbbî uygulamalar ve oruç: kurul kararları",
+      "ayah_candidate": "2:185",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Oruç şartları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-050",
+      "task": "IG-15",
+      "area_id": 15,
+      "title": "Ramazan hilâli: rüyet ve hesap tartışması",
+      "ayah_candidate": "2:189",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-051",
+      "task": "IG-15",
+      "area_id": 15,
+      "title": "Fidye ve kefaret hesap ölçütleri",
+      "ayah_candidate": "2:184",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Fidye",
+        "Kaza ve kefaret"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-052",
+      "task": "IG-16",
+      "area_id": 16,
+      "title": "Nisap: altın–gümüş tercihi ve güncel fiyat",
+      "ayah_candidate": "2:267",
+      "hadith_candidate_id": "H23",
+      "hadith_candidate_url": "https://sunnah.com/muslim:223",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Nisap"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-053",
+      "task": "IG-16",
+      "area_id": 16,
+      "title": "Hisse, alacak ve ziynetin zekâtı",
+      "ayah_candidate": "2:267",
+      "hadith_candidate_id": "H23",
+      "hadith_candidate_url": "https://sunnah.com/muslim:223",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-054",
+      "task": "IG-16",
+      "area_id": 16,
+      "title": "Vakıf hukuku ve çağdaş nakdî vakıf",
+      "ayah_candidate": "3:92",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Vakıf hukuku"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-055",
+      "task": "IG-17",
+      "area_id": 17,
+      "title": "Menâsik sırası ve sayım hataları",
+      "ayah_candidate": "2:158",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Menâsik kaynakları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-056",
+      "task": "IG-17",
+      "area_id": 17,
+      "title": "Hac türleri: ifrad, temettu, kıran",
+      "ayah_candidate": "2:196",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Hac türleri"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-057",
+      "task": "IG-17",
+      "area_id": 17,
+      "title": "Bedel haccı ve vekâlet şartları",
+      "ayah_candidate": "3:97",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Vekâlet"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-058",
+      "task": "IG-18",
+      "area_id": 18,
+      "title": "Kur’ân dualarının metin–kaynak eşlemesi",
+      "ayah_candidate": "2:201",
+      "hadith_candidate_id": "H24",
+      "hadith_candidate_url": "https://sunnah.com/tirmidhi:3372",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Kur’an duaları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-059",
+      "task": "IG-18",
+      "area_id": 18,
+      "title": "Sabah–akşam zikirlerinde nasla sabit adet",
+      "ayah_candidate": "2:152",
+      "hadith_candidate_id": "H23",
+      "hadith_candidate_url": "https://sunnah.com/muslim:223",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Sabah akşam zikirleri"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-060",
+      "task": "IG-18",
+      "area_id": 18,
+      "title": "Rukye: meşru şartlar ve istismar sınırı",
+      "ayah_candidate": "17:82",
+      "hadith_candidate_id": "H24",
+      "hadith_candidate_url": "https://sunnah.com/tirmidhi:3372",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Rukye ve sınırları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-061",
+      "task": "IG-19",
+      "area_id": 19,
+      "title": "Vesvese ile klinik OKB ayrımı",
+      "ayah_candidate": "50:16",
+      "hadith_candidate_id": "H13",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:52",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-062",
+      "task": "IG-19",
+      "area_id": 19,
+      "title": "Güvence arama döngüsü ve tekrar davranışı",
+      "ayah_candidate": "39:53",
+      "hadith_candidate_id": "H12",
+      "hadith_candidate_url": "https://sunnah.com/muslim:2747",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-063",
+      "task": "IG-19",
+      "area_id": 19,
+      "title": "Mânevî rehberlikte istismar göstergeleri",
+      "ayah_candidate": "16:90",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Manevi rehberlik ve istismar"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-064",
+      "task": "IG-20",
+      "area_id": 20,
+      "title": "Dijital adab: gıybet, iftira ve mahremiyet",
+      "ayah_candidate": "49:12",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Gıybet ve iftira",
+        "Dijital adab"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-065",
+      "task": "IG-20",
+      "area_id": 20,
+      "title": "Emanet ve şeffaflık: kurumsal ahlak",
+      "ayah_candidate": "4:58",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Emanet"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-066",
+      "task": "IG-20",
+      "area_id": 20,
+      "title": "İsraf ve tüketim ahlakı",
+      "ayah_candidate": "7:31",
+      "hadith_candidate_id": "H23",
+      "hadith_candidate_url": "https://sunnah.com/muslim:223",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "İsraf",
+        "Dil ahlakı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-067",
+      "task": "IG-21",
+      "area_id": 21,
+      "title": "Kıssa kaynak tenkidi: İsrâiliyyât sınırı",
+      "ayah_candidate": "12:3",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-068",
+      "task": "IG-21",
+      "area_id": 21,
+      "title": "Peygamberlerin ortak davası: tevhid ekseni",
+      "ayah_candidate": "21:25",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-069",
+      "task": "IG-21",
+      "area_id": 21,
+      "title": "Kavim kıssalarında arkeolojik iddia sınırı",
+      "ayah_candidate": "89:6-8",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-070",
+      "task": "IG-22",
+      "area_id": 22,
+      "title": "Siyer kaynaklarının katmanları ve tenkidi",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Siyer kaynaklarının değerlendirilmesi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-071",
+      "task": "IG-22",
+      "area_id": 22,
+      "title": "Medine sözleşmesi: metin ve tarih tartışması",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Medine toplumu"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-072",
+      "task": "IG-22",
+      "area_id": 22,
+      "title": "Şemâil: fizikî ve ahlâkî tasvir kaynakları",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-073",
+      "task": "IG-23",
+      "area_id": 23,
+      "title": "Kadın sahâbîlerin ilim mirası",
+      "ayah_candidate": "33:35",
+      "hadith_candidate_id": "H06",
+      "hadith_candidate_url": "https://sunnah.com/muslim:35b",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Kadın sahâbîler"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-074",
+      "task": "IG-23",
+      "area_id": 23,
+      "title": "Sahâbe ihtilaflarının tarihsel okunması",
+      "ayah_candidate": "49:6",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Sahâbe ihtilaflarının tarihi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-075",
+      "task": "IG-23",
+      "area_id": 23,
+      "title": "Tâbiîn nesli ve mürsel rivayet",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H12",
+      "hadith_candidate_url": "https://sunnah.com/muslim:2747",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Tâbiîn"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-076",
+      "task": "IG-24",
+      "area_id": 24,
+      "title": "Âlim biyografilerinde kaynak zinciri",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-077",
+      "task": "IG-24",
+      "area_id": 24,
+      "title": "Klasik eser künyesi: baskı, tahkik, nüsha",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Klasik eserler"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-078",
+      "task": "IG-24",
+      "area_id": 24,
+      "title": "Anonim ve nispeti ihtilaflı eserler",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Klasik eserler"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-079",
+      "task": "IG-25",
+      "area_id": 25,
+      "title": "Medrese ve vakıf: kurumsal tarih",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Tarih yazıcılığı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-080",
+      "task": "IG-25",
+      "area_id": 25,
+      "title": "Tercüme hareketi ve bilim aktarımı",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-081",
+      "task": "IG-25",
+      "area_id": 25,
+      "title": "Endülüs: ilim köprüsü ve tarih yazımı",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Endülüs",
+        "Tarih yazıcılığı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-082",
+      "task": "IG-26",
+      "area_id": 26,
+      "title": "Aile içi iletişim: onarıcı dil ve hak",
+      "ayah_candidate": "4:19",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Aile içi iletişim",
+        "Aile içi şiddetten korunma"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-083",
+      "task": "IG-26",
+      "area_id": 26,
+      "title": "Aile içi şiddetten korunma ve başvuru",
+      "ayah_candidate": "4:34",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Aile içi şiddetten korunma",
+        "Aile içi iletişim",
+        "Hukuki başvuru"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-084",
+      "task": "IG-26",
+      "area_id": 26,
+      "title": "Nikâh akdi: şartlar, mehir, nafaka",
+      "ayah_candidate": "4:4",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Nikâh",
+        "Mehir"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-085",
+      "task": "IG-27",
+      "area_id": 27,
+      "title": "Yaşa uygun iman eğitimi",
+      "ayah_candidate": "31:13",
+      "hadith_candidate_id": "H28",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:69",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Yaşa uygun iman eğitimi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-086",
+      "task": "IG-27",
+      "area_id": 27,
+      "title": "Dijital güvenlik ve çocuk istismarından korunma",
+      "ayah_candidate": "24:30-31",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Dijital güvenlik",
+        "Çocuk istismarından korunma",
+        "Çocuk hakları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-087",
+      "task": "IG-27",
+      "area_id": 27,
+      "title": "Gençlikte kimlik, amaç ve akran baskısı",
+      "ayah_candidate": "51:56",
+      "hadith_candidate_id": "H15",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:16",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Akran ilişkileri"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-088",
+      "task": "IG-28",
+      "area_id": 28,
+      "title": "Kaygı–korku ayrımı ve bedensel belirtiler",
+      "ayah_candidate": "13:28",
+      "hadith_candidate_id": "H27",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6369",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Kaygı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-089",
+      "task": "IG-28",
+      "area_id": 28,
+      "title": "Depresyon: süreklilik ve profesyonel eşik",
+      "ayah_candidate": "94:5-6",
+      "hadith_candidate_id": "H27",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6369",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Depresyon"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-090",
+      "task": "IG-28",
+      "area_id": 28,
+      "title": "Psikolojik dayanıklılık ve toparlanma",
+      "ayah_candidate": "2:286",
+      "hadith_candidate_id": "H27",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6369",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Psikolojik dayanıklılık"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-091",
+      "task": "IG-29",
+      "area_id": 29,
+      "title": "Uyku düzeni ve ibadet verimi",
+      "ayah_candidate": "73:1-4",
+      "hadith_candidate_id": "H08",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6464",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Uyku"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-092",
+      "task": "IG-29",
+      "area_id": 29,
+      "title": "Koruyucu sağlık ve ilk yardım temel",
+      "ayah_candidate": "2:195",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Koruyucu sağlık",
+        "İlk yardım"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-093",
+      "task": "IG-29",
+      "area_id": 29,
+      "title": "Tıbbî etik: bilgilendirilmiş onam",
+      "ayah_candidate": "5:32",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Tıbbi etik"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-094",
+      "task": "IG-30",
+      "area_id": 30,
+      "title": "Helal–tayyib ikili ölçüsü",
+      "ayah_candidate": "2:168",
+      "hadith_candidate_id": "H23",
+      "hadith_candidate_url": "https://sunnah.com/muslim:223",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Helal kesim"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-095",
+      "task": "IG-30",
+      "area_id": 30,
+      "title": "Gıda katkıları ve sertifika denetimi",
+      "ayah_candidate": "5:88",
+      "hadith_candidate_id": "H23",
+      "hadith_candidate_url": "https://sunnah.com/muslim:223",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Gıda katkıları",
+        "Gıda güvenliği",
+        "Gıda sertifikaları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-096",
+      "task": "IG-30",
+      "area_id": 30,
+      "title": "İsrafı önleme ve gıda güvenliği",
+      "ayah_candidate": "7:31",
+      "hadith_candidate_id": "H23",
+      "hadith_candidate_url": "https://sunnah.com/muslim:223",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Gıda güvenliği",
+        "İsrafı önleme",
+        "Gıda katkıları",
+        "Gıda sertifikaları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-097",
+      "task": "IG-31",
+      "area_id": 31,
+      "title": "Aralıklı tekrar ve geri çağırma ile öğrenme",
+      "ayah_candidate": "20:114",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Öğrenme yöntemleri",
+        "Dil öğrenme"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-098",
+      "task": "IG-31",
+      "area_id": 31,
+      "title": "Eleştirel düşünme ve kanıt düzeyi",
+      "ayah_candidate": "17:36",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Eleştirel düşünme"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-099",
+      "task": "IG-31",
+      "area_id": 31,
+      "title": "Zaman yönetimi ve ömür muhasebesi",
+      "ayah_candidate": "103:1-3",
+      "hadith_candidate_id": "H08",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6464",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Zaman yönetimi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-100",
+      "task": "IG-32",
+      "area_id": 32,
+      "title": "Ribâ türleri ve çağdaş finans ürünleri",
+      "ayah_candidate": "2:275",
+      "hadith_candidate_id": "H11",
+      "hadith_candidate_url": "https://sunnah.com/tirmidhi:2344",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "İslami finans"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-101",
+      "task": "IG-32",
+      "area_id": 32,
+      "title": "Garar ve meysir: belirsizlik ve kumar",
+      "ayah_candidate": "5:90",
+      "hadith_candidate_id": "H11",
+      "hadith_candidate_url": "https://sunnah.com/tirmidhi:2344",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Garar",
+        "Meysir"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-102",
+      "task": "IG-32",
+      "area_id": 32,
+      "title": "İşçi hakları ve ücret emaneti",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "İşçi hakları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-103",
+      "task": "IG-33",
+      "area_id": 33,
+      "title": "Ferâiz: paylar, avl ve redd",
+      "ayah_candidate": "4:11-12",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-104",
+      "task": "IG-33",
+      "area_id": 33,
+      "title": "Vasiyet sınırı ve kul hakkı sırası",
+      "ayah_candidate": "2:180",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Vasiyet",
+        "Kul hakları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-105",
+      "task": "IG-33",
+      "area_id": 33,
+      "title": "Ülke hukuku ile fıkıh ayrımı",
+      "ayah_candidate": "5:1",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Ülke hukuku ile fıkıh ayrımı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-106",
+      "task": "IG-34",
+      "area_id": 34,
+      "title": "Engelli hakları ve erişilebilirlik",
+      "ayah_candidate": "24:61",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Engelli hakları",
+        "Yetim hakları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-107",
+      "task": "IG-34",
+      "area_id": 34,
+      "title": "Azınlıklarla birlikte yaşama ve ahid",
+      "ayah_candidate": "60:8",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Azınlıklarla birlikte yaşam"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-108",
+      "task": "IG-34",
+      "area_id": 34,
+      "title": "Yetim ve yoksul hakları: kurumsal sorumluluk",
+      "ayah_candidate": "93:9-10",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Yetim hakları",
+        "Engelli hakları",
+        "Toplumsal sorumluluk"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-109",
+      "task": "IG-35",
+      "area_id": 35,
+      "title": "Davet adabı ve ikrah yasağı",
+      "ayah_candidate": "16:125",
+      "hadith_candidate_id": "H28",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:69",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Davet adabı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-110",
+      "task": "IG-35",
+      "area_id": 35,
+      "title": "Din özgürlüğü ve karşılaştırmalı okuma",
+      "ayah_candidate": "2:256",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Din özgürlüğü"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-111",
+      "task": "IG-35",
+      "area_id": 35,
+      "title": "Yeni Müslüman için kademeli program",
+      "ayah_candidate": "2:185",
+      "hadith_candidate_id": "H28",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:69",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Yeni Müslüman rehberi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-112",
+      "task": "IG-36",
+      "area_id": 36,
+      "title": "Çevre ahlakı ve emanet ilkesi",
+      "ayah_candidate": "6:165",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Çevre ahlakı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-113",
+      "task": "IG-36",
+      "area_id": 36,
+      "title": "Hayvan refahı ve muamele",
+      "ayah_candidate": "6:38",
+      "hadith_candidate_id": "H10",
+      "hadith_candidate_url": "https://sunnah.com/muslim:1955",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Hayvan refahı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-114",
+      "task": "IG-36",
+      "area_id": 36,
+      "title": "Su, toprak ve biyoçeşitlilik hakkı",
+      "ayah_candidate": "21:30",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Toprak",
+        "Biyoçeşitlilik"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-115",
+      "task": "IG-37",
+      "area_id": 37,
+      "title": "Kozmoloji ve metafizik sınır",
+      "ayah_candidate": "3:190-191",
+      "hadith_candidate_id": "H20",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:7378",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Kozmoloji"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-116",
+      "task": "IG-37",
+      "area_id": 37,
+      "title": "Tefekkür: âfâkî ve enfüsî deliller",
+      "ayah_candidate": "51:20-21",
+      "hadith_candidate_id": "H20",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:7378",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-117",
+      "task": "IG-37",
+      "area_id": 37,
+      "title": "Bilimsel i‘câz iddialarının tenkidi",
+      "ayah_candidate": "41:53",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Bilimsel modeller"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-118",
+      "task": "IG-38",
+      "area_id": 38,
+      "title": "Korelasyon–nedensellik ve kanıt düzeyi",
+      "ayah_candidate": "17:36",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Korelasyon ve nedensellik",
+        "Kanıt düzeyi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-119",
+      "task": "IG-38",
+      "area_id": 38,
+      "title": "Mantık hataları ve bilgi güvenliği",
+      "ayah_candidate": "49:6",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Mantık"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-120",
+      "task": "IG-38",
+      "area_id": 38,
+      "title": "Deney–gözlem ve İslam bilim geleneği",
+      "ayah_candidate": "96:1-5",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Deney ve gözlem"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-121",
+      "task": "IG-39",
+      "area_id": 39,
+      "title": "Yapay zekâ ve dinî içerik sınırı",
+      "ayah_candidate": "16:43",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Yapay zekâ"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-122",
+      "task": "IG-39",
+      "area_id": 39,
+      "title": "Mahremiyet ve veri minimizasyonu",
+      "ayah_candidate": "24:27",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Mahremiyet"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-123",
+      "task": "IG-39",
+      "area_id": 39,
+      "title": "Siber güvenlik ve emanet",
+      "ayah_candidate": "4:58",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Siber güvenlik"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-124",
+      "task": "IG-40",
+      "area_id": 40,
+      "title": "Bilgi kaynakları hiyerarşisi",
+      "ayah_candidate": "16:43",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Bilgi kaynakları",
+        "Varlık ve bilgi",
+        "Yanlış bilgi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-125",
+      "task": "IG-40",
+      "area_id": 40,
+      "title": "Yanlış bilgi ve propaganda denetimi",
+      "ayah_candidate": "49:6",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Yanlış bilgi",
+        "Propaganda",
+        "Varlık ve bilgi",
+        "Bilgi kaynakları"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-126",
+      "task": "IG-40",
+      "area_id": 40,
+      "title": "Epistemoloji: bilgi türleri ve kesinlik",
+      "ayah_candidate": "22:8",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Epistemoloji",
+        "Varlık ve bilgi",
+        "Bilgi kaynakları",
+        "Yanlış bilgi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-127",
+      "task": "IG-41",
+      "area_id": 41,
+      "title": "Ömür muhasebesi ve planlama",
+      "ayah_candidate": "59:18",
+      "hadith_candidate_id": "H08",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6464",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Hayat muhasebesi"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-128",
+      "task": "IG-41",
+      "area_id": 41,
+      "title": "Hastalık, bakım ve sabır",
+      "ayah_candidate": "2:155-156",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Hastalık",
+        "Bakım sorumluluğu"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-129",
+      "task": "IG-41",
+      "area_id": 41,
+      "title": "Yaşlılık, emeklilik ve hak",
+      "ayah_candidate": "17:23",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Emeklilik",
+        "Yaşlılık"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-130",
+      "task": "IG-42",
+      "area_id": 42,
+      "title": "Ölüme hazırlık ve vasiyet",
+      "ayah_candidate": "3:185",
+      "hadith_candidate_id": "H19",
+      "hadith_candidate_url": "https://sunnah.com/muslim:2956",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Ölüme hazırlık",
+        "Vasiyet"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-131",
+      "task": "IG-42",
+      "area_id": 42,
+      "title": "Cenaze işlemleri ve mezhep farkları",
+      "ayah_candidate": null,
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Cenaze işlemleri"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-132",
+      "task": "IG-42",
+      "area_id": 42,
+      "title": "Yas, taziye ve psikolojik destek",
+      "ayah_candidate": "2:156",
+      "hadith_candidate_id": "H27",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6369",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Taziye",
+        "Yas ve destek"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-133",
+      "task": "IG-43",
+      "area_id": 43,
+      "title": "Berzah ve gayb rivayetlerinin sıhhati",
+      "ayah_candidate": "23:100",
+      "hadith_candidate_id": "H19",
+      "hadith_candidate_url": "https://sunnah.com/muslim:2956",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Berzah",
+        "Gayb rivayetlerinin sıhhati"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-134",
+      "task": "IG-43",
+      "area_id": 43,
+      "title": "Kıyamet tarihi iddialarından sakınma",
+      "ayah_candidate": "7:187",
+      "hadith_candidate_id": "H16",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6407",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Kıyamet",
+        "Kıyamet tarihi iddialarından sakınma"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-135",
+      "task": "IG-43",
+      "area_id": 43,
+      "title": "Hesap, mizan ve amel bilinci",
+      "ayah_candidate": "99:7-8",
+      "hadith_candidate_id": "H18",
+      "hadith_candidate_url": "https://sunnah.com/muslim:2564",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Hesap",
+        "Mizan"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-136",
+      "task": "IG-44",
+      "area_id": 44,
+      "title": "Organ nakli ve tıbbî kurul kararları",
+      "ayah_candidate": "5:32",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Organ nakli",
+        "Tıbbi kararlar"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-137",
+      "task": "IG-44",
+      "area_id": 44,
+      "title": "Kişisel veriler ve fıkhî mahremiyet",
+      "ayah_candidate": "24:27",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Kişisel veriler",
+        "Azınlık fıkhı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-138",
+      "task": "IG-44",
+      "area_id": 44,
+      "title": "Azınlık fıkhı ve yaşam koşulları",
+      "ayah_candidate": "2:286",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Azınlık fıkhı"
+      ],
+      "review": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "QT-139",
+      "task": "IG-44",
+      "area_id": 44,
+      "title": "Yeni finans ürünleri ve kurul denetimi",
+      "ayah_candidate": "2:275",
+      "hadith_candidate_id": "H11",
+      "hadith_candidate_url": "https://sunnah.com/tirmidhi:2344",
+      "status": "draft_not_for_publication",
+      "source_relevance": "unverified",
+      "possible_overlap": [
+        "Yeni finans ürünleri"
+      ],
+      "review": "pending",
+      "license": "pending"
+    }
+  ],
+  "lessons": [
+    {
+      "day": 31,
+      "title": "Yakîn mertebeleri",
+      "ayah_candidate": "102:5-7",
+      "hadith_candidate_id": "H02",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:7405",
+      "editorial_summary": "İlme’l-yakîn, ayne’l-yakîn ve hakka’l-yakîn kavramları; farklı sûfî tanımlar, bilginin davranışa dönüşmesi.",
+      "review_note": "Vâkıa 56:95 ve Hâkka 69:51 de incelenmeli.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 32,
+      "title": "Fıtrat âyeti ve itirazlar",
+      "ayah_candidate": "30:30",
+      "hadith_candidate_id": "H02",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:7405",
+      "editorial_summary": "Fıtrat delilinin kelâm ekollerindeki değeri ve itirazları.",
+      "review_note": "Kelâm kaynakları gerekli.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 33,
+      "title": "Marifet–muhabbet–itaat",
+      "ayah_candidate": "3:31",
+      "hadith_candidate_id": "H15",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:16",
+      "editorial_summary": "Sevgi ve Peygamber’e uyma arasındaki ilişki.",
+      "review_note": "Duygu ve davranış ölçütleri mutlak hüküm değildir.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 34,
+      "title": "Teşbih ve ta‘tîlden sakınma",
+      "ayah_candidate": "42:11",
+      "hadith_candidate_id": "H22",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:7378",
+      "editorial_summary": "Tenzih ve sıfatlar konusunda ekoller arası ortak zemin ve ayrımlar.",
+      "review_note": "Kendini sürekli düşünce denetimine sevk eden uygulama çıkarılmalı.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 35,
+      "title": "Gizli şirk: riya",
+      "ayah_candidate": "98:5",
+      "hadith_candidate_id": "H01",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:1",
+      "editorial_summary": "Riya, ihlas ve niyet; fakihlerin ayrımları.",
+      "review_note": "Tekil düşünceden şirk hükmü çıkarılmamalı.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 36,
+      "title": "Tevhid ve hürriyet",
+      "ayah_candidate": "2:256",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "editorial_summary": "İkrah yasağı ve gönüllü teslimiyet.",
+      "review_note": "Tefsir ve hukuk bağlamı gerekli.",
+      "possible_overlap": [
+        {
+          "day": 1,
+          "title": "Tevhid ve Allah’ın birliği"
+        }
+      ],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 37,
+      "title": "Kader ve cüz’î irade",
+      "ayah_candidate": "54:49",
+      "hadith_candidate_id": "H11",
+      "hadith_candidate_url": "https://sunnah.com/tirmidhi:2344",
+      "editorial_summary": "Takdir, seçim, sorumluluk, tedbir ve rıza.",
+      "review_note": "Kelâm ihtilafı kaynaklandırılmalı.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 38,
+      "title": "Gaybde rivayet tenkidi",
+      "ayah_candidate": "72:26-27",
+      "hadith_candidate_id": "H16",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6407",
+      "editorial_summary": "Gayb konusunda nakil sınırı ve kıyamet tarihi iddiaları.",
+      "review_note": "Ayet aralığı tam bağlamıyla ve 7:187 ile incelenmeli.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 39,
+      "title": "Esmâ listelerinin sıhhati",
+      "ayah_candidate": "7:180",
+      "hadith_candidate_id": "H03",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2736",
+      "editorial_summary": "Doksan dokuz isim hadisi ile isimleri tek tek sayan liste rivayetinin ayrımı.",
+      "review_note": "Tirmizî 3507 liste rivayeti ayrıca incelenmeli.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 40,
+      "title": "Esmâ ile ahlâklanmak",
+      "ayah_candidate": "20:8",
+      "hadith_candidate_id": "H22",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:7378",
+      "editorial_summary": "İsimlerin anlamı ve kulun ahlâkı; benzetme iddiasından kaçınma.",
+      "review_note": "İsimlerden doğrudan zorunlu davranış hükmü çıkarılmamalı.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 41,
+      "title": "Delilsiz zikir adetleri",
+      "ayah_candidate": "2:152",
+      "hadith_candidate_id": "H23",
+      "hadith_candidate_url": "https://sunnah.com/muslim:223",
+      "editorial_summary": "Nasla belirlenmiş adetler ve kaynaksız sonuç garantileri.",
+      "review_note": "Mutlak yasak iddiasından kaçın; zikir ve bağlayıcı sayı ayrımı.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 42,
+      "title": "Âyet parçası ve tam âyet",
+      "ayah_candidate": "2:255",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "editorial_summary": "Alıntının açıkça işaretlenmesi ve bağlamın korunması.",
+      "review_note": "Mushaf karşılaştırması ve lisans gerekli.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 43,
+      "title": "Meal–tefsir–yorum ayrımı",
+      "ayah_candidate": "39:2",
+      "hadith_candidate_id": "H30",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:5027",
+      "editorial_summary": "Arapça asıl, meal, tefsir ve AI yorumunu ayrı tutma.",
+      "review_note": "Atıfların konuya uygunluğu incelenmeli.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 44,
+      "title": "Vakit hesabı ve temkin",
+      "ayah_candidate": "17:78",
+      "hadith_candidate_id": "H07",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:527",
+      "editorial_summary": "Astronomik yöntemler, temkin, yükseklik ve yüksek enlem.",
+      "review_note": "Yerel yetkili takvim ve yöntem farkları; tek evrensel resmî takvim yok.",
+      "possible_overlap": [
+        {
+          "day": 29,
+          "title": "Amellerin hesabı"
+        }
+      ],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 45,
+      "title": "Vesvese ile OKB ayrımı",
+      "ayah_candidate": "50:16",
+      "hadith_candidate_id": "H13",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:52",
+      "editorial_summary": "İstemsiz düşünceler ve klinik OKB'nin işlev üzerindeki etkisi.",
+      "review_note": "Klinik kaynak ve uzman incelemesi; öz tanı veya zorunlu düşünce denetimi yok.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 46,
+      "title": "Güvence arama döngüsü",
+      "ayah_candidate": "39:53",
+      "hadith_candidate_id": "H12",
+      "hadith_candidate_url": "https://sunnah.com/muslim:2747",
+      "editorial_summary": "Güvence aramanın zorlantı döngüsü ile ilişkisi.",
+      "review_note": "Klinik kaynak ve kişiye uygun ERP/BDT uzmanlığı gerekli.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 47,
+      "title": "Tedavi iman zayıflığı değil",
+      "ayah_candidate": "2:186",
+      "hadith_candidate_id": "H27",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6369",
+      "editorial_summary": "Profesyonel yardım ve dinî rehberliğin ayrı rolleri.",
+      "review_note": "Klinik ve ilmî inceleme.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 48,
+      "title": "Mânevî rehberlikte istismar",
+      "ayah_candidate": "16:90",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "editorial_summary": "Şeffaflık, sınırlar ve hesap verebilirlik.",
+      "review_note": "Risk göstergeleri tek başına istismar kanıtı değildir.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 49,
+      "title": "Nisap ve güncel fiyat",
+      "ayah_candidate": "2:267",
+      "hadith_candidate_id": "H23",
+      "hadith_candidate_url": "https://sunnah.com/muslim:223",
+      "editorial_summary": "Altın/gümüş nisabı, güncel fiyat, mezhep görüşü.",
+      "review_note": "Güncel fiyat ve ehil fıkıh kaynağı; H23 konuya doğrudan delil değil.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 50,
+      "title": "Ferâiz ve uzman sınırı",
+      "ayah_candidate": "4:11-12",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "editorial_summary": "Miras payları, avl, redd, hacb, vasiyet ve ehliyet.",
+      "review_note": "Kişisel aile verisi toplanmamalı; ülke hukuku ayrı.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 51,
+      "title": "Kaynak önceliği",
+      "ayah_candidate": "2:285",
+      "hadith_candidate_id": "H06",
+      "hadith_candidate_url": "https://sunnah.com/muslim:35b",
+      "editorial_summary": "Kur’an, sünnet ve diğer ilmî kaynakların ayrımı.",
+      "review_note": "Usul kaynakları gerekli; H06 lafız ayrımı.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 52,
+      "title": "İhtilaf adabı",
+      "ayah_candidate": "49:13",
+      "hadith_candidate_id": "H25",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6018",
+      "editorial_summary": "Adil görüş aktarımı ve tekfirden sakınma.",
+      "review_note": "İhtilaf ve tekfir usulü uzman incelemesi.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 53,
+      "title": "AI çıktısının sınırı",
+      "ayah_candidate": "16:43",
+      "hadith_candidate_id": "H04",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:2856",
+      "editorial_summary": "Makine yorumunun delil veya fetva olmadığı.",
+      "review_note": "Ayetin bağlamı ve uzman incelemesi.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    },
+    {
+      "day": 54,
+      "title": "Yılın muhasebesi",
+      "ayah_candidate": "67:2",
+      "hadith_candidate_id": "H08",
+      "hadith_candidate_url": "https://sunnah.com/bukhari:6464",
+      "editorial_summary": "Davranışa dönüşen öğrenme ve öz değerlendirme.",
+      "review_note": "Suçlayıcı veya zorlantı doğurucu ölçütlerden kaçın.",
+      "possible_overlap": [],
+      "status": "draft_not_for_publication",
+      "review": "pending",
+      "license": "pending",
+      "full_lesson": false
+    }
+  ],
+  "source_corrections": [
+    {
+      "id": "H06",
+      "issue": "Bukhari 9 says more than sixty branches; Muslim 35b gives seventy-plus or sixty-plus and elaborates. Do not combine the two wordings.",
+      "urls": [
+        "https://sunnah.com/bukhari:9",
+        "https://sunnah.com/muslim:35b"
+      ]
+    },
+    {
+      "id": "H24",
+      "issue": "Tirmidhi 3372 means dua is worship; the essence wording belongs to 3371 and is graded weak in the cited edition.",
+      "urls": [
+        "https://sunnah.com/tirmidhi:3371",
+        "https://sunnah.com/tirmidhi:3372"
+      ]
+    }
+  ],
+  "release_gate": {
+    "production_ready": false,
+    "expert_approved": false,
+    "source_relevance_verified": false,
+    "license_verified": false,
+    "semantic_dedup_complete": false
+  }
+}
