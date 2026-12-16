@@ -93,6 +93,8 @@ on:
       - 'scripts/check_world_languages.mjs'
       - 'portfolio/islamglobal-world-institution-audit.json'
       - 'scripts/check_world_institution_audit.mjs'
+      - 'review/pwa/**'
+      - 'scripts/check_pwa_review.mjs'
       - 'review/qibla/**'
       - 'scripts/check_qibla*.mjs'
       - 'review/prayer/**'
@@ -157,6 +159,7 @@ jobs:
       - run: node --check site/world-languages.js
       - run: node scripts/check_world_languages.mjs
       - run: node scripts/check_world_institution_audit.mjs
+      - run: node scripts/check_pwa_review.mjs
       - run: node scripts/check_qibla.mjs
       - run: node scripts/check_prayer.mjs
       - run: node scripts/check_offline_library.mjs
