@@ -26,3 +26,7 @@ Corrected the prior test which accidentally pooled indented header lines from al
 
 ## 2026-12-15 local browser cache regression
 Exact-head run 49482356830 job 152328711930 failed at WebKit mobile Qur'an 33-language routes: /kuran HTTP 304. Other exact-head flagship run 49482349952 passed. The static checks, including header scope, passed in the failed job. Local Python preview server now disables caching and ignores conditional request validators for deterministic full-content browser assertions. Added GET/conditional GET/HEAD regression for extensionless route. Production headers and browser assertions unchanged; this is not a claim of a production caching bug. New full CI required before packaging.
+
+
+## 2026-12-16 library catalogue retirement safety
+Routine saved-list changes no longer discard URLs absent from the current catalogue. Retired records are preserved locally, counted separately, never rendered as source links, and removed only by explicit reset. Added browser regression for add/remove, saved-only filtering and reset. No new source, religious claim or publication approval. Exact-head CI required.

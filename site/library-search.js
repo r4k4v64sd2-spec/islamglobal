@@ -13,14 +13,15 @@
   if(raw===null)return new Set();
   const data=JSON.parse(raw);
   if(!Array.isArray(data)||!data.every(x=>typeof x==='string'))throw Error('Invalid list');
-  return new Set(data.filter(x=>valid.has(x)));
+  // Keep retired catalogue entries in storage; a routine toggle must not erase them.
+  return new Set(data);
  }
  function apply(){
   const terms=norm(query.value).split(/\s+/).filter(Boolean);let n=0;
   for(const r of rows){const match=terms.every(t=>r.key.includes(t))&&(!only?.checked||saved.has(r.id));r.el.hidden=!match;if(match)n++;}
   count.textContent=n+' / '+rows.length+' kayıt'+(n===0?' — Eşleşme bulunamadı.':'');
  }
- function notice(msg){if(status)status.textContent=msg||saved.size+' kaynak bu cihazdaki listenizde.';}
+ function notice(msg){if(status){const visible=[...saved].filter(x=>valid.has(x)).length,retired=saved.size-visible;status.textContent=msg||visible+' kaynak bu cihazdaki listenizde.'+(retired?' '+retired+' eski katalog kaydı korunuyor; yalnız listeyi temizleme işlemi bunları kaldırır.':'');}}
  function refresh(){
   for(const r of rows)if(r.button){const active=saved.has(r.id);r.button.disabled=!available;r.button.setAttribute('aria-pressed',String(active));r.button.textContent=active?'Listemde ✓':'Listeye ekle';}
   if(only){only.disabled=!available;if(!available)only.checked=false;}apply();

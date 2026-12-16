@@ -276,6 +276,22 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
  });
 
 
+ await check(engine+' library toggles preserve retired catalogue records',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/library');
+   const key='islamglobal-library-saved-v1',retired='https://example.invalid/retired-source',current='https://sunnah.com/bukhari';
+   await tab.evaluate(({key,retired})=>localStorage.setItem(key,JSON.stringify([retired])),{key,retired});await tab.reload();
+   assert.match(await tab.locator('#library-saved-status').textContent(),/0 kaynak.*1 eski katalog kaydı/);
+   const button=tab.locator('#library-catalog li button').first();await button.click();
+   assert.deepEqual(await tab.evaluate(k=>JSON.parse(localStorage.getItem(k)),key),[retired,current]);
+   await tab.locator('#library-saved-only').check();assert.equal(await tab.locator('#library-catalog li:visible').count(),1);
+   await button.click();assert.deepEqual(await tab.evaluate(k=>JSON.parse(localStorage.getItem(k)),key),[retired]);
+   tab.once('dialog',d=>d.accept());await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),null);
+   return {retiredRecordPreserved:true,explicitReset:true};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' library stale tab preserves sequential writes and rejects invalid storage',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{
