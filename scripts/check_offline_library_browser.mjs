@@ -9,7 +9,7 @@ const hash=b=>createHash('sha256').update(b).digest('hex'),root=await mkdtemp(jo
 const base='http://127.0.0.1:8000';
 const docs=[
 {route:'/offline-library.html',name:'Rehberi indir (HTML)',filename:'islamglobal-ilim-irfan.html',source:'site/ilim-irfan.html',title:/İlim, irfan ve mârifetullah/,selector:'dt',count:41},
-{route:'/daily-spiritual.html',name:'On altı temayı çevrimdışı oku (HTML indir)',filename:'islamglobal-gunluk-egitim.html',source:'site/daily-spiritual-offline.html',title:/Günlük mânevî eğitim/,selector:'[data-daily-index]',count:16}];
+{route:'/daily-spiritual.html',name:'Yirmi temayı çevrimdışı oku (HTML indir)',filename:'islamglobal-gunluk-egitim.html',source:'site/daily-spiritual-offline.html',title:/Günlük mânevî eğitim/,selector:'[data-daily-index]',count:20}];
 try{for(const engine of [chromium,webkit]){const browser=await engine.launch();try{for(const spec of docs){
 const context=await browser.newContext({acceptDownloads:true,serviceWorkers:'block',viewport:{width:390,height:844}});
 const file=join(root,engine.name()+'-'+spec.filename);const expected=await readFile(spec.source);
