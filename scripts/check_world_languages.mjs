@@ -69,3 +69,14 @@ assert.ok(catalogPage.includes('Katalog kaydı, yayımlanmış çeviri veya ilm�
 
 for(const label of [' leading','trailing ','x\u0085y','x\u009fy']){const copy=JSON.parse(JSON.stringify(drafts));copy.az[0]=label;assert.throws(()=>validateDrafts(copy,targets),/invalid navigation draft/);}
 console.log('Navigation drafts reject padded labels and C1 control characters.');
+
+const matchesGuide=runInNewContext(browserSource.split('// GUIDE-FILTER-BEGIN')[1].split('// GUIDE-FILTER-END')[0]+'\n'+'matchesGuideFilter');
+const buckets=['available','draft','missing'].map(f=>targets.filter(r=>matchesGuide(r,drafts,f)));
+assert.equal(buckets.flat().length,181);
+assert.equal(new Set(buckets.flat().map(r=>r.tag)).size,181);
+assert.equal(buckets[2].length,181-buckets[0].length-Object.keys(drafts).length);
+assert.deepEqual(targets.filter(r=>matchesGuide(r,drafts,'pending')).map(r=>r.tag).sort(),buckets.slice(1).flat().map(r=>r.tag).sort());
+assert.ok(targets.every(r=>!matchesGuide(r,drafts,'unknown')));
+assert.ok(catalogPage.includes('id="world-missing"'));
+assert.ok(catalogPage.includes('<option value="missing">'));
+console.log('Guide/draft/missing filters form an exact partition of 181 targets.');

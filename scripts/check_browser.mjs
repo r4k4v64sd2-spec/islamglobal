@@ -107,6 +107,22 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.deepEqual(seen.sort(),expectedTags);
    assert.equal(await tab.locator('#world-next').isDisabled(),true);
    await tab.locator('#world-clear').click();
+   const catalog=JSON.parse(fs.readFileSync('site/locales/current-languages.json','utf8'));
+   const missing=catalog.rows.filter(r=>!r.existingGuide&&!Object.hasOwn(draftData,r.tag));
+   assert.equal(await tab.locator('#world-missing').textContent(),String(missing.length));
+   await tab.locator('#world-guide').selectOption('missing');
+   let missingSeen=0;
+   for(let i=0;i<Math.max(1,Math.ceil(missing.length/50));i++){
+    const entries=tab.locator('#world-results li');
+    const count=await entries.count();
+    assert.equal(count,Math.max(0,Math.min(50,missing.length-i*50)));
+    assert.equal(await entries.locator('a, details.world-nav-draft').count(),0);
+    assert.equal(await entries.getByText('Arayüz taslağı bekliyor / UI draft pending',{exact:true}).count(),count);
+    missingSeen+=count;
+    if(i+1<Math.ceil(missing.length/50))await tab.locator('#world-next').click();
+   }
+   assert.equal(missingSeen,missing.length);
+   await tab.locator('#world-clear').click();
    await tab.locator('#world-query').fill('Hebrew');
    const draft=tab.locator('#world-results li details.world-nav-draft');
    assert.equal(await draft.count(),1);

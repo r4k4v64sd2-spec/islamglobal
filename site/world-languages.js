@@ -915,6 +915,19 @@ const navigationDrafts={
   return drafts;
  }
  // DRAFT-VALIDATOR-END
+// GUIDE-FILTER-BEGIN
+function matchesGuideFilter(row,drafts,filter){
+ const hasDraft=Object.hasOwn(drafts,row.tag);
+ switch(filter){
+  case 'all':return true;
+  case 'available':return row.existingGuide===true;
+  case 'pending':return row.existingGuide===false;
+  case 'draft':return row.existingGuide===false&&hasDraft;
+  case 'missing':return row.existingGuide===false&&!hasDraft;
+  default:return false;
+ }
+}
+// GUIDE-FILTER-END
 const route=tag=>tag==='tr'?'/':tag==='en'?'/en':'/locale?lang='+encodeURIComponent(tag);
 fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog unavailable');return r.json()}).then(d=>{
  const targets=validateTargetCatalog(d);
@@ -924,10 +937,11 @@ fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog 
  $('world-distinct').textContent=String(new Set(d.rows.map(r=>r.iso6393)).size);
  $('world-guides').textContent=String(d.rows.filter(r=>r.existingGuide).length);
  $('world-drafts').textContent=String(targets.filter(r=>!r.existingGuide&&Object.hasOwn(navigationDrafts,r.tag)).length);
+ $('world-missing').textContent=String(targets.filter(r=>matchesGuideFilter(r,navigationDrafts,'missing')).length);
  let page=0;const size=50;
  function render(){
   const terms=norm(q.value).trim().split(/\s+/).filter(Boolean);
-  const hits=rows.filter(x=>(type.value==='all'||x.row.level===type.value)&&(guide.value==='all'||(guide.value==='draft'?(!x.row.existingGuide&&Object.hasOwn(navigationDrafts,x.row.tag)):x.row.existingGuide===(guide.value==='available')))&&terms.every(t=>x.key.includes(t)));
+  const hits=rows.filter(x=>(type.value==='all'||x.row.level===type.value)&&matchesGuideFilter(x.row,navigationDrafts,guide.value)&&terms.every(t=>x.key.includes(t)));
   const max=Math.max(0,Math.ceil(hits.length/size)-1);page=Math.max(0,Math.min(page,max));list.replaceChildren();list.start=page*size+1;
   for(const {row:r,native,turkish} of hits.slice(page*size,(page+1)*size)){
    const li=node('li','','world-language'),title=node('strong',r.name,'world-name');title.dir='auto';li.append(title);
@@ -936,6 +950,7 @@ fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog 
    li.append(node('span',r.tag+' · ISO '+r.iso6393+' · '+r.script+' · '+r.direction.toUpperCase()+' · '+r.level,'world-code'));
    li.append(node('span',r.existingGuide?'Mevcut rehber / Existing guide':'Rehber bekliyor / Guide pending','world-state'));
    li.append(node('small','Tam çeviri doğrulanmadı / Full translation not verified'));
+   if(matchesGuideFilter(r,navigationDrafts,'missing'))li.append(node('small','Arayüz taslağı bekliyor / UI draft pending','world-state'));
    if(Object.hasOwn(navigationDrafts,r.tag)&&!r.existingGuide){
     const values=navigationDrafts[r.tag],panel=node('details','','world-nav-draft');
     panel.append(node('summary','Gezinme taslağı / Navigation draft'));
