@@ -331,13 +331,11 @@ assert all(c['url'] in vp.links for c in media['channels'])
 assert 'UCBswj54kWtaTec4j7rqL5BQ' in v and 'UCrVP5ajXdOU-NuQbBpKJDsA' in v
 print('2027: 105 mapped acceptance subitems; two external media links, no embedded playback, no production claim.')
 
-# Green/white prayer emblem: local asset, retained name/verse, static depth.
-from xml.etree import ElementTree as ET
-logo=ET.parse(site/'dua-hands.svg').getroot()
-assert logo.tag=='{http://www.w3.org/2000/svg}svg' and logo.attrib['viewBox']=='0 0 128 128'
-assert len(logo.findall('.//{http://www.w3.org/2000/svg}use'))==2
-assert home.count('src="/dua-hands.svg"')==2
-assert 'type="image/svg+xml" href="/dua-hands.svg"' in home
+# The card retains the verse and two independent controls; no new logo is rendered.
+assert '/dua-hands.svg' not in home
+assert 'id="home-dua-disclosure"><summary>🤲🏻 DUA ET</summary>' in home
+assert 'id="home-dua-like"' in home and '<span>BEĞEN</span>' in home
+assert 'id="home-dua-privacy"' in home and 'sunucuya gönderilmez' in home
 home_css=(site/'home-v4.css').read_text(encoding='utf-8')
 assert all(c not in home_css.lower() for c in ('#634276','#ead6ff','#cbb6da','#6d397d','#50335e','#e9b8d8','#f4d9ee','#d5a7d7','#fdf1f8','#9b6bab','#f4e5f5','#482453','#603873','#9e326f'))
-print('Local two-hand SVG emblem and green/white home palette checked.')
+print('Logo-free green/white prayer card structure checked.')

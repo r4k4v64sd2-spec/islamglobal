@@ -173,8 +173,16 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.match(await count.textContent(),/3 \/ 365/);
    assert.equal(await meter.evaluate(e=>e.value),3);
    const before=await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
-   const summary=tab.locator('#home-dua summary');await tab.locator('.dua-logo').scrollIntoViewIfNeeded();await tab.locator('.dua-logo').evaluate(img=>img.decode());assert(await tab.locator('.dua-logo').evaluate(img=>img.naturalWidth>0));assert.equal(await summary.locator('.dua-name').textContent(),'KÂNİ MERT HÜRSEV');assert.equal(await summary.locator('.dua-action').textContent(),'RABBİM İLMİMİ ARTIR');assert.equal(await summary.locator('.dua-kicker').textContent(),'TAHA:20:114');await summary.focus();await tab.keyboard.press('Enter');
-   assert.equal(await tab.locator('#home-dua').evaluate(n=>n.open),true);
+   const card=tab.locator('#home-dua'),summary=card.locator('summary');
+   assert.equal(await card.locator('img,svg').count(),0);
+   assert.equal(await card.locator('.dua-name').textContent(),'KÂNİ MERT HÜRSEV');
+   assert.equal(await card.locator('.dua-action').textContent(),'RABBİM İLMİMİ ARTIR');
+   assert.equal(await card.locator('.dua-kicker').textContent(),'TAHA:20:114');
+   assert.match(await summary.textContent(),/DUA ET/);
+   assert.equal(await card.locator('#home-dua-like').isVisible(),true);
+   assert.match(await card.locator('.dua-appreciation').textContent(),/BEĞEN/);
+   await summary.focus();await tab.keyboard.press('Enter');
+   assert.equal(await tab.locator('#home-dua-disclosure').evaluate(n=>n.open),true);
    assert.equal(await tab.locator('#home-dua a').getAttribute('href'),'https://quran.com/20/114');
    const like=tab.locator('#home-dua-like');
    assert.equal(await like.isChecked(),false);

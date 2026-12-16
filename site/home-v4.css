@@ -103,8 +103,17 @@
 .ig-v4 .dua-action::after,.ig-v4 .v4-dua[open] .dua-action::after{content:none}
 .ig-v4 .dua-kicker{font-size:13px;letter-spacing:.06em}
 
-/* Local, scalable prayer emblem; depth uses static gradients, never motion. */
-.ig-v4 .v4-logo{display:block;object-fit:contain;background:none;flex-shrink:0}
-.ig-v4 .dua-logo{display:block;width:clamp(76px,20vw,100px);height:auto;margin:0 auto 4px}
-.ig-v4 .v4-dua summary{background:linear-gradient(150deg,#073e2d,#17563e 70%,#0c3627)}
-@media(max-width:360px){.ig-v4 .v4-top .v4-logo{display:block;width:26px;height:26px}}
+/* Logo-free green and white prayer card with two independent native controls. */
+.ig-v4 .v4-dua .dua-face{display:grid;gap:8px;padding:26px 16px;text-align:center;background:linear-gradient(150deg,#073e2d,#17563e 70%,#0c3627);border-block-end:3px solid #c9ead3}
+.ig-v4 .v4-dua .dua-face .dua-name{margin:0;color:#fff}
+.ig-v4 .v4-dua .dua-face .dua-action{margin:auto;color:#154831}
+.ig-v4 .v4-dua .dua-face .dua-kicker{margin:4px 0 0;color:#e5f7eb}
+.ig-v4 .v4-dua .dua-controls{padding:14px 16px 18px;background:#fff;max-width:100%;color:#173b2e}
+.ig-v4 .v4-dua .dua-controls details{margin:0}
+.ig-v4 .v4-dua .dua-controls summary{display:flex;justify-content:center;align-items:center;min-height:48px;padding:10px 14px;border:1px solid #154831;border-radius:14px;background:#154831;color:#fff;box-shadow:0 3px 0 #0c3627}
+.ig-v4 .v4-dua .dua-controls .dua-appreciation{margin:12px 0 8px;box-shadow:0 3px 0 #a6cfb5}
+.ig-v4 .v4-dua .dua-controls .dua-appreciation:has(input:checked){background:#154831;color:#fff}
+.ig-v4 .v4-dua .dua-controls .dua-appreciation:has(input:checked) .dua-heart{color:#fff}
+.ig-v4 .v4-dua .dua-controls #home-dua-privacy{color:#173b2e;line-height:1.6}
+.ig-v4 .v4-dua .dua-controls summary:focus-visible{outline:3px solid #d9f3e0;outline-offset:-5px}
+.ig-v4 .v4-dua .dua-appreciation:focus-within{outline:3px solid #236346;outline-offset:3px}
