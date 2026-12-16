@@ -857,6 +857,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49718507859",
           "commit": "943dd0a3d0a6b4773704ce19c9ef5fd6fa8753cbf94534a9b259154d4fbb125c",
           "detail": "Four exact-head workflows passed. Catalogue remains 181 locale/script targets, 167 distinct ISO language identities, 109 new navigation draft sets; not 181 completed languages. No qualified translation review or production acceptance."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/commit/11416f7535d11c5d4e6ac5c7eb45a1c2a6830dbec8cd13d7941d53bf62a4cb37",
+          "commit": "11416f7535d11c5d4e6ac5c7eb45a1c2a6830dbec8cd13d7941d53bf62a4cb37",
+          "detail": "Added an explicit missing-UI-draft filter, missing count, row labels and structural/browser regression assertions for a disjoint partition of all 181 targets. Exact-head source readback confirmed; 39 targets lacked navigation drafts at the baseline. CI observed: [{\"id\":49721305506,\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49721305507,\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49721305592,\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49721305518,\"status\":\"completed\",\"conclusion\":\"success\"}]. No new translation approval or production acceptance."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
