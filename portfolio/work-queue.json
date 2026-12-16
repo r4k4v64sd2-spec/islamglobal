@@ -287,6 +287,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49592499015",
           "commit": "fbd2c59ea0f6c3b197410b1dc9a6d59534c5c775b698a83ed83057308f1d78f0",
           "detail": "78/150 primary-document review flags recorded; six new source-document checks (POL, GNO, PENDLE, IMX, GRT, KMNO). Zero identity or market verification flags lifted. Queue reconciled with 21 previously open profile records, 15 of which are earlier review flags. No production publication."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/23",
+          "commit": "e818185ff6b1c25efe50557478479d76f64c682647f43cc4366d3faf5a9beebf",
+          "detail": "Two additional documentary identity records: 131/150 document reviews, 19 pending; no live identity, publication or market verification promoted. BinanceLife listing is primary for listing only, no project official_docs falsely attributed. CI: [{\"id\":49712073697,\"status\":\"completed\",\"conclusion\":\"success\"}]"
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/14",
@@ -6654,8 +6661,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.pepe.vip/",
+          "commit": "e818185ff6b1c25efe50557478479d76f64c682647f43cc4366d3faf5a9beebf",
+          "detail": "Project source and Ethereum explorer documentary review: ERC-20 candidate address and 18 decimals recorded separately from project self-description. Ethereum and Arbitrum configured address review, live chain, market and 50-module acceptance pending. See identity-evidence-v1.json in existing PR #23; CI observed [{\"id\":49712073697,\"status\":\"completed\",\"conclusion\":\"success\"}]"
+        }
+      ]
     },
     {
       "id": "CR-043",
@@ -9432,8 +9447,16 @@
         "CM-49",
         "CM-50"
       ],
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.binance.com/en-BH/support/announcement/detail/51881f9d018242ce80bed6ce015de2a7",
+          "commit": "e818185ff6b1c25efe50557478479d76f64c682647f43cc4366d3faf5a9beebf",
+          "detail": "Exchange listing document dated 2026-01-07 and BscScan agree on BNB Chain token address. Exchange listing does not establish Binance ownership or issuer identity. No configured adapter, live chain or 50-module acceptance. See identity-evidence-v1.json in existing PR #23; CI observed [{\"id\":49712073697,\"status\":\"completed\",\"conclusion\":\"success\"}]"
+        }
+      ]
     },
     {
       "id": "CR-076",
