@@ -21,7 +21,7 @@
       "dua": {
         "reference": "Neml 27:19",
         "url": "https://quran.com/27/19",
-        "summary": "Allah’tan nimetlerine şükretmeyi ve razı olacağı amelleri işlemeyi nasip etmesini dileme."
+        "summary": "Allah’tan kendisine ve anne babasına verilen nimetlere şükretmeyi, razı olacağı amelleri işlemeyi ve rahmetiyle salih kullar arasına katılmayı dileme. (Anlam özeti)"
       },
       "practice": "Bugün bir nimeti fark et ve şükrünü faydalı bir davranışla ifade et.",
       "reflection": "Nimetleri nasıl sorumlu kullanabilirim?"
@@ -47,5 +47,49 @@
       "practice": "İmkânın ölçüsünde güvenli ve uygun bir yemek paylaşımı yap veya selamla iyiliği yay.",
       "reflection": "Paylaşırken muhatabımın onurunu nasıl koruyabilirim?"
     }
-  ]
+  ],
+  "source_review": {
+    "date": "2026-12-17",
+    "method": "Assistant compared summaries to Quran.com Arabic/translation and Sunnah.com Sahih collection entries; not independent qualified review",
+    "references": [
+      {
+        "index": 20,
+        "type": "ayah",
+        "url": "https://quran.com/14/7",
+        "result": "summary_consistent_with_reference"
+      },
+      {
+        "index": 20,
+        "type": "hadith",
+        "url": "https://sunnah.com/muslim:2999",
+        "result": "summary_consistent_with_reference"
+      },
+      {
+        "index": 20,
+        "type": "dua",
+        "url": "https://quran.com/27/19",
+        "result": "summary_consistent_with_reference"
+      },
+      {
+        "index": 21,
+        "type": "ayah",
+        "url": "https://quran.com/76/8",
+        "result": "summary_consistent_with_reference"
+      },
+      {
+        "index": 21,
+        "type": "hadith",
+        "url": "https://sunnah.com/bukhari:12",
+        "result": "summary_consistent_with_reference"
+      },
+      {
+        "index": 21,
+        "type": "dua",
+        "url": "https://quran.com/2/201",
+        "result": "summary_consistent_with_reference"
+      }
+    ],
+    "qualified_review": "pending",
+    "license_review": "pending"
+  }
 }
