@@ -47,3 +47,7 @@ A trial change 8625340373ebd80a5f5fe3d53a1afde2424125a3b4e7c8645c42fd7413436f94 
 
 ## 2026-12-16 — stronger HTTP release gate
 The existing route contract script now includes the 181-target language page and JSON, checks count, unique identifiers and unverified translation status, and verifies the declared framing, base URI, MIME-sniffing, cross-domain and referrer policies on real Pages origins. Synthetic negative fixtures must fail. Local static tests do not imply edge-header enforcement. Actual preview and human approval remain required; no live deployment.
+
+
+## 2026-12-17 — daily education and offline downloads on hosted preview
+The existing HTTP release gate now includes four new routes: daily spiritual education, its offline document, offline library and the ilim-irfan document. It validates route identity, ordered theme IDs against source, standalone resources and exact SHA-256 of both served download files against the checked-out source revision. Same-origin .html canonicalization is allowed only to the matching clean path; unrelated redirects remain failures. Existing header, noindex and legacy gates remain. The source-only CI is not production acceptance: run this command on an assembled, exact-revision Pages preview, then review actual device, audio, licensing, qualified scholarly approval and rollback separately. The four real HTML source bodies and eight negative marker/count/resource cases passed in an isolated JS validator; full Node HTTP and hash tests await new CI. No production or preview changed.

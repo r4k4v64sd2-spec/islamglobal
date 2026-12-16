@@ -1,5 +1,22 @@
 import assert from 'node:assert/strict';
 import {createServer} from 'node:http';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+
+const downloadable = {
+  '/daily-spiritual-offline.html': '../site/daily-spiritual-offline.html',
+  '/ilim-irfan.html': '../site/ilim-irfan.html',
+};
+const exactBytes = Object.fromEntries(Object.entries(downloadable).map(([route,file]) =>
+  [route, readFileSync(new URL(file,import.meta.url))]));
+const digest = bytes => createHash('sha256').update(bytes).digest('hex');
+const expectedThemeCount = (exactBytes['/daily-spiritual-offline.html'].toString('utf8').match(/data-daily-index="\d+"/g)||[]).length;
+assert.ok(expectedThemeCount > 0, 'source daily theme count');
+function verifyDownload(path,bytes) {
+  if (Object.hasOwn(exactBytes,path)) {
+    assert.equal(digest(bytes),digest(exactBytes[path]),path+': exact source SHA-256 mismatch');
+  }
+}
 
 const canonical = 'https://islamglobal.pages.dev/discover';
 const routes = {
@@ -11,6 +28,10 @@ const routes = {
   '/dinle.html': ['text/html', /<audio\b[^>]*\bid="audio"/, /\bid="play"/],
   '/world-languages': ['text/html', /id="world-results"/, /181 dil hedefi/, /src="\/world-languages\.js"/],
   '/locales/current-languages.json': ['application/json', /"rows"\s*:/],
+  '/daily-spiritual.html': ['text/html', /id="daily-date"/, /id="hourly-verse"/, /download="islamglobal-gunluk-egitim.html"/, /src="\/daily-spiritual\.js"/],
+  '/daily-spiritual-offline.html': ['text/html', /<h1>Günlük mânevî eğitim<\/h1>/, /Bağımsız ilmî inceleme bekleniyor/],
+  '/offline-library.html': ['text/html', /<h1>Çevrimdışı kitaplık<\/h1>/, /href="\/ilim-irfan\.html" download="islamglobal-ilim-irfan.html"/],
+  '/ilim-irfan.html': ['text/html', /<h1>İlim, irfan ve mârifetullah<\/h1>/, /Bağımsız ilmî inceleme bekleniyor/],
 };
 function validate(path, status, type, body) {
   const [expected, ...markers] = routes[path];
@@ -18,6 +39,13 @@ function validate(path, status, type, body) {
   const mime = type.split(';')[0].trim().toLowerCase();
   assert.ok(mime === expected || (expected === 'application/xml' && mime === 'text/xml'), path + ': MIME ' + mime);
   for (const marker of markers) assert.match(body, marker, path + ': missing route marker');
+  if(path==='/daily-spiritual.html'||path==='/daily-spiritual-offline.html') {
+    const ids=[...body.matchAll(/data-daily-index="(\d+)"/g)].map(m=>Number(m[1]));
+    assert.deepEqual(ids,Array.from({length:expectedThemeCount},(_,i)=>i),path+': missing, duplicate or unordered themes');
+  }
+  if(Object.hasOwn(downloadable,path)) {
+    assert.ok(!/<(?:script|img|iframe|link)\b|url\s*\(/i.test(body),path+': unexpected resource in standalone guide');
+  }
   if(path==='/locales/current-languages.json') {
     const {rows}=JSON.parse(body);
     assert.ok(Array.isArray(rows) && rows.length===181, path+': invalid target count');
@@ -42,13 +70,16 @@ function validateSecurity(path,headers) {
   }
   for(const [name,value] of [['x-frame-options','sameorigin'],['x-content-type-options','nosniff'],['x-permitted-cross-domain-policies','none'],['referrer-policy','strict-origin-when-cross-origin']]) assert.equal((headers.get(name)||'').trim().toLowerCase(),value,path+': invalid '+name);
 }
-async function probe(base) {
+async function probe(base,verifyBytes=false) {
   for (const path of Object.keys(routes)) {
     const response = await fetch(new URL(path, base), {signal: AbortSignal.timeout(10000)});
     const final = new URL(response.url);
     assert.equal(final.origin, new URL(base).origin, path + ': unexpected redirect origin');
-    assert.ok(final.pathname === path || (path === '/dinle.html' && final.pathname === '/dinle'), path + ': unexpected redirect path ' + final.pathname);
-    validate(path, response.status, response.headers.get('content-type') || '', await response.text());
+    // Pages may canonicalize .html to the same clean route, but not to a different page.
+    assert.ok(final.pathname === path || (path.endsWith('.html') && final.pathname === path.slice(0,-5)), path + ': unexpected redirect path ' + final.pathname);
+    const bytes=Buffer.from(await response.arrayBuffer());
+    validate(path,response.status,response.headers.get('content-type')||'',bytes.toString('utf8'));
+    if(verifyBytes) verifyDownload(path,bytes);
     // Local static servers do not implement Cloudflare Pages _headers.
     // Real Pages origins must enforce the release indexing policy.
     if (final.hostname === 'islamglobal.pages.dev' || final.hostname.endsWith('.islamglobal.pages.dev')) {
@@ -57,6 +88,7 @@ async function probe(base) {
     }
   }
 }
+const themeFixture=Array.from({length:expectedThemeCount},(_,i)=>'<section data-daily-index="'+i+'"></section>').join('');
 const samples = {
   '/curriculum-legacy': ['text/html', '<p id="legacy-curriculum-status"></p><a href="/akademi"></a><section id="english" lang="en"></section>'],
   '/sitemap.xml': ['application/xml', '<urlset><url><loc>' + canonical + '</loc></url></urlset>'],
@@ -66,6 +98,10 @@ const samples = {
   '/dinle.html': ['text/html', '<audio id="audio"></audio><button id="play">Play</button>'],
   '/world-languages': ['text/html', '<h1>181 dil hedefi</h1><ol id="world-results"></ol><script src="/world-languages.js"></script>'],
   '/locales/current-languages.json': ['application/json', JSON.stringify({rows:Array.from({length:181},(_,i)=>({tag:'synthetic-'+i,translationStatus:'not_verified'}))})],
+  '/daily-spiritual.html': ['text/html','<p id="daily-date"></p><p id="hourly-verse"></p><a download="islamglobal-gunluk-egitim.html"></a><script src="/daily-spiritual.js"></script>'+themeFixture],
+  '/daily-spiritual-offline.html': ['text/html','<h1>Günlük mânevî eğitim</h1>Bağımsız ilmî inceleme bekleniyor'+themeFixture],
+  '/offline-library.html': ['text/html','<h1>Çevrimdışı kitaplık</h1><a href="/ilim-irfan.html" download="islamglobal-ilim-irfan.html"></a>'],
+  '/ilim-irfan.html': ['text/html','<h1>İlim, irfan ve mârifetullah</h1>Bağımsız ilmî inceleme bekleniyor'],
 };
 async function selftest() {
   const production = 'https://islamglobal.pages.dev', preview = 'https://example.islamglobal.pages.dev';
@@ -89,6 +125,15 @@ async function selftest() {
     assert.throws(() => validate(path, 200, 'text/html', '<html>Home</html>'));
     assert.throws(() => validate(path, 503, type, body));
   }
+  for(const path of Object.keys(downloadable)) {
+    verifyDownload(path,exactBytes[path]);
+    assert.throws(()=>verifyDownload(path,Buffer.concat([exactBytes[path],Buffer.from(' ')])),/SHA-256 mismatch/);
+    assert.throws(()=>validate(path,200,'text/html',samples[path][1]+'<script src="/unexpected.js"></script>'),/unexpected resource/);
+  }
+  for(const path of ['/daily-spiritual.html','/daily-spiritual-offline.html']) {
+    assert.throws(()=>validate(path,200,'text/html',samples[path][1].replace('data-daily-index="0"','data-daily-index="9999"')),/themes/);
+  }
+  console.log('Download hash, standalone resource and daily theme negative regressions passed.');
   let broken = false;
   const server = createServer((req, res) => {
     const [type, body] = samples[req.url] || ['text/html', 'Home'];
@@ -106,6 +151,6 @@ async function selftest() {
 }
 await selftest();
 if (process.argv[2]) {
-  await probe(process.argv[2]);
-  console.log('Eight route HTTP contracts passed for ' + process.argv[2] + '; audio playback and indexing are separate gates.');
+  await probe(process.argv[2],true);
+  console.log(Object.keys(routes).length+' route HTTP contracts and two exact source download SHA-256 checks passed for '+process.argv[2]+'; physical devices, audio playback, scholarly approval and rollback are separate gates.');
 }
