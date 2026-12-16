@@ -50,3 +50,7 @@ Added ten direct institutional reference links, not imported texts: Diyanet Qura
 
 ## 2026-12-16 — Global institutional research coverage
 Added portfolio/islamglobal-world-institution-audit.json with ISO 3166-1 country/area baseline plus separately labelled XK, OIC scope, initial official references and twelve audit dimensions. Every jurisdiction remains incomplete; no approval, redistribution right or service is inferred. Existing GW-004/010/011/040/050 parents retained. Standalone coverage checker added; exact-head CI and individual reviews still required.
+
+
+## 2026-12-16 — Institutional audit continuation and CI repair
+Added first-party references for Jordan, Morocco and Oman (five links); no data copied, rights and review pending. CI run 49822403885 failed because the static catalogue check still expected 61 entries rather than 71. Updated the exact count and added institutional uniqueness and inactive API assertions, retaining the existing manuscript and bibliography invariants. New CI required.

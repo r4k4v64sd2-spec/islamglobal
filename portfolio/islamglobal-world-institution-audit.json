@@ -1083,10 +1083,22 @@
       "code": "JO",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "General Iftaa Department",
+          "url": "https://aliftaa.jo/DefaultEn",
+          "kind": "fatwa_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official department identifies its establishment and fatwa approach."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
     },
     {
       "code": "JP",
@@ -1299,10 +1311,22 @@
       "code": "MA",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Habous and Islamic Affairs",
+          "url": "https://www.habous.gov.ma/",
+          "kind": "government_prayer_portal",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official portal offers prayer schedules and Friday sermons."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
     },
     {
       "code": "MC",
@@ -1625,10 +1649,44 @@
       "code": "OM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Endowments and Religious Affairs",
+          "url": "https://www.mara.gov.om/Pages.aspx",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official ministry service directory."
+        },
+        {
+          "name": "Oman Calendar",
+          "url": "https://www.mara.gov.om/calendar.html",
+          "kind": "government_prayer_portal",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official daily prayer time display."
+        },
+        {
+          "name": "Oman Ministry e-library",
+          "url": "https://elibrary.mara.gov.om/",
+          "kind": "government_library",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official library includes prayer times and mosque statistics."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
     },
     {
       "code": "PA",

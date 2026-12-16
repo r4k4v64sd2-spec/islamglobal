@@ -264,14 +264,19 @@ print('Vesvese review guide: 20 existing and 10 proposed topics, source links an
 # New original-language work and manuscript discovery references are not locally hosted texts.
 lib=(site/'library.html').read_text(encoding='utf-8')
 lib_list=re.search(r'<ul id="library-catalog">(.*?)</ul>',lib,re.S).group(1)
-assert len(re.findall(r'<li(?:\s[^>]*)?>',lib_list))==61
+assert len(re.findall(r'<li(?:\s[^>]*)?>',lib_list))==71
+assert lib_list.count('data-source-kind="institutional-reference"')==10
+institution_links=re.findall(r'<li data-source-kind="institutional-reference"><a href="([^"]+)"',lib_list)
+assert len(set(institution_links))==10
+assert 'https://awqatsalah.diyanet.gov.tr/' in institution_links
+assert 'Entegrasyon etkin değil.' in lib_list
 assert lib_list.count('data-source-kind="manuscript"')==5
 assert lib_list.count('data-source-kind="bibliography"')==11
 assert lib_list.count('data-source-kind="corpus"')==1
 assert 'noindex,follow' in lib and 'tam metin dosyaları yerelde bulunmaz' in lib
 assert all(url in Page(lib).links for url in ["https://islamansiklopedisi.org.tr/mefatihul-gayb--razi","https://islamansiklopedisi.org.tr/el-muvafakat","https://islamansiklopedisi.org.tr/el-mufredat--ragib","https://islamansiklopedisi.org.tr/kitabut-tevhid--maturidi","https://islamansiklopedisi.org.tr/el-itkan","https://islamansiklopedisi.org.tr/el-ezkar","https://islamansiklopedisi.org.tr/minhacut-talibin","https://islamansiklopedisi.org.tr/el-minhac","https://islamansiklopedisi.org.tr/menazilus-sairin","https://islamansiklopedisi.org.tr/safii","https://islamansiklopedisi.org.tr/ibn-kayyim-el-cevziyye","https://www.loc.gov/item/2021667384/","https://www.loc.gov/item/2021667288/","https://www.loc.gov/item/2015377135/","https://www.loc.gov/item/2014371007/","https://www.loc.gov/item/2016496618/","https://openiti.org/projects/OpenITI%20Corpus.html"])
 assert 'href="/library"' in (site/'alimler.html').read_text(encoding='utf-8')
-print('Library: 44 existing records + 17 discovery references preserved; no local text or redistribution certification.')
+print('Library: 44 existing records + 17 discovery references + 10 institutional links; no local text or redistribution certification.')
 
 # Approved subtask map and noindex review navigation; not a completion claim.
 exp=json.loads((site.parent/'portfolio/islamglobal-expansion-30.json').read_text(encoding='utf-8'))
