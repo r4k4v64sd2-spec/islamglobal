@@ -72,5 +72,30 @@
     renderGoal();
     controls.hidden=false;
   }
+  const erase=document.getElementById('learning-erase'),eraseStatus=document.getElementById('learning-erase-status');
+  if(erase&&eraseStatus){
+    const keys=['islamglobal-quran365-v1','islamglobal-library-saved-v1',goalKey];
+    erase.addEventListener('click',()=>{
+      if(!window.confirm('Bu cihazdaki okuma işaretleri, kütüphane listesi ve günlük hedef silinsin mi? Bu işlem geri alınamaz.')){
+        eraseStatus.textContent='İşlem iptal edildi; kayıtlar değiştirilmedi.';return;
+      }
+      let failures=0;
+      for(const key of keys){
+        try{
+          localStorage.removeItem(key);
+          if(localStorage.getItem(key)!==null)failures++;
+        }catch{failures++}
+      }
+      if(controls&&select&&goalStatus){
+        try{
+          const goal=readGoal(localStorage);
+          select.value=goal===null?'':String(goal);
+          goalStatus.textContent=goal===null?'Henüz hedef belirlenmedi.':'Bu cihazdaki hedef: '+goal+' dakika/gün.';
+        }catch{goalStatus.textContent='Hedef durumu doğrulanamadı.'}
+      }
+      eraseStatus.textContent=failures?'Bazı kayıtların silindiği doğrulanamadı; tüm kayıtlar silinmiş sayılmaz. Tekrar kontrol edin.':'Bu tarayıcıdaki üç öğrenme kaydı temizlendi. Diğer cihazlar, indirilen dosyalar ve diğer site tercihleri etkilenmedi.';
+    });
+    erase.hidden=false;
+  }
   button.hidden=false;
 })();

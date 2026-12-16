@@ -284,6 +284,26 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+ await check(engine+' local learning erasure requires confirmation and preserves other keys',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/privacy');
+   const keys=['islamglobal-quran365-v1','islamglobal-library-saved-v1','islamglobal-learning-goal-v1'];
+   await tab.evaluate(keys=>{for(const k of keys)localStorage.setItem(k,'20');localStorage.setItem('unrelated-fixture','keep')},keys);
+   tab.once('dialog',d=>d.dismiss());await tab.locator('#learning-erase').click();
+   assert.deepEqual(await tab.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys),['20','20','20']);
+   tab.once('dialog',d=>d.accept());await tab.locator('#learning-erase').click();
+   assert.deepEqual(await tab.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys),[null,null,null]);
+   assert.equal(await tab.evaluate(()=>localStorage.getItem('unrelated-fixture')),'keep');
+   assert.match(await tab.locator('#learning-erase-status').textContent(),/temizlendi/);
+   await tab.evaluate(keys=>{for(const k of keys)localStorage.setItem(k,'20');const remove=Storage.prototype.removeItem;Storage.prototype.removeItem=function(k){if(k===keys[1])throw Error('fixture');return remove.call(this,k)}},keys);
+   tab.once('dialog',d=>d.accept());await tab.locator('#learning-erase').click();
+   assert.match(await tab.locator('#learning-erase-status').textContent(),/doğrulanamadı/);
+   assert.deepEqual(await tab.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys),[null,'20',null]);
+   return {cancellation:true,scopedErase:true,partialFailureReported:true};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' library reset cancellation preserves saved resources',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{const tab=await ctx.newPage();await go(tab,'/library');await tab.locator('#library-catalog li button').first().click();const key='islamglobal-library-saved-v1',before=await tab.evaluate(k=>localStorage.getItem(k),key);assert(before);tab.once('dialog',d=>d.dismiss());await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),before);return {preserved:true};}finally{await ctx.close()}

@@ -38,3 +38,7 @@ Added explicit local JSON export on the privacy page for the existing Quran read
 
 ## 2026-12-16 — APP-06/APP-07 local daily learning preference
 Optional daily target (5–60 minutes, preset choices) is explicitly saved and cleared on-device, with no activity timer, network sync, account requirement or analytics events. The existing local export includes the target only when valid and set; invalid storage is preserved and fails export closed. Existing reading/library data are untouched. Browser regression added; provider login, RLS isolation, real devices and publication remain unverified.
+
+
+## 2026-12-16 — APP-07 explicit local learning erasure
+Added a confirmed device-local erasure control limited to reading days, saved library URLs and daily goal. Cancellation makes no changes; unrelated storage is preserved. Per-key readback detects partial failure without claiming full erasure. Closed-tab guidance acknowledges stale tabs; exported copies and remote devices are unaffected. Browser regression added; this is not account deletion or OAuth activation. Exact-head CI and real-device verification remain required.
