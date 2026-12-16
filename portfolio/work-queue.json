@@ -536,8 +536,15 @@
       "repo": "r4k4v64sd2-spec/vaulta-intelligence",
       "scope": "50 modülün her biri; B1/Binance hesapları, rezerv açılımı, A/BOX/XSAT/V/RAM; ABD/Kore/Çin/HK şirket ve düzenleyici radarları; GitHub commit/release/contributor; resmi ortaklık ve karşı kanıt.",
       "acceptance": "Modül bazında kaynak, tarih, ölçüm, yöntem, kapsam, veri testi; iddia ile kanıt ayrımı; bağlantı söylentisi mülkiyet kanıtı değildir.",
-      "status": "open",
-      "evidence": [],
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources",
+          "detail": "Eight previously open Vaulta module records now contain dated official-source observations and unresolved verification boundaries. GW-002 dependency remains open; 50-module implementation/production acceptance not inferred."
+        }
+      ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/20"
     },
     {
@@ -589,8 +596,16 @@
       "repo": "r4k4v64sd2-spec/islamglobal",
       "scope": "140 merkezi katalog belgesi eksik; resmi proje/issuer kaynakları, repo kimliği, duyuru tarihi, olay tarihi, şirket, düzenleyici, güvenlik ve scam düzeltmeleri.",
       "acceptance": "Her profil için kaynak kaydı, URL kontrolü, kanıt seviyesi, tekrar giderme, yanlış haber düzeltme geçmişi; bağımsız doğrulama ve karşı kanıt.",
-      "status": "open",
-      "evidence": [],
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49719024168",
+          "commit": "a2ba472777417d7f8fabf4f6dba16b77248d2a7871e1ec09b43e6bfc58eb6ffa",
+          "detail": "Portfolio source provenance validator and negative cases passed exact-head CI 49719024168. Fifteen previously missing recorded-document links and one inconsistent link repaired; 130 of 150 catalogue document pointers. Recorded review status 131/150; network availability, source accuracy, news/organization monitoring and publication remain unverified."
+        }
+      ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/19"
     },
     {
@@ -835,6 +850,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49656157809",
           "commit": "847364689ffff18326f96fd311f929c8ab8761f62a923ec5de0efa219454f6b1",
           "detail": "All four exact-head workflows succeeded. Downloaded artifact 16934768319: inspected all 12 actual PNGs and report.json 9/9 PASS across desktop 1440x900, tablet 768x1024 and mobile 360x800 for home, world catalog and Arabic RTL. Search shortcut now visible in mobile viewport; method disclosure preserves warning and sources; page 2 focus and heading spacing regression passed. This is review build evidence only, not human translation review or production acceptance."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49718507859",
+          "commit": "943dd0a3d0a6b4773704ce19c9ef5fd6fa8753cbf94534a9b259154d4fbb125c",
+          "detail": "Four exact-head workflows passed. Catalogue remains 181 locale/script targets, 167 distinct ISO language identities, 109 new navigation draft sets; not 181 completed languages. No qualified translation review or production acceptance."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
@@ -930,6 +952,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49655503246",
           "commit": "c9338dce90c361585133ac50e434536fc5aa979c",
           "detail": "Linux job 152939871563 now finished: web, APK and unsigned AAB build output verification passed, first artifact upload failed with storage quota. macOS output verification also passed and upload failed. Both platform jobs failed overall; no retained package, signing, store acceptance or device validation. No manual rerun, quota bypass, deletion or additional spending."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/actions/runs/49658567641",
+          "commit": "2a87f7c4e72f079feadca3f9491422b5e2f1b658",
+          "detail": "Latest mobile CI failed private web artifact upload because GitHub artifact storage quota was reached (job 152950633209); separate job cancelled. No quota bypass, deletion, new cost or release."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-intelligence/issues/3"
@@ -2362,8 +2391,15 @@
       ],
       "title": "Kurucu/yönetici/geliştirici geçmişi",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/world-liberty-financial-vaulta-partnership-web3-banking",
+          "detail": "Independent documentary preparation only; GW-002 dependency, live verification and module acceptance remain pending. 2025-07-23 foundation announcement identifies Yves La Rose as founder and CEO at that date. Historical role only, not current employment verification or complete developer history."
+        }
+      ]
     },
     {
       "id": "VA-05",
@@ -2727,8 +2763,15 @@
       ],
       "title": "Diğer token/uygulamalar",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/vaulta-evm-support-ending-october-8-token-transition",
+          "detail": "Independent documentary preparation only; GW-002 dependency, live verification and module acceptance remain pending. 2025-09-24 notice records planned gas migration on October 1 and withdrawal of Foundation infrastructure support on October 8, 2025. Separate legacy EVM from native A and exSat; current endpoints and application token contracts unverified."
+        }
+      ]
     },
     {
       "id": "VA-25",
@@ -2756,8 +2799,15 @@
       ],
       "title": "Binance hesapları",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/vaulta-token-swap-live",
+          "detail": "Independent documentary preparation only; GW-002 dependency, live verification and module acceptance remain pending. 2025-05-14 issuer announcement links Binance's migration notice. Direct Binance article redirected to generic announcements during this review. No exchange account ownership, custody balances, live trading or beneficial owner verified."
+        }
+      ]
     },
     {
       "id": "VA-27",
@@ -2767,8 +2817,15 @@
       ],
       "title": "Kore borsaları",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://feed.bithumb.com/notice/1648570",
+          "detail": "Independent documentary preparation only; GW-002 dependency, live verification and module acceptance remain pending. Bithumb's 2025-05-23 notice with June 2 update records EOS/A 1:1 swap and planned resumption. Korean exchange historical event only; no current wallet ownership or holdings."
+        }
+      ]
     },
     {
       "id": "VA-28",
@@ -2796,8 +2853,15 @@
       ],
       "title": "Çin bağlantıları",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/vaulta-exsat-fosun-web3-banking-hong-kong",
+          "detail": "Independent documentary preparation only; GW-002 dependency, live verification and module acceptance remain pending. 2025-05-29 issuer announcement describes collaboration with Fosun Wealth Holdings in Hong Kong. A partnership announcement does not establish ownership, mainland China investment, live deployment or regulatory approval."
+        }
+      ]
     },
     {
       "id": "VA-30",
@@ -2843,8 +2907,15 @@
       ],
       "title": "Finansman",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/world-liberty-financial-vaulta-partnership-web3-banking",
+          "detail": "Independent documentary preparation only; GW-002 dependency, live verification and module acceptance remain pending. 2025-07-23 announcement describes planned reserve inclusion and USD1 integration. No independently reconciled funding amount, completed cash receipt, beneficial ownership or current reserve balance."
+        }
+      ]
     },
     {
       "id": "VA-33",
@@ -2962,8 +3033,15 @@
       ],
       "title": "Güvenlik olayları",
       "priority": "P1",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.vaulta.com/docs/latest/advanced-topics/staking/security/",
+          "detail": "Independent documentary preparation only; GW-002 dependency, live verification and module acceptance remain pending. Developer documentation identifies privileged contracts, 15-of-21 producer quorum and a linked external audit. This supplies a security review baseline only; no actual incident chronology, audit findings or exploit absence verified."
+        }
+      ]
     },
     {
       "id": "VA-40",
@@ -3092,8 +3170,15 @@
       ],
       "title": "Haber ve yanlış bilgi",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://www.vaulta.com/resources/final-call-eos-usdt-migration",
+          "detail": "Independent documentary preparation only; GW-002 dependency, live verification and module acceptance remain pending. 2025-08-01 official warning describes historical EOS USDT support sunset on September 1, 2025. Treat the dated notice separately from current token availability; no claim that transfers remain possible or current balances are recoverable."
+        }
+      ]
     },
     {
       "id": "VA-48",
