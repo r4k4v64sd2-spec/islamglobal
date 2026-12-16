@@ -910,7 +910,7 @@ const navigationDrafts={
   const allowed=new Map(targets.map(r=>[r.tag,r]));
   for(const [tag,labels] of Object.entries(drafts)){
    const target=allowed.get(tag);
-   if(!target||target.existingGuide||target.translationStatus!=='not_verified'||!Array.isArray(labels)||labels.length!==6||labels.some(v=>typeof v!=='string'||!v.trim()||v.length>240||/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/u.test(v))||new Set(labels.slice(0,5)).size!==5)throw Error('invalid navigation draft: '+tag);
+   if(!target||target.existingGuide||target.translationStatus!=='not_verified'||!Array.isArray(labels)||labels.length!==6||labels.some(v=>typeof v!=='string'||!v.trim()||v!==v.trim()||v.length>240||/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/u.test(v))||new Set(labels.slice(0,5)).size!==5)throw Error('invalid navigation draft: '+tag);
   }
   return drafts;
  }

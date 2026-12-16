@@ -66,3 +66,6 @@ assert.ok(browserSource.includes('list.focus();list.scrollIntoView'));
 assert.ok(catalogPage.includes('class="world-search-jump" href="#world-query"'));
 assert.ok(catalogPage.includes('<details class="world-method">'));
 assert.ok(catalogPage.includes('Katalog kaydı, yayımlanmış çeviri veya ilmî onay değildir.'));
+
+for(const label of [' leading','trailing ','x\u0085y','x\u009fy']){const copy=JSON.parse(JSON.stringify(drafts));copy.az[0]=label;assert.throws(()=>validateDrafts(copy,targets),/invalid navigation draft/);}
+console.log('Navigation drafts reject padded labels and C1 control characters.');
