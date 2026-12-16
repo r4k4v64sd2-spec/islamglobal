@@ -55,3 +55,13 @@ const active=m.tasks.filter(t=>['in_progress','review','verified','done'].includ
 assert.equal(new Set(active.map(t=>t.id)).size,active.length);
 assert.ok(active.every(t=>Array.isArray(t.evidence)&&t.evidence.length>0));
 assert.equal(m.tasks.length,257);
+
+// The single processed ring must not be confused with final acceptance.
+const ps=context.processedSummary(m);
+assert.equal(ps.total,257);assert.equal(ps.processed,m.counts.in_progress+m.counts.review+m.counts.verified+m.counts.done);assert.equal(ps.done,m.counts.done);
+assert.equal(ps.percent,100*ps.processed/257);
+const allOpen=structuredClone(q);for(const group of ['epics','islam_areas','vaulta_modules','crypto_profiles'])for(const row of allOpen[group])row.status='open';
+assert.equal(context.processedSummary(context.buildModel(allOpen)).percent,0);
+allOpen.epics[0].status='done';const one=context.processedSummary(context.buildModel(allOpen));assert.equal(one.processed,1);assert.equal(one.done,1);
+assert.equal((html.match(/id="processed-ring"/g)||[]).length,1);
+console.log('Processed ring count, zero baseline and final closure distinction passed');
