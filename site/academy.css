@@ -38,3 +38,11 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 /* WCAG AA: academy section labels on light and dark surfaces. Keep hero gold. */
 .ig-academy .eyebrow{color:var(--muted)}
 .ig-academy .hero .eyebrow{color:#d8f4e0}
+
+/* ISLAMGLOBAL 2026-12-16 — matte white, Islamic emerald, restrained static tubular depth. */
+:root{--ig-matte:#fafdfb;--ig-paper:#fff;--ig-forest:#103c2c;--ig-emerald:#176044;--ig-mint:#d7eddf;--ig-shadow:0 2px 0 #185a3a12,0 10px 24px #10472d0b;--ig-spiral:repeating-radial-gradient(ellipse at 112% -22%,transparent 0px,transparent 28px,#d7eddf0c 29px,#d7eddf24 31px,#d7eddf09 34px,transparent 36px,transparent 46px)}
+
+:root{--bg:var(--ig-matte);--card:var(--ig-paper);--gold:var(--ig-mint)}
+.hero{background-image:var(--ig-spiral),linear-gradient(135deg,#103c2c,#16593e);background-color:var(--ig-forest);color:#fff}
+.card{box-shadow:var(--ig-shadow)}
+@media(forced-colors:active),print{.hero,.card{background-image:none;box-shadow:none}}

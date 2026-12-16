@@ -117,3 +117,17 @@
 .ig-v4 .v4-dua .dua-controls #home-dua-privacy{color:#173b2e;line-height:1.6}
 .ig-v4 .v4-dua .dua-controls summary:focus-visible{outline:3px solid #d9f3e0;outline-offset:-5px}
 .ig-v4 .v4-dua .dua-appreciation:focus-within{outline:3px solid #236346;outline-offset:3px}
+
+/* Quiet emerald relief; reading surfaces remain matte and logo-free. */
+.ig-v4{--bg:var(--ig-matte);--diamond-depth:var(--ig-shadow)}
+.ig-v4 .v4-welcome{background:#edf7ef}
+.ig-v4 .v4-reading,.ig-v4 .v4-dua .dua-face{background-color:#103c2c;background-image:var(--ig-spiral),linear-gradient(135deg,#103c2c,#16593e);box-shadow:inset 0 1px 0 #ffffff33,0 8px 22px #12432b14}
+.ig-v4 .v4-reading-top,.ig-v4 .dua-kicker{color:#effaf2}
+.ig-v4 .v4-ornament{color:#d7eddf18}
+.ig-v4 .v4-card,.ig-v4 .v4-learning-return,.ig-v4 .v4-foundations{box-shadow:var(--ig-shadow)}
+.ig-v4 .v4-dua .dua-face .dua-action{box-shadow:0 3px 0 #a6cfb5;background:#fff}
+.ig-v4 .v4-dua .dua-controls summary{background:#176044}
+.ig-v4 .v4-dua .dua-appreciation:not(:has(input:checked)){background:#f4faf5}
+.dark .ig-v4{--bg:#10261c;--diamond-depth:var(--ig-shadow)}
+.dark .ig-v4 .v4-welcome{background:#163629}
+@media(forced-colors:active),print{.ig-v4 .v4-reading,.ig-v4 .v4-dua .dua-face,.ig-v4 .v4-card{background-image:none;box-shadow:none}}

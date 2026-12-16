@@ -339,3 +339,12 @@ assert 'id="home-dua-privacy"' in home and 'sunucuya gönderilmez' in home
 home_css=(site/'home-v4.css').read_text(encoding='utf-8')
 assert all(c not in home_css.lower() for c in ('#634276','#ead6ff','#cbb6da','#6d397d','#50335e','#e9b8d8','#f4d9ee','#d5a7d7','#fdf1f8','#9b6bab','#f4e5f5','#482453','#603873','#9e326f'))
 print('Logo-free green/white prayer card structure checked.')
+
+# Shared matte/emerald visual tokens; static decoration without external assets.
+for css_file in ('academy.css','study.css','style.css'):
+    visual=(site/css_file).read_text(encoding='utf-8')
+    assert '--ig-matte:#fafdfb' in visual and '--ig-forest:#103c2c' in visual
+    assert 'repeating-radial-gradient' in visual and 'var(--ig-spiral)' in visual
+for css_file in ('home-v4.css','world-languages.css'):
+    assert 'var(--ig-spiral)' in (site/css_file).read_text(encoding='utf-8')
+print('Matte/emerald visual tokens and static depth checked.')
