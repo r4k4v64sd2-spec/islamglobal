@@ -70,3 +70,7 @@ Previous exact head c107198641f9b3dcf0b32c87561eea480fe0fa32325b5e3626c22f0d6b0b
 
 ## 2026-12-16 — GW-011/GW-040 ilim and offline library
 Added self-contained Turkish HTML guide with 41 entries, nine author-title bibliographies, five publisher source options and complete 71-record catalogue audit; linked from scholars, library and originals. Diyanet listings indexed but direct file access not verified. No locally mirrored complete books. Edition-specific rights and independent scholarly review remain pending; exact-head CI and offline browser test required. No production release.
+
+
+## 2026-12-16 — GW-011/GW-040 daily spiritual learning
+Four rotating Turkish review themes with source-linked verse, sahih hadith, Quranic supplication, practice and reflection; optional hourly verse reference and all-themes view. Daily/hourly selection is editorial scheduling only, not asserted sacred timing. No personal data, API or notifications. Cevsen attribution and weekday-specific names distinguished from authenticated Sunnah. First-party e-Diyanet announcement linked, no content copied. Independent scholarly review and browser/locale checks pending. No release.
