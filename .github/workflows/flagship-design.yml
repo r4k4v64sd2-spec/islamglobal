@@ -95,6 +95,8 @@ on:
       - 'scripts/check_world_institution_audit.mjs'
       - 'review/pwa/**'
       - 'scripts/check_pwa_review.mjs'
+      - 'scripts/generate_pwa_review_icons.py'
+      - 'scripts/check_pwa_review_browser.mjs'
       - 'review/qibla/**'
       - 'scripts/check_qibla*.mjs'
       - 'review/prayer/**'
@@ -159,6 +161,7 @@ jobs:
       - run: node --check site/world-languages.js
       - run: node scripts/check_world_languages.mjs
       - run: node scripts/check_world_institution_audit.mjs
+      - run: python3 scripts/generate_pwa_review_icons.py
       - run: node scripts/check_pwa_review.mjs
       - run: node scripts/check_qibla.mjs
       - run: node scripts/check_prayer.mjs
@@ -193,6 +196,7 @@ jobs:
           node scripts/check_daily_spiritual_browser.mjs
           node scripts/check_task_console_browser.mjs
           node scripts/check_progress_browser.mjs
+          node scripts/check_pwa_review_browser.mjs
           node scripts/check_read_jump.mjs
       - name: Upload viewport screenshots and computed layout evidence
         if: always()
