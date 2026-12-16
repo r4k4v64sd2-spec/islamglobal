@@ -203,6 +203,25 @@ class GateTests(unittest.TestCase):
     def test_invalid_evidence_record_rejected(self):
         self.q["islam_areas"][0]["evidence"]=[{"detail":" "}]
         with self.assertRaisesRegex(ValueError,"invalid evidence records"): self.run_gate()
+    def test_evidence_date_missing_or_invalid(self):
+        from datetime import date, timedelta
+        row=self.q["islam_areas"][0]["evidence"][0]
+        for stamp in (None,"2026-02-30","20261202",(date.today()+timedelta(days=1)).isoformat()):
+            with self.subTest(stamp=stamp):
+                row["date"]=stamp
+                with self.assertRaisesRegex(ValueError,"invalid evidence date"): self.run_gate()
+    def test_evidence_source_missing_or_unsafe(self):
+        row=self.q["islam_areas"][0]["evidence"][0]
+        row.pop("source",None)
+        for link in (None,"javascript:alert(1)","https://user:pass@example.org"):
+            with self.subTest(link=link):
+                row["url"]=link
+                with self.assertRaisesRegex(ValueError,"invalid evidence source URL"): self.run_gate()
+        row.pop("url")
+        with self.assertRaisesRegex(ValueError,"invalid evidence source URL"): self.run_gate()
+    def test_evidence_type_missing(self):
+        self.q["islam_areas"][0]["evidence"][0].pop("type")
+        with self.assertRaisesRegex(ValueError,"evidence type missing"): self.run_gate()
     def test_unauthorized_common_module_rejected(self):
         self.q["common_modules"].append({"id":"CM-51"})
         with self.assertRaisesRegex(ValueError,"Unauthorized common module IDs"): self.run_gate()

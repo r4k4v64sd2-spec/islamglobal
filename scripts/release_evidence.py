@@ -144,6 +144,16 @@ def validate(q,catalog,curriculum):
         check(t["status"] in states,t["id"]+": invalid status")
         evidence=t.get("evidence",[])
         check(isinstance(evidence,list) and all(isinstance(e,dict) and text(e.get("detail")) for e in evidence),t["id"]+": invalid evidence records")
+        for item in evidence:
+            check(text(item.get("type")),t["id"]+": evidence type missing")
+            stamp=item.get("date")
+            try:
+                observed=date.fromisoformat(stamp)
+                check(observed.isoformat()==stamp and observed<=date.today(),t["id"]+": invalid evidence date")
+            except (ValueError,TypeError):
+                raise ValueError(t["id"]+": invalid evidence date")
+            links=[item[k] for k in ("url","source") if k in item]
+            check(bool(links) and all(https(link) for link in links),t["id"]+": invalid evidence source URL")
         if t["status"] in {"in_progress","review","verified"}:
             check(bool(evidence),t["id"]+": active status without evidence")
         check(t["priority"] in {"P0","P1","P2","P3"},t["id"]+": invalid priority")
