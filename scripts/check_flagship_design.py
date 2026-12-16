@@ -330,3 +330,14 @@ assert 'elfabex' in vp.ids and 'noindex,follow' in v and '<iframe' not in v and 
 assert all(c['url'] in vp.links for c in media['channels'])
 assert 'UCBswj54kWtaTec4j7rqL5BQ' in v and 'UCrVP5ajXdOU-NuQbBpKJDsA' in v
 print('2027: 105 mapped acceptance subitems; two external media links, no embedded playback, no production claim.')
+
+# Green/white prayer emblem: local asset, retained name/verse, static depth.
+from xml.etree import ElementTree as ET
+logo=ET.parse(site/'dua-hands.svg').getroot()
+assert logo.tag=='{http://www.w3.org/2000/svg}svg' and logo.attrib['viewBox']=='0 0 128 128'
+assert len(logo.findall('.//{http://www.w3.org/2000/svg}use'))==2
+assert home.count('src="/dua-hands.svg"')==2
+assert 'type="image/svg+xml" href="/dua-hands.svg"' in home
+home_css=(site/'home-v4.css').read_text(encoding='utf-8')
+assert all(c not in home_css.lower() for c in ('#634276','#ead6ff','#cbb6da','#6d397d','#50335e','#e9b8d8','#f4d9ee','#d5a7d7','#fdf1f8','#9b6bab','#f4e5f5','#482453','#603873','#9e326f'))
+print('Local two-hand SVG emblem and green/white home palette checked.')

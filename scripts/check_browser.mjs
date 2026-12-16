@@ -173,7 +173,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.match(await count.textContent(),/3 \/ 365/);
    assert.equal(await meter.evaluate(e=>e.value),3);
    const before=await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
-   const summary=tab.locator('#home-dua summary');assert.equal(await summary.locator('.dua-name').textContent(),'KÂNİ MERT HÜRSEV');assert.equal(await summary.locator('.dua-action').textContent(),'RABBİM İLMİMİ ARTIR');assert.equal(await summary.locator('.dua-kicker').textContent(),'TAHA:20:114');await summary.focus();await tab.keyboard.press('Enter');
+   const summary=tab.locator('#home-dua summary');await tab.locator('.dua-logo').scrollIntoViewIfNeeded();await tab.locator('.dua-logo').evaluate(img=>img.decode());assert(await tab.locator('.dua-logo').evaluate(img=>img.naturalWidth>0));assert.equal(await summary.locator('.dua-name').textContent(),'KÂNİ MERT HÜRSEV');assert.equal(await summary.locator('.dua-action').textContent(),'RABBİM İLMİMİ ARTIR');assert.equal(await summary.locator('.dua-kicker').textContent(),'TAHA:20:114');await summary.focus();await tab.keyboard.press('Enter');
    assert.equal(await tab.locator('#home-dua').evaluate(n=>n.open),true);
    assert.equal(await tab.locator('#home-dua a').getAttribute('href'),'https://quran.com/20/114');
    const like=tab.locator('#home-dua-like');

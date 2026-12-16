@@ -7,6 +7,7 @@ on:
     paths:
       - 'site/index.html'
       - 'site/home-v4.css'
+      - 'site/dua-hands.svg'
       - 'site/akademi.html'
       - 'site/gelistirme.html'
       - 'site/progress.html'
