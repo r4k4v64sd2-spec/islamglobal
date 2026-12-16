@@ -139,6 +139,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/49727839121",
           "commit": "1bd4a960c78c592d67ac5a5ad2415729c76c1e7f",
           "detail": "Official CoinGecko Demo authentication docs https://docs.coingecko.com/demo/reference/authentication consulted. Optional COINGECKO_DEMO_API_KEY is used solely by scheduled market collection on fixed HTTPS host and endpoint, no redirect; public requests read archived observations when configured; 401 cooldown, no keyless retry, two mocked regression tests. Cloudflare production settings contain HISTORY D1 binding only; no authorized Demo credential configured. No key retrieved, created, or deployed. Exact-head CI passed."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/49729981197",
+          "commit": "90ad461a2de0a6c7f1f7b10ceb103894ec496ee1",
+          "detail": "CoinGecko official API terms and license FAQ https://support.coingecko.com/articles/1043089972-what-are-the-differences-between-commercial-and-custom-licenses reconfirmed: Demo credential does not establish public redistribution entitlement. Candidate quarantines authenticated Demo observations: diagnostic counts only, no price persistence in public history; both public market/history endpoints withhold data in Demo mode, health reports degraded; no secret, real request, credential provisioning or deployment. Exact-head CI passed. Prior no-key behavior remains unmodified, not approved by this change."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1",
@@ -176,7 +183,7 @@
           "status": "pending"
         }
       ],
-      "blocker": "Authorized CoinGecko Demo credential not configured in production (only HISTORY binding observed). User must securely provision an authorized key after quota/terms verification; independent review, preview, rollback and successful real cron observation remain required. Holder provider observation also remains unresolved. No access barrier bypass."
+      "blocker": "Provider access and public redistribution license both unverified. Optional authorized Demo credential can be used only for diagnostic validation; no public market data release on that credential. Independent review, lawful provider terms, holder observation, preview, rollback and successful real archive remain required. No access barrier bypass or paid plan."
     },
     {
       "id": "GW-002",
