@@ -99,6 +99,19 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/49725428850",
           "commit": "7106c78741e47ad4ef408bfc9d5e6dd43c2ef632",
           "detail": "Holder archive batch success/change-count validation and negative regression added, exact-head CI passed. Read-only D1 05:00:37Z cron: market upstream_http_403, holder provider_unavailable; 4 market and 15 holder history rows total. No successful current paired capture or production deployment; no retry bypass."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/49726022928",
+          "commit": "0b43d9a295c5495165816b2f28e6fbf7bb4433dd",
+          "detail": "Holder capture now reports archive eligibility and actual inserted count; duplicate and rejected archive rows cannot be treated as a new successful observation. Exact-head regression CI passed. Provider access and licensed usage remain unverified; no production change."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "provider_license_review",
+          "url": "https://support.coingecko.com/articles/1043089972-what-are-the-differences-between-commercial-and-custom-licenses",
+          "detail": "Official provider terms distinguish Demo testing from commercial rights and data redistribution. No entitlement to public API redistribution inferred from Demo key or attribution; no paid subscription, key provisioning or retry bypass. See https://www.coingecko.com/en/api_terms and https://www.coingecko.com/en/api/pricing."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1",
