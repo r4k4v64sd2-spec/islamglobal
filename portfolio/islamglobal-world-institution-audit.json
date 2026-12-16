@@ -1145,10 +1145,44 @@
       "code": "KG",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Spiritual Administration of Muslims of Kyrgyzstan",
+          "url": "https://muftiyat.kg/kg/muftiyat/info/",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party institutional description."
+        },
+        {
+          "name": "Prayer timetable API documentation",
+          "url": "https://www.muftiyat.kg/kg/calendar/api/",
+          "kind": "prayer_api_documentation",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party API documentation; no endpoint called or redistribution permission established."
+        },
+        {
+          "name": "Bishkek prayer timetable",
+          "url": "https://muftiyat.kg/kg/calendar/?end=31-12-2026&start=16-12-2026",
+          "kind": "prayer_timetable",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party dated timetable viewed; no schedule data imported."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify jurisdiction, date/timezone method and source-specific permissions; compare feature inventory without importing schedules."
     },
     {
       "code": "KH",
@@ -2463,7 +2497,7 @@
         }
       ],
       "completed_dimensions": [],
-      "next_action": "Verify jurisdiction, source-specific rights and current service behavior; compare feature inventory. Do not import schedules or claim approval."
+      "next_action": "Prayer education page rechecked on 2026-12-16; current official timetable date/timezone not independently verified. Verify freshness and rights before importing schedules."
     },
     {
       "code": "VA",

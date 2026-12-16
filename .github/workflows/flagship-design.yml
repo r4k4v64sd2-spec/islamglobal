@@ -90,6 +90,8 @@ on:
       - 'scripts/check_world_institution_audit.mjs'
       - 'review/qibla/**'
       - 'scripts/check_qibla*.mjs'
+      - 'review/prayer/**'
+      - 'scripts/check_prayer.mjs'
       - 'site/library.html'
       - 'site/library-search.js'
       - 'site/en.html'
@@ -142,6 +144,7 @@ jobs:
       - run: node scripts/check_world_languages.mjs
       - run: node scripts/check_world_institution_audit.mjs
       - run: node scripts/check_qibla.mjs
+      - run: node scripts/check_prayer.mjs
       - run: node --check review/qibla/qibla-ui.mjs
       - run: node --check site/academy.js
       - run: node scripts/check_audio_logic.mjs
