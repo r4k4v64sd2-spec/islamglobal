@@ -1209,9 +1209,12 @@
       "id": "pepeglobal",
       "market_id_candidate": "pepe",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Project website describes PEPE as an entertainment meme token, without intrinsic value or formal team. Ethereum explorer identifies ERC-20 candidate 0x6982508145454ce325ddbe47a25d4ec3d2311933 (18 decimals). Project page text does not itself expose the address. Configured Ethereum and Arbitrum contract checks, privileges, market identity and live chain verification remain pending.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.pepe.vip/",
+        "https://etherscan.io/token/0x6982508145454Ce325dDbE47a25d4ec3d2311933?a=0x4a2c786651229175407d3a2d405d1998bcf40614"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [
         "ethereum",
@@ -1219,16 +1222,15 @@
       ],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "configured_network_address_review_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; configured_network_address_review_pending; publication_review_pending"
     },
     {
       "id": "ondoglobal",
@@ -2029,22 +2031,24 @@
       "id": "币安人生global",
       "market_id_candidate": "bianrensheng",
       "market_id_verified": false,
-      "identity_statement": null,
-      "primary_source_review": "pending",
-      "sources": [],
+      "identity_statement": "Binance's official listing announcement dated 2026-01-07 identifies 币安人生 as a BNB Chain memecoin and specifies 0x924fa68a0fc644485b8df8abfa0a41c2e7744444; BscScan token page independently displays the same address and 18 decimals. This is exchange listing documentation, not evidence of Binance ownership or issuer affiliation. No configured network adapter exists in this snapshot; no live verification or market data acceptance.",
+      "primary_source_review": "document_reviewed",
+      "sources": [
+        "https://www.binance.com/en-BH/support/announcement/detail/51881f9d018242ce80bed6ce015de2a7",
+        "https://bscscan.com/token/0x924fa68a0fc644485b8df8abfa0a41c2e7744444?a=0xf4a5df4fed739353814383bcbd03afbab4d55830"
+      ],
       "contract_matches": [],
       "remaining_configured_networks": [],
       "identity_verified": false,
       "publication_gate": "pending",
-      "checked_at": null,
+      "checked_at": "2026-12-16",
       "unverified_data": true,
       "verification_gaps": [
-        "primary_document_review_pending",
         "identity_verification_pending",
         "market_identifier_verification_pending",
         "publication_review_pending"
       ],
-      "missing_data_reason": "primary_document_review_pending; identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
+      "missing_data_reason": "identity_verification_pending; market_identifier_verification_pending; publication_review_pending"
     },
     {
       "id": "dashglobal",
