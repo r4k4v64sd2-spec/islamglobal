@@ -112,6 +112,19 @@
           "type": "provider_license_review",
           "url": "https://support.coingecko.com/articles/1043089972-what-are-the-differences-between-commercial-and-custom-licenses",
           "detail": "Official provider terms distinguish Demo testing from commercial rights and data redistribution. No entitlement to public API redistribution inferred from Demo key or attribution; no paid subscription, key provisioning or retry bypass. See https://www.coingecko.com/en/api_terms and https://www.coingecko.com/en/api/pricing."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/49726427215",
+          "commit": "48faccfd16dc83b6f722358549f657b0e6927cfa",
+          "detail": "Public market and holder API reads now respect shared D1 provider cooldown when binding present; provider 403/429 persists cooldown without extending an active cooldown. Mock upstream test verifies no additional calls. Exact-head CI passed; production and licensed access still unverified."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "provider_alternative_review",
+          "url": "https://coinpaprika.com/api/licensing",
+          "detail": "CoinPaprika free access does not establish commercial redistribution rights; Coinbase market data terms restrict redistribution (https://www.coinbase.com/legal/market_data). Coin Metrics community data is CC BY-NC 4.0 (https://github.com/coinmetrics/data); potentially eligible only for separately validated noncommercial scope and covered metrics, not a verified replacement for all current public market/holder endpoints. No provider calls or fallback activated."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1",
