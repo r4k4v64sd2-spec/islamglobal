@@ -558,8 +558,15 @@
       "repo": "r4k4v64sd2-spec/islamglobal",
       "scope": "150 ayrı alt görev ve 50 ortak modül standardı. 64 genel şablonu öncelikle özelleştir; BTC/ETH 20/27 mevcut rehberi koru. Stablecoin, RWA, PoW/PoS, gizlilik, DeFi, borsa, AI, oyun varlıklarına uygun derinlik.",
       "acceptance": "Her profil 50 uygulanabilir modül veya gerekçeli N/A; 6 başlıkla bitmiş sayma; konu sayısı değil doğrulanmış içerik, yöntem ve öğrenci çıktısı ölç.",
-      "status": "open",
-      "evidence": [],
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://tether.to/en/supported-protocols/",
+          "detail": "Added CR-001 pilot exercises for CM-01/11/12 with issuer sources, synthetic calculation and identity/supply safeguards. Only three draft modules, not accepted or 150 completed profiles. GW-003/GW-004 still open. Review file: portfolio/research-module-review-20261216.md"
+        }
+      ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/18"
     },
     {
@@ -3173,8 +3180,15 @@
       ],
       "title": "İslami finans",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://iifa-aifi.org/en/33163.html",
+          "detail": "Added dated source-based product-level Islamic finance review, learning exercise and explicit qualified-review boundary; AAOIFI catalogue is not Vaulta certification. Review file: portfolio/research-module-review-20261216.md"
+        }
+      ]
     },
     {
       "id": "VA-47",
@@ -3202,8 +3216,15 @@
       ],
       "title": "Rakipler",
       "priority": "P2",
-      "status": "open",
-      "evidence": []
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://docs.vaulta.com/docs/latest/advanced-topics/introduction-finalizers-voting/",
+          "detail": "Added Vaulta/Ethereum comparison method and finality exercise using official protocol documents; live metrics, GW-002 and independent review pending. Review file: portfolio/research-module-review-20261216.md"
+        }
+      ]
     },
     {
       "id": "VA-49",
@@ -3324,6 +3345,12 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/blob/259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653/portfolio/identity-evidence-v1.json",
           "commit": "259662395e9d8bf37620d94bd658e645eee9d26bf95687419895f44b1ef0a653",
           "detail": "Related GW-003 source-document review record present for usdtglobal; 2 listed source URL(s), structural CI 49456969755 passed. Recorded review flag only; source truth not independently certified here, identity/market/live-chain verification and profile-specific module acceptance remain pending."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "source_review",
+          "url": "https://tether.to/en/legal/",
+          "detail": "Three specific draft learning modules and learner acceptance exercise added in portfolio/research-module-review-20261216.md; no verified module flags or live identity changed. Review file: portfolio/research-module-review-20261216.md"
         }
       ]
     },
