@@ -93,6 +93,12 @@ on:
       - 'review/prayer/**'
       - 'scripts/check_prayer.mjs'
       - 'site/library.html'
+      - 'site/alimler.html'
+      - 'site/originals.html'
+      - 'site/ilim-irfan.html'
+      - 'site/offline-library.html'
+      - 'portfolio/islamglobal-offline-library-audit.json'
+      - 'scripts/check_offline_library.mjs'
       - 'site/library-search.js'
       - 'site/en.html'
       - 'site/research.html'
@@ -145,6 +151,7 @@ jobs:
       - run: node scripts/check_world_institution_audit.mjs
       - run: node scripts/check_qibla.mjs
       - run: node scripts/check_prayer.mjs
+      - run: node scripts/check_offline_library.mjs
       - run: node --check review/qibla/qibla-ui.mjs
       - run: node --check site/academy.js
       - run: node scripts/check_audio_logic.mjs

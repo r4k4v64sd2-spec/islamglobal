@@ -66,3 +66,7 @@ KZ/UZ: five new first-party institutional references; no imported material, perm
 
 ## 2026-12-16 — V19.2 prayer review and Kyrgyzstan sources
 Previous exact head c107198641f9b3dcf0b32c87561eea480fe0fa32325b5e3626c22f0d6b0b5e83: four completed successful CI runs (49827326677, 49827326805, 49827326641, 49827326767). Added isolated review/prayer approximate solar engine and Node checks; 12 isolated JS test groups passed before commit. No official schedule, no high-latitude substitution, no live compass or deployment. USNO solar approximation and PrayTimes parameter references documented. Added three Kyrgyzstan references; Uzbek prayer education page rechecked, current official timetable not verified. Diyanet API still requires application; Kazakh/Kyrgyz API reuse permission not verified. No API request or redistribution. All institutional replies still absent in Gmail search. New exact-head CI and independent numerical/ilmî review required.
+
+
+## 2026-12-16 — GW-011/GW-040 ilim and offline library
+Added self-contained Turkish HTML guide with 41 entries, nine author-title bibliographies, five publisher source options and complete 71-record catalogue audit; linked from scholars, library and originals. Diyanet listings indexed but direct file access not verified. No locally mirrored complete books. Edition-specific rights and independent scholarly review remain pending; exact-head CI and offline browser test required. No production release.

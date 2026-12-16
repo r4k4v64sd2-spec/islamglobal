@@ -1,0 +1,622 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-16",
+  "scope": "All existing catalogue records, including non-books; separate related titles and publisher options.",
+  "catalogue": [
+    {
+      "source_url": "https://sunnah.com/bukhari",
+      "title": "Sahîh-i Buhârî",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/muslim",
+      "title": "Sahîh-i Müslim",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/abudawud",
+      "title": "Sünen-i Ebû Dâvûd",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/tirmidhi",
+      "title": "Câmiu’t-Tirmizî",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/nasai",
+      "title": "Sünen-i Nesâî",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/ibnmajah",
+      "title": "Sünen-i İbn Mâce",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/malik",
+      "title": "el-Muvatta",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/ahmad",
+      "title": "el-Müsned",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/darimi",
+      "title": "Sünen-i Dârimî",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/abdurrazzaq",
+      "title": "el-Musannef",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/ibnabishayba",
+      "title": "el-Musannef",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/ibnkhuzayma",
+      "title": "Sahîh-i İbn Huzeyme",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/ibnhibban",
+      "title": "Sahîh-i İbn Hibbân",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/hakim",
+      "title": "el-Müstedrek",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/daraqutni",
+      "title": "Sünen-i Dârekutnî",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/bayhaqi",
+      "title": "es-Sünenü’l-kübrâ",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/nasaikubra",
+      "title": "es-Sünenü’l-kübrâ",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/adab",
+      "title": "el-Edebü’l-müfred",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/shamail",
+      "title": "eş-Şemâilü’l-Muhammediyye",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/riyadussalihin",
+      "title": "Riyâzü’s-sâlihîn",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/bulugh",
+      "title": "Bulûğu’l-merâm",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://sunnah.com/nawawi40",
+      "title": "el-Erbaûn",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/hemmam-b-munebbih",
+      "title": "Sahîfetü Hemmâm",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/camiul-beyan-an-tevili-ayil-kuran",
+      "title": "Câmiu’l-beyân",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/fethul-bari",
+      "title": "Fethu’l-bârî",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/el-esma-ves-sifat--beyhaki",
+      "title": "el-Esmâ ve’s-sıfât",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/el-isabe",
+      "title": "el-İsâbe",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/et-tabakatul-kubra--ibn-sad",
+      "title": "et-Tabakâtü’l-kübrâ",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/ibn-hisam",
+      "title": "es-Sîretü’n-nebeviyye",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/el-hidaye",
+      "title": "el-Hidâye",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/el-mudevvenetul-kubra",
+      "title": "el-Müdevvenetü’l-kübrâ",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame",
+      "title": "el-Muğnî",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://hadislerleislam.diyanet.gov.tr/",
+      "title": "Hadislerle İslâm",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://tanzil.net/",
+      "title": "Kur’an-ı Kerim",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://kuran.diyanet.gov.tr/",
+      "title": "Kur’an Yolu tefsiri",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://portal.yek.gov.tr/works/advancedsearch/full",
+      "title": "Türkiye Yazma Eserler Kurumu kataloğu",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://al-furqan.com/about-the-digital-library/",
+      "title": "Al-Furqan yazma eserler kataloğu",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://openiti.org/documentation/",
+      "title": "OpenITI metin külliyatı",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://hadeethenc.com/tr/home",
+      "title": "Nebevi Hadisler Ansiklopedisi",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://dorar.net/hadith",
+      "title": "Hadis araştırması",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://iifa-aifi.org/en/resolutions",
+      "title": "Çağdaş fıkıh kararları",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/tefsirul-kuranil-azim",
+      "title": "Tefsîrü’l-Kur’âni’l-Azîm",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/ihyau-ulumid-din",
+      "title": "İhyâü ulûmi’d-dîn",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/serhul-akaid",
+      "title": "Şerhu’l-akāid",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/mefatihul-gayb--razi",
+      "title": "Mefâtîhu’l-gayb",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/el-muvafakat",
+      "title": "el-Muvâfakāt",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/el-mufredat--ragib",
+      "title": "el-Müfredât",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/kitabut-tevhid--maturidi",
+      "title": "Kitâbü’t-Tevhîd",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/el-itkan",
+      "title": "el-İtkān",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/el-ezkar",
+      "title": "el-Ezkâr",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/minhacut-talibin",
+      "title": "Minhâcü’t-tâlibîn",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/el-minhac",
+      "title": "el-Minhâc (Sahîh-i Müslim şerhi)",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/menazilus-sairin",
+      "title": "Menâzilü’s-sâirîn",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/safii",
+      "title": "el-Üm ve er-Risâle — eser araştırması",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/ibn-kayyim-el-cevziyye",
+      "title": "Medâricü’s-sâlikîn ve diğer eserler — eser araştırması",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://www.loc.gov/item/2021667384/",
+      "title": "Sahîh-i Buhârî — tarihî dördüncü cilt",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://www.loc.gov/item/2021667288/",
+      "title": "Sahîh-i Buhârî — muhtasar tarihî nüsha",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://www.loc.gov/item/2015377135/",
+      "title": "el-İtkān — tarihî yazma",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://www.loc.gov/item/2014371007/",
+      "title": "el-İhtiyâr li-ta‘lîli’l-Muhtâr — tarihî yazma",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://www.loc.gov/item/2016496618/",
+      "title": "Ünsü’l-munkatıîn — tarihî yazma",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://openiti.org/projects/OpenITI%20Corpus.html",
+      "title": "OpenITI — özgün dilde metin külliyatı",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://kurul.diyanet.gov.tr/",
+      "title": "Din İşleri Yüksek Kurulu — fetvalar ve kararlar",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://awqatsalah.diyanet.gov.tr/",
+      "title": "Diyanet Namaz Vakti API — teknik belgeler",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/",
+      "title": "Diyanet Namaz Vakitleri ve Kıble Yönü",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://dijital.diyanet.gov.tr/",
+      "title": "Diyanet Dijital — kitap, dergi ve sesli yayınlar",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://ekutuphane.diyanet.gov.tr/",
+      "title": "Diyanet İşleri Başkanlığı Kütüphanesi",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://islamansiklopedisi.org.tr/",
+      "title": "TDV İslâm Ansiklopedisi",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://www.isam.org.tr/kutuphane/veri-tabanlari-hakkinda",
+      "title": "İSAM — ilmî veri tabanları",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://www.isamveri.org/tanitim.php",
+      "title": "İSAM — araştırma veri tabanları",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://kuran.diyanet.gov.tr/Kutuphane",
+      "title": "Diyanet Kur’an Platformu — kütüphane",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "source_url": "https://kuran.diyanet.gov.tr/dijital",
+      "title": "Diyanet Kur’an Platformu — dijital içerikler",
+      "offline_status": "review_pending",
+      "redistribution": "not_verified",
+      "local_file": null
+    }
+  ],
+  "related_books": [
+    {
+      "author": "İbn Sa‘d",
+      "title": "et-Tabakātü’l-kübrâ",
+      "source_url": "https://islamansiklopedisi.org.tr/ibn-sad",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "author": "İbn Abdülber",
+      "title": "el-İstîâb",
+      "source_url": "https://islamansiklopedisi.org.tr/el-istiab",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "author": "İbnü’l-Esîr",
+      "title": "Üsdü’l-gābe",
+      "source_url": "https://islamansiklopedisi.org.tr/ricalul-hadis",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "author": "İbn Hacer",
+      "title": "el-İsâbe",
+      "source_url": "https://islamansiklopedisi.org.tr/ricalul-hadis",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "author": "Zehebî",
+      "title": "Tezkiretü’l-huffâz",
+      "source_url": "https://islamansiklopedisi.org.tr/ricalul-hadis",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "author": "Kuşeyrî",
+      "title": "er-Risâle",
+      "source_url": "https://islamansiklopedisi.org.tr/er-risale--kuseyri",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "author": "Hücvîrî",
+      "title": "Keşfü’l-mahcûb",
+      "source_url": "https://islamansiklopedisi.org.tr/hucviri",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "author": "Gazzâlî",
+      "title": "İhyâü ulûmi’d-dîn",
+      "source_url": "https://islamansiklopedisi.org.tr/gazzali",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "author": "Nevevî",
+      "title": "Riyâzü’s-sâlihîn",
+      "source_url": "https://sunnah.com/riyadussalihin",
+      "redistribution": "not_verified",
+      "local_file": null
+    }
+  ],
+  "source_download_options": [
+    {
+      "title": "Tanzil — Kur’ân Arapça asıl metin",
+      "url": "https://tanzil.net/download/",
+      "note": "Resmî TXT/XML indirme sayfası; kaynak gösterme ve metni değiştirmeme şartları.",
+      "status": "publisher_download_portal",
+      "rights_url": "https://tanzil.net/docs/Text_License",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "title": "Diyanet — Kur’ân yayınları",
+      "url": "https://kuran.diyanet.gov.tr/yayinlarimiz",
+      "note": "PDF/EPUB seçenekleri kurumun arama dizininde belirtiliyor.",
+      "status": "publisher_listing",
+      "rights_url": "https://diniyayinlar.diyanet.gov.tr/sayfa/447",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "title": "Diyanet — Kur’an’ın Temel Konuları",
+      "url": "https://dijital.diyanet.gov.tr/Kitaplik/kuran-kitapligi/kuranin-temel-konulari?id=466",
+      "note": "PDF/EPUB listeleniyor.",
+      "status": "publisher_listing",
+      "rights_url": "https://diniyayinlar.diyanet.gov.tr/sayfa/447",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "title": "Diyanet — Kur’ân-ı Kerîm ve Hintçe Meâli",
+      "url": "https://dijital.diyanet.gov.tr/Kitaplik/yabanci-dil-ve-lehceler/kuran-i-kerim-ve-hintce-meali?id=5689",
+      "note": "PDF/EPUB listeleniyor.",
+      "status": "publisher_listing",
+      "rights_url": "https://diniyayinlar.diyanet.gov.tr/sayfa/435",
+      "redistribution": "not_verified",
+      "local_file": null
+    },
+    {
+      "title": "Diyanet — Hadislerle İslâm İngilizce 6. cilt",
+      "url": "https://dijital.diyanet.gov.tr/Kitaplik/ingilizce/hadislerle-islam-ingilizce-6?id=3930",
+      "note": "PDF listeleniyor; tüm külliyat değildir.",
+      "status": "publisher_listing",
+      "rights_url": "https://diniyayinlar.diyanet.gov.tr/sayfa/447",
+      "redistribution": "not_verified",
+      "local_file": null
+    }
+  ],
+  "project_guide": {
+    "path": "/ilim-irfan.html",
+    "format": "self_contained_html",
+    "scholarly_review": "pending"
+  },
+  "policy": "Do not mirror protected editions, cache external material or imply publisher permission. Confirm exact edition rights, content integrity and actual offline opening before hosting."
+}
