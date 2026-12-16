@@ -42,7 +42,7 @@ assert.ok(browserSource.includes('UI text only; not a new route or religious tra
 console.log('109 draft navigation label sets; no translation or publishing gate promoted.');
 
 assert.ok(catalogPage.includes('<option value="draft">'));
-assert.ok(browserSource.includes("guide.value==='draft'"));
+assert.ok(browserSource.includes('matchesGuideFilter(x.row,navigationDrafts,guide.value)'));
 
 for(const mutate of [x=>x.rows[0].iso6393=x.rows[1].iso6393,x=>x.rows[0].existingGuide=!x.rows[0].existingGuide,x=>x.rows[0].level=x.rows[0].level==='basic'?'modern':'basic',x=>x.rows[0].tag='en-CA']){const copy=JSON.parse(JSON.stringify(d));mutate(copy);assert.throws(()=>validate(copy),/identity or guide mismatch/);}
 console.log('Canonical 181 locale identity and guide allowlist rejects mismatched records.');
@@ -75,7 +75,7 @@ const buckets=['available','draft','missing'].map(f=>targets.filter(r=>matchesGu
 assert.equal(buckets.flat().length,181);
 assert.equal(new Set(buckets.flat().map(r=>r.tag)).size,181);
 assert.equal(buckets[2].length,181-buckets[0].length-Object.keys(drafts).length);
-assert.deepEqual(targets.filter(r=>matchesGuide(r,drafts,'pending')).map(r=>r.tag).sort(),buckets.slice(1).flat().map(r=>r.tag).sort());
+assert.deepEqual(Array.from(targets.filter(r=>matchesGuide(r,drafts,'pending')),r=>r.tag).sort(),buckets.slice(1).flat().map(r=>r.tag).sort());
 assert.ok(targets.every(r=>!matchesGuide(r,drafts,'unknown')));
 assert.ok(catalogPage.includes('id="world-missing"'));
 assert.ok(catalogPage.includes('<option value="missing">'));
