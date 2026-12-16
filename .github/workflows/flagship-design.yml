@@ -99,6 +99,7 @@ on:
       - 'site/offline-library.html'
       - 'portfolio/islamglobal-offline-library-audit.json'
       - 'scripts/check_offline_library.mjs'
+      - 'scripts/check_offline_library_browser.mjs'
       - 'site/library-search.js'
       - 'site/en.html'
       - 'site/research.html'
@@ -162,7 +163,8 @@ jobs:
       - name: Install pinned browser and accessibility tools
         run: |
           npm install --no-save --ignore-scripts --package-lock=false playwright@1.59.1 axe-core@4.10.3
-          npx playwright install --with-deps chromium webkit
+          # Retry once on transient dependency repository failures. Keep signature and browser checks.
+          npx playwright install --with-deps chromium webkit || { sleep 10; npx playwright install --with-deps chromium webkit; }
       - name: Browser regression and accessibility
         run: |
           python3 scripts/serve.py > /tmp/islamglobal-http.log 2>&1 &
@@ -173,6 +175,7 @@ jobs:
           node scripts/check_http_routes.mjs http://127.0.0.1:8000
           node scripts/check_browser.mjs
           node scripts/check_qibla_browser.mjs
+          node scripts/check_offline_library_browser.mjs
           node scripts/check_task_console_browser.mjs
           node scripts/check_progress_browser.mjs
           node scripts/check_read_jump.mjs

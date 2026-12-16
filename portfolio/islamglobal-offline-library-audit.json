@@ -574,7 +574,14 @@
       "status": "publisher_download_portal",
       "rights_url": "https://tanzil.net/docs/Text_License",
       "redistribution": "not_verified",
-      "local_file": null
+      "local_file": null,
+      "license_verified": {
+        "license": "CC BY 3.0 plus provider verbatim-copy conditions",
+        "scope": "Tanzil Quran text only, not translations",
+        "source": "https://tanzil.net/docs/Text_License",
+        "observed_date": "2026-12-16",
+        "local_bytes_verified": false
+      }
     },
     {
       "title": "Diyanet — Kur’ân yayınları",
@@ -616,7 +623,82 @@
   "project_guide": {
     "path": "/ilim-irfan.html",
     "format": "self_contained_html",
-    "scholarly_review": "pending"
+    "scholarly_review": "pending",
+    "offline_browser_test": "added_pending_ci"
   },
-  "policy": "Do not mirror protected editions, cache external material or imply publisher permission. Confirm exact edition rights, content integrity and actual offline opening before hosting."
+  "policy": "Do not mirror protected editions, cache external material or imply publisher permission. Confirm exact edition rights, content integrity and actual offline opening before hosting.",
+  "biographies": [
+    {
+      "name": "Hz. Âişe",
+      "group": "Sahâbe",
+      "description": "Hadis nakli ve fıkıh öğretiminde önemli rolü bulunan Hz. Peygamber’in hanımı.",
+      "source_url": "https://islamansiklopedisi.org.tr/aise",
+      "scholarly_review": "pending"
+    },
+    {
+      "name": "Ümmü Seleme",
+      "group": "Sahâbe",
+      "description": "Hz. Peygamber’in hanımı; hadis rivayetleriyle tanınır.",
+      "source_url": "https://islamansiklopedisi.org.tr/ummu-seleme",
+      "scholarly_review": "pending"
+    },
+    {
+      "name": "Ümmü Süleym",
+      "group": "Sahâbe",
+      "description": "Hadis rivayet eden kadın sahâbîlerden.",
+      "source_url": "https://islamansiklopedisi.org.tr/ummu-suleym",
+      "scholarly_review": "pending"
+    },
+    {
+      "name": "Amre bint Abdurrahman",
+      "group": "Tâbiîn",
+      "description": "Hz. Âişe’den ilim öğrenen hadis ve fıkıh âlimi.",
+      "source_url": "https://islamansiklopedisi.org.tr/amre-bint-abdurrahman/iliskili-maddeler",
+      "scholarly_review": "pending"
+    },
+    {
+      "name": "Abdurrahman b. Esved",
+      "group": "Tâbiîn",
+      "description": "Hz. Âişe’nin öğrencileri arasında yer alan hadis râvisi.",
+      "source_url": "https://islamansiklopedisi.org.tr/abdurrahman-b-esved",
+      "scholarly_review": "pending"
+    },
+    {
+      "name": "Âişe bint Muhammed",
+      "group": "Sonraki dönem hadis âlimi",
+      "description": "Hadis eserlerini okuyarak icâzet alan ve Sahîh-i Buhârî rivayetiyle tanınan kadın âlim.",
+      "source_url": "https://islamansiklopedisi.org.tr/aise-bint-muhammed",
+      "scholarly_review": "pending"
+    }
+  ],
+  "edition_reviews": [
+    {
+      "title": "el-Erbaûn — Nevevî",
+      "source_url": "https://github.com/OpenITI/0700AH/blob/392e5507e87835ec4ecde5bb7845010074dea245/data/0676Nawawi/0676Nawawi.ArbacunaNawawiyya/0676Nawawi.ArbacunaNawawiyya.Shamela0012836-ara1.mARkdown",
+      "metadata_url": "https://github.com/OpenITI/0700AH/blob/392e5507e87835ec4ecde5bb7845010074dea245/data/0676Nawawi/0676Nawawi.ArbacunaNawawiyya/0676Nawawi.ArbacunaNawawiyya.Shamela0012836-ara1.yml",
+      "source_blob": "2ac4041cdd0e1c4d43a753c8ecd681b3fa3dcd5f",
+      "language": "ar",
+      "edition": "Beyrut, Dârü’l-Minhâc, 2009",
+      "provider_license": "CC BY-NC-SA 4.0 (corpus documentation; edition scope separate)",
+      "rights_url": "https://openiti.org/documentation/",
+      "status": "withheld_missing_parts",
+      "reason": "Provider metadata explicitly flags MISSING_PARTS and CLEANED_VERSION; conclusion and other paratext omitted.",
+      "sha256": null,
+      "local_file": null
+    },
+    {
+      "title": "el-Erbaûn — İbn Receb ilaveli nüsha",
+      "source_url": "https://github.com/OpenITI/0700AH/blob/392e5507e87835ec4ecde5bb7845010074dea245/data/0676Nawawi/0676Nawawi.ArbacunaNawawiyya/0676Nawawi.ArbacunaNawawiyya.Sham19Y0147927-ara2",
+      "metadata_url": "https://github.com/OpenITI/0700AH/blob/392e5507e87835ec4ecde5bb7845010074dea245/data/0676Nawawi/0676Nawawi.ArbacunaNawawiyya/0676Nawawi.ArbacunaNawawiyya.Sham19Y0147927-ara2.yml",
+      "source_blob": "62f71ba27d1b4948745e8e49430cdb807f997601",
+      "language": "ar",
+      "edition": "Unprinted electronic edition per metadata",
+      "provider_license": "CC BY-NC-SA 4.0 (corpus documentation; edition scope separate)",
+      "rights_url": "https://openiti.org/documentation/",
+      "status": "withheld_editorial_rights",
+      "reason": "Modern editor and reviewer contributions; metadata incomplete and rights not independently confirmed.",
+      "sha256": null,
+      "local_file": null
+    }
+  ]
 }
