@@ -92,6 +92,13 @@
           "type": "cron",
           "url": "https://global-research.kmh-intelligence.workers.dev/api/archive/status",
           "detail": "Read-only production D1 inspection on 2026-12-16 (Manila): last collector_status checked_at 2026-12-15T21:00:37Z for both market and holders; market upstream_http_403; holders provider_unavailable, 0 rows in latest attempt. Stored history counts: 4 market records across 4 assets, latest 2026-12-02T12:00:51Z; 14 holder history records across 10 assets, latest 2026-12-15T11:00:41.189Z. Counts are stored record observations, not independently verified values or complete rankings. No writes, retries, quota bypass or deployment. Collector remains blocked."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/49725428850",
+          "commit": "7106c78741e47ad4ef408bfc9d5e6dd43c2ef632",
+          "detail": "Holder archive batch success/change-count validation and negative regression added, exact-head CI passed. Read-only D1 05:00:37Z cron: market upstream_http_403, holder provider_unavailable; 4 market and 15 holder history rows total. No successful current paired capture or production deployment; no retry bypass."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1",
@@ -129,7 +136,7 @@
           "status": "pending"
         }
       ],
-      "blocker": "Production D1 checked 2026-12-16: latest market upstream_http_403 and holder provider_unavailable. Historical records exist but current successful paired collection not established. Human approval and production/rollback validation still required; no quota bypass."
+      "blocker": "2026-12-16 05:00:37Z scheduled observation: market upstream_http_403, holder provider_unavailable. Existing 4 market/15 holder history rows are not current successful collection. Recheck only after documented provider access or authorized alternate source, review and deployment/rollback. Holder batch verification patch exact-head CI passed."
     },
     {
       "id": "GW-002",
