@@ -59,6 +59,7 @@ on:
       - 'site/365-okuma.html'
       - 'site/marifetullah.html'
       - 'site/daily-spiritual.html'
+      - 'site/daily-spiritual-offline.html'
       - 'site/daily-spiritual.js'
       - 'scripts/check_daily_spiritual.mjs'
       - 'site/dinle.html'

@@ -27,7 +27,8 @@ assert any(f.get('action')=='/akademi' and f.get('method')=='get' for f in h.for
 assert any(i.get('name')=='q' and i.get('id')=='home-search' for i in h.inputs)
 assert 'URLSearchParams(location.search)' in js and 'ig-no-results' in js
 assert len(re.findall(r'<a lang="[^"]+"',home))==33
-assert len(re.findall(r'class="ig-entry"',home))==22
+assert len(re.findall(r'class="ig-entry"',home))==23
+assert home.count('href="/daily-spiritual.html"') == 1
 data=json.loads((site/'curriculum.json').read_text(encoding='utf-8'))
 assert len(re.findall(r'<details class="area" id="a\d+">',academy))==len(data['areas'])
 assert len(re.findall(r'<li>\d+\.\d+ · .*?</li>',academy))==sum(len(x['topics']) for x in data['areas'])
