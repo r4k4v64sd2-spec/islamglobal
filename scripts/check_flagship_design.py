@@ -72,7 +72,7 @@ assert 'id="theme"' in h.ids or 'theme' in h.ids
 assert 'tabindex="-1"' in home
 assert 'Dil · 181 hedef' in home
 assert 'href="/world-languages"' in home
-assert 'Kâni Mert Hürsev için dua gönder' in home
+assert all(label in home for label in ('KÂNİ MERT HÜRSEV', 'RABBİM İLMİMİ ARTIR', 'TAHA:20:114'))
 assert 'mesaj göndermez' in home
 stats_page=(site/'istatistik.html').read_text(encoding='utf-8')
 assert 'Veri henüz doğrulanmadı.' in stats_page and 'Bilinmeyen değerler sıfır değildir.' in stats_page

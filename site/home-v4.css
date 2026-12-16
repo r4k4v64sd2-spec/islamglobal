@@ -97,3 +97,8 @@
 .ig-v4 .v4-dua #home-dua-privacy{display:block;font-size:12px}
 .ig-v4 .v4-dua summary:focus-visible{outline:3px solid #f4d9ee;outline-offset:-6px}
 .ig-v4 .v4-dua .dua-inner :focus-visible{outline:3px solid #603873;outline-offset:3px}
+
+/* Keep the prayer card face focused on the requested name and verse. */
+.ig-v4 .dua-action{font-size:clamp(16px,3.7vw,22px);font-weight:800;letter-spacing:.02em;overflow-wrap:anywhere}
+.ig-v4 .dua-action::after,.ig-v4 .v4-dua[open] .dua-action::after{content:none}
+.ig-v4 .dua-kicker{font-size:13px;letter-spacing:.06em}
