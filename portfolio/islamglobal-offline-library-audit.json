@@ -700,5 +700,19 @@
       "sha256": null,
       "local_file": null
     }
-  ]
+  ],
+  "tanzil_acceptance": {
+    "version": "1.1",
+    "script": "Uthmani",
+    "format": "numbered_txt",
+    "source_url": "https://tanzil.net/download/",
+    "license_url": "https://tanzil.net/docs/Text_License",
+    "release_url": "https://tanzil.net/docs/text_updates",
+    "state": "awaiting_original_bytes",
+    "sha256": null,
+    "local_file": null,
+    "structure_checker": "review/tanzil/verify.mjs",
+    "scholarly_review": "pending",
+    "publication_authorized": false
+  }
 }

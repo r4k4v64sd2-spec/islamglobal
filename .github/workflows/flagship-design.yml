@@ -104,6 +104,8 @@ on:
       - 'site/offline-library.html'
       - 'portfolio/islamglobal-offline-library-audit.json'
       - 'scripts/check_offline_library.mjs'
+      - 'review/tanzil/**'
+      - 'scripts/check_tanzil_structure.mjs'
       - 'scripts/check_offline_library_browser.mjs'
       - 'site/library-search.js'
       - 'site/en.html'
@@ -158,6 +160,8 @@ jobs:
       - run: node scripts/check_qibla.mjs
       - run: node scripts/check_prayer.mjs
       - run: node scripts/check_offline_library.mjs
+      - run: node scripts/check_tanzil_structure.mjs
+      - run: node --check review/tanzil/verify.mjs
       - run: node --check site/daily-spiritual.js
       - run: node scripts/check_daily_spiritual.mjs
       - run: node --check review/qibla/qibla-ui.mjs
