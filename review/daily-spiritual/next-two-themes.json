@@ -1,0 +1,51 @@
+{
+  "status": "draft_pending_independent_scholarly_review",
+  "base_revision": "6104f2fdafecc7f554eb13310cf3fc548e56a6b3b41b706ae7cf7b195e3bf031",
+  "existing_integrated_themes": 20,
+  "publication_authorized": false,
+  "notes": "Anlam özetleri, yeni günlere özel fazilet atfedilmez. Uygulama önerileri pedagojik tercihtir.",
+  "themes": [
+    {
+      "index": 20,
+      "title": "Şükür ve nimet bilinci",
+      "ayah": {
+        "reference": "İbrâhîm 14:7",
+        "url": "https://quran.com/14/7",
+        "summary": "Şükrün önemi; ayet belirli bir maddi kazanç garantisine dönüştürülmez."
+      },
+      "hadith": {
+        "reference": "Müslim 2999",
+        "url": "https://sunnah.com/muslim:2999",
+        "summary": "Mümin sevinçte şükür, sıkıntıda sabırla hayra yönelir."
+      },
+      "dua": {
+        "reference": "Neml 27:19",
+        "url": "https://quran.com/27/19",
+        "summary": "Allah’tan nimetlerine şükretmeyi ve razı olacağı amelleri işlemeyi nasip etmesini dileme."
+      },
+      "practice": "Bugün bir nimeti fark et ve şükrünü faydalı bir davranışla ifade et.",
+      "reflection": "Nimetleri nasıl sorumlu kullanabilirim?"
+    },
+    {
+      "index": 21,
+      "title": "Yemek paylaşmak ve selamlaşmak",
+      "ayah": {
+        "reference": "İnsân 76:8",
+        "url": "https://quran.com/76/8",
+        "summary": "İhtiyaç sahiplerine, yetime ve esire yemek vermek övülür."
+      },
+      "hadith": {
+        "reference": "Buhârî 12",
+        "url": "https://sunnah.com/bukhari:12",
+        "summary": "Yemek ikram etmek ve tanıdık tanımadık kişilere selam vermek güzel amellerdendir."
+      },
+      "dua": {
+        "reference": "Bakara 2:201",
+        "url": "https://quran.com/2/201",
+        "summary": "Dünya ve âhiret iyiliğini ve ateş azabından korunmayı dileme."
+      },
+      "practice": "İmkânın ölçüsünde güvenli ve uygun bir yemek paylaşımı yap veya selamla iyiliği yay.",
+      "reflection": "Paylaşırken muhatabımın onurunu nasıl koruyabilirim?"
+    }
+  ]
+}
