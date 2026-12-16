@@ -167,6 +167,7 @@ def validate(q,catalog,curriculum):
             r=t.get("completion",{})
             check(all(text(r.get(k)) for k in ("scope","reviewer","review_date","test_summary","rollback_note")),t["id"]+": missing completion record")
             check(all(https(r.get(k)) for k in ("source_url","change_url","test_url")),t["id"]+": missing evidence links")
+            check(bool(evidence),t["id"]+": closure without task evidence")
             try:
                 review_date=date.fromisoformat(r["review_date"]) 
                 check(review_date.isoformat()==r["review_date"] and review_date<=date.today(),
@@ -178,6 +179,9 @@ def validate(q,catalog,curriculum):
             check(all(byid[d]["status"]=="done" for d in t.get("depends_on",[])),t["id"]+": dependency incomplete")
             check(all(x["status"]=="done" for x in tasks if x.get("parent")==t["id"]),t["id"]+": child task incomplete")
             check(all(x.get("status")=="verified" for x in t.get("checkpoints",[])),t["id"]+": checkpoint incomplete")
+            # These epics explicitly require production acceptance; N/A cannot waive it.
+            if t["id"] in {"GW-004","GW-050"}:
+                check(r["production_status"]=="verified",t["id"]+": production acceptance required")
     visited=set()
     active=set()
     def visit(k):

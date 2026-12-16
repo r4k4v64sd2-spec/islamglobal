@@ -225,6 +225,28 @@ class GateTests(unittest.TestCase):
     def test_unauthorized_common_module_rejected(self):
         self.q["common_modules"].append({"id":"CM-51"})
         with self.assertRaisesRegex(ValueError,"Unauthorized common module IDs"): self.run_gate()
+    def completed_release_fixture(self, task_id="GW-004"):
+        from datetime import date
+        row=next(t for t in self.q["epics"] if t["id"]==task_id)
+        row["status"]="done"
+        row["completion"]={"scope":"synthetic fixture","reviewer":"synthetic fixture","review_date":date.today().isoformat(),"test_summary":"fixture","rollback_note":"fixture","source_url":"https://example.org/source","change_url":"https://example.org/change","test_url":"https://example.org/test","production_status":"verified","production_url":"https://example.org/production"}
+        for checkpoint in row.get("checkpoints",[]):
+            checkpoint["status"]="verified"
+        return row
+    def test_completion_without_task_evidence_rejected(self):
+        row=self.completed_release_fixture()
+        row["evidence"]=[]
+        with self.assertRaisesRegex(ValueError,"GW-004: closure without task evidence"):
+            self.run_gate()
+    def test_production_acceptance_cannot_be_waived(self):
+        row=self.completed_release_fixture()
+        row["completion"]["production_status"]="not_applicable"
+        row["completion"]["production_explanation"]="synthetic fixture"
+        with self.assertRaisesRegex(ValueError,"GW-004: production acceptance required"):
+            self.run_gate()
+    def test_structurally_complete_fixture_allowed(self):
+        self.completed_release_fixture()
+        self.assertEqual(self.run_gate()["status_counts"]["done"],1)
 class SnapshotTests(unittest.TestCase):
     def test_isolated_backup_restore_and_byte_integrity(self):
         import shutil
