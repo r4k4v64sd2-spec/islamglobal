@@ -583,12 +583,12 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   try{
    const tab=await ctx.newPage();await go(tab,'/library');
    const list=tab.locator('#library-catalog li'),query=tab.locator('#library-query'),status=tab.locator('#library-count');
-   assert.equal(await list.count(),61);assert.equal(await list.filter({visible:true}).count(),61);
+   assert.equal(await list.count(),71);assert.equal(await list.filter({visible:true}).count(),71);
    await query.fill('ibn kesir');assert.equal(await list.filter({visible:true}).count(),1);
    assert.match(await list.filter({visible:true}).first().textContent(),/Tefsîrü/);
    await query.fill('إحياء علوم الدين');assert.equal(await list.filter({visible:true}).count(),1);
    await query.fill('no-record-123456789');assert.equal(await list.filter({visible:true}).count(),0);
-   assert.match(await status.textContent(),/0 \/ 61/);
+   assert.match(await status.textContent(),/0 \/ 71/);
    await tab.locator('#library-clear').click();assert.equal(await list.filter({visible:true}).count(),71);
    const institutions=tab.locator('#library-catalog li[data-source-kind="institutional-reference"]');
    assert.equal(await institutions.count(),10);

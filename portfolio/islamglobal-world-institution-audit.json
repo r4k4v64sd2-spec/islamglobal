@@ -296,10 +296,33 @@
       "code": "BN",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Religious Affairs",
+          "url": "https://www.mora.gov.bn/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official ministry portal."
+        },
+        {
+          "name": "Islamic Religious Council Department",
+          "url": "https://www.mora.gov.bn/SitePages/Jabatan%20Majlis%20Ugama%20Islam.aspx",
+          "kind": "government_council",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official council department describes its administrative remit."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
     },
     {
       "code": "BO",
@@ -1758,10 +1781,33 @@
       "code": "PK",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Religious Affairs and Interfaith Harmony",
+          "url": "https://mora.gov.pk/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official government ministry portal."
+        },
+        {
+          "name": "Functions of the Ministry",
+          "url": "https://mora.gov.pk/Detail/Mjg0YjA4OTEtY2JmMy00ODBkLTliMzYtZTJkMzNhZGNmNzc1",
+          "kind": "government_mandate",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official functions include Hajj administration and religious affairs."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
     },
     {
       "code": "PL",
@@ -1839,10 +1885,33 @@
       "code": "QA",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Endowments and Islamic Affairs",
+          "url": "https://www.islam.gov.qa/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official ministry describes mosque and religious education services."
+        },
+        {
+          "name": "Quran and its sciences department",
+          "url": "https://alquran.islam.gov.qa/",
+          "kind": "government_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official education portal includes Quran teaching and audio library reports."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
     },
     {
       "code": "RE",

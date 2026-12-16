@@ -54,3 +54,7 @@ Added portfolio/islamglobal-world-institution-audit.json with ISO 3166-1 country
 
 ## 2026-12-16 — Institutional audit continuation and CI repair
 Added first-party references for Jordan, Morocco and Oman (five links); no data copied, rights and review pending. CI run 49822403885 failed because the static catalogue check still expected 61 entries rather than 71. Updated the exact count and added institutional uniqueness and inactive API assertions, retaining the existing manuscript and bibliography invariants. New CI required.
+
+
+## 2026-12-16 — World audit continuation and browser CI repair
+Added six first-party references for Brunei, Pakistan and Qatar, with rights and review pending. CI run 49823459287 reported a stale browser expectation (71 catalogue entries versus 61); aligned both initial counts and empty-search status with the existing 71-entry catalogue. Existing ten institutional reference assertions and all other search assertions preserved. New exact-head CI required.
