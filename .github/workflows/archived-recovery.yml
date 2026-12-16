@@ -73,6 +73,14 @@ jobs:
           sandbox=$(mktemp -d)
           mkdir -p "$sandbox/scripts"
           cp -a review-candidate node_modules "$sandbox/"
+          # Hash against the checked-out source, not the assembled candidate.
+          mkdir -p "$sandbox/site"
+          for file in daily-spiritual-offline.html ilim-irfan.html; do
+            test -f "site/$file" && test ! -L "site/$file"
+            cp "site/$file" "$sandbox/site/$file"
+            cmp "site/$file" "$sandbox/site/$file"
+            cmp "site/$file" "review-candidate/$file"
+          done
           cp scripts/serve.py scripts/check_http_routes.mjs scripts/check_assembled_guides.mjs scripts/check_read_jump.mjs "$sandbox/scripts/"
           # No Git metadata, credentials, recovery originals, or external network in the browser runtime.
           trap 'if [ -f "$sandbox/assembled-guide-browser-evidence.json" ]; then cp "$sandbox/assembled-guide-browser-evidence.json" .; fi' EXIT
