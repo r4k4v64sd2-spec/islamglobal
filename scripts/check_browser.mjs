@@ -176,6 +176,15 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    const summary=tab.locator('#home-dua summary');assert.match(await summary.textContent(),/Kâni Mert Hürsev için dua gönder/);await summary.focus();await tab.keyboard.press('Enter');
    assert.equal(await tab.locator('#home-dua').evaluate(n=>n.open),true);
    assert.equal(await tab.locator('#home-dua a').getAttribute('href'),'https://quran.com/20/114');
+   const like=tab.locator('#home-dua-like');
+   assert.equal(await like.isChecked(),false);
+   await like.focus();await tab.keyboard.press('Space');assert.equal(await like.isChecked(),true);
+   await tab.keyboard.press('Space');assert.equal(await like.isChecked(),false);
+   assert.equal(await tab.locator('#home-dua form').count(),0);
+   assert.match(await tab.locator('#home-dua-privacy').textContent(),/sunucuya gönderilmez/);
+   assert.equal(await like.getAttribute('autocomplete'),'off');
+   assert((await tab.locator('.dua-appreciation').boundingBox()).height>=44);
+
    assert.equal(await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);
    await tab.evaluate(key=>localStorage.setItem(key,'invalid JSON'),key);await tab.reload();
    assert.match(await count.textContent(),/okunamadı/);assert.equal(await meter.isVisible(),false);

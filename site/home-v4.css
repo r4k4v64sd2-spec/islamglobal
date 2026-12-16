@@ -77,3 +77,23 @@
 .ig-v4 .foundation-more{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;color:var(--ink)}
 .ig-v4 .v4-foundations :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 @media(max-width:680px){.ig-v4 .foundation-groups{grid-template-columns:1fr}}
+
+/* Prayer card: green, white, pink and purple; decorative depth without motion or tracking. */
+.ig-v4 .v4-dua{margin-top:22px;padding:0;border:1px solid #cbb6da;border-radius:20px;background:#fff;color:#173b2e;box-shadow:0 7px 0 #6d397d26,0 15px 28px #183e3024;overflow:hidden}
+.ig-v4 .v4-dua summary{display:grid;gap:8px;min-height:44px;padding:24px 16px;text-align:center;text-decoration:none;background:linear-gradient(150deg,#073e2d,#17563e 70%,#50335e);color:#fff;cursor:pointer;border-block-end:3px solid #e9b8d8;list-style:none}
+.ig-v4 .v4-dua summary::-webkit-details-marker{display:none}
+.ig-v4 .dua-kicker{font-size:12px;letter-spacing:.12em;color:#f4d9ee}
+.ig-v4 .dua-name{font-size:clamp(18px,4vw,28px);font-weight:800;letter-spacing:.04em;overflow-wrap:anywhere}
+.ig-v4 .dua-action{display:block;margin:auto;padding:10px 16px;border-radius:14px;background:#fff;color:#154831;box-shadow:0 3px 0 #d5a7d7;font-size:14px;line-height:1.5}
+.ig-v4 .dua-action::after{content:" +";font-weight:800}
+.ig-v4 .v4-dua[open] .dua-action::after{content:" −"}
+.ig-v4 .dua-inner{padding:clamp(16px,4vw,28px);background:linear-gradient(160deg,#fff,#fdf1f8);color:#173b2e}
+.ig-v4 .v4-dua .dua-inner p,.ig-v4 .v4-dua .dua-inner small,.ig-v4 .v4-dua .dua-inner a{color:#173b2e;line-height:1.75}
+.ig-v4 .v4-dua .v4-dua-ar{text-align:center;background:#f2f8f3;border:1px solid #bad7c7;border-radius:12px;padding:12px}
+.ig-v4 .dua-appreciation{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 14px;margin:16px 0 8px;border:1px solid #9b6bab;border-radius:14px;background:#f4e5f5;color:#482453;font-weight:700;cursor:pointer}
+.ig-v4 .dua-appreciation input{width:22px;height:22px;flex-shrink:0;accent-color:#603873}
+.ig-v4 .dua-heart{color:#9e326f;font-size:20px}
+.ig-v4 .dua-appreciation:has(input:checked){background:#e3f2e9;color:#154831;border-color:#54836a}
+.ig-v4 .v4-dua #home-dua-privacy{display:block;font-size:12px}
+.ig-v4 .v4-dua summary:focus-visible{outline:3px solid #f4d9ee;outline-offset:-6px}
+.ig-v4 .v4-dua .dua-inner :focus-visible{outline:3px solid #603873;outline-offset:3px}
