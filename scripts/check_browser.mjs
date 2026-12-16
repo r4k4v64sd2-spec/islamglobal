@@ -589,9 +589,15 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await query.fill('إحياء علوم الدين');assert.equal(await list.filter({visible:true}).count(),1);
    await query.fill('no-record-123456789');assert.equal(await list.filter({visible:true}).count(),0);
    assert.match(await status.textContent(),/0 \/ 61/);
-   await tab.locator('#library-clear').click();assert.equal(await list.filter({visible:true}).count(),61);
+   await tab.locator('#library-clear').click();assert.equal(await list.filter({visible:true}).count(),71);
+   const institutions=tab.locator('#library-catalog li[data-source-kind="institutional-reference"]');
+   assert.equal(await institutions.count(),10);
+   assert.deepEqual(await institutions.locator('a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),["https://kurul.diyanet.gov.tr/","https://awqatsalah.diyanet.gov.tr/","https://namazvakitleri.diyanet.gov.tr/","https://dijital.diyanet.gov.tr/","https://ekutuphane.diyanet.gov.tr/","https://islamansiklopedisi.org.tr/","https://www.isam.org.tr/kutuphane/veri-tabanlari-hakkinda","https://www.isamveri.org/tanitim.php","https://kuran.diyanet.gov.tr/Kutuphane","https://kuran.diyanet.gov.tr/dijital"]);
+   await query.fill('awqatsalah.diyanet.gov.tr');assert.equal(await list.filter({visible:true}).count(),1);
+   assert.match(await list.filter({visible:true}).textContent(),/Entegrasyon etkin değil/);
+   await tab.locator('#library-clear').click();
    assert.equal(await query.evaluate(n=>document.activeElement===n),true);
-   return {catalogueLinks:61,search:'Turkish and Arabic',review:'bibliography and external manuscript links only'};
+   return {catalogueLinks:71,search:'Turkish and Arabic',review:'bibliography and external manuscript links only'};
   }finally{await ctx.close()}
  });
  await check(engine+' next unread actual scroll and focus',async()=>{

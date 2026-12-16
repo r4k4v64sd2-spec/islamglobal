@@ -42,3 +42,7 @@ Optional daily target (5–60 minutes, preset choices) is explicitly saved and c
 
 ## 2026-12-16 — APP-07 explicit local learning erasure
 Added a confirmed device-local erasure control limited to reading days, saved library URLs and daily goal. Cancellation makes no changes; unrelated storage is preserved. Per-key readback detects partial failure without claiming full erasure. Closed-tab guidance acknowledges stale tabs; exported copies and remote devices are unaffected. Browser regression added; this is not account deletion or OAuth activation. Exact-head CI and real-device verification remain required.
+
+
+## 2026-12-16 — Institutional references / library and worship centre
+Added ten direct institutional reference links, not imported texts: Diyanet Quran library and digital content, High Board of Religious Affairs, prayer-times and qibla portal, API documentation, digital publications, library, TDV encyclopedia, and two ISAM database guides. Public source descriptions were inspected on official institutional domains; authenticated API endpoints were not called. TDV/ISAM reuse terms: https://islamansiklopedisi.org.tr/kullanim_sartlari.php . No blanket text/audio redistribution permission or institutional endorsement is asserted. API access, license review, independent scholarly review and exact-head browser CI remain required. Catalogue regression checks all ten links and the inactive API label.
