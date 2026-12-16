@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 const js=fs.readFileSync('site/academy.js','utf8');
 const vals={edition:{value:'english_rwwad',options:[{value:'english_rwwad'},{value:'french_rashid'}]},surah:{value:'1',max:114},ayah:{value:'1',max:7},'audio-msg':{textContent:''},'audio-source':{},play:{},next:{}};
-let src='',writes=0,plays=0;const pending=[];
-vals.audio={get src(){return src},set src(v){src=v;writes++},getAttribute(k){return k==='src'?src:null},removeAttribute(){src=''},pause(){},load(){},play(){plays++;return new Promise((resolve,reject)=>pending.push({resolve,reject}))},addEventListener(){}};
+let src='',writes=0,plays=0,pauses=0;const pending=[],events={};
+vals.audio={get src(){return src},set src(v){src=v;writes++},getAttribute(k){return k==='src'?src:null},removeAttribute(){src=''},pause(){pauses++},load(){},play(){plays++;return new Promise((resolve,reject)=>pending.push({resolve,reject}))},get currentSrc(){return src},paused:false,ended:false,error:null,addEventListener(n,fn){events[n]=fn}};
 const doc={getElementById:id=>vals[id]??null,querySelectorAll:()=>[]};
 new Function('document',js.slice(0,js.indexOf('\n;(()=>')))(doc);
 assert.ok(src.endsWith('/english_rwwad/001001.mp3'));
@@ -38,3 +38,15 @@ for(const value of ['../unknown','english_rwwad/../../other','evil','english_rww
  vals.edition.options.push({value});vals.edition.value=value;vals.surah.value='1';vals.ayah.value='1';vals.edition.onchange();assert.equal(src,'');
 }
 console.log('4 unexpected audio-edition fixtures rejected.');
+
+ // Editing a verse cancels the current source before blur, including pending promises.
+ vals.edition.value='english_rwwad';vals.surah.value='1';vals.ayah.value='1';vals.edition.onchange();
+ vals.play.onclick();const oldPlay=pending.at(-1),oldPauses=pauses;
+ vals.ayah.value='2';vals.ayah.oninput();assert.equal(src,'');assert.ok(pauses>oldPauses);
+ const editMessage=vals['audio-msg'].textContent;
+ events.playing();events.ended();vals.audio.onerror();oldPlay.reject(Error('stale'));
+ await Promise.resolve();await Promise.resolve();assert.equal(vals['audio-msg'].textContent,editMessage);
+ vals.ayah.onchange();assert.ok(src.endsWith('/001002.mp3'));
+ vals.audio.paused=false;events.playing();assert.ok(vals['audio-msg'].textContent.includes('1:2'));
+ vals.audio.error={code:4};vals.audio.onerror();assert.ok(vals['audio-msg'].textContent.includes('açılamadı'));
+ console.log('Audio edit cancellation and stale media event regressions passed.');
