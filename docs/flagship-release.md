@@ -30,3 +30,7 @@ Exact-head run 49482356830 job 152328711930 failed at WebKit mobile Qur'an 33-la
 
 ## 2026-12-16 library catalogue retirement safety
 Routine saved-list changes no longer discard URLs absent from the current catalogue. Retired records are preserved locally, counted separately, never rendered as source links, and removed only by explicit reset. Added browser regression for add/remove, saved-only filtering and reset. No new source, religious claim or publication approval. Exact-head CI required.
+
+
+## 2026-12-16 — APP-06/APP-07 local learning data portability
+Added explicit local JSON export on the privacy page for the existing Quran reading-day and library-source keys only; no network requests, OAuth credentials, unrelated storage or mutation. Invalid stored data fails closed; retired catalogue records remain included. Browser regression covers scoped payload and malformed data preservation; real downloads on device and exact-head CI remain required. No Apple/Google login or server sync is enabled. Dedicated IslamGlobal environment, provider setup, explicit consent, independent privacy/security approval, RLS isolation, account erasure and device tests remain blockers. Do not reuse the unrelated freelance database.

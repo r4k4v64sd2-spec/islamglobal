@@ -244,6 +244,25 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   const ctx=await browser.newContext(contextOptions);
   try{const tab=await ctx.newPage();await go(tab,'/marifetullah');const q=tab.locator('#marifet-search'),cards=tab.locator('.ig-marifet article.card');assert.equal(await cards.count(),30);await q.fill('tevhid');assert(await cards.filter({visible:true}).count()>0);await q.fill('nonexistent-fixture-xyz');assert.equal(await cards.filter({visible:true}).count(),0);await tab.locator('#marifet-search-clear').click();assert.equal(await cards.filter({visible:true}).count(),30);return {entries:30};}finally{await ctx.close()}
  });
+ await check(engine+' local learning export is read-only and scoped',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/privacy');
+   await tab.evaluate(()=>{localStorage.setItem('islamglobal-quran365-v1','[3,1,3]');localStorage.setItem('islamglobal-library-saved-v1',JSON.stringify(['https://sunnah.com/bukhari','https://example.invalid/retired']));localStorage.setItem('unrelated-secret-fixture','must-not-export');});
+   await tab.evaluate(()=>{URL.createObjectURL=b=>{window.__exportText=b.text();return 'blob:fixture'};URL.revokeObjectURL=()=>{};HTMLAnchorElement.prototype.click=function(){};});
+   await tab.locator('#learning-export').click();
+   const data=await tab.evaluate(async()=>JSON.parse(await window.__exportText));
+   assert.deepEqual(data,{format:'islamglobal-local-learning-v1',readingDays:[1,3],librarySources:['https://sunnah.com/bukhari','https://example.invalid/retired']});
+   assert.equal(await tab.evaluate(()=>localStorage.getItem('islamglobal-quran365-v1')),'[3,1,3]');
+   await tab.evaluate(()=>{delete window.__exportText;localStorage.setItem('islamglobal-quran365-v1','[366]');});
+   await tab.locator('#learning-export').click();
+   assert.match(await tab.locator('#learning-export-status').textContent(),/değiştirilmedi/);
+   assert.equal(await tab.evaluate(()=>window.__exportText===undefined),true);
+   assert.equal(await tab.evaluate(()=>localStorage.getItem('islamglobal-quran365-v1')),'[366]');
+   return {scopedExport:true,malformedPreserved:true};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' library reset cancellation preserves saved resources',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{const tab=await ctx.newPage();await go(tab,'/library');await tab.locator('#library-catalog li button').first().click();const key='islamglobal-library-saved-v1',before=await tab.evaluate(k=>localStorage.getItem(k),key);assert(before);tab.once('dialog',d=>d.dismiss());await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),before);return {preserved:true};}finally{await ctx.close()}
