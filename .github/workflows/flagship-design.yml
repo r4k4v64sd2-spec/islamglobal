@@ -86,6 +86,10 @@ on:
       - 'site/world-languages.html'
       - 'site/world-languages.js'
       - 'scripts/check_world_languages.mjs'
+      - 'portfolio/islamglobal-world-institution-audit.json'
+      - 'scripts/check_world_institution_audit.mjs'
+      - 'review/qibla/**'
+      - 'scripts/check_qibla*.mjs'
       - 'site/library.html'
       - 'site/library-search.js'
       - 'site/en.html'
@@ -136,6 +140,9 @@ jobs:
       - run: node scripts/check_discovery.mjs
       - run: node --check site/world-languages.js
       - run: node scripts/check_world_languages.mjs
+      - run: node scripts/check_world_institution_audit.mjs
+      - run: node scripts/check_qibla.mjs
+      - run: node --check review/qibla/qibla-ui.mjs
       - run: node --check site/academy.js
       - run: node scripts/check_audio_logic.mjs
       - run: node --check site/study.js
@@ -155,6 +162,7 @@ jobs:
           node scripts/check_visual_evidence.mjs
           node scripts/check_http_routes.mjs http://127.0.0.1:8000
           node scripts/check_browser.mjs
+          node scripts/check_qibla_browser.mjs
           node scripts/check_task_console_browser.mjs
           node scripts/check_progress_browser.mjs
           node scripts/check_read_jump.mjs

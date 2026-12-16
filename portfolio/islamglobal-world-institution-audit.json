@@ -1226,10 +1226,44 @@
       "code": "KZ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Kazakhstan Spiritual Administration of Muslims (QMDB)",
+          "url": "https://www.muftyat.kz/kk/kmdb/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party description of national religious association and remit."
+        },
+        {
+          "name": "QMDB digital services",
+          "url": "https://digital.muftyat.kz/",
+          "kind": "religious_services_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party digital directory includes regional representation and fatwa services."
+        },
+        {
+          "name": "QMDB prayer-time API documentation",
+          "url": "https://namaz.muftyat.kz/kk/namaz/api/",
+          "kind": "prayer_api_documentation",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Documented coordinate/year API; example is historical (2022); redistribution terms and current timezone behavior not verified. No API request made."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify jurisdiction, source-specific rights and current service behavior; compare feature inventory. Do not import schedules or claim approval."
     },
     {
       "code": "LA",
@@ -2403,10 +2437,33 @@
       "code": "UZ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Muslim Board of Uzbekistan",
+          "url": "https://muslim.uz/en",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party board portal includes prayer times and educational sections; the retrieved page displays an older date and test-mode notice, not live timing evidence."
+        },
+        {
+          "name": "Muslim Board prayer education",
+          "url": "https://muslim.uz/uz/c/prayer",
+          "kind": "religious_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party educational section; no text or schedule imported."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify jurisdiction, source-specific rights and current service behavior; compare feature inventory. Do not import schedules or claim approval."
     },
     {
       "code": "VA",
