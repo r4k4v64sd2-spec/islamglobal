@@ -46,3 +46,7 @@ Added a confirmed device-local erasure control limited to reading days, saved li
 
 ## 2026-12-16 — Institutional references / library and worship centre
 Added ten direct institutional reference links, not imported texts: Diyanet Quran library and digital content, High Board of Religious Affairs, prayer-times and qibla portal, API documentation, digital publications, library, TDV encyclopedia, and two ISAM database guides. Public source descriptions were inspected on official institutional domains; authenticated API endpoints were not called. TDV/ISAM reuse terms: https://islamansiklopedisi.org.tr/kullanim_sartlari.php . No blanket text/audio redistribution permission or institutional endorsement is asserted. API access, license review, independent scholarly review and exact-head browser CI remain required. Catalogue regression checks all ten links and the inactive API label.
+
+
+## 2026-12-16 — Global institutional research coverage
+Added portfolio/islamglobal-world-institution-audit.json with ISO 3166-1 country/area baseline plus separately labelled XK, OIC scope, initial official references and twelve audit dimensions. Every jurisdiction remains incomplete; no approval, redistribution right or service is inferred. Existing GW-004/010/011/040/050 parents retained. Standalone coverage checker added; exact-head CI and individual reviews still required.

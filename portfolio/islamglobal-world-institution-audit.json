@@ -1,0 +1,2420 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-16",
+  "scope": "ISO 3166-1 alpha-2 country/area baseline (249), plus XK separately as non-ISO operational code; geographic coverage is not a sovereignty position or proof an authority exists.",
+  "scope_sources": [
+    "https://www.iso.org/iso-3166-country-codes.html",
+    "https://unstats.un.org/unsd/methodology/m49/overview/",
+    "https://www.un.org/about-us/member-states",
+    "https://iifa-aifi.org/en/member-states"
+  ],
+  "oic_source": "https://www.mfa.gov.tr/OIC.en.mfa",
+  "parents": [
+    "GW-004",
+    "GW-010",
+    "GW-011",
+    "GW-040",
+    "GW-050"
+  ],
+  "requirements": [
+    "ILM-04",
+    "ILM-09",
+    "ILM-10"
+  ],
+  "audit_dimensions": [
+    "official_authority_and_local_jurisdiction",
+    "minority_community_and_independent_scholars",
+    "quran_hadith_tafsir_and_publications",
+    "fatwa_method_and_school_differences",
+    "prayer_times_qibla_and_calculation_method",
+    "hijri_calendar_and_moon_sighting",
+    "mosques_hajj_umrah_and_education",
+    "zakat_and_halal_reference",
+    "languages_accessibility_and_devices",
+    "copyright_api_terms_and_data_freshness",
+    "independent_scholarly_and_technical_approval",
+    "feature_gap_existing_task_and_release_evidence"
+  ],
+  "default_state": "pending",
+  "publication_policy": "Research register only; no blanket institutional authority, license, API activation, scholarly approval or release implied. Empty sources mean unresearched, not absent. Do not copy protected data; obtain per-work rights, official API permission when needed and separate independent review. No personal religious data collection.",
+  "rows": [
+    {
+      "code": "AD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "General Authority of Islamic Affairs, Endowments and Zakat",
+          "url": "https://www.awqaf.gov.ae/",
+          "kind": "government",
+          "verification": "candidate_unreadable",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "AF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AQ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AX",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BB",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BJ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BQ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CX",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DJ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "EC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "EE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "EG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Dar al-Ifta al-Misriyyah",
+          "url": "https://www.dar-alifta.org/ar",
+          "kind": "fatwa_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "EH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ER",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ES",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ET",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FJ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GB",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GP",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GQ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ID",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Kementerian Agama",
+          "url": "https://kemenag.go.id/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "IE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IQ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "JE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "JM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "JO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "JP",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KP",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LB",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ME",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ML",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MP",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MQ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MX",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "JAKIM e-Solat",
+          "url": "https://www.e-solat.gov.my/",
+          "kind": "government_prayer_portal",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "MZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NP",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "OM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "National Commission on Muslim Filipinos — statutory mandate",
+          "url": "https://ldr.senate.gov.ph/legislative%2Bissuances/Republic%20Act%20No.%209997",
+          "kind": "government_mandate",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "NCMF National Capital Region",
+          "url": "https://www.ncmf.ph/",
+          "kind": "regional_office",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "PK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "QA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "RE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "RO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "RS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "RU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "RW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Islamic Affairs — government directory",
+          "url": "https://mot.gov.sa/en/government-agencies",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "SB",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Majlis Ugama Islam Singapura",
+          "url": "https://www.muis.gov.sg/",
+          "kind": "statutory_religious_council",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "MUIS Muslim Prayer Timetable 2026",
+          "url": "https://data.gov.sg/datasets?resultId=d_d441e7242e78efc566024dd5b0d9829c",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "SH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SJ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ST",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SX",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TJ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Diyanet İşleri Başkanlığı",
+          "url": "https://www.diyanet.gov.tr/",
+          "kind": "government",
+          "verification": "prior_reference",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "Diyanet Namaz Vakti API",
+          "url": "https://awqatsalah.diyanet.gov.tr/",
+          "kind": "government_data",
+          "verification": "prior_reference",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "TDV İslâm Ansiklopedisi / İSAM",
+          "url": "https://islamansiklopedisi.org.tr/",
+          "kind": "scholarly_reference",
+          "verification": "prior_reference",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "TT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "UA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "UG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "UM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "US",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "UY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "UZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "WF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "WS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "YE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "YT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ZA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ZM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ZW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "XK",
+      "code_type": "non_iso_operational",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    }
+  ]
+}
