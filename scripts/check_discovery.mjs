@@ -29,7 +29,10 @@ for(const name of ['akademi','dinle','gelistirme','index','istatistik','kaynakla
  assert.match(html,/href="\/curriculum-legacy">Müfredat arşiv bilgisi/);
  assert.ok(!html.includes(base+'/curriculum-legacy'),name+' preview bypass');
 }
-console.log('Legacy curriculum information route and eight referrers verified; no claim of restoring the old curriculum.');
+const originals=r('originals.html');
+assert.ok(originals.includes('<a href="/curriculum-legacy">Müfredat</a>'));
+assert.ok(!originals.includes('href="/#curriculum"'));
+console.log('Legacy curriculum information route and nine referrers verified; no claim of restoring the old curriculum.');
 
 // Static rule scoping, not a test of actual Cloudflare edge behavior.
 function validateHeaderPolicy(source){
