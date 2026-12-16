@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "scope": "ISO 3166-1 alpha-2 country/area baseline (249), plus XK separately as non-ISO operational code; geographic coverage is not a sovereignty position or proof an authority exists.",
   "scope_sources": [
     "https://www.iso.org/iso-3166-country-codes.html",
@@ -1840,10 +1840,20 @@
           "reuse_rights": "unverified",
           "institutional_endorsement": "not_obtained",
           "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "Republic Act No. 12304 — Shari’ah court access amendment to RA 9997",
+          "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/99894",
+          "kind": "government_mandate",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
         }
       ],
       "completed_dimensions": [],
-      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+      "next_action": "Compare RA 9997 with RA 12304; verify current regional jurisdiction and service coverage. Do not treat statutory agency as universal fatwa authority. Obtain individual rights and review."
     },
     {
       "code": "PK",
@@ -2107,10 +2117,40 @@
           "reuse_rights": "unverified",
           "institutional_endorsement": "not_obtained",
           "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "MUIS — statutory roles and functions",
+          "url": "https://www.muis.gov.sg/about-us/roles-and-functions/",
+          "kind": "statutory_religious_council",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "MUIS — Islamic calendar and prayer timetable",
+          "url": "https://www.muis.gov.sg/resources/islamic-calendar/",
+          "kind": "prayer_calendar",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "MUIS — khutbah, religious advice and public resources directory",
+          "url": "https://www.muis.gov.sg/resources/",
+          "kind": "religious_resources",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
         }
       ],
       "completed_dimensions": [],
-      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+      "next_action": "Verify local timetable calculation, resource-specific reuse rights and qualified review; Singapore scope does not imply global jurisdiction."
     },
     {
       "code": "SH",
