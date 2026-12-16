@@ -45,6 +45,23 @@ CORRECTION_URLS = {
 }
 
 
+def strict_json(raw):
+    """Reject ambiguous object fields and nonstandard numeric constants."""
+    def unique_object(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError("Duplicate JSON field: " + key)
+            result[key] = value
+        return result
+
+    def reject_constant(value):
+        raise ValueError("Nonstandard JSON constant: " + value)
+
+    return json.loads(raw, object_pairs_hook=unique_object,
+                      parse_constant=reject_constant)
+
+
 def title_key(value):
     return " ".join(unicodedata.normalize("NFKC", value).casefold().split())
 
@@ -93,7 +110,7 @@ def validate(data, curriculum, surahs, starters):
     counts = data["counts"]
     require(data["status"] == "draft_not_for_publication", "Intake is not quarantined")
     require(set(data["release_gate"]) == GATES and all(v is False for v in data["release_gate"].values()), "Missing or non-false release gate")
-    require(counts["approved"] == 0, "Approval not permitted in this intake")
+    require(type(counts["approved"]) is int and counts["approved"] == 0, "Approval not permitted in this intake")
     require(counts["observed_topic_rows"] == len(topics) == 139, "Topic count mismatch")
     require(counts["lesson_candidates"] == len(lessons) == 24, "Lesson count mismatch")
     require(counts["areas"] == len(areas) == 44, "Area count mismatch")
@@ -157,13 +174,23 @@ def regression(data, curriculum, surahs, starters):
     rejection(lambda x: x["source_corrections"].append(copy.deepcopy(data["source_corrections"][0])))
     rejection(lambda x: x["source_corrections"][0].update(urls=["https://sunnah.com/bukhari:9"] * 2))
     rejection(lambda x: x["counts"].update(header_topic_claim=139))
+    rejection(lambda x: x["counts"].update(approved=False))
+    for raw in ('{"expert_approved":true,"expert_approved":false}',
+                '{"release_gate":{"license_verified":true,"license_verified":false}}',
+                '{"approved":NaN}', '{"approved":Infinity}'):
+        try:
+            strict_json(raw)
+        except ValueError:
+            continue
+        raise RuntimeError("Ambiguous JSON unexpectedly accepted")
+    require(strict_json('{"approved":0,"release_gate":{"expert_approved":false}}') == {"approved": 0, "release_gate": {"expert_approved": False}}, "Valid JSON rejected")
 
 
 if __name__ == "__main__":
-    data = json.loads((ROOT / "portfolio/intake/qwen-v2-20261215.json").read_text(encoding="utf-8"))
-    curriculum = json.loads((ROOT / "site/curriculum.json").read_text(encoding="utf-8"))
-    surahs = json.loads((ROOT / 'site/kuran.json').read_text(encoding='utf-8'))
-    starters = json.loads((ROOT / 'site/marifetullah.json').read_text(encoding='utf-8'))
+    data = strict_json((ROOT / "portfolio/intake/qwen-v2-20261215.json").read_text(encoding="utf-8"))
+    curriculum = strict_json((ROOT / "site/curriculum.json").read_text(encoding="utf-8"))
+    surahs = strict_json((ROOT / 'site/kuran.json').read_text(encoding='utf-8'))
+    starters = strict_json((ROOT / 'site/marifetullah.json').read_text(encoding='utf-8'))
     missing = validate(data, curriculum, surahs, starters)
     regression(data, curriculum, surahs, starters)
-    print(f"Qwen intake: 139 topic candidates, 24 lesson summaries; {missing} topics without ayah candidate; quarantine intact; 22 negative regressions passed; surah-specific verse bounds and baseline day/title pointers checked. No scholarly approval.")
+    print(f"Qwen intake: 139 topic candidates, 24 lesson summaries; {missing} topics without ayah candidate; quarantine intact; 27 negative regressions passed; surah-specific verse bounds and baseline day/title pointers checked. No scholarly approval.")
