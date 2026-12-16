@@ -62,6 +62,7 @@ on:
       - 'site/daily-spiritual-offline.html'
       - 'site/daily-spiritual.js'
       - 'scripts/check_daily_spiritual.mjs'
+      - 'scripts/check_daily_spiritual_browser.mjs'
       - 'site/dinle.html'
       - 'scripts/check_content.py'
       - 'scripts/check_flagship_design.py'
@@ -182,6 +183,7 @@ jobs:
           node scripts/check_browser.mjs
           node scripts/check_qibla_browser.mjs
           node scripts/check_offline_library_browser.mjs
+          node scripts/check_daily_spiritual_browser.mjs
           node scripts/check_task_console_browser.mjs
           node scripts/check_progress_browser.mjs
           node scripts/check_read_jump.mjs
