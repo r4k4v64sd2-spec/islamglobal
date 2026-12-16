@@ -34,3 +34,7 @@ Routine saved-list changes no longer discard URLs absent from the current catalo
 
 ## 2026-12-16 — APP-06/APP-07 local learning data portability
 Added explicit local JSON export on the privacy page for the existing Quran reading-day and library-source keys only; no network requests, OAuth credentials, unrelated storage or mutation. Invalid stored data fails closed; retired catalogue records remain included. Browser regression covers scoped payload and malformed data preservation; real downloads on device and exact-head CI remain required. No Apple/Google login or server sync is enabled. Dedicated IslamGlobal environment, provider setup, explicit consent, independent privacy/security approval, RLS isolation, account erasure and device tests remain blockers. Do not reuse the unrelated freelance database.
+
+
+## 2026-12-16 — APP-06/APP-07 local daily learning preference
+Optional daily target (5–60 minutes, preset choices) is explicitly saved and cleared on-device, with no activity timer, network sync, account requirement or analytics events. The existing local export includes the target only when valid and set; invalid storage is preserved and fails export closed. Existing reading/library data are untouched. Browser regression added; provider login, RLS isolation, real devices and publication remain unverified.

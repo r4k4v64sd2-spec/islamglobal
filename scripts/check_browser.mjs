@@ -263,6 +263,27 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+ await check(engine+' local daily goal persists and is explicitly exported or cleared',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/privacy');
+   const key='islamglobal-learning-goal-v1';
+   assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),null);
+   await tab.locator('#learning-goal').selectOption('20');await tab.locator('#learning-goal-save').click();
+   assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),'20');
+   await tab.reload();assert.equal(await tab.locator('#learning-goal').inputValue(),'20');
+   await tab.evaluate(()=>{URL.createObjectURL=b=>{window.__exportText=b.text();return 'blob:goal-fixture'};URL.revokeObjectURL=()=>{};HTMLAnchorElement.prototype.click=function(){};});
+   await tab.locator('#learning-export').click();assert.equal(await tab.evaluate(async()=>JSON.parse(await window.__exportText).dailyGoalMinutes),20);
+   await tab.locator('#learning-goal-clear').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),null);
+   await tab.locator('#learning-export').click();assert.equal(await tab.evaluate(async()=>Object.hasOwn(JSON.parse(await window.__exportText),'dailyGoalMinutes')),false);
+   await tab.evaluate(k=>{delete window.__exportText;localStorage.setItem(k,'999')},key);
+   await tab.locator('#learning-export').click();
+   assert.match(await tab.locator('#learning-export-status').textContent(),/değiştirilmedi/);
+   assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),'999');
+   return {localGoal:true,explicitClear:true,malformedPreserved:true};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' library reset cancellation preserves saved resources',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{const tab=await ctx.newPage();await go(tab,'/library');await tab.locator('#library-catalog li button').first().click();const key='islamglobal-library-saved-v1',before=await tab.evaluate(k=>localStorage.getItem(k),key);assert(before);tab.once('dialog',d=>d.dismiss());await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),before);return {preserved:true};}finally{await ctx.close()}

@@ -1,6 +1,15 @@
 (()=>{
   const button=document.getElementById('learning-export'),status=document.getElementById('learning-export-status');
   if(!button||!status)return;
+  const goalKey='islamglobal-learning-goal-v1';
+  const goalValues=new Set([5,10,15,20,30,45,60]);
+  function readGoal(storage){
+    const raw=storage.getItem(goalKey);
+    if(raw===null)return null;
+    const value=JSON.parse(raw);
+    if(!goalValues.has(value))throw Error('Invalid local goal');
+    return value;
+  }
   function snapshot(storage){
     const read=(key,valid)=>{
       const raw=storage.getItem(key);
@@ -11,7 +20,10 @@
     };
     const days=read('islamglobal-quran365-v1',x=>Number.isInteger(x)&&x>=1&&x<=365).sort((a,b)=>a-b);
     const sources=read('islamglobal-library-saved-v1',x=>typeof x==='string');
-    return {format:'islamglobal-local-learning-v1',readingDays:days,librarySources:sources};
+    const data={format:'islamglobal-local-learning-v1',readingDays:days,librarySources:sources};
+    const goal=readGoal(storage);
+    if(goal!==null)data.dailyGoalMinutes=goal;
+    return data;
   }
   button.addEventListener('click',()=>{
     let url,anchor;
@@ -32,5 +44,33 @@
       if(url)setTimeout(()=>URL.revokeObjectURL(url),1000);
     }
   });
+  const controls=document.getElementById('learning-goal-controls'),select=document.getElementById('learning-goal'),save=document.getElementById('learning-goal-save'),clear=document.getElementById('learning-goal-clear'),goalStatus=document.getElementById('learning-goal-status');
+  if(controls&&select&&save&&clear&&goalStatus){
+    function renderGoal(){
+      try{
+        const goal=readGoal(localStorage);
+        select.value=goal===null?'':String(goal);
+        goalStatus.textContent=goal===null?'Henüz hedef belirlenmedi.':'Bu cihazdaki hedef: '+goal+' dakika/gün.';
+      }catch{
+        select.value='';
+        goalStatus.textContent='Hedef okunamadı. Mevcut kayıt korunuyor; isterseniz yeni hedef seçin veya açıkça silin.';
+      }
+    }
+    save.addEventListener('click',()=>{
+      const value=Number(select.value);
+      if(!goalValues.has(value)){goalStatus.textContent='Geçerli bir hedef seçin.';return}
+      try{
+        localStorage.setItem(goalKey,JSON.stringify(value));
+        renderGoal();
+      }catch{goalStatus.textContent='Hedef kaydedilemedi.'}
+    });
+    clear.addEventListener('click',()=>{
+      try{localStorage.removeItem(goalKey);renderGoal()}catch{goalStatus.textContent='Hedef silinemedi.'}
+    });
+    window.addEventListener('storage',e=>{if(e.key===null||e.key===goalKey)renderGoal()});
+    window.addEventListener('pageshow',renderGoal);
+    renderGoal();
+    controls.hidden=false;
+  }
   button.hidden=false;
 })();
