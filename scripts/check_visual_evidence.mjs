@@ -8,12 +8,12 @@ fs.mkdirSync(output,{recursive:true});
 const checks=[];
 const browser=await chromium.launch({headless:true});
 try{
- for(const [name,width,height,touch] of [['desktop',1440,900,false],['tablet',768,1024,true],['mobile',360,800,true]]){
+ for(const [name,width,height,touch] of [['desktop',1440,900,false],['tablet',768,1024,true],['mobile',390,844,true]]){
   const ctx=await browser.newContext({viewport:{width,height},hasTouch:touch,deviceScaleFactor:1,reducedMotion:'reduce'});
   await ctx.route('**/*',route=>new URL(route.request().url()).origin===origin?route.continue():route.abort());
   try{
    const page=await ctx.newPage();
-   for(const [key,path] of [['home','/'],['catalog','/world-languages'],['rtl','/locale?lang=ar']]){
+   for(const [key,path] of [['home','/'],['contact','/iletisim'],['catalog','/world-languages'],['rtl','/locale?lang=ar']]){
     try{
      const response=await page.goto(base+path,{waitUntil:'domcontentloaded'});assert(response?.ok());
      if(key==='catalog')await page.waitForFunction(()=>document.querySelector('#world-total')?.textContent==='181');
@@ -24,6 +24,7 @@ try{
      const layout=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,dir:getComputedStyle(document.documentElement).direction,heading:document.querySelector('h1')?.textContent?.trim(),title:document.title}));
      assert(layout.scroll<=layout.width+1,JSON.stringify(layout));assert(layout.heading&&layout.title);
      if(key==='rtl')assert.equal(layout.dir,'rtl');
+     if(key==='contact'){assert.equal(layout.heading,'İletişim');assert.equal(await page.locator('#contact-dua').count(),1);}
      if(key==='home')assert.equal(layout.heading.replace(/\s+/g,' '),'İslam’ı kaynağından öğren.');
      if(key==='catalog'){
       assert.equal(await page.locator('.world-method').evaluate(n=>n.open),false);
@@ -43,4 +44,4 @@ try{
   }finally{await ctx.close();}
  }
 }finally{await browser.close();fs.writeFileSync(output+'/report.json',JSON.stringify(checks,null,2)+'\n');console.log(JSON.stringify(checks));}
-if(checks.length!==9||checks.some(x=>x.status!=='PASS'))process.exitCode=1;
+if(checks.length!==12||checks.some(x=>x.status!=='PASS'))process.exitCode=1;

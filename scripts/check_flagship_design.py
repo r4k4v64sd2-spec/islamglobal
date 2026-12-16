@@ -72,8 +72,15 @@ assert 'id="theme"' in h.ids or 'theme' in h.ids
 assert 'tabindex="-1"' in home
 assert 'Dil · 181 hedef' in home
 assert 'href="/world-languages"' in home
-assert all(label in home for label in ('KÂNİ MERT HÜRSEV', 'RABBİM İLMİMİ ARTIR', 'TAHA:20:114'))
-assert 'mesaj göndermez' in home
+contact=(site/'iletisim.html').read_text(encoding='utf-8')
+c=Page(contact)
+assert all(label not in home and label in contact for label in ('KÂNİ MERT HÜRSEV', 'RABBİM İLMİMİ ARTIR', 'TAHA:20:114'))
+assert '/iletisim' in h.links and '/' in c.links
+assert len(c.ids)==len(set(c.ids)) and all(link[1:] in c.ids for link in c.links if link.startswith('#'))
+assert not c.forms and 'mesaj göndermez' in contact and 'noindex,follow' in contact
+assert '<html lang="tr" dir="ltr">' in contact and '<script' not in contact
+assert 'https://quran.com/20/114' in c.links
+assert 'id="home-dua"' not in home
 stats_page=(site/'istatistik.html').read_text(encoding='utf-8')
 assert 'Veri henüz doğrulanmadı.' in stats_page and 'Bilinmeyen değerler sıfır değildir.' in stats_page
 assert '181 hedef kayıt' in stats_page and '167 farklı ISO 639-3 dil kimliği' in stats_page
@@ -140,7 +147,7 @@ class HeadingPage(HTMLParser):
     def handle_endtag(self, tag):
         if tag == 'main': self.in_main = False
 
-for page in ('gelistirme.html','istatistik.html','kaynaklar.html','privacy.html','videolar.html'):
+for page in ('gelistirme.html','istatistik.html','kaynaklar.html','privacy.html','videolar.html','iletisim.html'):
     body = (site/page).read_text(encoding='utf-8')
     levels = HeadingPage(body).headings
     assert levels and levels[0] == 1 and levels.count(1) == 1, page
@@ -332,10 +339,10 @@ assert 'UCBswj54kWtaTec4j7rqL5BQ' in v and 'UCrVP5ajXdOU-NuQbBpKJDsA' in v
 print('2027: 105 mapped acceptance subitems; two external media links, no embedded playback, no production claim.')
 
 # The card retains the verse and two independent controls; no new logo is rendered.
-assert '/dua-hands.svg' not in home
-assert 'id="home-dua-disclosure"><summary>🤲🏻 DUA ET</summary>' in home
-assert 'id="home-dua-like"' in home and '<span>BEĞEN</span>' in home
-assert 'id="home-dua-privacy"' in home and 'sunucuya gönderilmez' in home
+assert '/dua-hands.svg' not in home and '/dua-hands.svg' not in contact
+assert 'id="contact-dua-disclosure"><summary>🤲🏻 DUA ET</summary>' in contact
+assert 'id="contact-dua-like"' in contact and '<span>BEĞEN</span>' in contact
+assert 'id="contact-dua-privacy"' in contact and 'sunucuya gönderilmez' in contact
 home_css=(site/'home-v4.css').read_text(encoding='utf-8')
 assert all(c not in home_css.lower() for c in ('#634276','#ead6ff','#cbb6da','#6d397d','#50335e','#e9b8d8','#f4d9ee','#d5a7d7','#fdf1f8','#9b6bab','#f4e5f5','#482453','#603873','#9e326f'))
 print('Logo-free green/white prayer card structure checked.')

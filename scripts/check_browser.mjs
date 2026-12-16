@@ -172,28 +172,6 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.reload();
    assert.match(await count.textContent(),/3 \/ 365/);
    assert.equal(await meter.evaluate(e=>e.value),3);
-   const before=await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
-   const card=tab.locator('#home-dua'),summary=card.locator('summary');
-   assert.equal(await card.locator('img,svg').count(),0);
-   assert.equal(await card.locator('.dua-name').textContent(),'KÂNİ MERT HÜRSEV');
-   assert.equal(await card.locator('.dua-action').textContent(),'RABBİM İLMİMİ ARTIR');
-   assert.equal(await card.locator('.dua-kicker').textContent(),'TAHA:20:114');
-   assert.match(await summary.textContent(),/DUA ET/);
-   assert.equal(await card.locator('#home-dua-like').isVisible(),true);
-   assert.match(await card.locator('.dua-appreciation').textContent(),/BEĞEN/);
-   await summary.focus();await tab.keyboard.press('Enter');
-   assert.equal(await tab.locator('#home-dua-disclosure').evaluate(n=>n.open),true);
-   assert.equal(await tab.locator('#home-dua a').getAttribute('href'),'https://quran.com/20/114');
-   const like=tab.locator('#home-dua-like');
-   assert.equal(await like.isChecked(),false);
-   await like.focus();await tab.keyboard.press('Space');assert.equal(await like.isChecked(),true);
-   await tab.keyboard.press('Space');assert.equal(await like.isChecked(),false);
-   assert.equal(await tab.locator('#home-dua form').count(),0);
-   assert.match(await tab.locator('#home-dua-privacy').textContent(),/sunucuya gönderilmez/);
-   assert.equal(await like.getAttribute('autocomplete'),'off');
-   assert((await tab.locator('.dua-appreciation').boundingBox()).height>=44);
-
-   assert.equal(await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);
    await tab.evaluate(key=>localStorage.setItem(key,'invalid JSON'),key);await tab.reload();
    assert.match(await count.textContent(),/okunamadı/);assert.equal(await meter.isVisible(),false);
    const complete=JSON.stringify(Array.from({length:365},(_,i)=>i+1));
@@ -201,7 +179,42 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.match(await count.textContent(),/365 \/ 365/);
    assert.equal(await meter.evaluate(e=>e.value),365);
    assert.equal(await tab.locator('.v4-learning-link').getAttribute('href'),'/365-okuma');
-   return {scope:'Local user-marked reading days, optional prayer disclosure, no prayer record'};
+   assert.equal(await tab.locator('#home-dua').count(),0);
+   assert.equal(await tab.getByRole('navigation',{name:'Ana menü'}).getByRole('link',{name:'İletişim'}).count(),1);
+   await go(tab,'/iletisim');
+   assert.equal(await tab.locator('h1').textContent(),'İletişim');
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   const requests=[];tab.on('request',r=>requests.push(r.method()+' '+r.url()));
+   const before=await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const card=tab.locator('#contact-dua'),summary=card.locator('summary');
+   assert.equal(await card.locator('img,svg').count(),0);
+   assert.equal(await card.locator('.dua-name').textContent(),'KÂNİ MERT HÜRSEV');
+   assert.equal(await card.locator('.dua-action').textContent(),'RABBİM İLMİMİ ARTIR');
+   assert.equal(await card.locator('.dua-kicker').textContent(),'TAHA:20:114');
+   assert.match(await summary.textContent(),/DUA ET/);
+   assert.equal(await card.locator('#contact-dua-like').isVisible(),true);
+   assert.match(await card.locator('.dua-appreciation').textContent(),/BEĞEN/);
+   await summary.focus();await tab.keyboard.press('Enter');
+   assert.equal(await tab.locator('#contact-dua-disclosure').evaluate(n=>n.open),true);
+   assert.equal(await tab.locator('#contact-dua a').getAttribute('href'),'https://quran.com/20/114');
+   const like=tab.locator('#contact-dua-like');
+   assert.equal(await like.isChecked(),false);
+   await like.focus();await tab.keyboard.press('Space');assert.equal(await like.isChecked(),true);
+   await tab.keyboard.press('Space');assert.equal(await like.isChecked(),false);
+   assert.equal(await tab.locator('#contact-dua form').count(),0);
+   assert.match(await tab.locator('#contact-dua-privacy').textContent(),/sunucuya gönderilmez/);
+   assert.equal(await like.getAttribute('autocomplete'),'off');
+   assert((await tab.locator('.dua-appreciation').boundingBox()).height>=44);
+
+   assert.equal(await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);
+   assert.equal(requests.length,0,'prayer controls must not send requests');
+   assert.equal(await tab.locator('meta[name="robots"]').getAttribute('content'),'noindex,follow');
+   if(engine==='chromium-desktop'){
+     await tab.evaluate(axe.source);
+     const result=await tab.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));
+     assert.equal(result.violations.length,0,JSON.stringify(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));
+   }
+   return {scope:'Local user-marked reading days, contact-only optional prayer, no prayer record'};
   }finally{await ctx.close()}
  });
 
