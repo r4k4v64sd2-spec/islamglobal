@@ -132,6 +132,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/49726956208",
           "commit": "651c387c277a8e14c4a00711d39eb4acea4bc06f",
           "detail": "Atomic SQLite UPSERT prevents concurrent delayed provider responses shortening a longer cooldown. Local SQLite: shorter update rejected, longer update accepted, malformed old row recoverable (3/3). Concurrent mocked worker regression added; exact-head CI passed. D1 production read-only: latest cron 05:00:37Z unchanged, market HTTP 403, holder unavailable; 4 market/15 holder stored records. Independent PR review absent. No production write, deployment or provider retry."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/vaulta-audit/actions/runs/49727839121",
+          "commit": "1bd4a960c78c592d67ac5a5ad2415729c76c1e7f",
+          "detail": "Official CoinGecko Demo authentication docs https://docs.coingecko.com/demo/reference/authentication consulted. Optional COINGECKO_DEMO_API_KEY is used solely by scheduled market collection on fixed HTTPS host and endpoint, no redirect; public requests read archived observations when configured; 401 cooldown, no keyless retry, two mocked regression tests. Cloudflare production settings contain HISTORY D1 binding only; no authorized Demo credential configured. No key retrieved, created, or deployed. Exact-head CI passed."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/vaulta-audit/issues/1",
@@ -169,7 +176,7 @@
           "status": "pending"
         }
       ],
-      "blocker": "Provider authorization and current successful paired observation remain unverified. Production 05:00:37Z market HTTP 403, holders unavailable; independent human review, reviewed preview/deployment and rollback outstanding. Atomic cooldown patch exact-head CI passed."
+      "blocker": "Authorized CoinGecko Demo credential not configured in production (only HISTORY binding observed). User must securely provision an authorized key after quota/terms verification; independent review, preview, rollback and successful real cron observation remain required. Holder provider observation also remains unresolved. No access barrier bypass."
     },
     {
       "id": "GW-002",
