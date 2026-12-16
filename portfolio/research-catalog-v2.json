@@ -160,7 +160,7 @@
         "Likidite",
         "Zincirler arası arz"
       ],
-      "official_docs": null,
+      "official_docs": "https://support.bitfinex.com/hc/en-us/articles/360023342674-Unus-Sed-LEO-LEO",
       "quality_status": "pending"
     },
     {
@@ -256,7 +256,7 @@
         "Tasfiye ve oracle",
         "Yönetişim"
       ],
-      "official_docs": null,
+      "official_docs": "https://github.com/sky-ecosystem/intro-docs/blob/main/overview/dai.md",
       "quality_status": "pending"
     },
     {
@@ -336,7 +336,7 @@
         "Uygulama ve katılımcılar",
         "Resmî kaynak doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://www.canton.network/faq",
       "quality_status": "pending"
     },
     {
@@ -432,7 +432,7 @@
         "Peg ve likidite",
         "İtfa koşulları"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.paxos.com/guides/stablecoin/usdg",
       "quality_status": "pending"
     },
     {
@@ -528,7 +528,7 @@
         "Crypto.com bağımlılığı / Exchange exposure",
         "Yerleşim ve likidite / Settlement"
       ],
-      "official_docs": null,
+      "official_docs": "https://cronos.com/about-cro/",
       "quality_status": "pending"
     },
     {
@@ -624,7 +624,7 @@
         "Oracle ve yetkiler / Oracle and permissions",
         "Protokol geliri ve fıkhi değerlendirme / Revenue and Islamic assessment"
       ],
-      "official_docs": null,
+      "official_docs": "https://aave.com/docs/ecosystem/aave",
       "quality_status": "pending"
     },
     {
@@ -640,7 +640,7 @@
         "Yönetişim yetkileri / Governance controls",
         "Rezerv ve faiz riski / Reserve and interest risk"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.usdd.io/introduction",
       "quality_status": "pending"
     },
     {
@@ -656,7 +656,7 @@
         "Kilit açılımları / Unlocks",
         "Yetki ve karşı taraf / Privileges and counterparties"
       ],
-      "official_docs": null,
+      "official_docs": "https://gov.ethenafoundation.com/",
       "quality_status": "pending"
     },
     {
@@ -688,7 +688,7 @@
         "RWA hukuki yapısı / Legal structure",
         "İtfa ve likidite / Redemption and liquidity"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.ondo.foundation/ondo-token",
       "quality_status": "pending"
     },
     {
@@ -768,7 +768,7 @@
         "Kontrat yetkileri / Contract controls",
         "Faiz ve ekonomik risk / Interest and economic risk"
       ],
-      "official_docs": null,
+      "official_docs": "https://developers.skyeco.com/guides/sky/token-governance-upgrade/overview/",
       "quality_status": "pending"
     },
     {
@@ -816,7 +816,7 @@
         "Canister kullanım ekonomisi / Compute demand",
         "İhraç ve net arz / Issuance and net supply"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.internetcomputer.org/concepts/governance/",
       "quality_status": "pending"
     },
     {
@@ -848,7 +848,7 @@
         "Kontrat ve ağ kimliği / Contracts",
         "Getiri kaynakları ve fıkhi risk / Yield and Islamic assessment"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.morpho.org/learn/governance/morpho-token/",
       "quality_status": "pending"
     },
     {
@@ -864,7 +864,7 @@
         "Yönetişim ve dağıtım / Governance and allocation",
         "Düzenleme ve veri koruma / Regulation"
       ],
-      "official_docs": null,
+      "official_docs": "https://world.org/about",
       "quality_status": "pending"
     },
     {
@@ -880,7 +880,7 @@
         "EVM ve kontrat riski / Contract risk",
         "Zincir kimliği ve likidite / Chain identity"
       ],
-      "official_docs": null,
+      "official_docs": "https://ethereumclassic.org/faqs/users/",
       "quality_status": "pending"
     },
     {
@@ -960,7 +960,7 @@
         "Resmî geliştirme ve güvenlik güncellemeleri",
         "Piyasa likiditesi ve kaynak doğrulama"
       ],
-      "official_docs": null,
+      "official_docs": "https://docs.arbitrum.foundation/concepts/arb-token",
       "quality_status": "pending"
     },
     {
@@ -2400,7 +2400,7 @@
         "MEV ve merkeziyet",
         "GitHub"
       ],
-      "official_docs": "https://ethereum.org/developers/docs/",
+      "official_docs": "https://ethereum.org/developers/docs/intro-to-ethereum/",
       "quality_status": "pending"
     }
   ]

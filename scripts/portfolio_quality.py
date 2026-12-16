@@ -71,6 +71,89 @@ def verify_identity_evidence(evidence, expected_ids):
         assert r["unverified_data"] is bool(gaps), r["id"]
         assert r["missing_data_reason"] == ("; ".join(gaps) if gaps else None), r["id"]
 
+
+def validate_source_catalog(catalog, evidence, expected_ids):
+    """GW-032: validate recorded source provenance, not HTTP availability or factual accuracy."""
+    import ipaddress
+    from datetime import date
+
+    def source_url(value):
+        assert isinstance(value, str) and value == value.strip() and len(value) <= 2048
+        assert not any(ord(c) < 33 or 127 <= ord(c) <= 159 for c in value)
+        u = urllib.parse.urlsplit(value)
+        assert u.scheme == "https" and u.hostname and not u.username and not u.password
+        assert u.port in (None, 443)
+        host = u.hostname.lower().rstrip(".")
+        assert "." in host and not host.endswith((".local", ".internal", ".invalid", ".localhost"))
+        try:
+            ipaddress.ip_address(host)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Literal IP source is not an approved document locator")
+
+    rows = catalog["assets"]
+    records = evidence["records"]
+    assert len(rows) == len(records) == len(expected_ids) == 150
+    assert {r["id"] for r in rows} == {r["id"] for r in records} == expected_ids
+    by_id = {r["id"]: r for r in records}
+    checked = 0
+    docs = 0
+    for row in rows:
+        record = by_id[row["id"]]
+        sources = record["sources"]
+        assert isinstance(sources, list) and len(sources) == len(set(sources)), row["id"]
+        for url in sources:
+            source_url(url)
+        observed = date.fromisoformat(record["checked_at"])
+        assert observed.isoformat() == record["checked_at"], row["id"]
+        assert observed <= datetime.now(timezone.utc).date(), row["id"]
+        if record["primary_source_review"] == "document_reviewed":
+            assert sources and isinstance(record["identity_statement"], str) and record["identity_statement"].strip(), row["id"]
+            checked += 1
+        doc = row.get("official_docs")
+        if doc is not None:
+            source_url(doc)
+            assert doc in sources, (row["id"], "catalog document not in recorded source list")
+            docs += 1
+        topics = row["topics"]
+        assert isinstance(topics, list) and len(topics) >= 6
+        assert all(isinstance(t, str) and t.strip() for t in topics)
+        assert len({t.strip().casefold() for t in topics}) == len(topics), row["id"]
+    return {"profiles":len(rows), "recorded_document_reviews":checked,
+            "catalog_document_links":docs, "document_review_pending":len(rows)-checked,
+            "outline_topics":sum(len(r["topics"]) for r in rows),
+            "source_http_availability_verified":None,
+            "full_50_module_curricula_verified":None, "production_verified":None}
+
+def source_catalog_tests(catalog, evidence, expected_ids):
+    import copy
+    cases = (
+        ("source", "http://example.org/"),
+        ("source", "https://user:secret@example.org/"),
+        ("source", "https://127.0.0.1/doc"),
+        ("source", "https://example.org:8443/doc"),
+        ("source", "https://example.org/\nnew"),
+        ("duplicate", None),
+        ("date", "2026-02-30"),
+        ("doc", "https://example.org/unrecorded"),
+        ("topic", None),
+    )
+    for kind, value in cases:
+        c, e = copy.deepcopy(catalog), copy.deepcopy(evidence)
+        row, rec = c["assets"][0], e["records"][0]
+        if kind == "source": rec["sources"][0] = value
+        elif kind == "duplicate": rec["sources"].append(rec["sources"][0])
+        elif kind == "date": rec["checked_at"] = value
+        elif kind == "doc": row["official_docs"] = value
+        elif kind == "topic": row["topics"][1] = row["topics"][0]
+        try:
+            validate_source_catalog(c, e, expected_ids)
+        except (AssertionError, ValueError):
+            pass
+        else:
+            raise AssertionError("Source catalog accepted invalid " + kind)
+
 def validate():
     targets=json.loads((ROOT / "portfolio/target-sites.json").read_text(encoding="utf-8"))
     assets=targets["assets"]
@@ -103,6 +186,10 @@ def validate():
     evidence=json.loads((ROOT / "portfolio/identity-evidence-v1.json").read_text(encoding="utf-8"))
     expected_ids = {"btcglobal", "ethglobal"} | {a["requested_id"] for a in assets}
     verify_identity_evidence(evidence, expected_ids)
+    catalog=json.loads((ROOT / "portfolio/research-catalog-v2.json").read_text(encoding="utf-8"))
+    source_report=validate_source_catalog(catalog,evidence,expected_ids)
+    source_catalog_tests(catalog,evidence,expected_ids)
+    print("Source catalog structural evidence: "+json.dumps(source_report,ensure_ascii=False))
     # Exercise the actual validator, including failures rather than only counting flags.
     for field, value in (("unverified_data", None), ("verification_gaps", ["invented_gap"]), ("missing_data_reason", "N/A")):
         changed = json.loads(json.dumps(evidence))
