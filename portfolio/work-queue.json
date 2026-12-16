@@ -932,6 +932,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/49721457124",
           "commit": "1a05efaa7375c6570669dcd586d8c6ec519b95f472769a82ff213330484cd4b7",
           "detail": "Exact-head archived recovery, web operations, global portfolio quality and flagship checks all completed successfully (49721457124, 49721457108, 49721457121, 49721457166). Isolated official Playwright runtime smoke-tested Chromium/WebKit; 31 guides, 5 assets, 33 index routes and language directory passed static/loopback HTTP parity; 93 assembled guide browser checks passed; standalone dependencies complete. Review-only assembled package artifact 16964646529 and browser evidence 16964471319 uploaded with SHA256 verification. Cloudflare latest preview remains 6134a66f (older head 1c628ef71d0a14d12a7461a55e78901cc2f459f406533d5c4b90216fc1e091ec); production 3a7a3868 unchanged. New hosted preview, qualified review and publication acceptance remain pending; no done promotion."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "draft_pr",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
+          "commit": "13a463f559a5571341664c508ef5b7bff3145cae6792b1fa37beec92240bc803",
+          "detail": "Prayer card updated with green/white/pink/purple static depth, native keyboard disclosure, page-local appreciation checkbox, no message or server/storage counter, unchanged prayer/source. Regression tests exercise toggle and storage integrity. Initial structural failure on explicit privacy wording was corrected. Exact-head CI: [{\"id\":49731239744,\"status\":\"completed\",\"conclusion\":\"success\"},{\"id\":49731239783,\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49731239812,\"status\":\"in_progress\",\"conclusion\":null},{\"id\":49731239757,\"status\":\"completed\",\"conclusion\":\"success\"}]. Hosted preview and production remain older; independent review and publication acceptance not established. No done promotion."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/20"
