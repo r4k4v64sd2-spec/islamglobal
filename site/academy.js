@@ -32,3 +32,59 @@ const initial=new URLSearchParams(location.search).get('q');if(initial)q.value=i
  window.addEventListener('storage',e=>{if(e.key===key||e.key===null)update()});
  update();
 })();
+
+;(()=>{
+  const plan=document.getElementById('ig-plan');
+  if(plan){
+    plan.hidden=false;
+    plan.onclick=()=>{
+      const rows=Array.from({length:30},(_,i)=>String(i+1).padStart(2,'0')+'   [ ]   __________________________   ____________________');
+      const file=new Blob(['\uFEFFISLAMGLOBAL · Kişisel okuma çizelgesi\r\nİstediğiniz gün başlayın. Bu boş çizelge bir takvim değildir.\r\nGün       Okuduğum kaynak              Notum\r\n'+rows.join('\r\n')],{type:'text/plain;charset=utf-8'});
+      const url=URL.createObjectURL(file),a=document.createElement('a');
+      a.href=url;a.download='islamglobal-okuma.txt';document.body.append(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),30000);
+    };
+  }
+  const panel=document.getElementById('ig-guide');
+  if(!panel)return;
+  const input=document.getElementById('ig-question'),answer=document.getElementById('ig-answer');
+  const tokens=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').match(/[a-z0-9]+/g)||[];
+  const topics=[...document.querySelectorAll('.area ol li')].map(item=>{
+    const title=item.textContent.trim(),area=item.closest('.area');
+    return {title,area,terms:new Set(tokens(title.replace(/^\d+\.\d+ · /,'')))};
+  });
+  if(!topics.length)return;
+  const freq=new Map();
+  for(const row of topics)for(const word of row.terms)freq.set(word,(freq.get(word)||0)+1);
+  function rank(question){
+    const words=[...new Set(tokens(question))].filter(w=>w.length>2&&!['bir','ile','icin','nereden','nasil','hakkinda','istiyorum','nedir','hangi','konu','var'].includes(w));
+    return topics.map(row=>{
+      let score=0;
+      for(const w of words)if(row.terms.has(w))score+=Math.log(1+topics.length/freq.get(w));
+      return {row,score:score/Math.sqrt(row.terms.size||1)};
+    }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,3);
+  }
+  function clear(){
+    input.value='';answer.replaceChildren();
+  }
+  function ask(){
+    answer.replaceChildren();
+    const hits=rank(input.value);
+    answer.textContent=hits.length?'İlgili fihrist başlıkları':'Eşleşme bulamadım. Tek bir konu adı deneyin.';
+    for(const {row} of hits){
+      const b=document.createElement('button');b.type='button';b.textContent=row.title;
+      b.onclick=()=>{
+        const search=document.getElementById('search');
+        search.value='';search.dispatchEvent(new Event('input',{bubbles:true}));
+        row.area.open=true;row.area.querySelector('summary').focus();
+      };
+      answer.append(document.createElement('br'),b);
+    }
+  }
+  document.getElementById('ig-ask').onclick=ask;
+  document.getElementById('ig-forget').onclick=()=>{clear();input.focus()};
+  input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();ask()}});
+  input.addEventListener('input',()=>answer.replaceChildren());
+  window.addEventListener('pagehide',clear);
+  panel.hidden=false;
+})();

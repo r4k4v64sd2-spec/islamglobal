@@ -46,3 +46,12 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 .hero{background-image:var(--ig-spiral),linear-gradient(135deg,#103c2c,#16593e);background-color:var(--ig-forest);color:#fff}
 .card{box-shadow:var(--ig-shadow)}
 @media(forced-colors:active),print{.hero,.card{background-image:none;box-shadow:none}}
+
+#ig-guide{padding:1rem;margin:1rem 0;background:#103c30;color:#fff;border:1px solid #bfa571;border-radius:1.1rem;overflow-wrap:anywhere;line-height:1.6}
+#ig-guide summary{cursor:pointer;min-height:44px;padding:.55rem;color:#fbe4af;font-weight:bold}
+#ig-guide input,#ig-guide button{display:block;font:inherit;background:#f7fbf8;color:#123b31;border:1px solid #c7dbcf;border-radius:.7rem;min-height:44px;padding:.55rem .8rem;margin:.45rem 0;max-width:100%;white-space:normal}
+#ig-guide input{width:100%;box-sizing:border-box}
+#ig-guide button{display:inline-block;cursor:pointer}
+#ig-guide #ig-forget{background:transparent;color:white}
+#ig-guide :focus-visible{outline:3px solid #ffcd70;outline-offset:3px}
+#ig-answer:not(:empty){border-top:1px solid #699889;padding-top:.7rem}
