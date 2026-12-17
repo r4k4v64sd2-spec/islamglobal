@@ -515,6 +515,19 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await page.locator('#search').fill('zzzz-no-such-topic');await page.locator('#ig-no-results').waitFor({state:'visible'});assert.equal(await page.locator('.area:visible').count(),0);
    await page.locator('#ig-clear-search').click();await page.locator('#ig-no-results').waitFor({state:'hidden'});assert.equal(await page.locator('.area').evaluateAll(nodes=>nodes.filter(n=>!n.hidden).length),44);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await page.setViewportSize({width:mobile?(width===390?390:768):1440,height});
+   await go(page,'/akademi-en?q=inheritance&keep=1#a33');
+   assert.equal(await page.locator('#search').inputValue(),'inheritance');
+   await page.locator('#ig-clear-search').press('Enter');
+   assert.equal(new URL(page.url()).search,'?keep=1');
+   assert.equal(new URL(page.url()).hash,'#a33');
+   assert.equal(await page.evaluate(()=>document.activeElement.id),'search');
+   await page.reload({waitUntil:'domcontentloaded'});
+   assert.equal(await page.locator('#search').inputValue(),'');
+   await page.locator('#search').fill('local-only');
+   assert.equal(new URL(page.url()).search,'?keep=1');
+   await page.locator('#ig-clear-search').click();
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   }finally{await ctx.close()}
   return {areas:44,topics:418,scope:'draft translated catalog'};
  });
