@@ -197,12 +197,29 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.match(await result.textContent(),/33\.6 · Miras/);
    await result.click();
    assert(await tab.locator('#a33').evaluate(n=>n.open));
+   for(const [q,label] of [['kuran','Kur’an'],['Ramazan','Oruç ve Ramazan'],['Zekâtın şartları','16.1 · Zekât şartları']]){
+     await question.fill(q);await question.press('Enter');
+     assert((await result.textContent()).includes(label),q);
+   }
+   for(const bad of ['114:7','2:287','94:6-5','0:1','٢:٠','20:114xyz']){
+     await question.fill(bad);await question.press('Enter');
+     assert.equal(await tab.locator('#ig-answer a,#ig-answer button').count(),0);
+     assert.match(await tab.locator('#ig-answer').textContent(),/kontrol edin/);
+   }
+   for(const [q,key] of [['٢:٢٥٥','2:255'],['۹۴:۵–۶','94:5-6'],['20:114','20:114']]){
+     await question.fill(q);await question.press('Enter');
+     assert.equal(await tab.locator('#ig-answer a').getAttribute('href'),'/kuran#verse='+encodeURIComponent(key));
+   }
    await question.fill('zzzzzzz');
    await question.press('Enter');
    assert.equal(await tab.locator('#ig-answer button').count(),0);
    await tab.locator('#ig-forget').click();
    assert.equal(await question.inputValue(),'');
    assert.equal(new URL(tab.url()).search,'');
+   await question.fill('20:114');await question.press('Enter');
+   await tab.locator('#ig-answer a').click();
+   await tab.locator('#read-source-link').waitFor({state:'visible'});
+   assert.equal(await tab.locator('#read-source-link').getAttribute('href'),'https://quran.com/20/114');
    await go(tab,'/iletisim');
    assert.equal(await tab.locator('.ig-doors details').count(),4);
    assert(await tab.locator('.ig-doors button').isDisabled());

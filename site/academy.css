@@ -55,3 +55,5 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 #ig-guide #ig-forget{background:transparent;color:white}
 #ig-guide :focus-visible{outline:3px solid #ffcd70;outline-offset:3px}
 #ig-answer:not(:empty){border-top:1px solid #699889;padding-top:.7rem}
+
+#ig-answer a{display:inline-flex;align-items:center;min-height:44px;color:#ffebbb;text-decoration:underline;text-underline-offset:.22em}
