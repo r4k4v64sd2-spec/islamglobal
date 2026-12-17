@@ -65,3 +65,9 @@ assert.equal(context.processedSummary(context.buildModel(allOpen)).percent,0);
 allOpen.epics[0].status='done';const one=context.processedSummary(context.buildModel(allOpen));assert.equal(one.processed,1);assert.equal(one.done,1);
 assert.equal((html.match(/id="processed-ring"/g)||[]).length,1);
 console.log('Processed ring count, zero baseline and final closure distinction passed');
+
+// Static keyboard accessibility contract; browser verification separate.
+assert.ok(html.includes("<main id=\"main\" tabindex=\"-1\">"));
+assert.ok(html.includes("<div id=\"matrix\" class=\"scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Ortak modül matrisi, kaydırılabilir tablo\"></div>"));
+assert.ok(html.includes("summary:focus-visible,textarea:focus-visible,.scroll:focus-visible{"));
+assert.ok(html.includes("<span id=\"matrix-page\" role=\"status\"></span>"));
