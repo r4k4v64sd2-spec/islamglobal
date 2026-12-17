@@ -98,10 +98,55 @@
       "code": "AL",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Muslim Community of Albania (KMSH)",
+          "url": "https://www.kmsh.al/en",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Institution's own English-language portal."
+        },
+        {
+          "name": "KMSH 2026 calendar",
+          "url": "https://www.kmsh.al/al/kalendari",
+          "kind": "prayer_timetable",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official 2026 annual calendar listing prayer and Hijri dates; no dates imported."
+        },
+        {
+          "name": "KMSH prayer times",
+          "url": "https://namaz.kmsh.al/",
+          "kind": "prayer_timetable",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official service linked by KMSH announcement; observed page displayed 15 December 2026, so live freshness not established."
+        },
+        {
+          "name": "KMSH publications",
+          "url": "https://www.kmsh.al/en/botime",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Institutional publications catalogue; no download rights assumed."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify timetable freshness, calculation conventions, local authority, app privacy and publication-specific rights; no timetable or book import."
     },
     {
       "code": "AM",
@@ -188,10 +233,33 @@
       "code": "AZ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "State Committee on Affairs with Religious Associations",
+          "url": "https://scara.gov.az/en/details/haqqimizda/komite-haqqinda/komitenin-tarixi",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party history and remit of state religious affairs regulator; not a fatwa authority designation."
+        },
+        {
+          "name": "State Committee duties",
+          "url": "https://scara.gov.az/en/details/haqqimizda/komite-haqqinda/komitenin-vezifeleri",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official description of duties; separate religious scholarly bodies and their permissions remain to be identified."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Distinguish government regulation from Islamic scholarly bodies; verify local authority and source-specific rights."
     },
     {
       "code": "BA",
