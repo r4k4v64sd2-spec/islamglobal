@@ -51,9 +51,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          if gh api repos/r4k4v64sd2-spec/islamglobal/actions/artifacts/16310899713 > /tmp/ig-artifact.json 2> /tmp/ig-artifact-error; then
-            python3 -c 'import json; a=json.load(open("/tmp/ig-artifact.json")); assert a["id"]==16310899713 and a["workflow_run"]["id"]==48361065938 and a["workflow_run"]["head_sha"]=="880d47d645337c6cffd1ab291d89b97bdacc972ed3002b2b5cd5f8a98f12d0a3" and not a["expired"]'
-            gh run download 48361065938 --repo r4k4v64sd2-spec/islamglobal --name islamglobal-preview-recovery-assets --dir recovery-quarantine
+          if gh api repos/r4k4v64sd2-spec/islamglobal/actions/artifacts/17037365397 > /tmp/ig-artifact.json 2> /tmp/ig-artifact-error; then
+            python3 -c 'import json; a=json.load(open("/tmp/ig-artifact.json")); assert a["id"]==17037365397 and a["workflow_run"]["id"]==49876934505 and a["workflow_run"]["head_sha"]=="c7a1f647a3642d731c6dfeb1046e77d21367221880f10b193c9f5c20cc948856" and a["name"]=="islamglobal-refreshed-preview-recovery-assets" and a["digest"]=="sha256:c2708c343cd931a33b11621955a0976ffe1fd6d795bffd074fb1422b042fe8f1" and a["expired"] is False'
+            gh api repos/r4k4v64sd2-spec/islamglobal/actions/artifacts/17037365397/zip > /tmp/ig-recovery.zip
+            echo 'c2708c343cd931a33b11621955a0976ffe1fd6d795bffd074fb1422b042fe8f1  /tmp/ig-recovery.zip' | sha256sum --check --strict
+            python3 -m zipfile -e /tmp/ig-recovery.zip recovery-quarantine
             echo 'source=pinned' >> "$GITHUB_OUTPUT"
           else
             cat /tmp/ig-artifact-error >&2
