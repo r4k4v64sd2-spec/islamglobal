@@ -19,6 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
+          ref: ${{ github.head_ref || github.ref_name }}
           persist-credentials: false
       - run: python3 projects/neuropediaglobal/test_site.py
       - run: node --check projects/neuropediaglobal/public/app.js
