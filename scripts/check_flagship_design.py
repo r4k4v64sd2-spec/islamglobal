@@ -25,6 +25,8 @@ for p in (h,a):
         if link.startswith('#'): assert link[1:] in p.ids, link
 assert any(f.get('action')=='/akademi' and f.get('method')=='get' for f in h.forms)
 assert any(i.get('name')=='q' and i.get('id')=='home-search' for i in h.inputs)
+assert any(i.get('id')=='home-search' and 'disabled' in i and i.get('autocomplete')=='off' for i in h.inputs)
+assert 'ig-find' in js and 'event.preventDefault()' in js
 assert 'URLSearchParams(location.search)' in js and 'ig-no-results' in js
 assert len(re.findall(r'<a lang="[^"]+"',home))==33
 assert len(re.findall(r'class="ig-entry"',home))==23
