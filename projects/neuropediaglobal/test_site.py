@@ -45,3 +45,21 @@ assert 'name="referrer" content="no-referrer"' in html
 assert 'id="privacy"' in html
 assert all(x['clinical_review']=='pending' for x in d['condition_guides'])
 assert all(x['url'].startswith('https://') for x in d['condition_guides'])
+
+# Language and medical release gates: target is NOT launched content.
+gate=json.loads((p/'locale-release-gate.json').read_text(encoding='utf-8'))
+assert gate['project']=='neuropediaglobal'
+assert gate['target_locale_count']==181
+assert gate['available_content_locales']==d['locales']==['en','tr']
+assert gate['available_content_review']==d['review']=='editorial_draft_not_clinician_reviewed'
+assert gate['public_medical_approval'] is False
+assert gate['untranslated_locales_publicly_enabled'] is False
+assert gate['medical_advice_or_diagnosis_enabled'] is False
+assert gate['oauth_enabled'] is False
+assert set(gate['locale_release_gate'])=={
+    'verified_translations','medical_review','article_source_review',
+    'licensing','accessibility_and_rtl','privacy_and_security',
+    'browser_and_device_tests','rollback_readiness'
+}
+assert all(v=='required' for v in gate['locale_release_gate'].values())
+print('PASS: 181-locale TARGET is declared; only 2 editorial-only preview locales exist and unsafe release gates fail closed.')
