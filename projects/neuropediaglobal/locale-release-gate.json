@@ -1,0 +1,33 @@
+# NeuroPediaGlobal — 181-language release gate (2026-12-17)
+#
+# This file declares a *target*, not shipped translations. The currently
+# available, editorial-only preview has exactly EN and TR content.
+# Clinical review, translation review and consent are separate gates.
+#
+# Do not enable a language merely because its code appears in a roadmap.
+# For each locale, require a native or professionally qualified translation
+# reviewer, article-level citation validation, medical reviewer sign-off,
+# accessible RTL/layout checks where relevant, and end-to-end tests.
+# Never use automatic machine translation as a substitute for clinical review.
+{
+  "schema_version": 1,
+  "project": "neuropediaglobal",
+  "target_locale_count": 181,
+  "available_content_locales": ["en", "tr"],
+  "available_content_review": "editorial_draft_not_clinician_reviewed",
+  "public_medical_approval": false,
+  "locale_release_gate": {
+    "verified_translations": "required",
+    "medical_review": "required",
+    "article_source_review": "required",
+    "licensing": "required",
+    "accessibility_and_rtl": "required",
+    "privacy_and_security": "required",
+    "browser_and_device_tests": "required",
+    "rollback_readiness": "required"
+  },
+  "untranslated_locales_publicly_enabled": false,
+  "medical_advice_or_diagnosis_enabled": false,
+  "oauth_enabled": false,
+  "notes": "The number 181 is a project target, not a list of launched languages. Do not generate placeholder translations or imply certification."
+}
