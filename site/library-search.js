@@ -23,7 +23,9 @@
  }
  function notice(msg){if(status){const visible=[...saved].filter(x=>valid.has(x)).length,retired=saved.size-visible;status.textContent=msg||visible+' kaynak bu cihazdaki listenizde.'+(retired?' '+retired+' eski katalog kaydı korunuyor; yalnız listeyi temizleme işlemi bunları kaldırır.':'');}}
  function refresh(){
-  for(const r of rows)if(r.button){const active=saved.has(r.id);r.button.disabled=!available;r.button.setAttribute('aria-pressed',String(active));r.button.textContent=active?'Listemde ✓':'Listeye ekle';}
+  // Drop only the stale in-memory selection when storage cannot be verified.
+  if(!available)saved.clear();
+  for(const r of rows)if(r.button){const active=saved.has(r.id);r.button.disabled=!available;r.button.setAttribute('aria-pressed',String(active));r.button.textContent=!available?'Liste kullanılamıyor':active?'Listemde ✓':'Listeye ekle';}
   if(only){only.disabled=!available;if(!available)only.checked=false;}apply();
  }
  function load(){try{saved=read();available=true;notice();}catch{available=false;notice('Liste okunamadı. Temizleyip yeniden deneyebilirsiniz.');}refresh();}

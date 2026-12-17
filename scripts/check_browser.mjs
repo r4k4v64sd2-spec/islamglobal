@@ -371,7 +371,15 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await buttons(b).nth(1).click();
    assert.equal(await b.evaluate(k=>localStorage.getItem(k),key),'invalid JSON');
    assert(await buttons(b).nth(1).isDisabled());
-   return {sequentialWrites:true,corruptStoragePreserved:true,localOnly:true};
+   for(const i of [0,1]){
+    assert.equal(await buttons(b).nth(i).getAttribute('aria-pressed'),'false');
+    assert.equal(await buttons(b).nth(i).textContent(),'Liste kullanılamıyor');
+   }
+   await b.evaluate(([k,url])=>{localStorage.setItem(k,JSON.stringify([url]));window.dispatchEvent(new Event('pageshow'))},[key,links[1]]);
+   assert.equal(await buttons(b).nth(0).getAttribute('aria-pressed'),'false');
+   assert.equal(await buttons(b).nth(1).getAttribute('aria-pressed'),'true');
+   assert(await buttons(b).nth(1).isEnabled());
+   return {sequentialWrites:true,corruptStoragePreserved:true,staleSelectionCleared:true,localOnly:true};
   }finally{await ctx.close()}
  });
 
