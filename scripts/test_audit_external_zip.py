@@ -97,6 +97,24 @@ class ExternalZipTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             audit(self.pack(extras=[("index.html", b"x")]))
 
+    def test_implicit_directory_case_collision(self):
+        for paths in (("Media/tr/a", "media/en/b"),
+                      ("site/Images/a", "site/images/b"),
+                      ("site/images/b", "site/Images/a")):
+            with self.subTest(paths=paths):
+                self.pack({"index.html": b"review", paths[0]: b"a", paths[1]: b"b"})
+                with self.assertRaisesRegex(ValueError, "directory spelling"):
+                    audit(self.path)
+
+    def test_explicit_directory_case_collision(self):
+        self.pack(extras=[("Site/", b"")])
+        with self.assertRaisesRegex(ValueError, "directory spelling"):
+            audit(self.path)
+
+    def test_matching_directory_spelling(self):
+        self.pack(extras=[("site/", b"")])
+        self.assertEqual(audit(self.path)["files_verified"], 2)
+
     def test_case_collision(self):
         with self.assertRaises(ValueError):
             audit(self.pack(extras=[("INDEX.HTML", b"x")]))

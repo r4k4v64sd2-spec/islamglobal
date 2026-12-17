@@ -55,6 +55,7 @@ def audit(path, entry="index.html", expected_archive_sha256=None):
                 raise ValueError("uncompressed size limit exceeded")
             seen = set()
             files = {}
+            directories = {}
             for m in members:
                 if m.orig_filename != m.filename:
                     raise ValueError("ambiguous member name")
@@ -63,6 +64,15 @@ def audit(path, entry="index.html", expected_archive_sha256=None):
                 if key in seen:
                     raise ValueError("duplicate or case-colliding member")
                 seen.add(key)
+                # ZIPs can omit directory entries. Require one spelling for each
+                # parent so case-insensitive restores cannot merge distinct trees.
+                parent = directories
+                parts = name.split("/")
+                for part in (parts if m.is_dir() else parts[:-1]):
+                    spelling, children = parent.setdefault(part.casefold(), (part, {}))
+                    if spelling != part:
+                        raise ValueError("inconsistent directory spelling")
+                    parent = children
                 mode = stat.S_IFMT(m.external_attr >> 16)
                 if mode not in {0, stat.S_IFDIR if m.is_dir() else stat.S_IFREG}:
                     raise ValueError("non-regular member")
