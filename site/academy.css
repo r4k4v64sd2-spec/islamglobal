@@ -57,3 +57,10 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 #ig-answer:not(:empty){border-top:1px solid #699889;padding-top:.7rem}
 
 #ig-answer a{display:inline-flex;align-items:center;min-height:44px;color:#ffebbb;text-decoration:underline;text-underline-offset:.22em}
+
+#ortaklarimiz{border-inline-start:5px solid #967023}
+#merkezler ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.8rem;padding:0}
+#merkezler li{background:#fff;border:1px solid #b4cfc2;border-radius:1rem;padding:1rem;min-width:0}
+#merkezler small{display:block;color:#45594f;margin:.3rem 0}
+#merkezler a{display:flex;align-items:center;min-height:44px;color:#12503f;text-decoration:underline;text-underline-offset:.2em}
+#merkezler :focus-visible{outline:3px solid #804c00;outline-offset:3px}
