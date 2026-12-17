@@ -1,0 +1,671 @@
+{
+  "regions": [
+    [
+      "Frontal lobe",
+      "Frontal lob",
+      "Planning, voluntary movement and aspects of language.",
+      "Planlama, istemli hareket ve dilin bazı işlevleri."
+    ],
+    [
+      "Parietal lobe",
+      "Parietal lob",
+      "Integrates body sensation and spatial information.",
+      "Beden duyularını ve mekânsal bilgileri bütünleştirir."
+    ],
+    [
+      "Temporal lobe",
+      "Temporal lob",
+      "Hearing, language and memory networks.",
+      "İşitme, dil ve bellek ağlarında görev alır."
+    ],
+    [
+      "Occipital lobe",
+      "Oksipital lob",
+      "Visual processing.",
+      "Görsel bilginin işlenmesinde görev alır."
+    ],
+    [
+      "Cerebellum",
+      "Beyincik",
+      "Movement coordination, timing and learning.",
+      "Hareket koordinasyonu, zamanlama ve öğrenmeye katkı sağlar."
+    ],
+    [
+      "Brainstem",
+      "Beyin sapı",
+      "Connects the brain and spinal cord; regulates vital functions.",
+      "Beyin ile omuriliği bağlar; yaşamsal işlevlerin düzenlenmesine katılır."
+    ],
+    [
+      "Hippocampus",
+      "Hipokampus",
+      "Important for forming new declarative memories.",
+      "Yeni bildirimsel anıların oluşumunda önemlidir."
+    ],
+    [
+      "Amygdala",
+      "Amigdala",
+      "Participates in emotional learning and salience.",
+      "Duygusal öğrenme ve önem atfetmede görev alır."
+    ],
+    [
+      "Thalamus",
+      "Talamus",
+      "Relays and regulates information across brain networks.",
+      "Beyin ağları arasında bilginin iletilmesi ve düzenlenmesine katılır."
+    ]
+  ],
+  "conditions": [
+    [
+      "Alzheimer's disease",
+      "Alzheimer hastalığı",
+      0
+    ],
+    [
+      "Parkinson's disease",
+      "Parkinson hastalığı",
+      0
+    ],
+    [
+      "Depression",
+      "Depresyon",
+      1
+    ],
+    [
+      "Anxiety disorders",
+      "Kaygı bozuklukları",
+      1
+    ],
+    [
+      "PTSD",
+      "Travma sonrası stres bozukluğu",
+      1
+    ],
+    [
+      "Epilepsy",
+      "Epilepsi",
+      0
+    ],
+    [
+      "Stroke",
+      "İnme",
+      0
+    ],
+    [
+      "Multiple sclerosis",
+      "Multipl skleroz",
+      0
+    ],
+    [
+      "Migraine",
+      "Migren",
+      0
+    ],
+    [
+      "Substance use disorders",
+      "Madde kullanım bozuklukları",
+      1
+    ],
+    [
+      "Insomnia",
+      "Uykusuzluk",
+      0
+    ],
+    [
+      "ADHD",
+      "DEHB",
+      1
+    ],
+    [
+      "OCD",
+      "OKB",
+      1
+    ],
+    [
+      "Bipolar disorder",
+      "Bipolar bozukluk",
+      1
+    ],
+    [
+      "Schizophrenia",
+      "Şizofreni",
+      1
+    ],
+    [
+      "Autism",
+      "Otizm",
+      1
+    ],
+    [
+      "Tourette syndrome",
+      "Tourette sendromu",
+      0
+    ],
+    [
+      "Dyslexia",
+      "Disleksi",
+      0
+    ],
+    [
+      "ALS",
+      "ALS",
+      0
+    ],
+    [
+      "Huntington's disease",
+      "Huntington hastalığı",
+      0
+    ],
+    [
+      "Dementia",
+      "Demans",
+      0
+    ],
+    [
+      "Traumatic brain injury",
+      "Travmatik beyin hasarı",
+      0
+    ]
+  ],
+  "chemistry": [
+    [
+      "Dopamine",
+      "Dopamin",
+      "Movement, learning and motivation",
+      "Hareket, öğrenme ve motivasyon"
+    ],
+    [
+      "Serotonin",
+      "Serotonin",
+      "Multiple functions, including sleep and mood regulation",
+      "Uyku ve duygu durumu dahil birçok işlev"
+    ],
+    [
+      "GABA",
+      "GABA",
+      "Major inhibitory transmitter in the adult central nervous system",
+      "Erişkin merkezi sinir sisteminde temel inhibitör iletici"
+    ],
+    [
+      "Glutamate",
+      "Glutamat",
+      "Major excitatory transmitter",
+      "Temel uyarıcı iletici"
+    ],
+    [
+      "Acetylcholine",
+      "Asetilkolin",
+      "Attention, memory and neuromuscular signaling",
+      "Dikkat, bellek ve sinir-kas iletimi"
+    ],
+    [
+      "Norepinephrine",
+      "Noradrenalin",
+      "Arousal and attention",
+      "Uyanıklık ve dikkat"
+    ],
+    [
+      "Endorphins",
+      "Endorfinler",
+      "Endogenous opioid peptides involved in pain regulation",
+      "Ağrı düzenlemesine katılan endojen opioid peptitler"
+    ],
+    [
+      "Oxytocin",
+      "Oksitosin",
+      "Hormonal and neural signaling; context-dependent social effects",
+      "Hormonal ve sinirsel sinyalleşme; bağlama bağlı sosyal etkiler"
+    ],
+    [
+      "Melatonin",
+      "Melatonin",
+      "Hormone involved in circadian timing",
+      "Sirkadiyen zamanlamada görev alan hormon"
+    ],
+    [
+      "BDNF",
+      "BDNF",
+      "Neurotrophic protein involved in neuronal function and plasticity",
+      "Sinir hücresi işlevi ve plastisite ile ilişkili nörotrofik protein"
+    ],
+    [
+      "Anandamide",
+      "Anandamid",
+      "Endocannabinoid signaling",
+      "Endokannabinoid sinyalleşme"
+    ],
+    [
+      "Histamine",
+      "Histamin",
+      "Wakefulness and other signaling functions",
+      "Uyanıklık ve diğer sinyal işlevleri"
+    ],
+    [
+      "Adenosine",
+      "Adenozin",
+      "Sleep pressure and cellular signaling",
+      "Uyku baskısı ve hücresel sinyalleşme"
+    ],
+    [
+      "Vasopressin",
+      "Vazopressin",
+      "Water balance and neural signaling",
+      "Su dengesi ve sinirsel sinyalleşme"
+    ],
+    [
+      "Substance P",
+      "P maddesi",
+      "Neuropeptide involved in pain signaling",
+      "Ağrı sinyallerine katılan nöropeptit"
+    ],
+    [
+      "Neuropeptide Y",
+      "Nöropeptit Y",
+      "Appetite and stress-related signaling",
+      "İştah ve stresle ilişkili sinyalleşme"
+    ],
+    [
+      "Endocannabinoids",
+      "Endokannabinoidler",
+      "Lipid signaling molecules",
+      "Lipit sinyal molekülleri"
+    ],
+    [
+      "Cortisol",
+      "Kortizol",
+      "Hormone involved in stress and metabolism",
+      "Stres ve metabolizma ile ilişkili hormon"
+    ],
+    [
+      "Dynorphin",
+      "Dinorfin",
+      "Endogenous opioid peptide signaling",
+      "Endojen opioid peptit sinyalleşmesi"
+    ],
+    [
+      "Orexin",
+      "Oreksin",
+      "Wakefulness and sleep regulation",
+      "Uyanıklık ve uyku düzenlemesi"
+    ]
+  ],
+  "books": [
+    [
+      "The Brain That Changes Itself",
+      "Norman Doidge"
+    ],
+    [
+      "The Body Keeps the Score",
+      "Bessel van der Kolk"
+    ],
+    [
+      "Why We Sleep",
+      "Matthew Walker"
+    ],
+    [
+      "Spark",
+      "John J. Ratey"
+    ],
+    [
+      "Altered Traits",
+      "Daniel Goleman & Richard Davidson"
+    ],
+    [
+      "Thinking, Fast and Slow",
+      "Daniel Kahneman"
+    ],
+    [
+      "Behave",
+      "Robert Sapolsky"
+    ],
+    [
+      "The Man Who Mistook His Wife for a Hat",
+      "Oliver Sacks"
+    ],
+    [
+      "Incognito",
+      "David Eagleman"
+    ],
+    [
+      "The Tell-Tale Brain",
+      "V. S. Ramachandran"
+    ],
+    [
+      "Descartes' Error",
+      "Antonio Damasio"
+    ],
+    [
+      "Consciousness Explained",
+      "Daniel Dennett"
+    ]
+  ],
+  "sources": [
+    [
+      "NIH · Brain Basics",
+      "https://www.ninds.nih.gov/health-information/public-education/brain-basics"
+    ],
+    [
+      "NIH · Brain Education Resources",
+      "https://www.ninds.nih.gov/health-information/public-education/brain-education-resources"
+    ],
+    [
+      "NIMH · Health Topics",
+      "https://www.nimh.nih.gov/health/topics"
+    ],
+    [
+      "NIMH · OCD",
+      "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd"
+    ],
+    [
+      "NINDS · Patient & Caregiver Education",
+      "https://www.ninds.nih.gov/health-information/patient-caregiver-education"
+    ],
+    [
+      "PubMed",
+      "https://pubmed.ncbi.nlm.nih.gov/"
+    ]
+  ],
+  "review": "editorial_draft_not_clinician_reviewed",
+  "date": "2026-12-02",
+  "locales": [
+    "en",
+    "tr"
+  ],
+  "condition_guides": [
+    {
+      "topic": "Alzheimer's disease",
+      "url": "https://medlineplus.gov/alzheimersdisease.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn how Alzheimer disease differs from other causes of dementia.",
+      "learning_prompt_tr": "Alzheimer hastalığının diğer demans nedenlerinden farkını öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Parkinson's disease",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease?topics=38&types=BSC.Blog",
+      "organization": "NINDS",
+      "learning_prompt_en": "Explore movement symptoms and specialist assessment.",
+      "learning_prompt_tr": "Hareket belirtilerini ve uzman değerlendirmesini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Depression",
+      "url": "https://www.nimh.nih.gov/health/publications/depression",
+      "organization": "NIMH",
+      "learning_prompt_en": "Learn about persistent symptoms and professional care options.",
+      "learning_prompt_tr": "Kalıcı belirtileri ve profesyonel bakım seçeneklerini öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Anxiety disorders",
+      "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+      "organization": "NIMH",
+      "learning_prompt_en": "Distinguish everyday worry from anxiety disorders that interfere with daily life.",
+      "learning_prompt_tr": "Günlük kaygı ile yaşamı etkileyen kaygı bozukluklarını ayırt etmeyi öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "PTSD",
+      "url": "https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd",
+      "organization": "NIMH",
+      "learning_prompt_en": "Explore trauma-related symptoms and professionally delivered care.",
+      "learning_prompt_tr": "Travmayla ilişkili belirtileri ve uzman desteğini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Epilepsy",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures",
+      "organization": "NINDS",
+      "learning_prompt_en": "Explore seizure types and why professional diagnosis matters.",
+      "learning_prompt_tr": "Nöbet türlerini ve uzman tanısının önemini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Stroke",
+      "url": "https://www.ninds.nih.gov/health-information/stroke/stroke-overview",
+      "organization": "NINDS",
+      "learning_prompt_en": "Learn about stroke and the importance of urgent assessment.",
+      "learning_prompt_tr": "İnmeyi ve acil değerlendirmenin önemini öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Multiple sclerosis",
+      "url": "https://medlineplus.gov/multiplesclerosis.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Explore multiple sclerosis and its effects on the central nervous system.",
+      "learning_prompt_tr": "Multipl sklerozu ve merkezi sinir sistemi üzerindeki etkilerini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Migraine",
+      "url": "https://medlineplus.gov/migraine.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Explore migraine symptoms, including attacks without headache.",
+      "learning_prompt_tr": "Baş ağrısı olmadan da görülebilen migren belirtilerini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Substance use disorders",
+      "url": "https://www.medlineplus.gov/ency/article/001522.htm",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn about substance use disorders and professional support.",
+      "learning_prompt_tr": "Madde kullanım bozukluklarını ve uzman desteğini öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Insomnia",
+      "url": "https://medlineplus.gov/insomnia.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn about difficulty initiating or maintaining sleep and when to seek advice.",
+      "learning_prompt_tr": "Uykuya dalma veya uykuyu sürdürme güçlüğünü ve ne zaman yardım alınacağını öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "ADHD",
+      "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd",
+      "organization": "NIMH",
+      "learning_prompt_en": "Explore attention, impulsivity and developmental assessment.",
+      "learning_prompt_tr": "Dikkat, dürtüsellik ve gelişimsel değerlendirmeyi araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "OCD",
+      "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd",
+      "organization": "NIMH",
+      "learning_prompt_en": "Learn about obsessions, compulsions and evidence-based professional care.",
+      "learning_prompt_tr": "Takıntıları, zorlantıları ve kanıta dayalı uzman desteğini öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Bipolar disorder",
+      "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder",
+      "organization": "NIMH",
+      "learning_prompt_en": "Learn how mood episodes differ from ordinary mood changes.",
+      "learning_prompt_tr": "Duygu durum dönemlerinin sıradan duygu değişimlerinden farkını öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Schizophrenia",
+      "url": "https://www.nimh.nih.gov/health/topics/schizophrenia",
+      "organization": "NIMH",
+      "learning_prompt_en": "Explore symptoms, supportive care and the importance of assessment.",
+      "learning_prompt_tr": "Belirtileri, destekleyici bakımı ve değerlendirmenin önemini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Autism",
+      "url": "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd",
+      "organization": "NIMH",
+      "learning_prompt_en": "Explore developmental differences and individualized support.",
+      "learning_prompt_tr": "Gelişimsel farklılıkları ve kişiye uygun desteği araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Tourette syndrome",
+      "url": "https://www.ninds.nih.gov/publications/tourette-syndrome",
+      "organization": "NINDS",
+      "learning_prompt_en": "Read about tics and support options.",
+      "learning_prompt_tr": "Tikler ve destek seçenekleri hakkında okuyun.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Dyslexia",
+      "url": "https://www.medlineplus.gov/ency/article/001406.htm",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn about dyslexia and developmental reading difficulties.",
+      "learning_prompt_tr": "Disleksi ve gelişimsel okuma güçlüklerini öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "ALS",
+      "url": "https://www.ninds.nih.gov/current-research/focus-disorders/focus-amyotrophic-lateral-sclerosis",
+      "organization": "NINDS",
+      "learning_prompt_en": "Explore motor neuron research and why specialist care matters.",
+      "learning_prompt_tr": "Motor nöron araştırmalarını ve uzman bakımının önemini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Huntington's disease",
+      "url": "https://medlineplus.gov/huntingtonsdisease.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Explore Huntington disease and its inherited nature.",
+      "learning_prompt_tr": "Huntington hastalığını ve kalıtsal niteliğini araştırın.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Dementia",
+      "url": "https://medlineplus.gov/dementia.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn about different causes of cognitive decline and assessment.",
+      "learning_prompt_tr": "Bilişsel gerilemenin farklı nedenlerini ve değerlendirmeyi öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    },
+    {
+      "topic": "Traumatic brain injury",
+      "url": "https://medlineplus.gov/traumaticbraininjury.html",
+      "organization": "MedlinePlus",
+      "learning_prompt_en": "Learn about traumatic brain injury and why prompt medical assessment matters.",
+      "learning_prompt_tr": "Travmatik beyin hasarını ve hızlı tıbbi değerlendirmenin önemini öğrenin.",
+      "topic_specific": true,
+      "checked_at": "2026-12-02",
+      "clinical_review": "pending"
+    }
+  ],
+  "academy_modules": [
+    [
+      "Neurons and glia",
+      "Nöronlar ve glia",
+      "Compare cells that transmit signals with cells that support neural tissue.",
+      "Sinyal ileten hücreleri sinir dokusunu destekleyen hücrelerle karşılaştırın."
+    ],
+    [
+      "Electrical signaling",
+      "Elektriksel iletim",
+      "Explore membrane potential, action potentials and ion channels.",
+      "Zar potansiyeli, aksiyon potansiyeli ve iyon kanallarını keşfedin."
+    ],
+    [
+      "Synaptic communication",
+      "Sinaptik iletişim",
+      "Distinguish chemical signaling from electrical communication.",
+      "Kimyasal sinyalleşmeyi elektriksel iletişimden ayırın."
+    ],
+    [
+      "Development and aging",
+      "Gelişim ve yaşlanma",
+      "Study changes throughout life rather than a fixed maturity age.",
+      "Sabit olgunlaşma yaşı yerine yaşam boyu değişimleri inceleyin."
+    ],
+    [
+      "Senses and perception",
+      "Duyular ve algı",
+      "Trace how sensory information is processed across networks.",
+      "Duyusal bilginin ağlarda nasıl işlendiğini takip edin."
+    ],
+    [
+      "Movement and coordination",
+      "Hareket ve koordinasyon",
+      "Explore motor networks, cerebellum and spinal cord.",
+      "Motor ağları, beyinciği ve omuriliği keşfedin."
+    ],
+    [
+      "Memory and learning",
+      "Bellek ve öğrenme",
+      "Compare working memory, long-term memory and retrieval.",
+      "Çalışma belleğini, uzun süreli belleği ve hatırlamayı karşılaştırın."
+    ],
+    [
+      "Sleep and biological rhythms",
+      "Uyku ve biyolojik ritimler",
+      "Explore sleep stages and circadian timing.",
+      "Uyku evreleri ve sirkadiyen zamanlamayı keşfedin."
+    ],
+    [
+      "Emotion and attention",
+      "Duygu ve dikkat",
+      "Study distributed networks rather than one chemical explanations.",
+      "Tek kimyasalla açıklamalar yerine dağınık sinir ağlarını inceleyin."
+    ],
+    [
+      "Research methods",
+      "Araştırma yöntemleri",
+      "Distinguish observation, randomized trials and mechanistic evidence.",
+      "Gözlemsel araştırma, randomize deney ve mekanizma kanıtını ayırın."
+    ],
+    [
+      "Brain imaging",
+      "Beyin görüntüleme",
+      "Compare what EEG, MRI and fMRI can and cannot measure.",
+      "EEG, MR ve fMR'ın neyi ölçebildiğini ve ölçemediğini karşılaştırın."
+    ],
+    [
+      "Ethics and privacy",
+      "Etik ve mahremiyet",
+      "Explore informed consent and responsible interpretation of neuroscience.",
+      "Bilgilendirilmiş onamı ve nörobilimin sorumlu yorumlanmasını araştırın."
+    ]
+  ],
+  "version": "1.2"
+}

@@ -1,0 +1,27 @@
+name: NeuroPediaGlobal checks
+on:
+  pull_request:
+    paths:
+      - 'projects/neuropediaglobal/**'
+      - '.github/workflows/neuropediaglobal.yml'
+  push:
+    branches:
+      - neuropediaglobal-v1
+    paths:
+      - 'projects/neuropediaglobal/**'
+      - '.github/workflows/neuropediaglobal.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GIT_DEFAULT_HASH: sha256
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+          persist-credentials: false
+      - run: python3 projects/neuropediaglobal/test_site.py
+      - run: node --check projects/neuropediaglobal/public/app.js
