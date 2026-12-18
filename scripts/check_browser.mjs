@@ -1,0 +1,701 @@
+import assert from 'node:assert/strict';
+import {chromium,webkit} from 'playwright';
+import axe from 'axe-core';
+import fs from 'node:fs';
+const base=process.env.TEST_BASE_URL||'http://127.0.0.1:8000';
+const locales=JSON.parse(fs.readFileSync('site/locales/navigation.json','utf8')).locales;
+const report=[];
+async function check(name,fn){try{const detail=await fn();report.push({name,status:'PASS',detail:detail??null})}catch(e){report.push({name,status:'FAIL',detail:String(e).slice(0,1800)})}}
+const routes=['/','/akademi','/kuran','/dinle','/marifetullah','/365-okuma'];
+async function go(page,path){const r=await page.goto(base+path,{waitUntil:'domcontentloaded'});assert(r?.ok(),path+' HTTP '+r?.status())}
+for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chromium,1280,800,false],['chromium-small',chromium,320,740,true],['webkit-mobile',webkit,390,844,true]]){
+ const browser=await browserType.launch({headless:true});
+ const contextOptions={viewport:{width,height},isMobile:mobile,hasTouch:mobile,deviceScaleFactor:1,reducedMotion:'reduce'};
+ const context=await browser.newContext(contextOptions);
+ const page=await context.newPage();
+ for(const path of routes){
+  await check(engine+' layout '+path,async()=>{await go(page,path);const result=await page.evaluate(()=>{const n=document.querySelector('.ig-mobile-nav'),r=n?.getBoundingClientRect(),s=n&&getComputedStyle(n);return {screen:innerWidth,scroll:document.documentElement.scrollWidth,nav:s?.display,position:s?.position,bottom:r?.bottom,height:innerHeight,links:n?.querySelectorAll('a').length}});assert(result.scroll<=result.screen+1,JSON.stringify(result));assert.equal(result.links,5);if(mobile){assert.notEqual(result.nav,'none');assert.equal(result.position,'fixed');assert(Math.abs(result.bottom-result.height)<=2,JSON.stringify(result));const targets=await page.locator('.ig-mobile-nav a').evaluateAll(nodes=>nodes.map(n=>({width:n.getBoundingClientRect().width,height:n.getBoundingClientRect().height,label:n.getAttribute('aria-label')})));assert(targets.every(t=>t.width>=44&&t.height>=44&&t.label),JSON.stringify(targets));await page.locator('.ig-mobile-nav a').first().focus();assert(await page.locator('.ig-mobile-nav a').first().evaluate(n=>document.activeElement===n));}else assert.equal(result.nav,'none');return result});
+  if(engine==='chromium-desktop')await check('axe WCAG A/AA '+path,async()=>{await page.evaluate(axe.source);const result=await page.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));const violations=result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target).slice(0,5)}));assert.equal(violations.length,0,JSON.stringify(violations));return {passes:result.passes.length,incomplete:result.incomplete.length}});
+ }
+
+ await check(engine+' diamond home computed contrast and reduced motion',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   await go(tab,'/');
+   const modes=[];
+   for(const mode of ['light','dark']){
+    const isDark=await tab.locator('html').evaluate(n=>n.classList.contains('dark'));
+    if(isDark!==(mode==='dark'))await tab.locator('#theme').click();
+    assert.equal(await tab.locator('html').evaluate(n=>n.classList.contains('dark')),mode==='dark');
+    const result=await tab.evaluate(()=>{
+     function luminance(color){
+      const m=/^rgb\((\d+),\s*(\d+),\s*(\d+)\)$/.exec(color);
+      if(!m)throw new Error('Expected opaque computed RGB: '+color);
+      const [r,g,b]=m.slice(1).map(Number).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4});
+      return .2126*r+.7152*g+.0722*b;
+     }
+     function pair(node,surface){const a=luminance(getComputedStyle(node).color),b=luminance(getComputedStyle(surface).backgroundColor);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)}
+     const cards=[...document.querySelectorAll('.v4-card')];
+     const ratios=cards.flatMap(c=>[pair(c.querySelector('h3'),c),pair(c.querySelector('p'),c)]);
+     for(const selector of ['.v4-primary','.v4-search .btn']){const n=document.querySelector(selector);ratios.push(pair(n,n))}
+     return {cards:cards.length,minContrast:Math.min(...ratios),motionDisabled:cards.every(c=>getComputedStyle(c).transitionDuration.split(',').every(t=>parseFloat(t)===0)),overflow:document.documentElement.scrollWidth>innerWidth+1};
+    });
+    assert(result.cards>=6,JSON.stringify(result));
+    assert(result.minContrast>=7,JSON.stringify(result));
+    assert(result.motionDisabled&&!result.overflow,JSON.stringify(result));
+    const card=tab.locator('.v4-card').first();
+    await card.focus();
+    assert(await card.evaluate(n=>document.activeElement===n));
+    modes.push({mode,...result});
+   }
+   return {scope:'Selected home card text and two controls only; not full WCAG AAA certification',modes};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' flagship language menu and readable home cards',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/');
+   const menu=tab.locator('.v4-top .ig-language summary');
+   await menu.focus();await tab.keyboard.press('Enter');
+   const panel=tab.locator('.v4-top .ig-language .ig-panel');
+   assert.equal(await panel.locator('a[lang]').count(),33);
+   assert.match(await menu.textContent(),/181 hedef/);
+   assert.equal(await panel.locator('a[href="/world-languages"]').count(),1);
+   const bounds=await panel.boundingBox();assert(bounds&&bounds.x>=0&&bounds.x+bounds.width<=width+1,JSON.stringify(bounds));
+   const cards=await tab.locator('.v4-card').evaluateAll(nodes=>nodes.map(n=>({body:parseFloat(getComputedStyle(n.querySelector('p')).fontSize),height:n.getBoundingClientRect().height,width:n.getBoundingClientRect().width})));
+   assert(cards.length===6&&cards.every(n=>n.body>=14&&n.height>=44&&n.width>=44),JSON.stringify(cards));
+   await menu.focus();await tab.keyboard.press('Enter');
+   assert.equal(await panel.isVisible(),false);
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   return {languageChoices:33,cardCount:cards.length,viewport:width};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' world catalog search, guide filter and layout',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/world-languages');
+   await tab.locator('#world-query').waitFor();
+   await tab.waitForFunction(()=>!document.getElementById('world-query').disabled);
+   assert.equal(await tab.locator('#world-total').textContent(),'181');
+   assert.equal(await tab.locator('#world-distinct').textContent(),'167');
+   assert.equal(await tab.locator('#world-guides').textContent(),'33');
+   await tab.locator('#world-guide').selectOption('available');
+   assert.equal(await tab.locator('#world-results li').count(),33);
+   assert.equal(await tab.locator('#world-results li a').count(),33);
+   await tab.locator('#world-guide').selectOption('pending');
+   assert.equal(await tab.locator('#world-results li a').count(),0);
+   await tab.locator('#world-clear').click();
+   // Derive the expected draft count from the source inventory; structural tests independently validate all entries.
+   const source=fs.readFileSync('site/world-languages.js','utf8');
+   const draftData=JSON.parse(source.split('const navigationDrafts=')[1].split(';\n// NAV-DRAFTS-END')[0]);
+   const expectedTags=Object.keys(draftData).sort();
+   assert.equal(await tab.locator('#world-drafts').textContent(),String(expectedTags.length));
+   await tab.locator('#world-guide').selectOption('draft');
+   const seen=[];
+   for(let pageIndex=0;pageIndex<Math.ceil(expectedTags.length/50);pageIndex++){
+    const entries=tab.locator('#world-results li');
+    const count=await entries.count();
+    assert.equal(count,Math.min(50,expectedTags.length-pageIndex*50));
+    assert.equal(await tab.locator('#world-results li details.world-nav-draft').count(),count);
+    assert.equal(await tab.locator('#world-results li a').count(),0);
+    seen.push(...await entries.locator('.world-nav-draft p[lang]').evaluateAll(nodes=>nodes.filter((_,i)=>i%2===0).map(n=>n.lang)));
+    if(pageIndex+1<Math.ceil(expectedTags.length/50)){assert.equal(await tab.locator('#world-next').isDisabled(),false);await tab.locator('#world-next').click();}
+   }
+   assert.deepEqual(seen.sort(),expectedTags);
+   assert.equal(await tab.locator('#world-next').isDisabled(),true);
+   await tab.locator('#world-clear').click();
+   const catalog=JSON.parse(fs.readFileSync('site/locales/current-languages.json','utf8'));
+   const missing=catalog.rows.filter(r=>!r.existingGuide&&!Object.hasOwn(draftData,r.tag));
+   assert.equal(await tab.locator('#world-missing').textContent(),String(missing.length));
+   await tab.locator('#world-guide').selectOption('missing');
+   let missingSeen=0;
+   for(let i=0;i<Math.max(1,Math.ceil(missing.length/50));i++){
+    const entries=tab.locator('#world-results li');
+    const count=await entries.count();
+    assert.equal(count,Math.max(0,Math.min(50,missing.length-i*50)));
+    assert.equal(await entries.locator('a, details.world-nav-draft').count(),0);
+    assert.equal(await entries.getByText('Arayüz taslağı bekliyor / UI draft pending',{exact:true}).count(),count);
+    missingSeen+=count;
+    if(i+1<Math.ceil(missing.length/50))await tab.locator('#world-next').click();
+   }
+   assert.equal(missingSeen,missing.length);
+   await tab.locator('#world-clear').click();
+   await tab.locator('#world-query').fill('Hebrew');
+   const draft=tab.locator('#world-results li details.world-nav-draft');
+   assert.equal(await draft.count(),1);
+   await draft.locator('summary').click();
+   assert.equal(await draft.evaluate(e=>e.open),true);
+   assert.equal(await draft.locator('p[lang="he"][dir="rtl"]').count(),2);
+   assert.equal(await draft.locator('a').count(),0);
+   await tab.locator('#world-clear').click();
+   await tab.locator('#world-query').fill('nonexistent-language-test-123');
+   assert.equal(await tab.locator('#world-results li').count(),0);
+   assert(await tab.locator('#world-next').isDisabled());
+   await tab.locator('#world-clear').click();
+   assert.equal(await tab.locator('#world-results li').count(),50);
+   await tab.locator('#world-next').click();
+   assert.match(await tab.locator('#world-status').textContent(),/2 \/ 4/);
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   return {targets:181,distinctIds:167,guides:33,viewport:width};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' world catalog rejects duplicate and invalid language rows',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   const row={tag:'en',name:'English',iso6393:'eng',level:'modern',existingGuide:true,translationStatus:'not_verified'};
+   for(const rows of [[row,{...row,tag:'EN'}],[{...row,level:'invalid'}],[{...row,translationStatus:'verified'}],[null]]){
+    await tab.route('**/locales/current-languages.json',route=>route.fulfill({json:{rows}}));
+    await go(tab,'/world-languages');
+    await tab.waitForFunction(()=>document.getElementById('world-status').textContent.includes('Catalog unavailable'));
+    assert(await tab.locator('#world-query').isDisabled());
+    assert.equal(await tab.locator('#world-results li a').count(),0);
+    await tab.unroute('**/locales/current-languages.json');
+   }
+   return {invalidCatalogs:4};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' home reading continuity and voluntary prayer',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/');
+   const count=tab.locator('#home-reading-count'),meter=tab.locator('#home-reading-meter');
+   assert.match(await count.textContent(),/0 \/ 365/);
+   const key='islamglobal-quran365-v1';
+   const sample=JSON.stringify([1,2,2,365,0,366,"3"]);
+   await tab.evaluate(({key,sample})=>localStorage.setItem(key,sample),{key,sample});
+   await tab.reload();
+   assert.match(await count.textContent(),/3 \/ 365/);
+   assert.equal(await meter.evaluate(e=>e.value),3);
+   await tab.evaluate(key=>localStorage.setItem(key,'invalid JSON'),key);await tab.reload();
+   assert.match(await count.textContent(),/okunamadı/);assert.equal(await meter.isVisible(),false);
+   const complete=JSON.stringify(Array.from({length:365},(_,i)=>i+1));
+   await tab.evaluate(({key,complete})=>localStorage.setItem(key,complete),{key,complete});await tab.reload();
+   assert.match(await count.textContent(),/365 \/ 365/);
+   assert.equal(await meter.evaluate(e=>e.value),365);
+   assert.equal(await tab.locator('.v4-learning-link').getAttribute('href'),'/365-okuma');
+   assert.equal(await tab.locator('#home-dua').count(),0);
+   assert.equal(await tab.getByRole('navigation',{name:'Ana menü'}).getByRole('link',{name:'İletişim'}).count(),1);
+   assert.match(await tab.locator('.ig-moon').innerText(),/Ramazan’ın ilk günü/);
+   const pendingPlan=tab.waitForEvent('download');
+   await tab.locator('#ig-plan').click();
+   const plan=await pendingPlan;
+   assert.equal(plan.suggestedFilename(),'islamglobal-okuma.txt');
+   const rows=fs.readFileSync(await plan.path(),'utf8');
+   assert.equal((rows.match(/\[ \]/g)||[]).length,30);
+   const requestsForSearch=[];
+   const recordSearch=req=>requestsForSearch.push(req.url());
+   tab.on('request',recordSearch);
+   const searchField=tab.locator('#home-search');
+   await searchField.fill('miras');
+   await searchField.press('Enter');
+   await tab.waitForURL(url=>url.pathname==='/akademi'&&!url.hash&&!url.search);
+   await tab.locator('#search').waitFor({state:'visible'});
+   assert.equal(await tab.locator('#search').inputValue(),'miras');
+   assert(await tab.locator('#a33').evaluate(n=>n.open));
+   tab.off('request',recordSearch);
+   assert(requestsForSearch.some(raw=>new URL(raw).pathname==='/akademi'));
+   assert(!requestsForSearch.some(raw=>raw.split('#')[0].includes('miras')||new URL(raw).searchParams.has('q')));
+   await tab.locator('#ig-clear-search').click();
+   await tab.locator('#ig-guide summary').click();
+   const question=tab.locator('#ig-question');
+   await question.fill('Miras hakkında nereden başlayabilirim?');
+   await question.press('Enter');
+   const result=tab.locator('#ig-answer button').first();
+   assert.match(await result.textContent(),/33\.6 · Miras/);
+   await result.click();
+   assert(await tab.locator('#a33').evaluate(n=>n.open));
+   for(const [q,label] of [['kuran','Kur’an'],['Ramazan','Oruç ve Ramazan'],['Zekâtın şartları','16.1 · Zekât şartları']]){
+     await question.fill(q);await question.press('Enter');
+     assert((await result.textContent()).includes(label),q);
+   }
+   for(const bad of ['114:7','2:287','94:6-5','0:1','٢:٠','20:114xyz']){
+     await question.fill(bad);await question.press('Enter');
+     assert.equal(await tab.locator('#ig-answer a,#ig-answer button').count(),0);
+     assert.match(await tab.locator('#ig-answer').textContent(),/kontrol edin/);
+   }
+   for(const [q,key] of [['٢:٢٥٥','2:255'],['۹۴:۵–۶','94:5-6'],['20:114','20:114']]){
+     await question.fill(q);await question.press('Enter');
+     assert.equal(await tab.locator('#ig-answer a').getAttribute('href'),'/kuran#verse='+encodeURIComponent(key));
+   }
+   await question.fill('zzzzzzz');
+   await question.press('Enter');
+   assert.equal(await tab.locator('#ig-answer button').count(),0);
+   await tab.locator('#ig-forget').click();
+   assert.equal(await question.inputValue(),'');
+   assert.equal(new URL(tab.url()).search,'');
+   await question.fill('20:114');await question.press('Enter');
+   await tab.locator('#ig-answer a').click();
+   await tab.locator('#read-source-link').waitFor({state:'visible'});
+   assert.equal(await tab.locator('#read-source-link').getAttribute('href'),'https://quran.com/20/114');
+   await go(tab,'/iletisim');
+   assert.equal(await tab.locator('#ig-contact-options + details').count(),1);
+   assert.equal(await tab.locator('section[aria-labelledby="ig-contact-options"] details').count(),4);
+   const partners=tab.locator('#ortaklarimiz');
+   assert.match(await partners.innerText(),/Henüz ilan edilmiş/);
+   assert.equal(await partners.locator('a,img,li,button,form').count(),0);
+   const directory=tab.locator('#merkezler summary');
+   await directory.focus();await directory.press('Enter');
+   await tab.locator('#merkezler ul').waitFor({state:'visible'});
+   const entries=await tab.locator('#merkezler li').evaluateAll(items=>items.map(li=>[li.dataset.region,li.querySelector('a').protocol,li.querySelector('a').rel]));
+   assert.equal(entries.length,19);
+   assert.equal(new Set(entries.map(e=>e[0])).size,entries.length);
+   assert(entries.every(([,scheme,rel])=>scheme==='https:'&&rel.includes('noreferrer')));
+   assert(await tab.locator('.ig-doors button').isDisabled());
+   assert.equal(await tab.locator('h1').textContent(),'İletişim');
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   const requests=[];tab.on('request',r=>requests.push(r.method()+' '+r.url()));
+   const before=await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const card=tab.locator('#contact-dua'),summary=card.locator('summary');
+   assert.equal(await card.locator('img,svg').count(),0);
+   assert.equal(await card.locator('.dua-name').textContent(),'KÂNİ MERT HÜRSEV');
+   assert.equal(await card.locator('.dua-action').textContent(),'RABBİM İLMİMİ ARTIR');
+   assert.equal(await card.locator('.dua-kicker').textContent(),'TAHA:20:114');
+   assert.match(await summary.textContent(),/DUA ET/);
+   assert.equal(await card.locator('#contact-dua-like').isVisible(),true);
+   assert.match(await card.locator('.dua-appreciation').textContent(),/BEĞEN/);
+   await summary.focus();await tab.keyboard.press('Enter');
+   assert.equal(await tab.locator('#contact-dua-disclosure').evaluate(n=>n.open),true);
+   assert.equal(await tab.locator('#contact-dua a').getAttribute('href'),'https://quran.com/20/114');
+   const like=tab.locator('#contact-dua-like');
+   assert.equal(await like.isChecked(),false);
+   await like.focus();await tab.keyboard.press('Space');assert.equal(await like.isChecked(),true);
+   await tab.keyboard.press('Space');assert.equal(await like.isChecked(),false);
+   assert.equal(await tab.locator('#contact-dua form').count(),0);
+   assert.match(await tab.locator('#contact-dua-privacy').textContent(),/sunucuya gönderilmez/);
+   assert.equal(await like.getAttribute('autocomplete'),'off');
+   assert((await tab.locator('.dua-appreciation').boundingBox()).height>=44);
+
+   assert.equal(await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);
+   assert.equal(requests.length,0,'prayer controls must not send requests');
+   assert.equal(await tab.locator('meta[name="robots"]').getAttribute('content'),'noindex,follow');
+   if(engine==='chromium-desktop'){
+     await tab.evaluate(axe.source);
+     const result=await tab.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));
+     assert.equal(result.violations.length,0,JSON.stringify(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));
+   }
+   return {scope:'Local user-marked reading days, contact-only optional prayer, no prayer record'};
+  }finally{await ctx.close()}
+ });
+
+
+ await check(engine+' reading progress preserves corrupt data and failed writes',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage(),key='islamglobal-quran365-v1';
+   await go(tab,'/365-okuma');
+   await tab.locator('input[data-day="1"]').check();
+   await tab.evaluate(k=>{localStorage.setItem(k,'invalid JSON');window.dispatchEvent(new Event('pageshow'))},key);
+   assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),'invalid JSON');
+   assert(await tab.locator('input[data-day="2"]').isDisabled());
+   assert(await tab.locator('#reading-storage-status').isVisible());
+   await tab.evaluate(k=>{localStorage.setItem(k,'[1]');window.dispatchEvent(new Event('pageshow'))},key);
+   assert(!(await tab.locator('input[data-day="2"]').isDisabled()));
+   await tab.evaluate(()=>{const original=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(k==='islamglobal-quran365-v1')throw new Error('fixture storage denied');return original.call(this,k,v)}});
+   await tab.locator('input[data-day="2"]').click();
+   assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),'[1]');
+   assert(!(await tab.locator('input[data-day="2"]').isChecked()));
+   assert(await tab.locator('#reading-storage-status').isVisible());
+   return {corruptDataPreserved:true,failedWriteRolledBack:true};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' Marifetullah study search preserves all 30 entries',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{const tab=await ctx.newPage();await go(tab,'/marifetullah');const q=tab.locator('#marifet-search'),cards=tab.locator('.ig-marifet article.card');assert.equal(await cards.count(),30);await q.fill('tevhid');assert(await cards.filter({visible:true}).count()>0);await q.fill('nonexistent-fixture-xyz');assert.equal(await cards.filter({visible:true}).count(),0);await tab.locator('#marifet-search-clear').click();assert.equal(await cards.filter({visible:true}).count(),30);return {entries:30};}finally{await ctx.close()}
+ });
+ await check(engine+' local learning export is read-only and scoped',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/privacy');
+   await tab.evaluate(()=>{localStorage.setItem('islamglobal-quran365-v1','[3,1,3]');localStorage.setItem('islamglobal-library-saved-v1',JSON.stringify(['https://sunnah.com/bukhari','https://example.invalid/retired']));localStorage.setItem('unrelated-secret-fixture','must-not-export');});
+   await tab.evaluate(()=>{URL.createObjectURL=b=>{window.__exportText=b.text();return 'blob:fixture'};URL.revokeObjectURL=()=>{};HTMLAnchorElement.prototype.click=function(){};});
+   await tab.locator('#learning-export').click();
+   const data=await tab.evaluate(async()=>JSON.parse(await window.__exportText));
+   assert.deepEqual(data,{format:'islamglobal-local-learning-v1',readingDays:[1,3],librarySources:['https://sunnah.com/bukhari','https://example.invalid/retired']});
+   assert.equal(await tab.evaluate(()=>localStorage.getItem('islamglobal-quran365-v1')),'[3,1,3]');
+   await tab.evaluate(()=>{delete window.__exportText;localStorage.setItem('islamglobal-quran365-v1','[366]');});
+   await tab.locator('#learning-export').click();
+   assert.match(await tab.locator('#learning-export-status').textContent(),/değiştirilmedi/);
+   assert.equal(await tab.evaluate(()=>window.__exportText===undefined),true);
+   assert.equal(await tab.evaluate(()=>localStorage.getItem('islamglobal-quran365-v1')),'[366]');
+   return {scopedExport:true,malformedPreserved:true};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' local daily goal persists and is explicitly exported or cleared',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/privacy');
+   const key='islamglobal-learning-goal-v1';
+   assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),null);
+   await tab.locator('#learning-goal').selectOption('20');await tab.locator('#learning-goal-save').click();
+   assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),'20');
+   await tab.reload();assert.equal(await tab.locator('#learning-goal').inputValue(),'20');
+   await tab.evaluate(()=>{URL.createObjectURL=b=>{window.__exportText=b.text();return 'blob:goal-fixture'};URL.revokeObjectURL=()=>{};HTMLAnchorElement.prototype.click=function(){};});
+   await tab.locator('#learning-export').click();assert.equal(await tab.evaluate(async()=>JSON.parse(await window.__exportText).dailyGoalMinutes),20);
+   await tab.locator('#learning-goal-clear').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),null);
+   await tab.locator('#learning-export').click();assert.equal(await tab.evaluate(async()=>Object.hasOwn(JSON.parse(await window.__exportText),'dailyGoalMinutes')),false);
+   await tab.evaluate(k=>{delete window.__exportText;localStorage.setItem(k,'999')},key);
+   await tab.locator('#learning-export').click();
+   assert.match(await tab.locator('#learning-export-status').textContent(),/değiştirilmedi/);
+   assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),'999');
+   return {localGoal:true,explicitClear:true,malformedPreserved:true};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' local learning erasure requires confirmation and preserves other keys',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/privacy');
+   const keys=['islamglobal-quran365-v1','islamglobal-library-saved-v1','islamglobal-learning-goal-v1'];
+   await tab.evaluate(keys=>{for(const k of keys)localStorage.setItem(k,'20');localStorage.setItem('unrelated-fixture','keep')},keys);
+   tab.once('dialog',d=>d.dismiss());await tab.locator('#learning-erase').click();
+   assert.deepEqual(await tab.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys),['20','20','20']);
+   tab.once('dialog',d=>d.accept());await tab.locator('#learning-erase').click();
+   assert.deepEqual(await tab.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys),[null,null,null]);
+   assert.equal(await tab.evaluate(()=>localStorage.getItem('unrelated-fixture')),'keep');
+   assert.match(await tab.locator('#learning-erase-status').textContent(),/temizlendi/);
+   await tab.evaluate(keys=>{for(const k of keys)localStorage.setItem(k,'20');const remove=Storage.prototype.removeItem;Storage.prototype.removeItem=function(k){if(k===keys[1])throw Error('fixture');return remove.call(this,k)}},keys);
+   tab.once('dialog',d=>d.accept());await tab.locator('#learning-erase').click();
+   assert.match(await tab.locator('#learning-erase-status').textContent(),/doğrulanamadı/);
+   assert.deepEqual(await tab.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys),[null,'20',null]);
+   return {cancellation:true,scopedErase:true,partialFailureReported:true};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' library reset cancellation preserves saved resources',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{const tab=await ctx.newPage();await go(tab,'/library');await tab.locator('#library-catalog li button').first().click();const key='islamglobal-library-saved-v1',before=await tab.evaluate(k=>localStorage.getItem(k),key);assert(before);tab.once('dialog',d=>d.dismiss());await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),before);return {preserved:true};}finally{await ctx.close()}
+ });
+ await check(engine+' malformed navigation data stays in static fallback',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{const tab=await ctx.newPage();for(const rows of [[...locales.slice(0,-1),locales[0]],[...locales.slice(0,-1),{...locales.at(-1),review:'approved'}],[...locales.slice(0,-1),{...locales.at(-1),name:'x\u202ey'}],[...locales.slice(0,-1),{...locales.at(-1),labels:{...locales.at(-1).labels,home:'x'.repeat(1201)}}],[...locales.slice(0,-1),{...locales.at(-1),labels:{...locales.at(-1).labels,home:'x\u0085y'}}]]){await tab.route('**/locales/navigation.json',r=>r.fulfill({json:{locales:rows}}));await go(tab,'/locale?lang=ar');await tab.waitForFunction(()=>document.getElementById('locale-status').textContent.includes('Reload to retry'));assert(await tab.locator('#locale-picker').isDisabled());assert.equal(await tab.locator('html').getAttribute('lang'),'en');await tab.unroute('**/locales/navigation.json')}return {invalidCatalogs:5};}finally{await ctx.close()}
+ });
+
+ await check(engine+' local library list and storage recovery',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/library');
+   const key='islamglobal-library-saved-v1',rows=tab.locator('#library-catalog li'),buttons=rows.locator('button'),total=await rows.count();
+   assert(total>=44);assert.equal(await buttons.count(),total);
+   await buttons.first().click();assert.equal(await buttons.first().getAttribute('aria-pressed'),'true');
+   assert.deepEqual(await tab.evaluate(k=>JSON.parse(localStorage.getItem(k)),key),['https://sunnah.com/bukhari']);
+   await tab.reload();assert.equal(await buttons.first().getAttribute('aria-pressed'),'true');
+   await tab.locator('#library-saved-only').check();assert.equal(await tab.locator('#library-catalog li:visible').count(),1);
+   await tab.locator('#library-query').fill('nonexistent-source-test');assert.equal(await tab.locator('#library-catalog li:visible').count(),0);
+   await tab.locator('#library-clear').click();assert.equal(await tab.locator('#library-catalog li:visible').count(),1);
+   tab.once('dialog',d=>d.accept());await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),null);
+   assert.equal(await tab.locator('#library-catalog li:visible').count(),total);
+   await tab.evaluate(k=>localStorage.setItem(k,'invalid JSON'),key);await tab.reload();assert(await buttons.first().isDisabled());
+   assert.equal(await tab.locator('#library-catalog li:visible').count(),total);
+   tab.once('dialog',d=>d.accept());await tab.locator('#library-reset').click();assert(!(await buttons.first().isDisabled()));
+   await tab.locator('#library-query').fill('البخاري');assert(await tab.locator('#library-catalog li:visible').count()>=1);
+   return {total,localOnly:true,recovery:true};
+  }finally{await ctx.close()}
+ });
+
+
+ await check(engine+' library toggles preserve retired catalogue records',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/library');
+   const key='islamglobal-library-saved-v1',retired='https://example.invalid/retired-source',current='https://sunnah.com/bukhari';
+   await tab.evaluate(({key,retired})=>localStorage.setItem(key,JSON.stringify([retired])),{key,retired});await tab.reload();
+   assert.match(await tab.locator('#library-saved-status').textContent(),/0 kaynak.*1 eski katalog kaydı/);
+   const button=tab.locator('#library-catalog li button').first();await button.click();
+   assert.deepEqual(await tab.evaluate(k=>JSON.parse(localStorage.getItem(k)),key),[retired,current]);
+   await tab.locator('#library-saved-only').check();assert.equal(await tab.locator('#library-catalog li:visible').count(),1);
+   await button.click();assert.deepEqual(await tab.evaluate(k=>JSON.parse(localStorage.getItem(k)),key),[retired]);
+   tab.once('dialog',d=>d.accept());await tab.locator('#library-reset').click();assert.equal(await tab.evaluate(k=>localStorage.getItem(k),key),null);
+   return {retiredRecordPreserved:true,explicitReset:true};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' library stale tab preserves sequential writes and rejects invalid storage',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const a=await ctx.newPage(),b=await ctx.newPage();
+   // Model a delayed storage notification without relying on cross-tab event timing.
+   await b.addInitScript(()=>window.addEventListener('storage',e=>e.stopImmediatePropagation(),true));
+   await go(a,'/library');await go(b,'/library');
+   const key='islamglobal-library-saved-v1',buttons=p=>p.locator('#library-catalog li button');
+   const links=await a.locator('#library-catalog li a[href]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')).filter(x=>x.startsWith('https://')).slice(0,2));
+   assert.equal(new Set(links).size,2);
+   await buttons(a).nth(0).click();
+   await buttons(b).nth(1).click();
+   assert.deepEqual(await b.evaluate(k=>JSON.parse(localStorage.getItem(k)).sort(),key),links.slice().sort());
+   await b.evaluate(()=>window.dispatchEvent(new Event('pageshow')));
+   assert.equal(await buttons(b).nth(0).getAttribute('aria-pressed'),'true');
+   await a.evaluate(k=>localStorage.setItem(k,'invalid JSON'),key);
+   await buttons(b).nth(1).click();
+   assert.equal(await b.evaluate(k=>localStorage.getItem(k),key),'invalid JSON');
+   assert(await buttons(b).nth(1).isDisabled());
+   for(const i of [0,1]){
+    assert.equal(await buttons(b).nth(i).getAttribute('aria-pressed'),'false');
+    assert.equal(await buttons(b).nth(i).textContent(),'Liste kullanılamıyor');
+   }
+   await b.evaluate(([k,url])=>{localStorage.setItem(k,JSON.stringify([url]));window.dispatchEvent(new Event('pageshow'))},[key,links[1]]);
+   assert.equal(await buttons(b).nth(0).getAttribute('aria-pressed'),'false');
+   assert.equal(await buttons(b).nth(1).getAttribute('aria-pressed'),'true');
+   assert(await buttons(b).nth(1).isEnabled());
+   return {sequentialWrites:true,corruptStoragePreserved:true,staleSelectionCleared:true,localOnly:true};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' self-contained English locale routes and research search',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/en');
+   const choices=tab.locator('.ig-language a[lang]');assert.equal(await choices.count(),33);
+   for(const a of await choices.all()){const lang=await a.getAttribute('lang');assert.equal(await a.getAttribute('href'),lang==='tr'?'/':lang==='en'?'/en':'/locale?lang='+lang);}
+   await go(tab,'/research');const q=tab.locator('#research-search'),rows=tab.locator('[data-research-item]');
+   assert(!(await q.isDisabled()));const n=await rows.count();assert(n>0);
+   assert.equal(await tab.locator('#research-count').textContent(),n+' / '+n+' konu veya kaynak kaydı');
+   await q.fill('tevhİd');assert(await tab.locator('[data-research-item]:visible').count()>0);
+   await q.fill('not-an-existing-research-record-123456');assert.equal(await tab.locator('[data-research-item]:visible').count(),0);
+   await q.fill('');assert.equal(await tab.locator('[data-research-item]:visible').count(),n);
+   const group=tab.locator('[data-research-group]').first(),heading=await group.locator('h2').textContent(),groupCount=await group.locator('[data-research-item]').count();
+   await q.fill(heading);assert.equal(await group.locator('[data-research-item]:visible').count(),groupCount);
+   await tab.locator('#research-clear').click();assert.equal(await tab.locator('[data-research-item]:visible').count(),n);assert.equal(await q.inputValue(),'');
+   return {localeChoices:33,researchRecords:n,localScript:true};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' Quran index thirty-three language routes',async()=>{for(const [lang,path,dir] of [['tr','/kuran','ltr'],['en','/kuran-en','ltr'],['es','/kuran-es','ltr'],['ar','/kuran-ar','rtl'],['fr','/kuran-fr','ltr'],['de','/kuran-de','ltr'],['pt','/kuran-pt','ltr'],['ru','/kuran-ru','ltr'],['zh-Hans','/kuran-zh-Hans','ltr'],['zh-Hant','/kuran-zh-Hant','ltr'],['hi','/kuran-hi','ltr'],['bn','/kuran-bn','ltr'],['ur','/kuran-ur','rtl'],['id','/kuran-id','ltr'],['ms','/kuran-ms','ltr'],['fil','/kuran-fil','ltr'],['ja','/kuran-ja','ltr'],['ko','/kuran-ko','ltr'],['it','/kuran-it','ltr'],['nl','/kuran-nl','ltr'],['pl','/kuran-pl','ltr'],['fa','/kuran-fa','rtl'],['sw','/kuran-sw','ltr'],['vi','/kuran-vi','ltr'],['th','/kuran-th','ltr'],['ta','/kuran-ta','ltr'],['te','/kuran-te','ltr'],['pa','/kuran-pa','ltr'],['ha','/kuran-ha','ltr'],['am','/kuran-am','ltr'],['so','/kuran-so','ltr'],['uz','/kuran-uz','ltr'],['uk','/kuran-uk','ltr']]){await go(page,path);assert.equal(await page.locator('html').getAttribute('lang'),lang);assert.equal(await page.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);assert.equal(await page.locator('[data-filter]').count(),114);assert.equal(await page.locator('.ig-language a[lang]').count(),33);await page.locator('.skip').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('main').evaluate(n=>document.activeElement===n),true);await page.locator('#filter').fill(({ar:'٢',fa:'۲',ur:'۲',hi:'२',bn:'২',pa:'੨',ta:'௨',te:'౨',th:'๒',ja:'２','zh-Hans':'２','zh-Hant':'２'})[lang]||'2');assert.equal(await page.locator('[data-filter]:visible').count(),1);assert.equal(await page.locator('[data-filter]:visible a').getAttribute('href'),'https://quran.com/2');assert.match(await page.locator('#filter-status').textContent(),/1 \/ 114/);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.locator('#filter').fill('');assert.equal(await page.locator('[data-filter]:visible').count(),114);}return {interfaceLocales:33,sourceLinks:114};});
+ await check(engine+' Quran reference and locale transfer',async()=>{await go(page,'/kuran-ar');await page.locator('#read-reference').fill('٢:٢٥٥');await page.locator('#read-reference').press('Enter');assert.equal(await page.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255');const es=await page.locator('.ig-language a[lang="es"]').getAttribute('href');assert.match(es,/#verse=2%3A255$/);await page.goto(es);assert.equal(await page.locator('#read-reference').inputValue(),'2:255');await page.locator('#read-reference').fill('114:7');await page.locator('#read-reference').press('Enter');assert.equal(await page.locator('#read-reference').getAttribute('aria-invalid'),'true');assert.equal(await page.locator('#read-source-link').isHidden(),true);return {preserved:'2:255',invalid:'114:7'}});
+ await check(engine+' transparent language routes and localized reading-plan labels',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/locale?lang=tr');await tab.waitForFunction(()=>!document.getElementById('locale-picker').disabled);
+   const plans=new Set(locales.map(v=>v.code));
+   for(const locale of locales){
+    await tab.locator('#locale-picker').selectOption(locale.code);
+    const target=plans.has(locale.code)?locale.code:'tr';
+    const link=tab.locator('#locale-plan');
+    assert.equal(await link.getAttribute('href'),target==='tr'?'/365-okuma':'/365-okuma-'+target);
+    assert.equal(await link.getAttribute('hreflang'),target);
+    assert.equal(await link.textContent(),locale.labels.plan+(target===locale.code?'':' · '+locale.labels.fallback));
+    for(const id of ['locale-home','locale-academy','locale-sources']){
+     const item=tab.locator('#'+id),lang=await item.getAttribute('hreflang');
+     assert.equal(lang,id==='locale-sources'||locale.code!=='en'?'tr':'en');
+     assert.equal(await item.textContent(),locale.labels[id.slice(7)]+(lang===locale.code?'':' · '+locale.labels.fallback));
+    }
+    assert.equal(await tab.locator('a.skip').textContent(),locale.labels.skip);
+   }
+   return {locales:locales.length,dedicatedReadingPlanLocales:plans.size,scope:'Draft interface strings; not lesson translation or scholarly approval'};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' locale RTL and 33 switches',async()=>{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.documentElement.lang==='ar'&&document.querySelector('#locale-picker')?.value==='ar');for(const locale of locales){await page.locator('#locale-picker').selectOption(locale.code);assert.equal(await page.locator('html').getAttribute('dir'),locale.direction);assert.equal(await page.locator('#locale-quran-title').textContent(),locale.labels.quran);assert.equal(await page.locator('#locale-scope').textContent(),locale.labels.scope);assert.equal(await page.locator('#locale-status').textContent(),locale.labels.review);assert.equal(await page.locator('#locale-scope').getAttribute('lang'),locale.code);const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);assert(!overflow,locale.code+' horizontal overflow')}return {languages:33,rtl:['ar','fa','ur']}});
+ await check(engine+' language directory opens correct Quran indexes',async()=>{
+  const cases=[['es','/kuran-es','ltr','2:255'],['ar','/kuran-ar','rtl','٢:٢٥٥'],['en','/kuran-en','ltr','2:255'],['tr','/kuran','ltr','2:255'],['fr','/kuran-fr','ltr','2:255'],['de','/kuran-de','ltr','2:255'],['pt','/kuran-pt','ltr','2:255'],['ru','/kuran-ru','ltr','2:255'],['zh-Hans','/kuran-zh-Hans','ltr','2:255'],['zh-Hant','/kuran-zh-Hant','ltr','2:255'],['hi','/kuran-hi','ltr','2:255'],['bn','/kuran-bn','ltr','2:255'],['ur','/kuran-ur','rtl','۲:۲۵۵'],['id','/kuran-id','ltr','2:255'],['ms','/kuran-ms','ltr','2:255'],['fil','/kuran-fil','ltr','2:255'],['ja','/kuran-ja','ltr','2:255'],['ko','/kuran-ko','ltr','2:255'],['it','/kuran-it','ltr','2:255'],['nl','/kuran-nl','ltr','2:255'],['pl','/kuran-pl','ltr','2:255'],['fa','/kuran-fa','rtl','۲:۲۵۵'],['sw','/kuran-sw','ltr','2:255'],['vi','/kuran-vi','ltr','2:255'],['th','/kuran-th','ltr','2:255'],['ta','/kuran-ta','ltr','2:255'],['te','/kuran-te','ltr','2:255'],['pa','/kuran-pa','ltr','2:255'],['ha','/kuran-ha','ltr','2:255'],['am','/kuran-am','ltr','2:255'],['so','/kuran-so','ltr','2:255'],['uz','/kuran-uz','ltr','2:255'],['uk','/kuran-uk','ltr','2:255']];
+  // Each locale journey starts as a first-time visitor. Keep go() strict:
+  // a cached 304 from a previous journey is not a new 2xx route check.
+  for(const [code,path,dir,input] of cases){
+   const journeyContext=await browser.newContext(contextOptions);
+   try {
+   const page=await journeyContext.newPage();
+   await go(page,'/languages');
+   const link=page.locator('main a[href="/locale?lang='+code+'"]').first();
+   if(await link.count()) await link.click();
+   else {
+    assert(['tr','en'].includes(code),'Missing directory link for '+code);
+    await go(page,'/locale?lang='+code);
+   }
+   await page.waitForFunction(lang=>document.documentElement.lang===lang&&!document.getElementById('locale-picker').disabled,code);
+   assert(await page.locator('#locale-quran-language').isHidden());
+   await page.locator('#locale-quran').click();
+   assert.equal(new URL(page.url()).pathname,path);
+   assert.equal(await page.locator('html').getAttribute('lang'),code);
+   assert.equal(await page.locator('html').getAttribute('dir')||'ltr',dir);
+   await page.locator('#read-reference').fill(input);
+   await page.locator('#read-reference').press('Enter');
+   assert.equal(await page.locator('#read-source-link').getAttribute('href'),'https://quran.com/2/255');
+   } finally { await journeyContext.close(); }
+  }
+  // All registered languages now have a dedicated index. Unknown locale still falls back to English.
+  await go(page,'/locale?lang=zz');
+  await page.waitForFunction(()=>document.documentElement.lang==='en'&&!document.getElementById('locale-picker').disabled);
+  assert.equal(await page.locator('#locale-quran').getAttribute('href'),'/kuran-en');
+  assert(await page.locator('#locale-quran-language').isHidden());
+  return {localizedJourneys:33,unknownLocaleFallback:'en'};
+ });
+ await check(engine+' locale unavailable fallback',async()=>{const pattern='**/locales/navigation.json';await page.route(pattern,r=>r.abort());try{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.getElementById('locale-status')?.textContent.includes('Reload to retry'));assert.equal(await page.locator('#locale-picker').inputValue(),'en');assert.equal(await page.locator('#locale-picker').isDisabled(),true);assert.equal(await page.locator('html').getAttribute('lang'),'en');assert.equal(await page.locator('#locale-quran-title').textContent(),'Quran');assert.equal(await page.locator('#locale-quran').getAttribute('href'),'/kuran');}finally{await page.unroute(pattern)}await page.reload();await page.waitForFunction(()=>document.documentElement.lang==='ar'&&!document.getElementById('locale-picker').disabled);return {failure:'English fallback',recovered:'Arabic navigation'}});
+
+ await check(engine+' thirty-two localized listening routes',async()=>{
+  for(const [code,dir,edition] of [['fr','ltr','french_rashid'],['pt','ltr','portuguese_nasr'],['fa','rtl','persian_ih'],['nl','ltr','dutch_center'],["vi","ltr","vietnamese_rwwad"],["so","ltr","somali_yacob"],["fil","ltr","tagalog_rwwad"],["ta","ltr","tamil_omar_brief"],["de","ltr","english_rwwad"],["ru","ltr","english_rwwad"],["id","ltr","english_rwwad"],["ms","ltr","english_rwwad"],["ur","rtl","english_rwwad"],["hi","ltr","english_rwwad"],["bn","ltr","english_rwwad"],["zh-Hans","ltr","english_rwwad"],["zh-Hant","ltr","english_rwwad"],["ja","ltr","english_rwwad"],["ko","ltr","english_rwwad"],["en","ltr","english_rwwad"],["es","ltr","english_rwwad"],["ar","rtl","english_rwwad"],["it","ltr","english_rwwad"],["pl","ltr","english_rwwad"],["uk","ltr","english_rwwad"],["sw","ltr","english_rwwad"],["th","ltr","english_rwwad"],["te","ltr","english_rwwad"],["pa","ltr","english_rwwad"],["ha","ltr","english_rwwad"],["am","ltr","english_rwwad"],["uz","ltr","english_rwwad"]]){
+   const audioContext=await browser.newContext(contextOptions);
+   try{
+    const tab=await audioContext.newPage();
+    await tab.route('https://d.quranenc.com/**',r=>r.abort());
+    await go(tab,'/locale?lang='+code);
+    await tab.waitForFunction(c=>document.documentElement.lang===c&&!document.getElementById('locale-picker').disabled,code);
+    assert.equal(await tab.locator('#locale-listen').getAttribute('href'),'/dinle-'+code);
+    await tab.locator('#locale-listen').click();
+    assert.equal(await tab.locator('html').getAttribute('lang'),code);
+    assert.equal(await tab.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);
+    assert.equal(await tab.locator('#edition').inputValue(),edition);
+    assert.equal(await tab.locator('#edition option').count(),11);
+    assert.equal(await tab.locator('.ig-language a[lang]').count(),33);
+    assert.equal(await tab.locator('meta[name="robots"]').getAttribute('content'),'noindex,follow');
+    await tab.locator('.skip').focus();
+    assert.equal(await tab.locator('.skip').evaluate(n=>document.activeElement===n),true,code+' skip link focus');
+    await tab.keyboard.press('Enter');
+    // Fragment navigation can complete after key dispatch. Require actual main focus,
+    // not a URL/hash alone; preserve the gate and identify the failing locale.
+    await tab.waitForFunction(()=>document.activeElement===document.querySelector('main'),null,{timeout:3000}).catch(e=>{throw new Error(code+' skip-to-main focus did not settle: '+e.message)});
+    assert.equal(await tab.locator('main').evaluate(n=>document.activeElement===n),true,code+' main focus');
+    await tab.locator('#ayah').fill('8');await tab.locator('#ayah').press('Tab');
+    const msg=tab.locator('#audio-msg');await tab.waitForFunction(()=>document.getElementById('audio-msg').textContent===document.getElementById('audio-msg').dataset.invalid);
+    assert.equal(await tab.locator('#audio').getAttribute('src'),null);
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   } finally {await audioContext.close()}
+  }
+  return {locales:32,media:'network blocked for deterministic UI validation; no playback claim'};
+ });
+
+ await check(engine+' English academy translated topic search',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const page=await ctx.newPage();await go(page,'/locale?lang=en');
+   await page.waitForFunction(()=>!document.getElementById('locale-picker').disabled);
+   assert.equal(await page.locator('#locale-academy').getAttribute('href'),'/akademi-en');
+   await page.locator('#locale-academy').click();
+   assert.equal(await page.locator('html').getAttribute('lang'),'en');
+   assert.equal(await page.locator('.area').count(),44);
+   assert.equal(await page.locator('.area ol li').count(),418);
+   await page.waitForFunction(()=>!document.getElementById('search').disabled&&typeof document.getElementById('search').oninput==='function');
+   await page.locator('#search').fill('inheritance');
+   const inheritance=page.locator('#a33 li').filter({hasText:'33.6 · Inheritance'});
+   await inheritance.waitFor({state:'visible'});
+   assert(await inheritance.isVisible());
+   assert(await page.locator('#a33').evaluate(n=>n.open));
+   assert(await page.locator('.area ol li:visible').count()<418);
+   assert((await page.locator('#results').textContent()).includes('topic headings shown.'));
+   await page.locator('#search').fill('zzzz-no-such-topic');await page.locator('#ig-no-results').waitFor({state:'visible'});assert.equal(await page.locator('.area:visible').count(),0);
+   await page.locator('#ig-clear-search').click();await page.locator('#ig-no-results').waitFor({state:'hidden'});assert.equal(await page.locator('.area').evaluateAll(nodes=>nodes.filter(n=>!n.hidden).length),44);
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await page.setViewportSize({width:mobile?(width===390?390:768):1440,height});
+   await go(page,'/akademi-en?q=inheritance&keep=1#a33');
+   assert.equal(await page.locator('#search').inputValue(),'inheritance');
+   await page.locator('#ig-clear-search').press('Enter');
+   assert.equal(new URL(page.url()).search,'?keep=1');
+   assert.equal(new URL(page.url()).hash,'#a33');
+   assert.equal(await page.evaluate(()=>document.activeElement.id),'search');
+   await page.reload({waitUntil:'domcontentloaded'});
+   assert.equal(await page.locator('#search').inputValue(),'');
+   await page.locator('#search').fill('local-only');
+   assert.equal(new URL(page.url()).search,'?keep=1');
+   await page.locator('#ig-clear-search').click();
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  }finally{await ctx.close()}
+  return {areas:44,topics:418,scope:'draft translated catalog'};
+ });
+
+ await check(engine+' localized reading plans share local progress',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/kuran-en');
+   await tab.locator('a[href="/365-okuma-en"]').first().click();
+   await tab.locator('input[data-day="1"]').check();
+   assert((await tab.locator('#progress').textContent()).includes('1 / 365 days marked'));
+   for(const [code,dir,word] of [['es','ltr','días marcados'],['ar','rtl','تم تحديد'],['fr','ltr','jours cochés'],['de','ltr','Tage markiert'],['pt','ltr','dias assinalados'],["ru","ltr","дней отмечено"],["zh-Hans","ltr","天已标记"],["zh-Hant","ltr","天已標記"],["hi","ltr","दिन चिह्नित"],["bn","ltr","দিন চিহ্নিত"],["ur","rtl","دن نشان زد"],["id","ltr","hari ditandai"],["ms","ltr","hari ditanda"],["fil","ltr","araw na minarkahan"],["ja","ltr","日分を記録済み"],["ko","ltr","일 기록됨"],["it","ltr","giorni contrassegnati"]]){
+    await go(tab,'/365-okuma-'+code);
+    assert.equal(await tab.locator('html').getAttribute('lang'),code);
+    assert.equal(await tab.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);
+    assert.equal(await tab.locator('input[data-day]').count(),365);
+    assert(await tab.locator('input[data-day="1"]').isChecked());
+    assert((await tab.locator('#progress').textContent()).includes(word));
+    await tab.locator('#reading-next').click();
+    assert(await tab.locator('.day').filter({has:tab.locator('input[data-day="2"]')}).evaluate(n=>document.activeElement===n));
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   }
+   return {languages:18,days:365,localProgress:true};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' reading progress sync across simultaneous language tabs',async()=>{
+   const ctx=await browser.newContext(contextOptions);
+   try{
+    const tr=await ctx.newPage(),en=await ctx.newPage();
+    await go(tr,'/365-okuma');await go(en,'/365-okuma-en');
+    const day=(page,n)=>page.locator('input[data-day="'+n+'"]');
+    const waitDay=(page,n,checked)=>page.waitForFunction(({n,checked})=>document.querySelector('input[data-day="'+n+'"]').checked===checked,{n,checked});
+    await day(tr,1).check();await waitDay(en,1,true);
+    await day(en,2).check();await waitDay(tr,2,true);
+    assert(await day(tr,1).isChecked());assert(await day(en,1).isChecked());
+    await day(tr,1).uncheck();await waitDay(en,1,false);
+    assert(await day(en,2).isChecked());
+    en.once('dialog',d=>d.accept());await en.locator('#reset').click();
+    await waitDay(tr,2,false);assert(!(await day(tr,1).isChecked()));
+    assert.equal(await tr.evaluate(()=>localStorage.getItem('islamglobal-quran365-v1')),null);
+    return {scope:'Same-origin tabs, sequential edits and reset; no cross-device sync'};
+   }finally{await ctx.close()}
+  });
+  await check(engine+' fourteen added reading languages preserve progress and exact links',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/365-okuma');
+   await tab.evaluate(()=>localStorage.setItem('islamglobal-quran365-v1','[1]'));
+   const extra=JSON.parse(fs.readFileSync('site/locales/reading-extra.json','utf8'));
+   const plan=JSON.parse(fs.readFileSync('site/365-okuma.json','utf8'));
+   const urls=plan.flatMap(d=>d.parts.map(p=>p.url));
+   for(const [code,values] of Object.entries(extra.locales)){
+    await go(tab,'/365-okuma-'+code);
+    assert.equal(await tab.locator('html').getAttribute('lang'),code);
+    assert.equal(await tab.locator('html').getAttribute('dir'),code==='fa'?'rtl':'ltr');
+    assert.equal(await tab.locator('input[data-day]').count(),365);
+    assert(await tab.locator('input[data-day="1"]').isChecked());
+    assert.equal(await tab.locator('#progress').textContent(),values[extra.keys.indexOf('progress')].replace('{n}','1'));
+    assert.deepEqual(await tab.locator('.day a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),urls);
+    await tab.locator('#reading-next').click();
+    assert(await tab.locator('.day').filter({has:tab.locator('input[data-day="2"]')}).evaluate(n=>document.activeElement===n));
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   }
+   return {languages:14,days:365,sourceLinks:urls.length,localProgress:true,review:'pending'};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' library search by source host',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{const tab=await ctx.newPage();await go(tab,'/library');const list=tab.locator('#library-catalog li');const expected=await list.evaluateAll(rows=>rows.filter(r=>{try{return new URL(r.querySelector('a[href]').getAttribute('href')).hostname==='sunnah.com'}catch{return false}}).length);assert(expected>0);await tab.locator('#library-query').fill('sunnah.com');assert.equal(await list.filter({visible:true}).count(),expected);await tab.locator('#library-clear').click();assert.equal(await list.filter({visible:true}).count(),await list.count());return {expected};}finally{await ctx.close()}
+ });
+
+ await check(engine+' library search Turkish Arabic and no-result recovery',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/library');
+   const list=tab.locator('#library-catalog li'),query=tab.locator('#library-query'),status=tab.locator('#library-count');
+   assert.equal(await list.count(),71);assert.equal(await list.filter({visible:true}).count(),71);
+   await query.fill('ibn kesir');assert.equal(await list.filter({visible:true}).count(),1);
+   assert.match(await list.filter({visible:true}).first().textContent(),/Tefsîrü/);
+   await query.fill('إحياء علوم الدين');assert.equal(await list.filter({visible:true}).count(),1);
+   await query.fill('no-record-123456789');assert.equal(await list.filter({visible:true}).count(),0);
+   assert.match(await status.textContent(),/0 \/ 71/);
+   await tab.locator('#library-clear').click();assert.equal(await list.filter({visible:true}).count(),71);
+   const institutions=tab.locator('#library-catalog li[data-source-kind="institutional-reference"]');
+   assert.equal(await institutions.count(),10);
+   assert.deepEqual(await institutions.locator('a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),["https://kurul.diyanet.gov.tr/","https://awqatsalah.diyanet.gov.tr/","https://namazvakitleri.diyanet.gov.tr/","https://dijital.diyanet.gov.tr/","https://ekutuphane.diyanet.gov.tr/","https://islamansiklopedisi.org.tr/","https://www.isam.org.tr/kutuphane/veri-tabanlari-hakkinda","https://www.isamveri.org/tanitim.php","https://kuran.diyanet.gov.tr/Kutuphane","https://kuran.diyanet.gov.tr/dijital"]);
+   await query.fill('awqatsalah.diyanet.gov.tr');assert.equal(await list.filter({visible:true}).count(),1);
+   assert.match(await list.filter({visible:true}).textContent(),/Entegrasyon etkin değil/);
+   await tab.locator('#library-clear').click();
+   assert.equal(await query.evaluate(n=>document.activeElement===n),true);
+   return {catalogueLinks:71,search:'Turkish and Arabic',review:'bibliography and external manuscript links only'};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' next unread actual scroll and focus',async()=>{
+  // A fresh context isolates this check from prior navigations and route interception.
+  // WebKit may expose a cached HTTP 304 on a repeated navigation; keep go() strict.
+  const readingContext=await browser.newContext(contextOptions);
+  try{const page=await readingContext.newPage();await go(page,'/365-okuma');await page.evaluate(()=>localStorage.setItem('islamglobal-quran365-v1',JSON.stringify(Array.from({length:30},(_,i)=>i+1))));await page.reload();await page.locator('#reading-next').click();const target=page.locator('.day').filter({has:page.locator('input[data-day="31"]')});await target.waitFor({state:'visible'});assert.equal(await target.evaluate(n=>document.activeElement===n),true);const bounds=await target.boundingBox();assert(bounds&&bounds.y>=0&&bounds.y<height,JSON.stringify(bounds));assert.match(await page.locator('#reading-target-status').textContent(),/31/);assert.equal(await page.locator('input[data-day="31"]').isChecked(),false);return {target:31,bounds};}finally{await readingContext.close()}
+ });
+ if(engine==='chromium-desktop'){
+ await check('locale keyboard and accessibility',async()=>{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.documentElement.lang==='ar'&&document.querySelector('#locale-picker')?.value==='ar');await page.locator('.skip').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('main').evaluate(n=>document.activeElement===n),true);await page.evaluate(axe.source);const result=await page.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));assert.equal(result.violations.length,0,JSON.stringify(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));return {passes:result.passes.length,incomplete:result.incomplete.length}});
+ await check('real QuranEnc audio playback and next ayah',async()=>{await go(page,'/dinle');await page.locator('#edition').selectOption('english_rwwad');await page.locator('#surah').fill('1');await page.locator('#ayah').fill('1');await page.locator('#play').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});const a=await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}));assert(a.src.endsWith('/english_rwwad/001001.mp3'));await page.waitForFunction(()=>Number(document.getElementById('audio-progress-evidence')?.dataset.currentTime)>0.25);await page.locator('#next').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentSrc.endsWith('/001002.mp3')&&a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});return {first:a,next:await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}))}});
+ }
+ await context.close();await browser.close();
+}
+console.log(JSON.stringify(report,null,2));fs.writeFileSync('browser-evidence.json',JSON.stringify(report,null,2)+'\n');if(report.some(x=>x.status==='FAIL'))process.exitCode=1;

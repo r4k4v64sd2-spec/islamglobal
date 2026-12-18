@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const d=JSON.parse(fs.readFileSync('portfolio/islamglobal-world-institution-audit.json','utf8'));
+const baseline=["AD","AE","AF","AG","AI","AL","AM","AO","AQ","AR","AS","AT","AU","AW","AX","AZ","BA","BB","BD","BE","BF","BG","BH","BI","BJ","BL","BM","BN","BO","BQ","BR","BS","BT","BV","BW","BY","BZ","CA","CC","CD","CF","CG","CH","CI","CK","CL","CM","CN","CO","CR","CU","CV","CW","CX","CY","CZ","DE","DJ","DK","DM","DO","DZ","EC","EE","EG","EH","ER","ES","ET","FI","FJ","FK","FM","FO","FR","GA","GB","GD","GE","GF","GG","GH","GI","GL","GM","GN","GP","GQ","GR","GS","GT","GU","GW","GY","HK","HM","HN","HR","HT","HU","ID","IE","IL","IM","IN","IO","IQ","IR","IS","IT","JE","JM","JO","JP","KE","KG","KH","KI","KM","KN","KP","KR","KW","KY","KZ","LA","LB","LC","LI","LK","LR","LS","LT","LU","LV","LY","MA","MC","MD","ME","MF","MG","MH","MK","ML","MM","MN","MO","MP","MQ","MR","MS","MT","MU","MV","MW","MX","MY","MZ","NA","NC","NE","NF","NG","NI","NL","NO","NP","NR","NU","NZ","OM","PA","PE","PF","PG","PH","PK","PL","PM","PN","PR","PS","PT","PW","PY","QA","RE","RO","RS","RU","RW","SA","SB","SC","SD","SE","SG","SH","SI","SJ","SK","SL","SM","SN","SO","SR","SS","ST","SV","SX","SY","SZ","TC","TD","TF","TG","TH","TJ","TK","TL","TM","TN","TO","TR","TT","TV","TW","TZ","UA","UG","UM","US","UY","UZ","VA","VC","VE","VG","VI","VN","VU","WF","WS","YE","YT","ZA","ZM","ZW"];
+const codes=d.rows.map(r=>r.code);
+assert.deepEqual([...codes].sort(),[...baseline,'XK'].sort());
+assert.equal(new Set(codes).size,250);
+assert.equal(d.rows.filter(r=>r.oic_member).length,57);
+assert.equal(d.audit_dimensions.length,12);
+for(const r of d.rows){assert.equal(r.code_type,r.code==='XK'?'non_iso_operational':'iso3166_1_alpha2');assert.ok(['pending','initial_reference'].includes(r.status));assert.equal(r.completed_dimensions.length,0);for(const s of r.sources){const u=new URL(s.url);assert.equal(u.protocol,'https:');assert.ok(!u.username&&!u.password);assert.equal(s.institutional_endorsement,'not_obtained');assert.equal(s.scholarly_approval,'not_obtained');assert.equal(s.reuse_rights,'unverified');}}
+console.log('World institution initial inventory coverage and no-false-approval invariants passed; no live/source completeness claim.');

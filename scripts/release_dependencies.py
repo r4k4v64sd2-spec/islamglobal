@@ -44,8 +44,11 @@ def audit(root):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--strict", action="store_true", help="also reject unresolved legacy dependencies")
+    p.add_argument("--root", type=Path, default=ROOT, help="audit an assembled static preview directory")
     args = p.parse_args()
-    report = audit(ROOT)
+    if not (args.root / "index.html").is_file():
+        p.error("--root must point to a static tree containing index.html")
+    report = audit(args.root)
     print(json.dumps(report, indent=2, ensure_ascii=False))
     if report["missing_local"] or (args.strict and report["legacy_dependencies"]):
         return 1

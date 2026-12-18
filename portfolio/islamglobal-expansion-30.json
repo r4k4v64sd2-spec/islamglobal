@@ -1,0 +1,823 @@
+{
+  "version": 1,
+  "source_review_date": "2026-12-15",
+  "baseline_commit": "e5f0eb53950cb15d31129387c8fb5a599d36aed5afd79c9f05b5886b8b542bc0",
+  "policy": "Existing queue subareas, no duplicate tasks, no publication or implementation certification.",
+  "sources": {
+    "T": {
+      "title": "Tanzil metin lisansı",
+      "url": "https://tanzil.net/docs/Text_License",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "Q": {
+      "title": "Quran.com — sûre örneği",
+      "url": "https://quran.com/114",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "E": {
+      "title": "QuranEnc API",
+      "url": "https://quranenc.com/en/home/api",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "C": {
+      "title": "Quranic Arabic Corpus",
+      "url": "https://corpus.quran.com/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "S": {
+      "title": "Sunnah.com",
+      "url": "https://sunnah.com/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "D": {
+      "title": "Dorar hadis araştırması",
+      "url": "https://dorar.net/hadith",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "A": {
+      "title": "Dorar API belgeleri",
+      "url": "https://dorar.net/index.php/api-services/hadith",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "O": {
+      "title": "OpenITI metin ve lisans belgeleri",
+      "url": "https://openiti.org/documentation/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "L": {
+      "title": "Kongre Kütüphanesi Arapça nadir eserler",
+      "url": "https://www.loc.gov/collections/arabic-language-rare-materials-collection/about-this-collection/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "M": {
+      "title": "Mali İslam yazmaları",
+      "url": "https://www.loc.gov/collections/islamic-manuscripts-from-mali/about-this-collection/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "V": {
+      "title": "TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "Y": {
+      "title": "TDV Yazma",
+      "url": "https://islamansiklopedisi.org.tr/yazma",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "Z": {
+      "title": "TDV Mızraklı İlmihal",
+      "url": "https://islamansiklopedisi.org.tr/mizrakli-ilmihal",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "J": {
+      "title": "İlahiyat Araştırmaları Dergisi",
+      "url": "https://dergipark.org.tr/tr/pub/ilahiyatarastirmalaridergisi",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "K": {
+      "title": "Diyanet Din İşleri Yüksek Kurulu",
+      "url": "https://kurul.diyanet.gov.tr/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "N": {
+      "title": "Diyanet dinî günler ve namaz vakitleri (İstanbul örneği)",
+      "url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9541/dini-gunler",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "F": {
+      "title": "Uluslararası İslam Fıkıh Akademisi kararları",
+      "url": "https://iifa-aifi.org/en/resolutions",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "H": {
+      "title": "Nusuk Hac",
+      "url": "https://www.nusuk.sa/en/hajj-journey/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "U": {
+      "title": "Nusuk Umre",
+      "url": "https://www.nusuk.sa/en/umrah/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "I": {
+      "title": "Hisnü’l-Müslim",
+      "url": "https://sunnah.com/hisn",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "B": {
+      "title": "Buhârî 6664",
+      "url": "https://sunnah.com/bukhari:6664",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "R": {
+      "title": "IOCDF İslam ve OKB",
+      "url": "https://iocdf.org/faith-ocd/living-with-ocd-religious-traditions/islam-and-ocd/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "G": {
+      "title": "NICE CG31",
+      "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "X": {
+      "title": "IslamHouse çok dilli kaynaklar",
+      "url": "https://islamhouse.com/tr/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "P": {
+      "title": "SeekersGuidance eğitim programları",
+      "url": "https://seekersguidance.org/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "W": {
+      "title": "Unicode CLDR",
+      "url": "https://cldr.unicode.org/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "SW": {
+      "title": "MDN PWA önbellek",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Caching",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "WC": {
+      "title": "W3C WCAG 2.2",
+      "url": "https://www.w3.org/TR/wcag/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    },
+    "DC": {
+      "title": "W3C DCAT 3",
+      "url": "https://www.w3.org/TR/vocab-dcat-3/",
+      "kind": "external_research_reference",
+      "redistribution_rights": null
+    }
+  },
+  "areas": [
+    {
+      "id": "IGX-01",
+      "title": "Tam Arapça mushaf ve ayet bazında arama",
+      "parent": "GW-011",
+      "area_tasks": [
+        "IG-05",
+        "IG-06"
+      ],
+      "route": "/kuran",
+      "sources": [
+        "T",
+        "Q"
+      ],
+      "baseline": "114 sûre fihristi; tam yerel mushaf yok.",
+      "acceptance": "Sabit metin sürümü, lisans, 6236 referans ve harf düzeyi uzman karşılaştırması.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-02",
+      "title": "Karşılaştırmalı meal ve tefsir",
+      "parent": "GW-011",
+      "area_tasks": [
+        "IG-05",
+        "IG-06"
+      ],
+      "route": "/originals",
+      "sources": [
+        "Q",
+        "E"
+      ],
+      "baseline": "Asıl metin seçkisi ve bağlantılar.",
+      "acceptance": "Edisyon, mütercim, ayet kapsamı, haklar ve ayrı yorum katmanları.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-03",
+      "title": "Kelime kökleri, sarf ve nahiv",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-11",
+        "IG-06"
+      ],
+      "route": "/akademi#a11",
+      "sources": [
+        "C"
+      ],
+      "baseline": "Müfredat başlıkları.",
+      "acceptance": "Kelime ID, kök, morfoloji, i‘rab ve Arapça uzman kontrolü.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-04",
+      "title": "Tecvid, kıraat ve hafızlık akademisi",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-07",
+        "IG-05"
+      ],
+      "route": "/dinle",
+      "sources": [
+        "Q",
+        "P"
+      ],
+      "baseline": "Dinleme ve başlıklar.",
+      "acceptance": "Kıraat/rivayet, öğretmen denetimi, ezber ve izinli ses.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-05",
+      "title": "Hadis külliyatı, tahriç ve sıhhat araştırması",
+      "parent": "GW-011",
+      "area_tasks": [
+        "IG-08",
+        "IG-09",
+        "IG-10"
+      ],
+      "route": "/library",
+      "sources": [
+        "S",
+        "D",
+        "A"
+      ],
+      "baseline": "Külliyat bağlantıları.",
+      "acceptance": "İsnad, lafız, edisyon, numara, sıhhat görüşü ve hak.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-06",
+      "title": "Sahâbe ve tâbiîn rivayetleri",
+      "parent": "GW-011",
+      "area_tasks": [
+        "IG-23",
+        "IG-09"
+      ],
+      "route": "/akademi#a23",
+      "sources": [
+        "S",
+        "V"
+      ],
+      "baseline": "Konu başlıkları.",
+      "acceptance": "Merfû/mevkuf/maktû ayrımı, isnad ve asıl kaynak.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-07",
+      "title": "Orijinal kitaplar ve tahkikli baskılar",
+      "parent": "GW-011",
+      "area_tasks": [
+        "IG-24",
+        "IG-06",
+        "IG-08",
+        "IG-12"
+      ],
+      "route": "/library",
+      "sources": [
+        "O",
+        "V"
+      ],
+      "baseline": "61 katalog kaydı; tam kitaplar değil.",
+      "acceptance": "Eser–edisyon–nüsha, tahkik, bütünlük ve tek tek yayın hakkı.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-08",
+      "title": "Tarihî el yazmaları ve nüsha karşılaştırma",
+      "parent": "GW-011",
+      "area_tasks": [
+        "IG-24",
+        "IG-25"
+      ],
+      "route": "/library",
+      "sources": [
+        "L",
+        "M",
+        "Y"
+      ],
+      "baseline": "Yazma referansları mevcut.",
+      "acceptance": "Kurum, demirbaş, varak, tarih, hak ve nüsha karşılaştırması.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-09",
+      "title": "İslam âlimlerinin biyografileri ve külliyatları",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-24",
+        "IG-23"
+      ],
+      "route": "/alimler.html",
+      "sources": [
+        "V",
+        "O"
+      ],
+      "baseline": "Biyografik rehber.",
+      "acceptance": "Kişi ve eser kimliği, kaynak, tarih farklılıkları.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-10",
+      "title": "Anonim, nadir ve unutulmuş eserler",
+      "parent": "GW-011",
+      "area_tasks": [
+        "IG-24",
+        "IG-25"
+      ],
+      "route": "/heritage.html",
+      "sources": [
+        "Z",
+        "L",
+        "Y"
+      ],
+      "baseline": "Nadir eser başlıkları.",
+      "acceptance": "Anonimlik, katalog, nüsha, tahkik ve hak kanıtı.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-11",
+      "title": "İslam ansiklopedisi ve kavram sözlüğü",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-11",
+        "IG-24",
+        "IG-40"
+      ],
+      "route": "/research",
+      "sources": [
+        "V",
+        "C"
+      ],
+      "baseline": "418 konu başlığı ve araştırma haritası.",
+      "acceptance": "Kalıcı kavram ID, eşanlamlar, özgün kaynaklı maddeler.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-12",
+      "title": "Akademik makaleler ve ilmî araştırmalar",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-24",
+        "IG-38",
+        "IG-40"
+      ],
+      "route": "/research",
+      "sources": [
+        "J",
+        "V"
+      ],
+      "baseline": "Araştırma haritası.",
+      "acceptance": "DOI/URL, yazar, yöntem, tarih, geri çekme, lisans.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-13",
+      "title": "Namaz vakitleri ve kıble bulucu",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-14"
+      ],
+      "route": "/akademi#a14",
+      "sources": [
+        "N",
+        "K"
+      ],
+      "baseline": "İbadet başlıkları; hesaplayıcı doğrulanmadı.",
+      "acceptance": "Şehir, konum rızası, saat dilimi, yöntem ve referans testleri.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-14",
+      "title": "Hicrî takvim ve Ramazan rehberi",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-15",
+        "IG-14"
+      ],
+      "route": "/akademi#a15",
+      "sources": [
+        "N",
+        "K"
+      ],
+      "baseline": "Ramazan başlıkları.",
+      "acceptance": "Hilal/hisap yöntemi, yerel fark, tarih ve belirsizlik.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-15",
+      "title": "Zekât, miras ve fıkhî hesaplama araçları",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-16",
+        "IG-32",
+        "IG-33"
+      ],
+      "route": "/akademi#a16",
+      "sources": [
+        "K",
+        "F"
+      ],
+      "baseline": "Müfredat; hesaplayıcı doğrulanmadı.",
+      "acceptance": "Mezhep, ülke hukuku, varsayımlar, yuvarlama ve uzman testleri.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-16",
+      "title": "Hac ve umre eğitim merkezi",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-17"
+      ],
+      "route": "/akademi#a17",
+      "sources": [
+        "H",
+        "U",
+        "K"
+      ],
+      "baseline": "Başlıklar.",
+      "acceptance": "Menâsik, mezhep farkı, sağlık, güncel süreçler; satış yok.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-17",
+      "title": "Kaynaklı dua, zikir ve Esmâ-i Hüsnâ",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-18",
+        "IG-04",
+        "IG-19"
+      ],
+      "route": "/akademi#a18",
+      "sources": [
+        "I",
+        "S",
+        "Q"
+      ],
+      "baseline": "Başlık ve seçkiler.",
+      "acceptance": "Her dua için metin, kaynak, sıhhat; sayılar delilli, isim listesi ihtilafı.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-18",
+      "title": "Vesvese, dinî OKB ve mânevî korunma",
+      "parent": "GW-004",
+      "area_tasks": [
+        "IG-19",
+        "IG-28",
+        "IG-29"
+      ],
+      "route": "/vesvese.html",
+      "sources": [
+        "R",
+        "G",
+        "B",
+        "K"
+      ],
+      "baseline": "Araştırma taslakları.",
+      "acceptance": "Dinî/klinik ayrı inceleme; güvence ritüeli, teşhis, garanti yok.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-19",
+      "title": "365 özgün Mârifetullah dersi",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "route": "/marifetullah",
+      "sources": [
+        "Q",
+        "S",
+        "P"
+      ],
+      "baseline": "30 başlangıç çalışması; 335 gün eksik.",
+      "acceptance": "365 özgün kaynaklı ders, amaç, test, ehil inceleme.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-20",
+      "title": "Yeni Müslümanlar için öğrenme programı",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-35",
+        "IG-03",
+        "IG-14"
+      ],
+      "route": "/akademi#a35",
+      "sources": [
+        "X",
+        "P"
+      ],
+      "baseline": "Müfredat başlığı.",
+      "acceptance": "Aşamalı öğrenme, uzman ve kullanıcı testi.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-21",
+      "title": "Çocuklar ve gençler için İslam akademisi",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-27",
+        "IG-31"
+      ],
+      "route": "/akademi#a27",
+      "sources": [
+        "P",
+        "X"
+      ],
+      "baseline": "Başlıklar.",
+      "acceptance": "Yaşa uygunluk, pedagojik inceleme, çocuk mahremiyeti.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-22",
+      "title": "Aile, evlilik ve çocuk eğitimi",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-26",
+        "IG-27"
+      ],
+      "route": "/akademi#a26",
+      "sources": [
+        "K",
+        "X"
+      ],
+      "baseline": "Başlıklar.",
+      "acceptance": "İlmî görüş, yerel hukuk, güvenlik; özel vaka verisi yok.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-23",
+      "title": "Mezhepler ve karşılaştırmalı fıkıh",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-12",
+        "IG-13",
+        "IG-44"
+      ],
+      "route": "/akademi#a13",
+      "sources": [
+        "F",
+        "K",
+        "V"
+      ],
+      "baseline": "Mezhep başlıkları.",
+      "acceptance": "Ekol, görüş, delil ve baskı; adil uzman incelemesi.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-24",
+      "title": "İslam tarihi ve medeniyeti",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-21",
+        "IG-22",
+        "IG-25"
+      ],
+      "route": "/akademi#a25",
+      "sources": [
+        "V",
+        "L",
+        "M"
+      ],
+      "baseline": "Tarih başlıkları.",
+      "acceptance": "Birincil belge, tarih ve yer belirsizliği, menkıbe ayrımı.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-25",
+      "title": "181 dilde gerçek içerik ve arayüz",
+      "parent": "GW-040",
+      "area_tasks": [],
+      "route": "/world-languages",
+      "sources": [
+        "W",
+        "E",
+        "X"
+      ],
+      "baseline": "181 hedef kayıt; 167 farklı ISO 639-3 kimliği; 33 giriş.",
+      "acceptance": "Dil kimliği, gerçek UI/içerik, lisans, uzman ve rota kanıtı.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-26",
+      "title": "PWA ve çevrimdışı kütüphane",
+      "parent": "GW-050",
+      "area_tasks": [],
+      "route": "/gelistirme",
+      "sources": [
+        "SW",
+        "O"
+      ],
+      "baseline": "Kurulum ve çevrimdışı kapsam doğrulanmadı.",
+      "acceptance": "Manifest, güvenli kapsam, izinli önbellek, offline/update/rollback testleri.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-27",
+      "title": "Engelliler için erişilebilir öğrenme",
+      "parent": "GW-040",
+      "area_tasks": [],
+      "route": "/gelistirme",
+      "sources": [
+        "WC"
+      ],
+      "baseline": "Erişilebilirlik çalışmaları; tam kabul yok.",
+      "acceptance": "WCAG 2.2 AA otomatik ve manuel, ekran okuyucu, klavye, altyazı.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-28",
+      "title": "Kaynak gösteren akıllı arama sistemi",
+      "parent": "GW-040",
+      "area_tasks": [
+        "IG-40"
+      ],
+      "route": "/research",
+      "sources": [
+        "C",
+        "A",
+        "E"
+      ],
+      "baseline": "Konu/kütüphane aramaları.",
+      "acceptance": "Unicode, sıfır sonuç, kaynak/edisyon; uydurma cevap yok.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-29",
+      "title": "İzinli API ve makinece okunabilir veri bankası",
+      "parent": "GW-041",
+      "area_tasks": [],
+      "route": "/discover",
+      "sources": [
+        "DC",
+        "E",
+        "A"
+      ],
+      "baseline": "Statik JSON ve kaynak dizini.",
+      "acceptance": "Sürüm, şema, DCAT, lisans, kota, özel veri ayrımı.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IGX-30",
+      "title": "Kaynak, lisans, hata ve güncellik denetimi",
+      "parent": "GW-004",
+      "area_tasks": [],
+      "route": "/kaynaklar",
+      "sources": [
+        "T",
+        "O",
+        "WC",
+        "DC"
+      ],
+      "baseline": "CI ve yayın politikası.",
+      "acceptance": "Kaynak, hak belgesi, inceleme, tarih, düzeltme; engelli kontrolü geçirme.",
+      "status": "source_navigation_prepared",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    }
+  ]
+}

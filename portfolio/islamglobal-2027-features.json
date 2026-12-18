@@ -1,0 +1,1869 @@
+{
+  "version": 1,
+  "created": "2026-12-15",
+  "purpose": "2027 planının mevcut 30 genişleme alanı ve ana iş kuyruğuna bağlı kabul alt maddeleri; ana görev sayısını değiştirmez.",
+  "centers": [
+    {
+      "id": 1,
+      "title": "Mârifetullah Merkezi"
+    },
+    {
+      "id": 2,
+      "title": "Kur’ân-ı Kerîm Merkezi"
+    },
+    {
+      "id": 3,
+      "title": "Hadis ve Sünnet Merkezi"
+    },
+    {
+      "id": 4,
+      "title": "Kur’ân Dinleti Merkezi"
+    },
+    {
+      "id": 5,
+      "title": "Manevi Destek ve Şifa Merkezi"
+    },
+    {
+      "id": 6,
+      "title": "İslam Akademisi"
+    },
+    {
+      "id": 7,
+      "title": "İslam İlimleri Ansiklopedisi"
+    },
+    {
+      "id": 8,
+      "title": "İlim Hazinesi"
+    },
+    {
+      "id": 9,
+      "title": "Yapay Zekâ İlim Asistanı"
+    },
+    {
+      "id": 10,
+      "title": "İbadet ve Günlük Hayat"
+    },
+    {
+      "id": 11,
+      "title": "Dünya Dilleri"
+    },
+    {
+      "id": 12,
+      "title": "Aile, Çocuk ve Yeni Müslüman"
+    },
+    {
+      "id": 13,
+      "title": "İslam Tarihi ve Görsel Eğitim"
+    },
+    {
+      "id": 14,
+      "title": "İlmî Güvenlik Merkezi"
+    },
+    {
+      "id": 15,
+      "title": "Engelsiz ve Evrensel ISLAMGLOBAL"
+    }
+  ],
+  "features": [
+    {
+      "id": "IG27-001",
+      "center": 1,
+      "title": "Allah'ı tanıma temel eğitim yolu",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Her ders için ayet/hadis/ilmî kaynak, açıklama, ihtilaf ve ehil inceleme. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-002",
+      "center": 1,
+      "title": "Tevhid ve iman akademisi",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Her ders için ayet/hadis/ilmî kaynak, açıklama, ihtilaf ve ehil inceleme. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-003",
+      "center": 1,
+      "title": "Esmâü’l-Hüsnâ delil ve anlam kütüphanesi",
+      "parent": "GW-010",
+      "expansion": "IGX-17",
+      "area_tasks": [
+        "IG-18",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Her ders için ayet/hadis/ilmî kaynak, açıklama, ihtilaf ve ehil inceleme. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-004",
+      "center": 1,
+      "title": "Allah sevgisi, havf ve recâ eğitimi",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Her ders için ayet/hadis/ilmî kaynak, açıklama, ihtilaf ve ehil inceleme. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-005",
+      "center": 1,
+      "title": "İhsan, ihlas ve kulluk dersleri",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Her ders için ayet/hadis/ilmî kaynak, açıklama, ihtilaf ve ehil inceleme. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-006",
+      "center": 1,
+      "title": "Yaratılış gayesi ve hayatın anlamı",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Her ders için ayet/hadis/ilmî kaynak, açıklama, ihtilaf ve ehil inceleme. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-007",
+      "center": 1,
+      "title": "Kaynaklı günlük tefekkür dersleri",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Her ders için ayet/hadis/ilmî kaynak, açıklama, ihtilaf ve ehil inceleme. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-008",
+      "center": 2,
+      "title": "Eksiksiz ve değişmez Arapça mushaf",
+      "parent": "GW-011",
+      "expansion": "IGX-01",
+      "area_tasks": [
+        "IG-05",
+        "IG-06"
+      ],
+      "acceptance": "Asıl metin değişmez; numara, edisyon, lisans ve test; meal ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-009",
+      "center": 2,
+      "title": "Çok dilli meal karşılaştırması",
+      "parent": "GW-011",
+      "expansion": "IGX-02",
+      "area_tasks": [
+        "IG-05",
+        "IG-06"
+      ],
+      "acceptance": "Asıl metin değişmez; numara, edisyon, lisans ve test; meal ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-010",
+      "center": 2,
+      "title": "Muteber tefsir karşılaştırması",
+      "parent": "GW-011",
+      "expansion": "IGX-02",
+      "area_tasks": [
+        "IG-05",
+        "IG-06"
+      ],
+      "acceptance": "Asıl metin değişmez; numara, edisyon, lisans ve test; meal ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-011",
+      "center": 2,
+      "title": "Kelime kökü ve gramer analizi",
+      "parent": "GW-010",
+      "expansion": "IGX-03",
+      "area_tasks": [
+        "IG-11",
+        "IG-06"
+      ],
+      "acceptance": "Asıl metin değişmez; numara, edisyon, lisans ve test; meal ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-012",
+      "center": 2,
+      "title": "Âyetle eş zamanlı sesli okuma",
+      "parent": "GW-010",
+      "expansion": "IGX-04",
+      "area_tasks": [
+        "IG-07",
+        "IG-05"
+      ],
+      "acceptance": "Asıl metin değişmez; numara, edisyon, lisans ve test; meal ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-013",
+      "center": 2,
+      "title": "Hafızlık ve kişisel tekrar planı",
+      "parent": "GW-010",
+      "expansion": "IGX-04",
+      "area_tasks": [
+        "IG-07",
+        "IG-05"
+      ],
+      "acceptance": "Asıl metin değişmez; numara, edisyon, lisans ve test; meal ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-014",
+      "center": 2,
+      "title": "Kaynaklı âyet ve konu bağlantıları",
+      "parent": "GW-011",
+      "expansion": "IGX-01",
+      "area_tasks": [
+        "IG-05",
+        "IG-06"
+      ],
+      "acceptance": "Asıl metin değişmez; numara, edisyon, lisans ve test; meal ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-015",
+      "center": 3,
+      "title": "Kütüb-i Sitte erişim merkezi",
+      "parent": "GW-011",
+      "expansion": "IGX-05",
+      "area_tasks": [
+        "IG-08",
+        "IG-09",
+        "IG-10"
+      ],
+      "acceptance": "Hadis metni, eser/numara, sıhhat ve rivayet türü doğrulanır. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-016",
+      "center": 3,
+      "title": "Hadis tahriç ve kaynak doğrulama",
+      "parent": "GW-011",
+      "expansion": "IGX-05",
+      "area_tasks": [
+        "IG-08",
+        "IG-09",
+        "IG-10"
+      ],
+      "acceptance": "Hadis metni, eser/numara, sıhhat ve rivayet türü doğrulanır. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-017",
+      "center": 3,
+      "title": "İsnat zinciri görselleştirme",
+      "parent": "GW-011",
+      "expansion": "IGX-05",
+      "area_tasks": [
+        "IG-08",
+        "IG-09",
+        "IG-10"
+      ],
+      "acceptance": "Hadis metni, eser/numara, sıhhat ve rivayet türü doğrulanır. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-018",
+      "center": 3,
+      "title": "Rivayet ve lafız farklılıkları",
+      "parent": "GW-011",
+      "expansion": "IGX-05",
+      "area_tasks": [
+        "IG-08",
+        "IG-09",
+        "IG-10"
+      ],
+      "acceptance": "Hadis metni, eser/numara, sıhhat ve rivayet türü doğrulanır. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-019",
+      "center": 3,
+      "title": "Hadis sıhhat derecelendirmesi",
+      "parent": "GW-011",
+      "expansion": "IGX-05",
+      "area_tasks": [
+        "IG-08",
+        "IG-09",
+        "IG-10"
+      ],
+      "acceptance": "Hadis metni, eser/numara, sıhhat ve rivayet türü doğrulanır. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-020",
+      "center": 3,
+      "title": "Muteber hadis şerhleri",
+      "parent": "GW-011",
+      "expansion": "IGX-05",
+      "area_tasks": [
+        "IG-08",
+        "IG-09",
+        "IG-10"
+      ],
+      "acceptance": "Hadis metni, eser/numara, sıhhat ve rivayet türü doğrulanır. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-021",
+      "center": 3,
+      "title": "Günlük sünnet öğrenme programı",
+      "parent": "GW-011",
+      "expansion": "IGX-06",
+      "area_tasks": [
+        "IG-23",
+        "IG-09"
+      ],
+      "acceptance": "Hadis metni, eser/numara, sıhhat ve rivayet türü doğrulanır. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-022",
+      "center": 4,
+      "title": "Farklı izinli hafız ve kâriler",
+      "parent": "GW-010",
+      "expansion": "IGX-04",
+      "area_tasks": [
+        "IG-07",
+        "IG-05"
+      ],
+      "acceptance": "İzinli ses; gerçek oynatma, erişilebilir kontroller, kullanıcı tercihi; yeniden dağıtım izni ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-023",
+      "center": 4,
+      "title": "Çok dilli sesli meal",
+      "parent": "GW-011",
+      "expansion": "IGX-02",
+      "area_tasks": [
+        "IG-05",
+        "IG-06"
+      ],
+      "acceptance": "İzinli ses; gerçek oynatma, erişilebilir kontroller, kullanıcı tercihi; yeniden dağıtım izni ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-024",
+      "center": 4,
+      "title": "Âyet bazında ses tekrarı",
+      "parent": "GW-010",
+      "expansion": "IGX-04",
+      "area_tasks": [
+        "IG-07",
+        "IG-05"
+      ],
+      "acceptance": "İzinli ses; gerçek oynatma, erişilebilir kontroller, kullanıcı tercihi; yeniden dağıtım izni ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-025",
+      "center": 4,
+      "title": "Uyku zamanlayıcılı dinleme",
+      "parent": "GW-010",
+      "expansion": "IGX-04",
+      "area_tasks": [
+        "IG-07",
+        "IG-05"
+      ],
+      "acceptance": "İzinli ses; gerçek oynatma, erişilebilir kontroller, kullanıcı tercihi; yeniden dağıtım izni ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-026",
+      "center": 4,
+      "title": "Düşük veri tüketimli ses modu",
+      "parent": "GW-050",
+      "expansion": "IGX-26",
+      "area_tasks": [],
+      "acceptance": "İzinli ses; gerçek oynatma, erişilebilir kontroller, kullanıcı tercihi; yeniden dağıtım izni ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-027",
+      "center": 4,
+      "title": "İzinli çevrimdışı ses paketleri",
+      "parent": "GW-050",
+      "expansion": "IGX-26",
+      "area_tasks": [],
+      "acceptance": "İzinli ses; gerçek oynatma, erişilebilir kontroller, kullanıcı tercihi; yeniden dağıtım izni ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-028",
+      "center": 4,
+      "title": "Kişisel dinleme listeleri",
+      "parent": "GW-010",
+      "expansion": "IGX-04",
+      "area_tasks": [
+        "IG-07",
+        "IG-05"
+      ],
+      "acceptance": "İzinli ses; gerçek oynatma, erişilebilir kontroller, kullanıcı tercihi; yeniden dağıtım izni ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-029",
+      "center": 5,
+      "title": "Kur’ân ve sünnet kaynaklı dualar",
+      "parent": "GW-010",
+      "expansion": "IGX-17",
+      "area_tasks": [
+        "IG-18",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Dinî kaynak ile klinik kanıt ayrı; şifa garantisi ve zorlayıcı tekrar yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-030",
+      "center": 5,
+      "title": "Sabah ve akşam zikirleri",
+      "parent": "GW-010",
+      "expansion": "IGX-17",
+      "area_tasks": [
+        "IG-18",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Dinî kaynak ile klinik kanıt ayrı; şifa garantisi ve zorlayıcı tekrar yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-031",
+      "center": 5,
+      "title": "Tevbe ve istiğfar eğitimi",
+      "parent": "GW-010",
+      "expansion": "IGX-17",
+      "area_tasks": [
+        "IG-18",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Dinî kaynak ile klinik kanıt ayrı; şifa garantisi ve zorlayıcı tekrar yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-032",
+      "center": 5,
+      "title": "Meşru rukye kaynakları",
+      "parent": "GW-004",
+      "expansion": "IGX-18",
+      "area_tasks": [
+        "IG-19",
+        "IG-28",
+        "IG-29"
+      ],
+      "acceptance": "Dinî kaynak ile klinik kanıt ayrı; şifa garantisi ve zorlayıcı tekrar yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-033",
+      "center": 5,
+      "title": "Sabır, şükür ve ümit rehberi",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Dinî kaynak ile klinik kanıt ayrı; şifa garantisi ve zorlayıcı tekrar yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-034",
+      "center": 5,
+      "title": "Yas, yalnızlık ve zor zaman desteği",
+      "parent": "GW-004",
+      "expansion": "IGX-18",
+      "area_tasks": [
+        "IG-19",
+        "IG-28",
+        "IG-29"
+      ],
+      "acceptance": "Dinî kaynak ile klinik kanıt ayrı; şifa garantisi ve zorlayıcı tekrar yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-035",
+      "center": 5,
+      "title": "Vesvese ve dinî OKB uzman kaynakları",
+      "parent": "GW-004",
+      "expansion": "IGX-18",
+      "area_tasks": [
+        "IG-19",
+        "IG-28",
+        "IG-29"
+      ],
+      "acceptance": "Dinî kaynak ile klinik kanıt ayrı; şifa garantisi ve zorlayıcı tekrar yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-036",
+      "center": 6,
+      "title": "365 günlük Mârifetullah müfredatı",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Özgün ders, öğrenme çıktısı ve gerçek test; iman derecesi puanlanmaz. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-037",
+      "center": 6,
+      "title": "Başlangıç, orta ve ileri eğitim",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Özgün ders, öğrenme çıktısı ve gerçek test; iman derecesi puanlanmaz. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-038",
+      "center": 6,
+      "title": "Aktif hatırlama bilgi testleri",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Özgün ders, öğrenme çıktısı ve gerçek test; iman derecesi puanlanmaz. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-039",
+      "center": 6,
+      "title": "Aralıklı tekrar sistemi",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Özgün ders, öğrenme çıktısı ve gerçek test; iman derecesi puanlanmaz. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-040",
+      "center": 6,
+      "title": "Kişisel öğrenme haritası",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Özgün ders, öğrenme çıktısı ve gerçek test; iman derecesi puanlanmaz. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-041",
+      "center": 6,
+      "title": "Öğretmen ve öğrenci materyalleri",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Özgün ders, öğrenme çıktısı ve gerçek test; iman derecesi puanlanmaz. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-042",
+      "center": 6,
+      "title": "Bilgi değerlendirmesi ve ders özeti",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Özgün ders, öğrenme çıktısı ve gerçek test; iman derecesi puanlanmaz. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-043",
+      "center": 7,
+      "title": "44 alanın kapsamlı geliştirilmesi",
+      "parent": "GW-010",
+      "expansion": "IGX-11",
+      "area_tasks": [
+        "IG-11",
+        "IG-24",
+        "IG-40"
+      ],
+      "acceptance": "Kalıcı konu kimliği, kaynak, açıklama ve mükerrerlik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-044",
+      "center": 7,
+      "title": "2.000 özgün ve kaynaklı konu",
+      "parent": "GW-010",
+      "expansion": "IGX-11",
+      "area_tasks": [
+        "IG-11",
+        "IG-24",
+        "IG-40"
+      ],
+      "acceptance": "Kalıcı konu kimliği, kaynak, açıklama ve mükerrerlik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-045",
+      "center": 7,
+      "title": "Mezhep görüşü karşılaştırması",
+      "parent": "GW-010",
+      "expansion": "IGX-23",
+      "area_tasks": [
+        "IG-12",
+        "IG-13",
+        "IG-44"
+      ],
+      "acceptance": "Kalıcı konu kimliği, kaynak, açıklama ve mükerrerlik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-046",
+      "center": 7,
+      "title": "İlmî terimler sözlüğü",
+      "parent": "GW-010",
+      "expansion": "IGX-11",
+      "area_tasks": [
+        "IG-11",
+        "IG-24",
+        "IG-40"
+      ],
+      "acceptance": "Kalıcı konu kimliği, kaynak, açıklama ve mükerrerlik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-047",
+      "center": 7,
+      "title": "Konular arası bilgi grafiği",
+      "parent": "GW-040",
+      "expansion": "IGX-28",
+      "area_tasks": [
+        "IG-40"
+      ],
+      "acceptance": "Kalıcı konu kimliği, kaynak, açıklama ve mükerrerlik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-048",
+      "center": 7,
+      "title": "Sağlık, bilim ve teknoloji araştırmaları",
+      "parent": "GW-010",
+      "expansion": "IGX-12",
+      "area_tasks": [
+        "IG-24",
+        "IG-38",
+        "IG-40"
+      ],
+      "acceptance": "Kalıcı konu kimliği, kaynak, açıklama ve mükerrerlik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-049",
+      "center": 7,
+      "title": "Çağdaş fıkıh ve hayat meseleleri",
+      "parent": "GW-010",
+      "expansion": "IGX-23",
+      "area_tasks": [
+        "IG-12",
+        "IG-13",
+        "IG-44"
+      ],
+      "acceptance": "Kalıcı konu kimliği, kaynak, açıklama ve mükerrerlik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-050",
+      "center": 8,
+      "title": "İzinli orijinal İslam kitapları",
+      "parent": "GW-011",
+      "expansion": "IGX-07",
+      "area_tasks": [
+        "IG-24",
+        "IG-06",
+        "IG-08",
+        "IG-12"
+      ],
+      "acceptance": "Künye, edisyon, telif; izinsiz tam metin yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-051",
+      "center": 8,
+      "title": "Muteber klasik eser katalogları",
+      "parent": "GW-011",
+      "expansion": "IGX-07",
+      "area_tasks": [
+        "IG-24",
+        "IG-06",
+        "IG-08",
+        "IG-12"
+      ],
+      "acceptance": "Künye, edisyon, telif; izinsiz tam metin yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-052",
+      "center": 8,
+      "title": "Risale-i Nur kaynak merkezi",
+      "parent": "GW-011",
+      "expansion": "IGX-07",
+      "area_tasks": [
+        "IG-24",
+        "IG-06",
+        "IG-08",
+        "IG-12"
+      ],
+      "acceptance": "Künye, edisyon, telif; izinsiz tam metin yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-053",
+      "center": 8,
+      "title": "İslam âlimlerinin eser haritaları",
+      "parent": "GW-010",
+      "expansion": "IGX-09",
+      "area_tasks": [
+        "IG-24",
+        "IG-23"
+      ],
+      "acceptance": "Künye, edisyon, telif; izinsiz tam metin yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-054",
+      "center": 8,
+      "title": "El yazmaları ve dijital arşivler",
+      "parent": "GW-011",
+      "expansion": "IGX-08",
+      "area_tasks": [
+        "IG-24",
+        "IG-25"
+      ],
+      "acceptance": "Künye, edisyon, telif; izinsiz tam metin yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-055",
+      "center": 8,
+      "title": "Kitap içi arama ve sayfa atıfları",
+      "parent": "GW-011",
+      "expansion": "IGX-07",
+      "area_tasks": [
+        "IG-24",
+        "IG-06",
+        "IG-08",
+        "IG-12"
+      ],
+      "acceptance": "Künye, edisyon, telif; izinsiz tam metin yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-056",
+      "center": 8,
+      "title": "İzinli sesli kitap kütüphanesi",
+      "parent": "GW-011",
+      "expansion": "IGX-07",
+      "area_tasks": [
+        "IG-24",
+        "IG-06",
+        "IG-08",
+        "IG-12"
+      ],
+      "acceptance": "Künye, edisyon, telif; izinsiz tam metin yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-057",
+      "center": 9,
+      "title": "İzinli kaynaklardan cevap veren asistan",
+      "parent": "GW-040",
+      "expansion": "IGX-28",
+      "area_tasks": [
+        "IG-40"
+      ],
+      "acceptance": "Kaynak lisansı, alıntı doğrulaması, belirsizlik, güvenli ret ve uzman yönlendirmesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-058",
+      "center": 9,
+      "title": "Âyet ve hadis referans denetleyicisi",
+      "parent": "GW-004",
+      "expansion": "IGX-30",
+      "area_tasks": [],
+      "acceptance": "Kaynak lisansı, alıntı doğrulaması, belirsizlik, güvenli ret ve uzman yönlendirmesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-059",
+      "center": 9,
+      "title": "Çok dilli anlamsal arama",
+      "parent": "GW-040",
+      "expansion": "IGX-28",
+      "area_tasks": [
+        "IG-40"
+      ],
+      "acceptance": "Kaynak lisansı, alıntı doğrulaması, belirsizlik, güvenli ret ve uzman yönlendirmesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-060",
+      "center": 9,
+      "title": "Dinî iddia ve yanlış alıntı denetimi",
+      "parent": "GW-004",
+      "expansion": "IGX-30",
+      "area_tasks": [],
+      "acceptance": "Kaynak lisansı, alıntı doğrulaması, belirsizlik, güvenli ret ve uzman yönlendirmesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-061",
+      "center": 9,
+      "title": "Kaynaklı sesli soru-cevap",
+      "parent": "GW-040",
+      "expansion": "IGX-28",
+      "area_tasks": [
+        "IG-40"
+      ],
+      "acceptance": "Kaynak lisansı, alıntı doğrulaması, belirsizlik, güvenli ret ve uzman yönlendirmesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-062",
+      "center": 9,
+      "title": "Cihaz üzerinde çalışan öğrenme asistanı",
+      "parent": "GW-040",
+      "expansion": "IGX-28",
+      "area_tasks": [
+        "IG-40"
+      ],
+      "acceptance": "Kaynak lisansı, alıntı doğrulaması, belirsizlik, güvenli ret ve uzman yönlendirmesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-063",
+      "center": 9,
+      "title": "Belirsizlik ve uzman yönlendirme mekanizması",
+      "parent": "GW-004",
+      "expansion": "IGX-30",
+      "area_tasks": [],
+      "acceptance": "Kaynak lisansı, alıntı doğrulaması, belirsizlik, güvenli ret ve uzman yönlendirmesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-064",
+      "center": 10,
+      "title": "Konum ve saat dilimine duyarlı namaz vakitleri",
+      "parent": "GW-010",
+      "expansion": "IGX-13",
+      "area_tasks": [
+        "IG-14"
+      ],
+      "acceptance": "Saat dilimi, mezhep, sınır durumları ve uzman doğrulaması; hatalı hesap engellenir. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-065",
+      "center": 10,
+      "title": "Gerçek kuzeye göre kıble",
+      "parent": "GW-010",
+      "expansion": "IGX-13",
+      "area_tasks": [
+        "IG-14"
+      ],
+      "acceptance": "Saat dilimi, mezhep, sınır durumları ve uzman doğrulaması; hatalı hesap engellenir. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-066",
+      "center": 10,
+      "title": "Hicrî takvim ve Ramazan merkezi",
+      "parent": "GW-010",
+      "expansion": "IGX-14",
+      "area_tasks": [
+        "IG-15",
+        "IG-14"
+      ],
+      "acceptance": "Saat dilimi, mezhep, sınır durumları ve uzman doğrulaması; hatalı hesap engellenir. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-067",
+      "center": 10,
+      "title": "Uzman doğrulamalı zekât eğitim aracı",
+      "parent": "GW-010",
+      "expansion": "IGX-15",
+      "area_tasks": [
+        "IG-16",
+        "IG-32",
+        "IG-33"
+      ],
+      "acceptance": "Saat dilimi, mezhep, sınır durumları ve uzman doğrulaması; hatalı hesap engellenir. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-068",
+      "center": 10,
+      "title": "Uzman doğrulamalı ferâiz eğitim aracı",
+      "parent": "GW-010",
+      "expansion": "IGX-15",
+      "area_tasks": [
+        "IG-16",
+        "IG-32",
+        "IG-33"
+      ],
+      "acceptance": "Saat dilimi, mezhep, sınır durumları ve uzman doğrulaması; hatalı hesap engellenir. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-069",
+      "center": 10,
+      "title": "Hac ve umre rehberi",
+      "parent": "GW-010",
+      "expansion": "IGX-16",
+      "area_tasks": [
+        "IG-17"
+      ],
+      "acceptance": "Saat dilimi, mezhep, sınır durumları ve uzman doğrulaması; hatalı hesap engellenir. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-070",
+      "center": 10,
+      "title": "Namaz, abdest ve ibadet eğitimleri",
+      "parent": "GW-010",
+      "expansion": "IGX-13",
+      "area_tasks": [
+        "IG-14"
+      ],
+      "acceptance": "Saat dilimi, mezhep, sınır durumları ve uzman doğrulaması; hatalı hesap engellenir. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-071",
+      "center": 11,
+      "title": "181 kayıtlık kanonik dil envanteri",
+      "parent": "GW-040",
+      "expansion": "IGX-25",
+      "area_tasks": [],
+      "acceptance": "Arayüz, içerik, ses, uzman ve üretim ayrı ölçülür. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-072",
+      "center": 11,
+      "title": "Mevcut 33 dil arayüzünün geliştirilmesi",
+      "parent": "GW-040",
+      "expansion": "IGX-25",
+      "area_tasks": [],
+      "acceptance": "Arayüz, içerik, ses, uzman ve üretim ayrı ölçülür. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-073",
+      "center": 11,
+      "title": "Düşük kaynaklı diller için çeviri programı",
+      "parent": "GW-040",
+      "expansion": "IGX-25",
+      "area_tasks": [],
+      "acceptance": "Arayüz, içerik, ses, uzman ve üretim ayrı ölçülür. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-074",
+      "center": 11,
+      "title": "İlmî çeviri sözlükleri",
+      "parent": "GW-040",
+      "expansion": "IGX-25",
+      "area_tasks": [],
+      "acceptance": "Arayüz, içerik, ses, uzman ve üretim ayrı ölçülür. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-075",
+      "center": 11,
+      "title": "İnsan çevirmen inceleme sistemi",
+      "parent": "GW-040",
+      "expansion": "IGX-25",
+      "area_tasks": [],
+      "acceptance": "Arayüz, içerik, ses, uzman ve üretim ayrı ölçülür. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-076",
+      "center": 11,
+      "title": "Çok dilli seslendirme ve altyazı",
+      "parent": "GW-040",
+      "expansion": "IGX-25",
+      "area_tasks": [],
+      "acceptance": "Arayüz, içerik, ses, uzman ve üretim ayrı ölçülür. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-077",
+      "center": 11,
+      "title": "Dil bazlı yayın ve kalite kayıtları",
+      "parent": "GW-040",
+      "expansion": "IGX-25",
+      "area_tasks": [],
+      "acceptance": "Arayüz, içerik, ses, uzman ve üretim ayrı ölçülür. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-078",
+      "center": 12,
+      "title": "Çocuklara yaşa uygun İslam eğitimi",
+      "parent": "GW-010",
+      "expansion": "IGX-21",
+      "area_tasks": [
+        "IG-27",
+        "IG-31"
+      ],
+      "acceptance": "Yaşa uygunluk, saygı, mahremiyet; baskı ve kişisel profil yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-079",
+      "center": 12,
+      "title": "Gençler için soru ve araştırma merkezi",
+      "parent": "GW-010",
+      "expansion": "IGX-21",
+      "area_tasks": [
+        "IG-27",
+        "IG-31"
+      ],
+      "acceptance": "Yaşa uygunluk, saygı, mahremiyet; baskı ve kişisel profil yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-080",
+      "center": 12,
+      "title": "Yeni Müslümanlara 30 günlük başlangıç yolu",
+      "parent": "GW-010",
+      "expansion": "IGX-20",
+      "area_tasks": [
+        "IG-35",
+        "IG-03",
+        "IG-14"
+      ],
+      "acceptance": "Yaşa uygunluk, saygı, mahremiyet; baskı ve kişisel profil yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-081",
+      "center": 12,
+      "title": "Aile ve evlilik eğitimi",
+      "parent": "GW-010",
+      "expansion": "IGX-22",
+      "area_tasks": [
+        "IG-26",
+        "IG-27"
+      ],
+      "acceptance": "Yaşa uygunluk, saygı, mahremiyet; baskı ve kişisel profil yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-082",
+      "center": 12,
+      "title": "Anne baba rehberleri",
+      "parent": "GW-010",
+      "expansion": "IGX-22",
+      "area_tasks": [
+        "IG-26",
+        "IG-27"
+      ],
+      "acceptance": "Yaşa uygunluk, saygı, mahremiyet; baskı ve kişisel profil yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-083",
+      "center": 12,
+      "title": "İslam hakkında bilgi edinmek isteyenlere giriş",
+      "parent": "GW-010",
+      "expansion": "IGX-20",
+      "area_tasks": [
+        "IG-35",
+        "IG-03",
+        "IG-14"
+      ],
+      "acceptance": "Yaşa uygunluk, saygı, mahremiyet; baskı ve kişisel profil yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-084",
+      "center": 12,
+      "title": "Güzel ahlak ve toplum sorumluluğu",
+      "parent": "GW-010",
+      "expansion": "IGX-19",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "acceptance": "Yaşa uygunluk, saygı, mahremiyet; baskı ve kişisel profil yok. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-085",
+      "center": 13,
+      "title": "Kaynaklı peygamberler tarihi",
+      "parent": "GW-010",
+      "expansion": "IGX-24",
+      "area_tasks": [
+        "IG-21",
+        "IG-22",
+        "IG-25"
+      ],
+      "acceptance": "Kaynak ve tarih belirsizliği açık; medya izni ve içerik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-086",
+      "center": 13,
+      "title": "Siyer zaman çizelgesi",
+      "parent": "GW-010",
+      "expansion": "IGX-24",
+      "area_tasks": [
+        "IG-21",
+        "IG-22",
+        "IG-25"
+      ],
+      "acceptance": "Kaynak ve tarih belirsizliği açık; medya izni ve içerik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-087",
+      "center": 13,
+      "title": "Sahâbe ve Ehl-i beyt kütüphanesi",
+      "parent": "GW-011",
+      "expansion": "IGX-06",
+      "area_tasks": [
+        "IG-23",
+        "IG-09"
+      ],
+      "acceptance": "Kaynak ve tarih belirsizliği açık; medya izni ve içerik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-088",
+      "center": 13,
+      "title": "İslam medeniyeti ve bilim tarihi",
+      "parent": "GW-010",
+      "expansion": "IGX-24",
+      "area_tasks": [
+        "IG-21",
+        "IG-22",
+        "IG-25"
+      ],
+      "acceptance": "Kaynak ve tarih belirsizliği açık; medya izni ve içerik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-089",
+      "center": 13,
+      "title": "Etkileşimli tarih haritaları",
+      "parent": "GW-010",
+      "expansion": "IGX-24",
+      "area_tasks": [
+        "IG-21",
+        "IG-22",
+        "IG-25"
+      ],
+      "acceptance": "Kaynak ve tarih belirsizliği açık; medya izni ve içerik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-090",
+      "center": 13,
+      "title": "İzinli Hayalhanem video merkezi",
+      "parent": "GW-011",
+      "expansion": "IGX-07",
+      "area_tasks": [
+        "IG-24",
+        "IG-06",
+        "IG-08",
+        "IG-12"
+      ],
+      "acceptance": "Kaynak ve tarih belirsizliği açık; medya izni ve içerik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-091",
+      "center": 13,
+      "title": "Eğitici üç boyutlu mimari ve hac modelleri",
+      "parent": "GW-010",
+      "expansion": "IGX-16",
+      "area_tasks": [
+        "IG-17"
+      ],
+      "acceptance": "Kaynak ve tarih belirsizliği açık; medya izni ve içerik incelemesi. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-092",
+      "center": 14,
+      "title": "Her içerikte kaynak kimliği",
+      "parent": "GW-004",
+      "expansion": "IGX-30",
+      "area_tasks": [],
+      "acceptance": "Gerçek kanıt, bağımsız inceleme, exact-head CI ve rollback; yayın kaydı ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-093",
+      "center": 14,
+      "title": "Âyet ve hadis metin bütünlüğü",
+      "parent": "GW-004",
+      "expansion": "IGX-30",
+      "area_tasks": [],
+      "acceptance": "Gerçek kanıt, bağımsız inceleme, exact-head CI ve rollback; yayın kaydı ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-094",
+      "center": 14,
+      "title": "Bağımsız ehil uzman incelemesi",
+      "parent": "GW-004",
+      "expansion": "IGX-30",
+      "area_tasks": [],
+      "acceptance": "Gerçek kanıt, bağımsız inceleme, exact-head CI ve rollback; yayın kaydı ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-095",
+      "center": 14,
+      "title": "İçerik lisans ve izin kayıtları",
+      "parent": "GW-004",
+      "expansion": "IGX-30",
+      "area_tasks": [],
+      "acceptance": "Gerçek kanıt, bağımsız inceleme, exact-head CI ve rollback; yayın kaydı ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-096",
+      "center": 14,
+      "title": "İlmî ihtilafların açık gösterilmesi",
+      "parent": "GW-004",
+      "expansion": "IGX-30",
+      "area_tasks": [],
+      "acceptance": "Gerçek kanıt, bağımsız inceleme, exact-head CI ve rollback; yayın kaydı ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-097",
+      "center": 14,
+      "title": "Hata bildirim ve düzeltme geçmişi",
+      "parent": "GW-004",
+      "expansion": "IGX-30",
+      "area_tasks": [],
+      "acceptance": "Gerçek kanıt, bağımsız inceleme, exact-head CI ve rollback; yayın kaydı ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-098",
+      "center": 14,
+      "title": "Üç aşamalı yayın kontrol sistemi",
+      "parent": "GW-004",
+      "expansion": "IGX-30",
+      "area_tasks": [],
+      "acceptance": "Gerçek kanıt, bağımsız inceleme, exact-head CI ve rollback; yayın kaydı ayrı. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-099",
+      "center": 15,
+      "title": "Görme engellilere ekran okuyucu desteği",
+      "parent": "GW-040",
+      "expansion": "IGX-27",
+      "area_tasks": [],
+      "acceptance": "Klavye, ekran okuyucu, düşük bant, gerçek cihaz ve mahremiyet testleri. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-100",
+      "center": 15,
+      "title": "İşitme engellilere altyazı ve işaret dili",
+      "parent": "GW-040",
+      "expansion": "IGX-27",
+      "area_tasks": [],
+      "acceptance": "Klavye, ekran okuyucu, düşük bant, gerçek cihaz ve mahremiyet testleri. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-101",
+      "center": 15,
+      "title": "Yaşlılara büyük yazı ve sade arayüz",
+      "parent": "GW-040",
+      "expansion": "IGX-27",
+      "area_tasks": [],
+      "acceptance": "Klavye, ekran okuyucu, düşük bant, gerçek cihaz ve mahremiyet testleri. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-102",
+      "center": 15,
+      "title": "Düşük internet hızına uygun site",
+      "parent": "GW-040",
+      "expansion": "IGX-27",
+      "area_tasks": [],
+      "acceptance": "Klavye, ekran okuyucu, düşük bant, gerçek cihaz ve mahremiyet testleri. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-103",
+      "center": 15,
+      "title": "Çevrimdışı eğitim kütüphanesi",
+      "parent": "GW-050",
+      "expansion": "IGX-26",
+      "area_tasks": [],
+      "acceptance": "Klavye, ekran okuyucu, düşük bant, gerçek cihaz ve mahremiyet testleri. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-104",
+      "center": 15,
+      "title": "Android, iOS ve PWA uyumluluğu",
+      "parent": "GW-050",
+      "expansion": "IGX-26",
+      "area_tasks": [],
+      "acceptance": "Klavye, ekran okuyucu, düşük bant, gerçek cihaz ve mahremiyet testleri. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    },
+    {
+      "id": "IG27-105",
+      "center": 15,
+      "title": "Mahremiyet odaklı erişim ve performans",
+      "parent": "GW-041",
+      "expansion": "IGX-29",
+      "area_tasks": [],
+      "acceptance": "Klavye, ekran okuyucu, düşük bant, gerçek cihaz ve mahremiyet testleri. Özellik için ölçülebilir uygulama ve regresyon kanıtı kaydedilir.",
+      "status": "planned_review",
+      "implementation_verified": null,
+      "expert_review": null,
+      "license_review": null,
+      "production_verified": null
+    }
+  ],
+  "media_exception": {
+    "id": "IG27-MEDIA-01",
+    "parent": "GW-011",
+    "title": "Elfabex Türkiye — isteğe bağlı dış YouTube yönlendirmesi",
+    "status": "review_candidate",
+    "channels": [
+      {
+        "name": "Elfabex | Kadim Zaman Sırları",
+        "url": "https://www.youtube.com/channel/UCBswj54kWtaTec4j7rqL5BQ"
+      },
+      {
+        "name": "Elfabex Sounds",
+        "url": "https://www.youtube.com/channel/UCrVP5ajXdOU-NuQbBpKJDsA"
+      }
+    ],
+    "checked_on": "2026-12-15",
+    "acceptance": "Yalnız ayrı dış bağlantı; otomatik oynatma, iframe, dosya kopyalama, reklam geliri, sponsor ve tıbbi/frekans tedavi iddiası yok. Müzik hakkındaki ilmî görüş ayrılığı ve harici reklamlar açık; kanal ilmî kaynak onayı değildir. Bağımsız içerik ve yayın incelemesi gerekli.",
+    "production_verified": null
+  }
+}
