@@ -225,7 +225,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,lessons:14,keyboard:true,theme:'dark',backToTopic:true};
   }finally{await ctx.close()}
  });
- await check(engine+' filter available topics and read all seven new chapters',async()=>{
+ await check(engine+' filter available topics and read all linked practice chapters',async()=>{
   const ctx=await browser.newContext({...contextOptions,colorScheme:'dark'});
   try{
    const tab=await ctx.newPage();
@@ -257,7 +257,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert.deepEqual(ids,detailed.filter(l=>l.url.startsWith(path+'#')).map(l=>l.url.split('#')[1]));
     count+=ids.length;await fits();
    }
-   assert(count>=65);
+   assert(count>=84);
    return {width,chapters:pages.length,articles:count,available:detailed.length,keyboard:true,arabic:true};
   }finally{await ctx.close()}
  });
@@ -287,8 +287,14 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert(await tab.locator('#matches a[href$="#gayb-bilgisi"]').isVisible());
    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    assert(!new URL(tab.url()).search&&!new URL(tab.url()).hash);
-   assert(!calls.some(u=>/2:201|IG-03|muslim|8a|2%3A201/i.test(u)));
-   await tab.route('**/ders-katalogu.json',r=>r.fulfill({json:{schema:1,sources:[{url:'data:,invalid'}],lessons:[{}]}}));
+   await input.fill('رَبَّنَا آتِنَا');
+   await tab.locator('#wide').check();
+   await tab.locator('#matches h2 '+target).waitFor({state:'visible',timeout:5000});
+   await input.fill('Yemâme sonrasında');
+   assert(await tab.locator('#matches a[href$="#mushaf-tarihi"]').isVisible());
+   assert(!calls.some(u=>/2:201|IG-03|muslim|8a|2%3A201|yemame|%D8%/i.test(u)));
+   assert.equal(calls.filter(u=>u.endsWith('/ders-metinleri.json')).length,1);
+   await tab.route('**/ders-katalogu.json',r=>r.fulfill({json:{schema:2,sources:[{url:'data:,invalid'}],lessons:[{}]}}));
    await tab.reload();
    await tab.getByText(/Dizin açılamadı/).waitFor({timeout:5000});
    assert.equal(await tab.locator('#matches a').count(),0);

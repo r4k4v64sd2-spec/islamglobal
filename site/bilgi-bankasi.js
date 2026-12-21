@@ -16,13 +16,13 @@
     const response=await fetch('/ders-katalogu.json',{credentials:'same-origin',referrerPolicy:'no-referrer'});
     if(!response.ok)throw Error();
     const {schema,sources,lessons}=await response.json();
-    if(schema!==1||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
+    if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
     const prepare=(r,i)=>{
       const url=new URL(r.url);
       if(url.protocol!=='https:'||url.username||url.password||!domains.has(url.host)||!r.label||!r.kind)throw Error();
-      return {...r,index:i,text:norm(r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
+      return {...r,index:i,text:norm(r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);
     for(const l of lessons){
@@ -31,13 +31,36 @@
       l.refs=l.refs.map(i=>{if(!Number.isInteger(i)||!refs[i])throw Error();refs[i].lessons.push(l);return refs[i]});
     }
     for(const type of [...new Set(refs.map(r=>r.kind))])kind.append(new Option(type,type));
-    const list=el('matches');
+    const list=el('matches'), wide=el('wide');
+    let full=null;
+    wide.onchange=async()=>{
+      if(wide.checked&&!full){
+        wide.disabled=true;
+        result.textContent='Ders metinleri açılıyor…';
+        try{
+          const r=await fetch('/ders-metinleri.json',{credentials:'same-origin',referrerPolicy:'no-referrer'});
+          if(!r.ok)throw Error();
+          const text=await r.json();
+          const next=new Map();
+          for(const l of lessons){
+            if(typeof text[l.id]!=='string'||!text[l.id].includes(l.question))throw Error();
+            next.set(l.id,norm(text[l.id]));
+          }
+          full=next;
+        }catch{
+          wide.checked=false;render();
+          result.textContent='Tam metin açılamadı. Başlık ve kaynak araması kullanılabilir.';
+          return;
+        }finally{wide.disabled=false}
+      }
+      render();
+    };
     let current=[],shown=0,reverse=false;
     function page(advance=false){
       const start=shown;
       for(const {record,related} of current.slice(shown,shown+12)){
         const card=document.createElement('article');
-        const info=make('div',reverse?record.kind:record.id);
+        const info=make('div',reverse?record.kind+' · '+record.id:record.id);
         info.className='label';
         const heading=document.createElement('h2');
         heading.append(node(record,reverse));
@@ -62,11 +85,12 @@
       const parts=norm(query.value).split(/\s+/).filter(Boolean);
       const ok=s=>parts.every(w=>w.match(/^\d+\/\d+$/)?s.split(/[^\d/]+/).some(t=>t.replace(/^\//,'')===w):s.includes(w));
       const allowed=r=>!kind.value||r.kind===kind.value;
+      const hay=r=>r.text+(wide.checked&&full&&full.has(r.id)?' '+full.get(r.id):'');
       current=[];
       for(const record of reverse?refs:lessons){
         if(reverse&&!allowed(record))continue;
         const related=reverse?record.lessons:record.refs.filter(allowed);
-        if(related.length&&(ok(record.text)||related.some(t=>ok(record.text+' '+t.text)))){
+        if(related.length&&(ok(hay(record))||related.some(t=>ok(hay(record)+' '+hay(t))))){
           current.push({record,related});
         }
       }
@@ -74,7 +98,7 @@
     }
     query.addEventListener('input',render);
     for(const filter of [kind,mode])filter.addEventListener('change',render);
-    el('reset').onclick=()=>{query.value='';kind.value='';mode.value='lessons';render();query.focus()};
+    el('reset').onclick=()=>{query.value='';kind.value='';mode.value='lessons';wide.checked=false;render();query.focus()};
     more.onclick=()=>page(true);
     render();el('controls').hidden=false;
   }catch{

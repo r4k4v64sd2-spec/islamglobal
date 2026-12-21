@@ -40,7 +40,8 @@ KINDS = {'quran.com': 'Ayet ve sûre', 'sunnah.com': 'Hadis',
          'www.deadseascrolls.org.il': 'Yazma eser', 'www.codexsinaiticus.org': 'Yazma eser'}
 
 
-def build():
+def build(records=None):
+    """Optionally expose exact lesson fragments for the private, restorable archive."""
     topics = inventory()
     areas = doc(SITE / 'curriculum.json')['areas']
     academy = read(SITE / 'akademi.html')
@@ -58,15 +59,32 @@ def build():
                 match = re.fullmatch(r'/(\d+)(?:[/:](\d+(?:-\d+)?))?', parts.path)
                 assert match, url
                 key = 'q:' + ':'.join(filter(None, match.groups()))
+            elif parts.netloc == 'sunnah.com':
+                assert re.fullmatch(r'/(bukhari|muslim):[0-9]+[a-z]?', parts.path), url
+                key = 'hadith:' + parts.path[1:]
+            elif kind == 'TDV':
+                key = 'tdv:' + parts.path[1:]
+            else:
+                key = {
+                    'www.deadseascrolls.org.il':'ms:dead-sea-scrolls:featured',
+                    'www.codexsinaiticus.org':'ms:codex-sinaiticus:overview',
+                    'kuran.diyanet.gov.tr':'diyanet:kuran-yolu:2:60',
+                    'namaz.diyanet.gov.tr':'diyanet:namaz-ilmihali:144',
+                    'dijital.diyanet.gov.tr':'diyanet:4218:147'
+                }[parts.netloc]
+                if key in index:
+                    assert sources[index[key]]['url'] == url, 'Assign a distinct locator'
             if key not in index:
                 index[key] = len(sources)
-                sources.append(dict(kind=kind, label=label, url=url))
+                sources.append(dict(id=key, kind=kind, label=label, url=url))
             elif parts.netloc == 'quran.com' and parts.query == 'translations=77':
                 # Same passage. Prefer a named surah and the explicitly selected Turkish translation.
                 sources[index[key]].update(label=label, url=url)
             if index[key] not in refs:
                 refs.append(index[key])
         assert refs, code
+        if records is not None:
+            records[code] = body
         lessons.append(dict(id=code, title=title, question=visible(question), url=path, refs=refs))
 
     for slug, title, body in re.findall(r'<article class="card" id="([^"]+)">.*?<h3>(.*?)</h3>(.*?)</article>', foundations, re.S):
@@ -109,23 +127,29 @@ def build():
             add(key, title, heading, url, article)
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 134
+    assert len(lessons) >= 153
     for field in ('id', 'url', 'question'):
         counts = Counter(row[field] for row in lessons)
         assert max(counts.values()) == 1, [key for key in counts if counts[key] > 1]
     for path in ('index.html', 'akademi.html'):
         assert 'href="/bilgi-bankasi.html"' in read(SITE / path)
-    return dict(schema=1, language='tr', review='pending', rights_review='pending',
+    return dict(schema=2, language='tr', review='pending', rights_review='pending',
                 production_ready=False, lessons=lessons, sources=sources)
 
 
 if __name__ == '__main__':
-    data = build()
+    records = {}
+    data = build(records)
+    text = {key: visible(re.sub(r'<nav\b.*?</nav>', '', body, flags=re.S)) for key, body in records.items()}
+    fulltext = json.dumps(text, ensure_ascii=False, separators=(',', ':')) + '\n'
+    search = SITE / 'ders-metinleri.json'
     contents = json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n'
     dest = SITE / 'ders-katalogu.json'
     if sys.argv[1:] == ['--check']:
+        assert read(search) == fulltext, 'Out-of-date search index'
         assert read(dest) == contents, 'Run python scripts/build_lesson_catalog.py and review the diff'
     elif len(sys.argv) == 1:
+        search.write_text(fulltext, encoding='utf-8')
         dest.write_text(contents, encoding='utf-8')
     else:
         raise SystemExit('Usage: build_lesson_catalog.py [--check]')

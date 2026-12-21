@@ -400,3 +400,4 @@ print('Matte/emerald visual tokens and static depth checked.')
 import subprocess
 import sys
 subprocess.run([sys.executable, str(site.parent/'scripts'/'build_lesson_catalog.py'), '--check'], check=True)
+subprocess.run([sys.executable, str(site.parent/'scripts'/'check_lesson_archive.py')], check=True)
