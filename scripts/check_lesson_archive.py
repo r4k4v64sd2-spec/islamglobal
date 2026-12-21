@@ -5,12 +5,13 @@ from hashlib import sha256
 from html import unescape
 from pathlib import Path
 import re
+import json
 import sqlite3
 from tempfile import TemporaryDirectory
-from build_lesson_catalog import SITE, build, doc, inventory
+from build_lesson_catalog import SITE, PORT, build, doc, inventory
 
 SCHEMA = """
-PRAGMA user_version=1;
+PRAGMA user_version=2;
 PRAGMA foreign_keys=ON;
 CREATE TABLE areas(id INTEGER PRIMARY KEY, title TEXT NOT NULL, subject_group TEXT NOT NULL);
 CREATE TABLE topics(id TEXT PRIMARY KEY, area INTEGER REFERENCES areas NOT NULL, ordinal INTEGER NOT NULL,
@@ -41,12 +42,58 @@ CREATE VIEW review_queue AS
   FROM lessons l WHERE NOT EXISTS (
     SELECT 1 FROM review_events e WHERE e.lesson=l.id AND e.revision=l.revision AND e.discipline='scholarship'
   );
+
+ CREATE TABLE plan (id TEXT PRIMARY KEY, kind TEXT NOT NULL, title TEXT NOT NULL, acceptance TEXT NOT NULL,
+    initial_state TEXT, record TEXT NOT NULL, accepted_evidence TEXT);
+ CREATE TABLE centers(id INTEGER PRIMARY KEY, title TEXT NOT NULL);
+ CREATE TABLE feature_center(feature TEXT PRIMARY KEY REFERENCES plan, center INTEGER NOT NULL REFERENCES centers);
+ CREATE TABLE plan_area(item TEXT REFERENCES plan NOT NULL, area INTEGER REFERENCES areas NOT NULL, PRIMARY KEY(item,area));
+ CREATE TABLE plan_link(item TEXT REFERENCES plan NOT NULL, prerequisite TEXT REFERENCES plan NOT NULL,
+    PRIMARY KEY(item,prerequisite), CHECK(item<>prerequisite));
+ CREATE TABLE languages(tag TEXT PRIMARY KEY, translation_evidence TEXT);
+ CREATE TABLE snapshot(name TEXT PRIMARY KEY,value TEXT NOT NULL);
+ CREATE VIEW coverage AS SELECT a.id,a.title,count(t.id) AS planned,count(l.id) AS drafted,count(t.id)-count(l.id) AS outline_only
+   FROM areas a JOIN topics t ON t.area=a.id LEFT JOIN lessons l ON l.topic=t.id GROUP BY a.id;
+ CREATE VIEW next_topics AS SELECT c.id,a.title AS subject,c.title AS topic FROM curriculum_status c JOIN areas a ON c.area=a.id
+   WHERE c.material='outline' ORDER BY c.area,c.ordinal;
+ CREATE VIEW linked_lessons AS SELECT p.id,p.title,t.id AS topic,l.id AS lesson,l.url
+    FROM plan p JOIN plan_area pa ON p.id=pa.item JOIN topics t ON pa.area=t.area LEFT JOIN lessons l ON l.topic=t.id;
+ CREATE VIEW pending_evidence AS SELECT id,kind,title,acceptance FROM plan WHERE accepted_evidence IS NULL;
+ CREATE VIEW pending_source_rights AS SELECT id,kind,url,label FROM sources WHERE rights_evidence IS NULL;
+ CREATE VIEW missing_translation_evidence AS SELECT tag FROM languages WHERE translation_evidence IS NULL;
+
 CREATE VIRTUAL TABLE search USING fts5(id UNINDEXED, title, question, body, tokenize='unicode61 remove_diacritics 2');
 """
 
 
 def digest(text):
     return sha256(text.encode('utf-8')).hexdigest()
+
+
+
+def add_plan(c):
+    """Attach the original scope without treating a plan row as an implementation."""
+    ops = doc(PORT / 'islamglobal-requirement-crosswalk.json')
+    feat = doc(PORT / 'islamglobal-2027-features.json')
+    ext = doc(PORT / 'islamglobal-expansion-30.json')
+    languages = doc(PORT / 'islamglobal-topic-locale-index.json')['locale_tags']
+    c.executemany('INSERT INTO centers VALUES (?,?)',[(x['id'],x['title']) for x in feat['centers']])
+    for kind,rows in [('ana',ops['operational']),('genişleme',ext['areas']),('özellik',feat['features']),('ek',ops['refinements'])]:
+        for row in rows:
+            key=row['id']
+            c.execute("INSERT INTO plan VALUES (?,?,?,?,?,?,NULL)",(key,kind,row.get('title',row.get('requirement')),row['acceptance'],row.get('status',row.get('acceptance_state')),json.dumps(row, ensure_ascii=False, sort_keys=True)))
+            if 'center' in row:c.execute('INSERT INTO feature_center VALUES (?,?)',(key,row['center']))
+            c.executemany("INSERT INTO plan_area VALUES (?,?)",[(key,int(a.split('-')[1])) for a in row.get('area_tasks',[])])
+            edges=row.get('operational',[])+row.get('features',[])+([row['expansion']] if 'expansion' in row else [])
+            c.executemany("INSERT INTO plan_link VALUES (?,?)",[(key,x) for x in edges])
+    c.executemany("INSERT INTO languages VALUES (?,NULL)", [(tag,) for tag in languages])
+    c.executemany("INSERT INTO snapshot VALUES (?,?)", [
+        ("project", "ISLAMGLOBAL"), ("production_ready", "false"), ("review", "private_draft"),
+        ("scope", "Ders arşivi ve plan kaydı. Üretim yedeği veya kabul belgesi değildir.")])
+    assert not c.execute("""WITH RECURSIVE reach(a,b) AS (
+       SELECT item,prerequisite FROM plan_link UNION
+       SELECT a,prerequisite FROM reach JOIN plan_link ON b=item)
+       SELECT a FROM reach WHERE a=b""").fetchall()
 
 
 def fill(db):
@@ -61,6 +108,7 @@ def fill(db):
     rows = inventory()
     db.executemany('INSERT INTO topics VALUES (?,?,?,?)',
                    [(x['id'], x['area_id'], int(x['id'].split('-T')[1]), x['title']) for x in rows])
+    add_plan(db)
     files = {'curriculum.json', 'ders-katalogu.json', 'ders-metinleri.json', 'ders-okuma.css',
              'academy.js', 'academy.css', 'bilgi-bankasi.js', 'bilgi-bankasi.html'}
     revisions = {}
@@ -99,6 +147,11 @@ def verify(db, book, directory):
     count = lambda table: db.execute('SELECT COUNT(*) FROM '+table).fetchone()[0]
     assert count('topics') == count('curriculum_status') == len(inventory())
     assert count('lessons') == len(book['lessons']) == count('review_queue')
+    assert count('plan') == count('pending_evidence') >= 246
+    assert count('feature_center') >= 105
+    assert count('languages') == count('missing_translation_evidence') >= 181
+    assert db.execute("SELECT SUM(planned) FROM coverage").fetchone()[0] == count('topics')
+    assert db.execute("SELECT SUM(drafted) FROM coverage").fetchone()[0] + count('next_topics') == count('topics')
     assert count('sources') == len(book['sources'])
     assert count('citations') == count('source_impact') == sum(len(x['refs']) for x in book['lessons'])
     assert not db.execute('SELECT id FROM sources EXCEPT SELECT source FROM citations').fetchall()

@@ -290,6 +290,14 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await input.fill('رَبَّنَا آتِنَا');
    await tab.locator('#wide').check();
    await tab.locator('#matches h2 '+target).waitFor({state:'visible',timeout:5000});
+   await tab.locator('#view').selectOption('sources');
+   for(const ref of ['2:201','Bakara 201','q:2:201']){
+    await input.fill(ref);
+    assert.deepEqual(await tab.locator('#matches h2 a').evaluateAll(a=>a.map(n=>n.href)),['https://quran.com/2:201?translations=77']);
+   }
+   await input.fill('Müslim 8a');
+   assert.deepEqual(await tab.locator('#matches h2 a').evaluateAll(a=>a.map(n=>n.href)),['https://sunnah.com/muslim:8a']);
+   await tab.locator('#view').selectOption('lessons');
    await input.fill('Yemâme sonrasında');
    assert(await tab.locator('#matches a[href$="#mushaf-tarihi"]').isVisible());
    assert(!calls.some(u=>/2:201|IG-03|muslim|8a|2%3A201|yemame|%D8%/i.test(u)));

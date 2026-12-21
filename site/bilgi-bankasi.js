@@ -82,15 +82,26 @@
     }
     function render(){
       reverse=mode.value==='sources';
-      const parts=norm(query.value).split(/\s+/).filter(Boolean);
+      const term=norm(query.value);
+      const parts=term.split(/\s+/).filter(Boolean);
+      // A precise citation selects that source, never a neighbouring citation in the same lesson.
+      const verse=term.match(/^(?:q:)?(\d+)\/(\d+(?:-\d+)?)$/);
+      const report=term.match(/^(?:hadith:|sahih-i\s+)?(buhari|bukhari|muslim)[:\s]+(\d+[a-z]?)$/);
+      const named=term.match(/^([a-z ]+)\s+(\d+)$/);
+      const namedVerse=named&&refs.find(r=>r.id.startsWith('q:')&&
+        norm(r.label).replace(/\s+\d+\//,' ')===term);
+      const direct=refs.find(r=>norm(r.id)===term);
+      const exact=verse?'q:'+verse[1]+':'+verse[2]:report?
+        'hadith:'+(report[1]==='muslim'?'muslim':'bukhari')+':'+report[2]:
+        (direct||namedVerse)?.id;
       const ok=s=>parts.every(w=>w.match(/^\d+\/\d+$/)?s.split(/[^\d/]+/).some(t=>t.replace(/^\//,'')===w):s.includes(w));
-      const allowed=r=>!kind.value||r.kind===kind.value;
+      const allowed=r=>(!kind.value||r.kind===kind.value)&&(!exact||r.id===exact);
       const hay=r=>r.text+(wide.checked&&full&&full.has(r.id)?' '+full.get(r.id):'');
       current=[];
       for(const record of reverse?refs:lessons){
         if(reverse&&!allowed(record))continue;
         const related=reverse?record.lessons:record.refs.filter(allowed);
-        if(related.length&&(ok(hay(record))||related.some(t=>ok(hay(record)+' '+hay(t))))){
+        if(related.length&&(exact||ok(hay(record))||related.some(t=>ok(hay(record)+' '+hay(t))))){
           current.push({record,related});
         }
       }
