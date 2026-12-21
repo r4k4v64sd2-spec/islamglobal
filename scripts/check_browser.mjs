@@ -346,6 +346,11 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.match(await answer.locator('p').innerText(),/Doğru/);
    await tab.locator('#izhar .practice-question summary').click();
    assert(await tab.locator('#izhar .practice-question details p').isVisible());
+   const sheet=tab.locator('#hocayla-uygulama .ig-field');
+   await sheet.locator('summary').click();
+   const box=sheet.getByRole('checkbox').first();
+   await box.focus();await tab.keyboard.press('Space');assert(await box.isChecked());
+   await tab.keyboard.press('Space');assert(!await box.isChecked());
    await fit();await ctx.setOffline(false);
    await tab.locator('#hocayla-uygulama .next').click();
    await tab.locator('.ig-map summary').click();
@@ -358,7 +363,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('#rivayet-farklari .next').click();
    assert.equal(await tab.locator('#salavat [lang=ar]').count(),1);
    await fit();assert.deepEqual(offsite,[]);
-   return {width,scriptless:true,offlineAnswer:true,comparisons:8,automaticExternalRequests:offsite.length};
+   return {width,scriptless:true,offlineAnswer:true,offlineCheckbox:true,comparisons:8,automaticExternalRequests:offsite.length};
   }finally{await ctx.close()}
  });
  await check(engine+' distinguish hadith collections, grading and Arabic digits in full-text mode',async()=>{
@@ -409,17 +414,20 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('#search').fill('tahric');
    assert(await tab.locator('#a9 .sublesson[href$="#tahric"]').isVisible());
    await tab.locator('#ig-clear-search').click();
-   let total=0,choices=0;
+   let total=0,choices=0,steps=0;
    for(const url of urls){
     await go(tab,url);
     const ids=await tab.locator('article').evaluateAll(items=>items.map(x=>x.id));
     assert.deepEqual(await tab.locator('.ig-chapter-nav a').evaluateAll(a=>a.map(x=>x.hash.slice(1))),ids);
     await tab.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+    const boxes=tab.locator('.ig-field label input[type=checkbox]:visible');
+    assert.equal(await tab.locator('.ig-field legend').count(),1);
+    steps+=await boxes.count();
     total+=ids.length;choices+=await tab.locator('.ig-option p:visible').count();
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),url);
    }
-   assert.equal(total,35);assert.equal(choices,11);
-   return {width,total,choices};
+   assert.equal(total,35);assert.equal(choices,11);assert.equal(steps,14);
+   return {width,total,choices,steps};
   }finally{await ctx.close()}
  });
  if(engine==='chromium-desktop'){
