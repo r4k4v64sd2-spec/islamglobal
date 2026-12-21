@@ -154,3 +154,16 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
  .ig-series nav a small{grid-column:2;grid-row:1;font-size:.8rem;justify-self:end}
  .ig-series nav{grid-auto-rows:1fr}
 }
+
+.ig-path{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--accent,var(--muted));padding:.8rem 1rem 1rem;margin:.1rem 0 1.2rem;border-radius:1rem;color:var(--ink);overflow-wrap:anywhere}
+.ig-path>div,.ig-path nav a{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.ig-path strong{font:600 1.34rem/1.3 Georgia,serif}
+.ig-path a{color:inherit;min-height:44px;text-underline-offset:.25rem}
+.ig-path>div a{display:inline-flex;align-items:center;font-weight:600;font-size:.91rem}
+.ig-path nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;padding:0;margin:0}
+.ig-path nav a{padding:.75rem .15rem .3rem;border-block-start:1px solid var(--line);text-decoration:none;line-height:1.4}
+.ig-path nav a:hover b{text-decoration:underline}
+.ig-path a:focus-visible{outline:3px solid currentColor;outline-offset:2px;border-radius:.3rem}
+.ig-path nav span{color:var(--muted);font-size:.9rem}
+.ig-academy #main:has(#search:not(:placeholder-shown)) .ig-path,.ig-academy #main:has(#only-lessons:checked) .ig-path{display:none}
+@media(max-width:680px){.ig-path nav{grid-template-columns:minmax(0,1fr);gap:0}.ig-path nav a{padding-block:.7rem}.ig-path{padding:.6rem .85rem .5rem}}

@@ -25,6 +25,9 @@ CREATE TABLE hadith_index(source TEXT PRIMARY KEY REFERENCES sources, collection
                           locator TEXT NOT NULL, concordance TEXT, UNIQUE(collection,locator));
 CREATE TABLE source_grading(source TEXT REFERENCES hadith_index NOT NULL,
                             authority TEXT NOT NULL, note TEXT NOT NULL, PRIMARY KEY(source,authority));
+CREATE TABLE terms(lesson TEXT PRIMARY KEY REFERENCES lessons, arabic TEXT NOT NULL UNIQUE, turkish TEXT NOT NULL);
+CREATE TABLE tafsir_index(source TEXT PRIMARY KEY REFERENCES sources, verse TEXT NOT NULL REFERENCES sources, edition TEXT NOT NULL);
+CREATE VIEW glossary AS SELECT t.arabic,t.turkish,l.title,l.id,l.url FROM terms t JOIN lessons l ON l.id=t.lesson;
 CREATE TABLE citations(lesson TEXT REFERENCES lessons NOT NULL, source TEXT REFERENCES sources NOT NULL,
                        ordinal INTEGER NOT NULL, PRIMARY KEY(lesson,source), UNIQUE(lesson,ordinal));
 CREATE TABLE original_links(lesson TEXT REFERENCES lessons NOT NULL, ordinal INTEGER NOT NULL,
@@ -140,6 +143,10 @@ def fill(db):
                        (key,collection,locator,record.get('concordance')))
             db.executemany('INSERT INTO source_grading VALUES (?,?,?)',
                            [(key,person,note) for person,note in record.get('assessments',[])])
+    for key in revisions:
+        if key.startswith('tafsir:16:'):
+            db.execute('INSERT INTO tafsir_index VALUES (?,?,?)',
+                       (key, 'q:'+key.removeprefix('tafsir:16:'), 'ar-muyassar'))
     for item in book['lessons']:
         key = item['id']
         topic = key if '-T' in key else None
@@ -150,6 +157,8 @@ def fill(db):
         rev = digest('\n'.join([key, item['title'], item['url'], raw[key]] + [revisions[k] for k in sources]))
         db.execute('INSERT INTO lessons VALUES (?,?,?,?,?,?,?,?,?)',
                    (key, topic, area, item['title'], item['question'], item['url'], 'tr', texts[key], rev))
+        if 'term' in item:
+            db.execute('INSERT INTO terms VALUES (?,?,?)', (key,item['term']['ar'],item['term']['tr']))
         db.execute('INSERT INTO search VALUES (?,?,?,?)', (key, item['title'], item['question'], texts[key]))
         db.executemany('INSERT INTO citations VALUES (?,?,?)', [(key,x,n) for n,x in enumerate(sources,1)])
         links = re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', raw[key])
@@ -173,6 +182,10 @@ def verify(db, book, directory):
     assert count('languages') == count('missing_translation_evidence') >= 181
     assert db.execute("SELECT SUM(planned) FROM coverage").fetchone()[0] == count('topics')
     assert db.execute("SELECT SUM(drafted) FROM coverage").fetchone()[0] + count('next_topics') == count('topics')
+    assert count('terms') == count('glossary') == sum('term' in x for x in book['lessons']) >= 26
+    assert count('tafsir_index') >= 3
+    assert all(ar in body and tr in body for ar,tr,body in db.execute(
+        'SELECT t.arabic,t.turkish,l.body FROM terms t JOIN lessons l ON l.id=t.lesson'))
     assert count('sources') == len(book['sources'])
     assert db.execute("SELECT COUNT(DISTINCT collection) FROM hadith_index").fetchone()[0] >= 8
     assert db.execute("SELECT COUNT(*) FROM hadith_index WHERE concordance='Niyet hadisi'").fetchone() == (8,)

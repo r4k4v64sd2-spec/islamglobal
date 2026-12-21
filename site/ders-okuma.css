@@ -116,3 +116,19 @@ footer{margin-block:1.7rem 4rem}
 .ig-field input{width:1.25rem;height:1.25rem;margin:.12rem 0 0;accent-color:var(--green)}
 .ig-field input:focus-visible{outline:3px solid var(--green)}
 .ig-field p{color:var(--mute);font-size:.9rem}
+
+.ig-term{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1.1rem;padding:.8rem 1.05rem;border-radius:.8rem;background:var(--wheat);color:var(--gold);margin-block:1rem;line-height:1.45}
+.ig-term span{flex:1 1 12rem;font-weight:620}
+.ig-term bdi,.ig-gloss bdi,.ig-case bdi,.ig-option bdi,article p bdi{font-family:"Noto Naskh Arabic","Geeza Pro",serif;letter-spacing:0;line-height:1.95;font-size:1.3em}
+.ig-term bdi{font-size:1.85rem}
+.ig-case{margin-block:1.45rem;border-inline-start:3px solid var(--mark);padding-inline-start:1rem}
+.ig-case h3{font-size:.95rem;color:var(--gold);margin-bottom:.35rem}
+.ig-case p{line-height:1.86}
+.ig-gloss details{margin-top:.65rem}
+.ig-gloss details>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:0 1rem}
+.ig-gloss a{display:grid;padding:.7rem .15rem;border-top:1px solid var(--rule);text-decoration:none;align-content:start;line-height:1.5}
+.ig-gloss a:hover span{text-decoration:underline}
+.ig-gloss bdi{text-align:start;font-size:1.52rem}
+.ig-gloss span{font-weight:570}
+.ig-gloss summary{line-height:1.6}
+@media(max-width:460px){.ig-term{gap:.15rem .75rem}.ig-term bdi{font-size:1.66rem}.ig-case{padding-inline-start:.7rem}}

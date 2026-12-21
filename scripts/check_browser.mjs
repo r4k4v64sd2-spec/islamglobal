@@ -448,6 +448,112 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    });
   }
  }
+ await check(engine+' move from home through Arabic grammar to academy by keyboard',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage();
+   await go(tab,'/');
+   const path=tab.locator('.ig-path');
+   assert.equal(await path.locator('nav a').count(),3);
+   await path.locator('nav a').first().focus();await tab.keyboard.press('Enter');
+   const jump=tab.locator('.ig-chapter-nav a[href="#cumle-gorevi"]');
+   await jump.waitFor({state:'visible',timeout:8000});
+   await jump.focus();await tab.keyboard.press('Enter');
+   const item=tab.locator('#cumle-gorevi');
+   assert.equal(new URL(tab.url()).hash,'#cumle-gorevi');
+   const choice=item.locator('.ig-option').first();
+   await choice.locator('summary').focus();await tab.keyboard.press('Enter');
+   assert.match(await choice.locator('p').innerText(),/Doğru/);
+   await tab.locator('header a[href="/akademi#a11"]').click();
+   await tab.locator('#a11 .sublesson').first().waitFor({state:'visible',timeout:8000});
+   assert.equal(await tab.locator('#a11 .sublesson').count(),8);
+   const requests=[];tab.on('request',req=>requests.push(req.url()));
+   await tab.locator('#only-lessons').check();
+   await tab.locator('#search').fill('قِيَاس');
+   const lesson=tab.locator('#a12 .sublesson[href$="#kiyas"]');
+   assert(await lesson.isVisible());
+   assert.deepEqual(requests,[]);
+   assert.equal(new URL(tab.url()).search,'');
+   await lesson.click();
+   await tab.locator('#kiyas .ig-case').waitFor({state:'visible',timeout:8000});
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   return {width,grammar:true,backToAcademy:true,diacritics:true};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' look up study terms locally and keep verse and commentary separate',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   await go(tab,'/bilgi-bankasi.html');
+   await tab.locator('#lookup').waitFor({state:'visible',timeout:8000});
+   const calls=[];tab.on('request',r=>calls.push(r.url()));
+   const input=tab.locator('#lookup');
+   const cases=[['حَصْر','vurgu'],['نحو','cumle-gorevi'],['زَاهِرُ',''],['مقاصد','makasid'],['istidlal','delilleri-karsilastir'],['فَتْوَى','fetva'],['جعفرية','caferi']];
+   for(const [term,slug] of cases){
+    await input.fill(term);
+    if(slug)assert(await tab.locator('#matches h2 a[href$="#'+slug+'"]').isVisible(),term);
+    else assert.equal(await tab.locator('#matches h2 a[href$="#hanefi"]').count(),0);
+   }
+   await tab.locator('#view').selectOption('sources');
+   await input.fill('١٧:٢٣');
+   const matches=tab.locator('#matches h2 a');
+   assert.deepEqual(await matches.evaluateAll(a=>a.map(n=>n.getAttribute('href'))),['https://quran.com/17:23?translations=77']);
+   await input.fill('');await tab.locator('#kind').selectOption({label:'Tefsir'});
+   assert.equal(await matches.count(),3);
+   assert(await matches.evaluateAll(a=>a.every(n=>n.href.endsWith('/tafsirs/16'))));
+   assert.deepEqual(calls,[]);
+   assert(!new URL(tab.url()).search&&!new URL(tab.url()).hash);
+   await tab.locator('#reset').click();
+   assert.equal(await tab.locator('#terimler details a').count(),26);
+   const group=tab.locator('#terimler details').last();
+   await group.locator('summary').click();
+   await group.locator('a[href$="#caferi"]').click();
+   await tab.locator('#caferi .ig-case').waitFor({state:'visible',timeout:8000});
+   assert.equal(new URL(tab.url()).hash,'#caferi');
+   return {width,glossary:26,requestCountWhileTyping:0,commentary:3};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' use all language and legal reasoning lessons with scripts disabled',async()=>{
+  const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage(),offsite=[];
+   tab.on('request',r=>{if(new URL(r.url()).origin!==new URL(base).origin)offsite.push(r.url())});
+   let total=0,choices=0;
+   for(const [name,count] of [['arapca',8],['fikih-usulu',10],['mezhepler',8]]){
+    await go(tab,'/'+name+'-dersleri.html');
+    const articles=tab.locator('article');
+    assert.equal(await articles.count(),count);
+    for(const part of ['.ig-case p','.try p','.ig-term [lang=ar][dir=rtl]','.practice-question summary'])assert.equal(await articles.locator(part).count(),count);
+    await ctx.setOffline(true);
+    await tab.locator('.practice-question summary').first().click();
+    assert(await tab.locator('.practice-question details p').first().isVisible());
+    await tab.evaluate(()=>document.querySelectorAll('details').forEach(node=>node.open=true));
+    assert.equal(await articles.locator('.practice-question p:visible').count(),count);
+    choices+=await articles.locator('.ig-option p:visible').count();
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name);
+    total+=count;await ctx.setOffline(false);
+   }
+   assert.equal(choices,13);assert.deepEqual(offsite,[]);
+   return {width,total,choices,withoutScripts:true,offlineAfterLoad:true,offsite:offsite.length};
+  }finally{await ctx.close()}
+ });
+ if(engine==='chromium-desktop'){
+  for(const chapter of ['arapca','fikih-usulu','mezhepler']){
+   await check('axe WCAG A/AA '+chapter+'-dersleri',async()=>{
+    const ctx=await browser.newContext(contextOptions);
+    try{
+     const tab=await ctx.newPage();await go(tab,'/'+chapter+'-dersleri.html');
+     await tab.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+     await tab.evaluate(axe.source);
+     const violations=await tab.evaluate(async()=>{
+      const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});
+      return r.violations.map(v=>[v.id,v.nodes.slice(0,2).map(n=>[n.target,n.failureSummary])]);
+     });
+     assert.deepEqual(violations,[]);return {chapter,violations:0};
+    }finally{await ctx.close()}
+   });
+  }
+ }
  await check(engine+' home reading continuity and voluntary prayer',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{

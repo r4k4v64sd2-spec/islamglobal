@@ -4,7 +4,7 @@
   const make=(tag,text)=>{const item=document.createElement(tag);item.textContent=text;return item};
   const result=el('found'), query=el('lookup'), mode=el('view'), kind=el('kind'), more=el('more');
   const norm=s=>s.toLocaleLowerCase('tr').normalize('NFKD').replace(/\p{M}/gu,'')
-    .replace(/[٠-٩۰-۹]/g,d=>String(d.charCodeAt(0)&15)).replace(/ـ/g,'')
+    .replace(/[٠-٩۰-۹]/g,d=>String(d.charCodeAt(0)&15)).replace(/ـ/g,'').replace(/ٱ/g,'ا').replace(/ى/g,'ي')
     .replace(/ı/g,'i').replace(/[’'‘]/g,'').replace(/(\d+):(?=\d)/g,'$1/').trim();
   const collections=new Map([
     ['buhari','bukhari'],['bukhari','bukhari'],['البخاري','bukhari'],['muslim','muslim'],['مسلم','muslim'],
@@ -35,7 +35,7 @@
     const refs=sources.map(prepare);
     for(const l of lessons){
       if(!/^\/[a-z0-9-]+(?:\.html)?#[a-z0-9-]+$/.test(l.url)||!l.title||!l.question||!l.refs.length)throw Error();
-      l.text=norm([l.id,l.title,l.question].join(' '));
+      l.text=norm([l.id,l.title,l.question,l.term?.ar||'',l.term?.tr||''].join(' '));
       l.refs=l.refs.map(i=>{if(!Number.isInteger(i)||!refs[i])throw Error();refs[i].lessons.push(l);return refs[i]});
     }
     for(const type of [...new Set(refs.map(r=>r.kind))])kind.append(new Option(type,type));

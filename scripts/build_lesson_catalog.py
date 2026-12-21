@@ -79,7 +79,12 @@ def build(records=None):
             parts = urlsplit(url)
             kind = KINDS[parts.netloc]
             key = url
-            if parts.netloc == 'quran.com':
+            tafsir = re.fullmatch(r'/(\d+):(\d+)/tafsirs/16', parts.path)
+            if parts.netloc == 'quran.com' and tafsir:
+                assert not parts.query and not parts.fragment
+                kind = 'Tefsir'
+                key = 'tafsir:16:' + ':'.join(tafsir.groups())
+            elif parts.netloc == 'quran.com':
                 match = re.fullmatch(r'/(\d+)(?:[/:](\d+(?:-\d+)?))?', parts.path)
                 assert match, url
                 key = 'q:' + ':'.join(filter(None, match.groups()))
@@ -110,6 +115,12 @@ def build(records=None):
         if records is not None:
             records[code] = body
         lessons.append(dict(id=code, title=title, question=visible(question), url=path, refs=refs))
+        if re.fullmatch(r'IG-1[123]-T[0-9]{3}', code):
+            term = re.search(r'<div class="ig-term"><bdi lang="ar" dir="rtl">([^<]+)</bdi><span>([^<]+)</span></div>', body)
+            assert term and '<section class="ig-case">' in body and len(refs) >= 2, code
+            ar, tr = (unescape(x) for x in term.groups())
+            assert ar and tr and ar in visible(body) and tr in visible(body)
+            lessons[-1]['term'] = dict(ar=ar, tr=tr)
 
     for slug, title, body in re.findall(r'<article class="card" id="([^"]+)">.*?<h3>(.*?)</h3>(.*?)</article>', foundations, re.S):
         add('IG-F-'+slug, visible(title), re.search(r'<h4>(.*?)</h4>', body)[1],
@@ -151,11 +162,20 @@ def build(records=None):
             add(key, title, heading, url, article)
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 188
+    assert len(lessons) >= 214
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
-    assert len(sources) == len({s['id'] for s in sources}) >= 282
+    assert len(sources) == len({s['id'] for s in sources}) >= 354
+    terms = [l for l in lessons if 'term' in l]
+    assert len(terms) >= 26 and len(terms) == len({l['term']['ar'] for l in terms})
+    glossary = read(SITE/'bilgi-bankasi.html').split('id="terimler"', 1)[1].split('</section>', 1)[0]
+    glossary_rows = re.findall(r'<a href="([^"]+)"><bdi dir="rtl" lang="ar">([^<]+)</bdi><span>([^<]+)</span></a>', glossary)
+    assert [(url, unescape(ar), unescape(tr)) for url,ar,tr in glossary_rows] == [
+        (l['url'], l['term']['ar'], l['term']['tr']) for l in terms]
+    for lesson in lessons:
+        keys = {sources[i]['id'] for i in lesson['refs']}
+        assert all('q:'+k.removeprefix('tafsir:16:') in keys for k in keys if k.startswith('tafsir:16:'))
     book_map = read(SITE/'hadis-kulliyati-dersleri.html').split('<details class="ig-map">')[1].split('</details>')[0]
     report_links = re.findall(r'href="https://sunnah.com(/[^"]+)"',book_map)
     report_ids = {hadith_key(path) for path in report_links}
