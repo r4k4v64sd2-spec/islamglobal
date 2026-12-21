@@ -395,3 +395,8 @@ for css_file in ('academy.css','study.css','style.css'):
 for css_file in ('home-v4.css','world-languages.css'):
     assert 'var(--ig-spiral)' in (site/css_file).read_text(encoding='utf-8')
 print('Matte/emerald visual tokens and static depth checked.')
+
+# Sources and practical exercises are part of the same review unit as the pages.
+import subprocess
+import sys
+subprocess.run([sys.executable, str(site.parent/'scripts'/'build_lesson_catalog.py'), '--check'], check=True)

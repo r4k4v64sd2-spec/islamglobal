@@ -108,5 +108,18 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 @media(max-width:480px){.ig-academy .area>summary{padding:.85rem .65rem;gap:.55rem}.ig-faith .wrap{width:calc(100% - 24px)}.ig-faith .nav{gap:.7rem}.ig-lesson .example{padding:.75rem}.ig-academy .area>.ig-lesson{padding-inline:.85rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.ig-academy #a14 .sublesson{display:inline-flex;min-height:44px;align-items:center;text-decoration:underline;text-underline-offset:3px;color:var(--green);font-weight:650}
+.ig-academy .area .sublesson{display:inline-flex;min-height:44px;align-items:center;text-decoration:underline;text-underline-offset:3px;color:var(--green);font-weight:650}
 .ig-faith .card a.practice{display:inline-flex;align-items:center;min-height:48px;line-height:1.5;margin:1rem 0;padding:.7rem 1rem;background:var(--green);color:var(--card);border-radius:.75rem;font-weight:650}
+
+/* Never force a closed or filtered topic to display. */
+.ig-academy .area[hidden],.ig-academy .area [hidden],.ig-academy .ig-group-nav [hidden],.ig-academy .group[hidden]{display:none!important}
+.ig-academy .note-brief{font-size:.93rem;color:var(--muted);margin:.7rem 0}
+.ig-academy .note-brief a,.ig-academy .study-index a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.ig-academy #only-lessons-label:not([hidden]){display:inline-flex;align-items:center;min-height:48px;padding:.6rem .82rem;gap:.6rem;cursor:pointer;font-weight:650;line-height:1.5;border:1px solid var(--line);border-radius:.8rem;background:var(--card);color:var(--green)}
+.ig-academy #only-lessons{width:1.2rem;height:1.2rem;accent-color:#104c3b;flex:none;margin:0}
+.ig-academy #only-lessons-label:focus-within{outline:3px solid var(--green);outline-offset:2px}
+.ig-academy .area .sublesson{line-height:1.45;padding-block:.5rem}
+.ig-academy .area ol:has(.sublesson){padding:.45rem 1rem;margin:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.35rem}
+.ig-academy .area ol:has(.sublesson) li{background:var(--bg);color:var(--muted);padding:.15rem .7rem;font-size:.94rem;border:1px solid var(--line);border-radius:.75rem;overflow-wrap:anywhere}
+.ig-academy .area:has(.sublesson) .study-index{font-size:.91rem;padding-bottom:.5rem}
+.ig-academy .area .sublesson:focus-visible{outline-color:var(--green)}

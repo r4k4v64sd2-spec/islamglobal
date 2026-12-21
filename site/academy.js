@@ -1,10 +1,48 @@
 function igSurahLengths(){const limits=[7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];return limits;}
-(()=>{const theme=document.getElementById('theme');if(theme)theme.onclick=()=>{document.documentElement.classList.toggle('dark');theme.setAttribute('aria-pressed',String(document.documentElement.classList.contains('dark')))};const all=[...document.querySelectorAll('.area')],q=document.getElementById('search'),r=document.getElementById('results');const norm=s=>s.toLocaleLowerCase(document.documentElement.lang==='en'?'en':'tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');if(q){const clear=document.getElementById('ig-clear-search');const records=all.map(area=>({area,lesson:norm([...area.querySelectorAll('.ig-lesson h4,.ig-lesson p,.citation a')].map(n=>n.textContent).join(' ')),heading:norm(area.querySelector('summary .name')?.firstChild?.textContent||''),topics:[...area.querySelectorAll('ol li')].map(el=>({el,value:norm(el.textContent)}))}));const filter=()=>{const words=norm(q.value.trim()).split(/\s+/).filter(Boolean);let areas=0,topics=0;for(const {area,lesson,heading,topics:rows} of records){const whole=words.every(w=>heading.includes(w));let count=0;for(const {el,value} of rows){const match=whole||words.every(w=>(heading+' '+value).includes(w));el.hidden=!match;if(match)count++}
-const inLesson=lesson && words.every(w=>(heading+' '+lesson).includes(w));
-area.hidden=!count&&!inLesson;
-const caption=area.querySelector('.study-index');
-if(caption)caption.hidden=!count;
-if(!area.hidden){areas++;topics+=count;if(words.length)area.open=true}}document.querySelectorAll('.group').forEach(g=>g.hidden=![...g.querySelectorAll('.area')].some(d=>!d.hidden));r.textContent=areas+' / '+all.length+' '+(r.dataset.areaLabel||(records[0]?.lesson?'ders':'alan'))+' · '+topics+' '+(r.dataset.topicLabel||'konu başlığı gösteriliyor.');const empty=document.getElementById('ig-no-results');if(empty)empty.hidden=areas!==0;if(clear)clear.hidden=!q.value;document.querySelectorAll('.ig-group-nav a').forEach(link=>{const group=document.getElementById(link.hash.slice(1));link.hidden=!!group?.hidden})};
+(()=>{const theme=document.getElementById('theme');if(theme)theme.onclick=()=>{document.documentElement.classList.toggle('dark');theme.setAttribute('aria-pressed',String(document.documentElement.classList.contains('dark')))};const all=[...document.querySelectorAll('.area')],q=document.getElementById('search'),r=document.getElementById('results');const norm=s=>s.toLocaleLowerCase(document.documentElement.lang==='en'?'en':'tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');if(q){const clear=document.getElementById('ig-clear-search');const only=document.getElementById('only-lessons');
+const records=all.map(area=>({
+  area,
+  lesson:norm([...area.querySelectorAll('.ig-lesson h4,.ig-lesson p,.citation a')].map(n=>n.textContent).join(' ')),
+  heading:norm(area.querySelector('summary .name')?.firstChild?.textContent||''),
+  topics:[...area.querySelectorAll('ol li')].map(el=>{
+    const entry=el.querySelector('a.sublesson');
+    return {el,ready:!!entry,value:norm(el.textContent+' '+(entry?.dataset.question||''))};
+  })
+}));
+const filter=()=>{
+  const words=norm(q.value.trim()).split(/\s+/).filter(Boolean);
+  const readyOnly=!!only?.checked;
+  let areas=0,topics=0;
+  for(const {area,lesson,heading,topics:rows} of records){
+    const whole=words.every(w=>heading.includes(w));
+    let count=0;
+    for(const {el,value,ready} of rows){
+      const match=(!readyOnly||ready)&&(whole||words.every(w=>(heading+' '+value).includes(w)));
+      el.hidden=!match;
+      if(match)count++;
+    }
+    const inLesson=!readyOnly&&lesson&&words.every(w=>(heading+' '+lesson).includes(w));
+    area.hidden=!count&&!inLesson;
+    const caption=area.querySelector('.study-index');
+    if(caption)caption.hidden=!count;
+    const intro=area.querySelector('.ig-lesson');
+    if(intro)intro.hidden=readyOnly;
+    if(!area.hidden){
+      areas++;topics+=count;
+      if(words.length||readyOnly)area.open=true;
+    }
+  }
+  document.querySelectorAll('.group').forEach(g=>g.hidden=![...g.querySelectorAll('.area')].some(d=>!d.hidden));
+  r.textContent=readyOnly?areas+' alanda '+topics+' alt ders gösteriliyor.':
+    areas+' / '+all.length+' '+(r.dataset.areaLabel||(records[0]?.lesson?'giriş dersi':'alan'))+' · '+topics+' '+(r.dataset.topicLabel||'konu başlığı gösteriliyor.');
+  const empty=document.getElementById('ig-no-results');
+  if(empty)empty.hidden=areas!==0;
+  if(clear)clear.hidden=!q.value&&!readyOnly;
+  document.querySelectorAll('.ig-group-nav a').forEach(link=>{
+    const group=document.getElementById(link.hash.slice(1));
+    link.hidden=!!group?.hidden;
+  });
+};
 // Discard a stale incoming search on edit. Never put typed terms in the URL.
 function editSearch(){
   filter();
@@ -15,7 +53,18 @@ function editSearch(){
   try{history.replaceState(history.state,'',url.href)}catch{/* Local files may restrict history. */}
 }
 q.oninput=editSearch;
-if(clear)clear.onclick=()=>{q.value='';editSearch();q.focus()};
+if(only){
+  document.getElementById('only-lessons-label').hidden=false;
+  only.onchange=()=>{
+    if(!only.checked&&!q.value)all.forEach(d=>d.open=false);
+    editSearch();
+  };
+}
+if(clear)clear.onclick=()=>{
+  q.value='';
+  if(only){only.checked=false;all.forEach(d=>d.open=false)}
+  editSearch();q.focus();
+};
 // Legacy shared links still work. New searches travel only in the fragment.
 const fragment=location.hash.startsWith('#ig-find=')?new URLSearchParams(location.hash.slice(1)).get('ig-find'):null;
 const initial=fragment??new URLSearchParams(location.search).get('q');
@@ -30,7 +79,7 @@ if (records[0]?.lesson) {
     if(!/^#a[1-9][0-9]*$/.test(location.hash))return;
     const target=document.getElementById(location.hash.slice(1));
     if(!target?.matches('details.area'))return;
-    if(target.hidden){q.value='';editSearch()}
+    if(target.hidden||only?.checked){q.value='';if(only)only.checked=false;editSearch()}
     target.open=true;
     target.querySelector('summary').focus({preventScroll:true});
     target.scrollIntoView({block:'start',behavior:'instant'});
@@ -145,6 +194,7 @@ document.getElementById('expand').onclick=()=>all.forEach(d=>{if(!d.hidden)d.ope
       const b=document.createElement('button');b.type='button';b.textContent=row.title;
       b.onclick=()=>{
         const search=document.getElementById('search');
+        const only=document.getElementById('only-lessons');if(only)only.checked=false;
         search.value='';search.dispatchEvent(new Event('input',{bubbles:true}));
         row.area.open=true;row.area.querySelector('summary').focus();
       };

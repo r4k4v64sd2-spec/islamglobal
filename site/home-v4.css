@@ -155,3 +155,9 @@
 .ig-v4 .ig-moon button#ig-plan{border:0;background:none;padding:.25rem 0;margin-top:.25rem;font-size:.87rem;color:#174637;text-align:start;text-decoration:underline;text-underline-offset:3px}
 .ig-v4 .ig-moon button#ig-plan[hidden]{display:none}
 @media(max-width:480px){.ig-v4 .lesson-start a{width:100%;justify-content:center}}
+
+.ig-v4 .v4-learning-return button#ig-plan:not([hidden]){min-height:44px;cursor:pointer;margin:.55rem 0;max-width:100%;border:1px solid currentColor;border-radius:.7rem;padding:.68rem .85rem;background:transparent;color:inherit;font:inherit;text-align:start;white-space:normal}
+.ig-v4 .all-paths{background:var(--card);color:var(--ink);border:1px solid var(--line);overflow-wrap:anywhere}
+.ig-v4 .all-paths>summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:1rem;font-weight:700;cursor:pointer}
+.ig-v4 .all-paths[open] .ig-shelves{padding:clamp(.2rem,1vw,.75rem)}
+.ig-v4 .all-paths>summary:focus-visible,.ig-v4 .v4-learning-return button:focus-visible{outline:3px solid currentColor;outline-offset:3px}

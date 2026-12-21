@@ -225,6 +225,93 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,lessons:14,keyboard:true,theme:'dark',backToTopic:true};
   }finally{await ctx.close()}
  });
+ await check(engine+' filter available topics and read all seven new chapters',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage();
+   const fits=async()=>assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),tab.url());
+   await go(tab,'/akademi');
+   await tab.locator('#only-lessons').check();
+   const links=tab.locator('.area .sublesson:visible');
+   const catalog=JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8'));
+   const detailed=catalog.lessons.filter(l=>l.id.includes('-T'));
+   assert.deepEqual(await links.evaluateAll(a=>a.map(x=>x.getAttribute('href'))),detailed.map(l=>l.url));
+   await fits();
+   await tab.locator('#search').fill('rukye');
+   const rukye=tab.locator('#a18 a[href$="#rukye"]');
+   await rukye.focus();await tab.keyboard.press('Enter');
+   const answer=tab.locator('#rukye details');
+   await answer.locator('summary').focus();await tab.keyboard.press('Enter');
+   assert(await answer.locator('p').isVisible());
+   assert.equal(new URL(tab.url()).hash,'#rukye');
+   assert(await tab.locator('#kuran-dualari [dir=rtl][lang=ar]').isVisible());
+   const pages=[...new Set(detailed.map(l=>l.url.split('#')[0]))].filter(u=>u.endsWith('-dersleri.html'));
+   let count=0;
+   for(const path of pages){
+    if(!new URL(tab.url()).pathname.endsWith(path.replace('.html',''))&&new URL(tab.url()).pathname!==path)await go(tab,path);
+    const ids=await tab.locator('article').evaluateAll(nodes=>nodes.map(a=>{
+      a.querySelector('details').open=true;
+      if(!a.querySelector('.try p')||!a.querySelector('.src a[href^="https://"]')||!a.querySelector('details p'))throw Error(a.id);
+      return a.id;
+    }));
+    assert.deepEqual(ids,detailed.filter(l=>l.url.startsWith(path+'#')).map(l=>l.url.split('#')[1]));
+    count+=ids.length;await fits();
+   }
+   assert(count>=65);
+   return {width,chapters:pages.length,articles:count,available:detailed.length,keyboard:true,arabic:true};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' local two-way source lookup, paging, privacy and fallback',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/');
+   await tab.locator('.v4-suggestions a[href="/bilgi-bankasi.html"]').click();
+   const input=tab.locator('#lookup');
+   await input.waitFor({state:'visible',timeout:6000});
+   const calls=[];tab.on('request',r=>calls.push(r.url()));
+   await tab.locator('#more').click();
+   assert.equal(await tab.locator('#matches article').count(),24);
+   await input.fill('2:201');
+   const target='a[href="/dua-zikir-dersleri.html#kuran-dualari"]';
+   assert(await tab.locator('#matches h2 '+target).isVisible());
+   await tab.locator('#view').selectOption('sources');
+   assert.equal(await tab.locator('#matches article').count(),1);
+   assert.match(await tab.locator('#matches h2').innerText(),/Bakara 2\/201/);
+   assert(await tab.locator('#matches .src '+target).isVisible());
+   await tab.locator('#kind').selectOption({label:'Hadis'});
+   assert.equal(await tab.locator('#matches article').count(),0);
+   await input.fill('Müslim 8a');
+   assert(await tab.locator('#matches a[href="https://sunnah.com/muslim:8a"]').isVisible());
+   await tab.locator('#reset').click();assert(await input.evaluate(n=>document.activeElement===n));
+   await input.fill('IG-03-T009');
+   assert(await tab.locator('#matches a[href$="#gayb-bilgisi"]').isVisible());
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   assert(!new URL(tab.url()).search&&!new URL(tab.url()).hash);
+   assert(!calls.some(u=>/2:201|IG-03|muslim|8a|2%3A201/i.test(u)));
+   await tab.route('**/ders-katalogu.json',r=>r.fulfill({json:{schema:1,sources:[{url:'data:,invalid'}],lessons:[{}]}}));
+   await tab.reload();
+   await tab.getByText(/Dizin açılamadı/).waitFor({timeout:5000});
+   assert.equal(await tab.locator('#matches a').count(),0);
+   assert(await tab.locator('.choices a[href="/akademi"]').isVisible());
+   return {width,reverse:true,typedTermsInRequests:false,invalidDataFallback:true};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' compact navigation and nine prayer steps without JavaScript',async()=>{
+  const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false});
+  try{
+   const tab=await ctx.newPage();await go(tab,'/');
+   assert(!await tab.locator('.all-paths').evaluate(n=>n.open));
+   await tab.locator('.all-paths summary').focus();await tab.keyboard.press('Enter');
+   assert.equal(await tab.locator('.all-paths .ig-entry:visible').count(),23);
+   await tab.locator('.v4-suggestions a[href$="#iki-rekat"]').click();
+   await tab.locator('#iki-rekat').waitFor({state:'visible'});
+   assert.equal(await tab.locator('#iki-rekat li').count(),9);
+   await tab.locator('#iki-rekat a[href="#ikinci-rekat"]').click();
+   assert.equal(new URL(tab.url()).hash,'#ikinci-rekat');
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   return {width,js:false,steps:9};
+  }finally{await ctx.close()}
+ });
  await check(engine+' home reading continuity and voluntary prayer',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{
