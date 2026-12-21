@@ -64,3 +64,46 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 #merkezler small{display:block;color:#45594f;margin:.3rem 0}
 #merkezler a{display:flex;align-items:center;min-height:44px;color:#12503f;text-decoration:underline;text-underline-offset:.2em}
 #merkezler :focus-visible{outline:3px solid #804c00;outline-offset:3px}
+
+/* Lessons keep the original topic index, deep links and page themes. */
+.ig-faith main>.wrap{max-width:51rem;padding-top:2rem;overflow-wrap:anywhere}
+.ig-faith h1{font-size:clamp(2rem,6vw,3.3rem)}
+.ig-faith .card{margin:0 0 1.35rem;padding:clamp(1rem,4vw,2.1rem);scroll-margin-top:1rem}
+.ig-faith .card:target,.ig-academy .area:target{border-color:var(--green);box-shadow:inset 4px 0 var(--green)}
+.ig-faith .step,.study-index{font-size:.78rem;letter-spacing:.06em;font-weight:700;color:var(--muted)}
+.ig-faith .card>h3{font-weight:650;margin:.25rem 0;font-size:1.15rem}
+.lesson-nav,.lesson-foot{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;scroll-margin-top:1.25rem;margin:1.25rem 0}
+.lesson-nav strong{flex:1 0 100%;margin-top:.35rem}
+.lesson-nav a,.lesson-foot a,.lesson-back,.ig-lesson .citation a{min-height:44px;display:inline-flex;align-items:center;padding:.45rem .8rem;border:1px solid var(--line);border-radius:.7rem;background:var(--card);color:var(--green);font-weight:650;font-size:.94rem;line-height:1.45;overflow-wrap:anywhere}
+.lesson-nav a:hover,.lesson-foot a:hover,.ig-lesson .citation a:hover{border-color:var(--green)}
+.lesson-foot{justify-content:space-between;margin-bottom:0}
+.lesson-foot span{margin-inline-start:.4rem}
+.ig-academy .area{min-width:0;scroll-margin-top:1rem;overflow-wrap:anywhere}
+.ig-academy .area[open]{grid-column:1/-1}
+.ig-academy .area>.ig-lesson{margin:0 auto;padding:.25rem clamp(1rem,3vw,2rem) 1.25rem;max-width:46rem}
+.ig-academy .area>summary .name{min-width:0}
+.ig-academy .area .lesson-name{font-weight:500;font-size:.94rem;line-height:1.45;padding:.23rem 0;color:var(--ink)}
+.ig-academy .area[open] .lesson-name{display:none}
+.ig-academy .study-index{margin:0 1rem;padding-top:1rem;border-top:1px solid var(--line)}
+.ig-academy .lesson-back{margin:.5rem 1rem 1.25rem}
+.ig-lesson{overflow-wrap:anywhere;text-align:start}
+.ig-lesson h4{font:600 clamp(1.42rem,3vw,2rem)/1.27 Georgia,serif;letter-spacing:-.02em;margin:.5rem 0 1rem;color:var(--green)}
+.ig-lesson p,.ig-faith .card .ig-lesson p{color:var(--ink);font-size:1.055rem;line-height:1.78;margin:.55em 0}
+.ig-lesson .example{background:var(--bg);border-inline-start:.23rem solid #ad8443;margin:1.25rem 0;padding:1rem 1.1rem;border-radius:0 .65rem .65rem 0}
+.ig-lesson .example strong,.ig-lesson .citation strong{font-size:.9rem;color:var(--green)}
+.ig-lesson .citation div{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+.ig-lesson .quiz{margin:1.3rem 0 .5rem;border-top:1px solid var(--line);padding-top:.55rem}
+.ig-lesson .quiz>p{font-weight:700}
+.ig-lesson .answer,.ig-faith .further{min-width:0;margin-top:.65rem}
+.ig-lesson .answer>summary,.ig-academy .area .answer>summary,.ig-faith .further>summary{min-height:48px;font-size:.98rem;line-height:1.4;justify-content:space-between;padding:.65rem .85rem;color:var(--green);font-weight:650}
+.ig-lesson .answer:not([open])>summary:after{content:'+'}
+.ig-lesson .answer[open]>summary:after{content:'−'}
+.ig-lesson .answer p,.ig-faith .card .answer p{padding:0 .85rem .75rem;margin:0}
+.ig-faith .further>:not(summary){margin:.5rem 1rem}
+.ig-faith main a:not(.lesson-nav a){text-decoration:underline;text-underline-offset:.2em}
+.ig-faith .further li{margin-bottom:.35rem}
+.ig-faith .further ul,.ig-faith .further ol{padding-inline-start:1.25rem}
+.ig-lesson summary:focus-visible,.lesson-nav a:focus-visible,.ig-faith a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+@media (prefers-color-scheme:dark){.ig-faith{--bg:#101b16;--card:#182a21;--ink:#e5ede3;--muted:#becbbd;--line:#415046;--green:#a7d2b6}.ig-faith .notice{background:#29372e;color:#d8e1d4;border-color:#516050}}
+@media(max-width:480px){.ig-academy .area>summary{padding:.85rem .65rem;gap:.55rem}.ig-faith .wrap{width:calc(100% - 24px)}.ig-faith .nav{gap:.7rem}.ig-lesson .example{padding:.75rem}.ig-academy .area>.ig-lesson{padding-inline:.85rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

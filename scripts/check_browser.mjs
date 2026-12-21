@@ -160,6 +160,46 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+ await check(engine+' read a foundation, follow an academy deep link and search lesson text privately',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   const fits=async()=>assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'lesson overflow at '+width);
+   await go(tab,'/');
+   await tab.locator('.lesson-start a').first().click();
+   await tab.locator('#sehadet .explain').waitFor({state:'visible'});
+   assert.equal(new URL(tab.url()).hash,'#sehadet');
+   assert.equal(await tab.locator('.ig-lesson .answer').count(),11);
+   const q=tab.locator('#sehadet .answer');
+   assert.equal(await q.locator('p').isVisible(),false);
+   await q.locator('summary').focus();await tab.keyboard.press('Enter');
+   assert(await q.locator('p').isVisible());await fits();
+   await tab.locator('#sehadet .lesson-next').click();
+   assert.equal(new URL(tab.url()).hash,'#namaz');
+   await go(tab,'/');
+   await tab.locator('.lesson-start a').last().click();
+   await tab.locator('#a5 .explain').waitFor({state:'visible'});
+   assert.equal(new URL(tab.url()).hash,'#a5');
+   assert.equal(await tab.locator('.area .ig-lesson').count(),44);
+   assert.equal(await tab.locator('.area ol li').count(),418);
+   await fits();
+   const requests=[];tab.on('request',r=>requests.push(r.url()));
+   await tab.locator('#search').fill('dara alınmamış');
+   await tab.locator('#a32 .ig-lesson').waitFor({state:'visible'});
+   assert.equal(await tab.locator('.area:visible').count(),1);
+   assert.equal(await tab.locator('#a32 li:visible').count(),0);
+   await tab.locator('#a32 .answer summary').click();
+   assert.match(await tab.locator('#a32 .answer p').innerText(),/1\.040 gram/);
+   assert(!tab.url().includes('dara')&&!requests.some(url=>url.includes('dara')));
+   await fits();
+   await tab.locator('#ig-clear-search').click();
+   assert.equal(await tab.locator('.area:visible').count(),44);
+   await tab.locator('#expand').click();
+   await tab.evaluate(()=>document.querySelectorAll('.answer').forEach(d=>d.open=true));
+   await fits();
+   return {width,foundation:11,areas:44,topicIndex:418,search:'body without URL',deepLinks:true};
+  }finally{await ctx.close()}
+ });
  await check(engine+' home reading continuity and voluntary prayer',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{
@@ -181,7 +221,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.equal(await tab.locator('.v4-learning-link').getAttribute('href'),'/365-okuma');
    assert.equal(await tab.locator('#home-dua').count(),0);
    assert.equal(await tab.getByRole('navigation',{name:'Ana menü'}).getByRole('link',{name:'İletişim'}).count(),1);
-   assert.match(await tab.locator('.ig-moon').innerText(),/Ramazan’ın ilk günü/);
+   assert.match(await tab.locator('.ig-moon').innerText(),/Bugün nereden başlayayım/);
+   assert.doesNotMatch(await tab.locator('.ig-moon').innerText(),/Ramazan’ın ilk günü açılış/);
    const pendingPlan=tab.waitForEvent('download');
    await tab.locator('#ig-plan').click();
    const plan=await pendingPlan;

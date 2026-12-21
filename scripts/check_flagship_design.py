@@ -307,6 +307,23 @@ faith_rows=foundation['entries']
 assert [sum(r['group']==g for r in faith_rows) for g in ('islam','iman')]==[5,6]
 assert len({r['id'] for r in faith_rows})==11
 faith_page_text=(site/'iman-islam.html').read_text(encoding='utf-8'); faith_page=Page(faith_page_text)
+# Lesson text must be present in the HTML before scripts run. Index entries are not lessons.
+lesson_sections = []
+for doc,count in ((faith_page_text,11),(academy,44)):
+    rows = doc.split('<div class="ig-lesson">')[1:]
+    assert len(rows)==count
+    for row in rows:
+        body=row.split('</details>',1)[0]
+        assert all(f'class="{key}"' in body for key in ('explain','example','citation','quiz','answer'))
+        assert re.search(r'<p class="explain">[^<]{125,}</p>',body)
+        assert re.search(r'<a rel="noopener noreferrer" href="https://(?:quran\.com|sunnah\.com)/',body)
+        assert '<summary>Cevabı göster</summary><p>' in body
+        lesson_sections.append(re.search(r'<h4>(.*?)</h4>',body)[1])
+assert len(set(lesson_sections))==55
+assert 'Ramazan’ın ilk günü açılış' not in home
+assert '/akademi#a5' in h.links and '/iman-islam.html#sehadet' in h.links
+print('55 distinct draft lessons and their source links are present. Independent review is still pending.')
+
 assert 'noindex,nofollow' in faith_page_text and '<script' not in faith_page_text and not faith_page.forms
 for row in faith_rows:
     assert row['anchor'] in faith_page.ids and '/iman-islam.html#'+row['anchor'] in h.links
