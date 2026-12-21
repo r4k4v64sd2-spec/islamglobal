@@ -40,6 +40,30 @@ KINDS = {'quran.com': 'Ayet ve sûre', 'sunnah.com': 'Hadis',
          'www.deadseascrolls.org.il': 'Yazma eser', 'www.codexsinaiticus.org': 'Yazma eser'}
 
 
+# Attributed catalogue notes for the specific linked records. Not local approvals.
+GRADING = {
+    'hadith:abudawud:61': [['Elbânî','Hasen sahih']],
+    'hadith:abudawud:2201': [['Elbânî','Sahih']],
+    'hadith:tirmidhi:1647': [['Tirmizî','Hasen sahih'],['Dârüsselâm','Sahih']],
+    'hadith:tirmidhi:1987': [['Dârüsselâm','Hasen']],
+    'hadith:nasai:75': [['Dârüsselâm','Sahih']],
+    'hadith:ibnmajah:224': [['Dârüsselâm','Bu isnad çok zayıf. İlk cümleye ilişkin notu ayrıca okuyun.']],
+    'hadith:ibnmajah:4227': [['Dârüsselâm','Sahih']],
+    'hadith:ahmad:168': [['Dârüsselâm','Sahih']],
+}
+
+
+def hadith_key(path):
+    regular = re.fullmatch(r'/(bukhari|muslim|tirmidhi|ibnmajah|abudawud|nasai|ahmad):([1-9]\d*[a-z]?)', path)
+    if regular:
+        return 'hadith:' + ':'.join(regular.groups())
+    # The Muwatta uses book and report numbers, not a global number.
+    local = re.fullmatch(r'/malik/([1-9]\d*)/([1-9]\d*)', path)
+    if local:
+        return 'hadith:malik:' + '/'.join(local.groups())
+    raise ValueError('Unknown hadith locator ' + path)
+
+
 def build(records=None):
     """Optionally expose exact lesson fragments for the private, restorable archive."""
     topics = inventory()
@@ -60,8 +84,8 @@ def build(records=None):
                 assert match, url
                 key = 'q:' + ':'.join(filter(None, match.groups()))
             elif parts.netloc == 'sunnah.com':
-                assert re.fullmatch(r'/(bukhari|muslim):[0-9]+[a-z]?', parts.path), url
-                key = 'hadith:' + parts.path[1:]
+                assert not parts.query and not parts.fragment, url
+                key = hadith_key(parts.path)
             elif kind == 'TDV':
                 key = 'tdv:' + parts.path[1:]
             else:
@@ -127,7 +151,22 @@ def build(records=None):
             add(key, title, heading, url, article)
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 153
+    assert len(lessons) >= 188
+    linked = {item['id'] for item in lessons}
+    for n, size in [(7,9),(8,9),(9,9),(10,8)]:
+        assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
+    assert len(sources) == len({s['id'] for s in sources}) >= 282
+    book_map = read(SITE/'hadis-kulliyati-dersleri.html').split('<details class="ig-map">')[1].split('</details>')[0]
+    report_links = re.findall(r'href="https://sunnah.com(/[^"]+)"',book_map)
+    report_ids = {hadith_key(path) for path in report_links}
+    assert len(report_links) == len(report_ids) == 8 and report_ids <= set(index)
+    assert len({key.split(':')[1] for key in report_ids}) == 7
+    for source in sources:
+        if source['id'] in report_ids:
+            source['concordance'] = 'Niyet hadisi'
+        if source['id'] in GRADING:
+            source['assessments'] = GRADING[source['id']]
+    assert set(GRADING) <= set(index)
     for field in ('id', 'url', 'question'):
         counts = Counter(row[field] for row in lessons)
         assert max(counts.values()) == 1, [key for key in counts if counts[key] > 1]

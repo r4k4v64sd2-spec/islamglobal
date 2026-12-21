@@ -21,6 +21,10 @@ CREATE TABLE lessons(id TEXT PRIMARY KEY, topic TEXT UNIQUE REFERENCES topics, a
                      language TEXT NOT NULL, body TEXT NOT NULL, revision TEXT NOT NULL);
 CREATE TABLE sources(id TEXT PRIMARY KEY, kind TEXT NOT NULL, label TEXT NOT NULL, url TEXT NOT NULL UNIQUE,
                      revision TEXT NOT NULL, external_edition TEXT, rights_evidence TEXT, verified_at TEXT);
+CREATE TABLE hadith_index(source TEXT PRIMARY KEY REFERENCES sources, collection TEXT NOT NULL,
+                          locator TEXT NOT NULL, concordance TEXT, UNIQUE(collection,locator));
+CREATE TABLE source_grading(source TEXT REFERENCES hadith_index NOT NULL,
+                            authority TEXT NOT NULL, note TEXT NOT NULL, PRIMARY KEY(source,authority));
 CREATE TABLE citations(lesson TEXT REFERENCES lessons NOT NULL, source TEXT REFERENCES sources NOT NULL,
                        ordinal INTEGER NOT NULL, PRIMARY KEY(lesson,source), UNIQUE(lesson,ordinal));
 CREATE TABLE original_links(lesson TEXT REFERENCES lessons NOT NULL, ordinal INTEGER NOT NULL,
@@ -116,9 +120,17 @@ def fill(db):
         key = record['id']
         # Fingerprint the reference metadata only. No remote manuscript or edition is copied.
         rev = digest('\n'.join([key,record['kind'],record['label'],record['url']]))
+        if 'assessments' in record or 'concordance' in record:
+            rev = digest(rev + json.dumps(record, ensure_ascii=False, sort_keys=True))
         revisions[key] = rev
         db.execute('INSERT INTO sources VALUES (?,?,?,?,?,NULL,NULL,NULL)',
                    (key, record['kind'], record['label'], record['url'], rev))
+        if key.startswith('hadith:'):
+            _, collection, locator = key.split(':')
+            db.execute('INSERT INTO hadith_index VALUES (?,?,?,?)',
+                       (key,collection,locator,record.get('concordance')))
+            db.executemany('INSERT INTO source_grading VALUES (?,?,?)',
+                           [(key,person,note) for person,note in record.get('assessments',[])])
     for item in book['lessons']:
         key = item['id']
         topic = key if '-T' in key else None
@@ -153,6 +165,9 @@ def verify(db, book, directory):
     assert db.execute("SELECT SUM(planned) FROM coverage").fetchone()[0] == count('topics')
     assert db.execute("SELECT SUM(drafted) FROM coverage").fetchone()[0] + count('next_topics') == count('topics')
     assert count('sources') == len(book['sources'])
+    assert db.execute("SELECT COUNT(DISTINCT collection) FROM hadith_index").fetchone()[0] >= 8
+    assert db.execute("SELECT COUNT(*) FROM hadith_index WHERE concordance='Niyet hadisi'").fetchone() == (8,)
+    assert db.execute("SELECT COUNT(*) FROM source_grading WHERE source='hadith:tirmidhi:1647'").fetchone() == (2,)
     assert count('citations') == count('source_impact') == sum(len(x['refs']) for x in book['lessons'])
     assert not db.execute('SELECT id FROM sources EXCEPT SELECT source FROM citations').fetchall()
     assert not db.execute('SELECT id FROM lessons EXCEPT SELECT lesson FROM citations').fetchall()

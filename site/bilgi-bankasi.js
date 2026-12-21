@@ -4,7 +4,15 @@
   const make=(tag,text)=>{const item=document.createElement(tag);item.textContent=text;return item};
   const result=el('found'), query=el('lookup'), mode=el('view'), kind=el('kind'), more=el('more');
   const norm=s=>s.toLocaleLowerCase('tr').normalize('NFKD').replace(/\p{M}/gu,'')
+    .replace(/[٠-٩۰-۹]/g,d=>String(d.charCodeAt(0)&15)).replace(/ـ/g,'')
     .replace(/ı/g,'i').replace(/[’'‘]/g,'').replace(/(\d+):(?=\d)/g,'$1/').trim();
+  const collections=new Map([
+    ['buhari','bukhari'],['bukhari','bukhari'],['البخاري','bukhari'],['muslim','muslim'],['مسلم','muslim'],
+    ['ebu davud','abudawud'],['ebu davut','abudawud'],['abudawud','abudawud'],['ابو داود','abudawud'],
+    ['tirmizi','tirmidhi'],['tirmidhi','tirmidhi'],['الترمذي','tirmidhi'],['nesai','nasai'],['nasai','nasai'],['النسائي','nasai'],
+    ['ibn mace','ibnmajah'],['ibnmajah','ibnmajah'],['ابن ماجه','ibnmajah'],['ahmed b. hanbel','ahmad'],['ahmed','ahmad'],
+    ['ahmad','ahmad'],['musned','ahmad'],['احمد','ahmad'],['muvatta','malik'],['malik','malik'],['الموطا','malik']
+  ]);
   const node=(r,source)=>{
     const a=make('a',source?r.label:r.title);
     a.href=r.url;
@@ -22,7 +30,7 @@
     const prepare=(r,i)=>{
       const url=new URL(r.url);
       if(url.protocol!=='https:'||url.username||url.password||!domains.has(url.host)||!r.label||!r.kind)throw Error();
-      return {...r,index:i,text:norm(r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
+      return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);
     for(const l of lessons){
@@ -66,6 +74,12 @@
         heading.append(node(record,reverse));
         card.append(info,heading);
         if(!reverse)card.append(make('p',record.question));
+        if(reverse&&record.assessments){
+          const grade=make('div','');grade.className='ig-grade';
+          grade.append(make('strong','Bağlantılı kayıttaki değerlendirme'));
+          for(const [who,what] of record.assessments)grade.append(make('p',who+' · '+what));
+          card.append(grade);
+        }
         const links=document.createElement('div');links.className='src';
         for(const item of related){
           const a=node(item,!reverse);
@@ -86,22 +100,26 @@
       const parts=term.split(/\s+/).filter(Boolean);
       // A precise citation selects that source, never a neighbouring citation in the same lesson.
       const verse=term.match(/^(?:q:)?(\d+)\/(\d+(?:-\d+)?)$/);
-      const report=term.match(/^(?:hadith:|sahih-i\s+)?(buhari|bukhari|muslim)[:\s]+(\d+[a-z]?)$/);
+      const report=term.match(/^(?:hadith:|sahih-i\s+)?(.+?)(?::\s*|\s+)([0-9]+(?:\/[0-9]+|[a-z])?)$/);
+      const work=report&&collections.get(report[1]);
       const named=term.match(/^([a-z ]+)\s+(\d+)$/);
       const namedVerse=named&&refs.find(r=>r.id.startsWith('q:')&&
         norm(r.label).replace(/\s+\d+\//,' ')===term);
       const direct=refs.find(r=>norm(r.id)===term);
-      const exact=verse?'q:'+verse[1]+':'+verse[2]:report?
-        'hadith:'+(report[1]==='muslim'?'muslim':'bukhari')+':'+report[2]:
+      const exact=verse?'q:'+verse[1]+':'+verse[2]:work?
+        'hadith:'+work+':'+report[2]:
         (direct||namedVerse)?.id;
       const ok=s=>parts.every(w=>w.match(/^\d+\/\d+$/)?s.split(/[^\d/]+/).some(t=>t.replace(/^\//,'')===w):s.includes(w));
-      const allowed=r=>(!kind.value||r.kind===kind.value)&&(!exact||r.id===exact);
+      const byCollection=collections.get(term);
+      const concordance=term==='niyet hadisi';
+      const allowed=r=>(!byCollection||r.id.startsWith('hadith:'+byCollection+':'))&&
+        (!concordance||r.concordance==='Niyet hadisi')&&(!kind.value||r.kind===kind.value)&&(!exact||r.id===exact);
       const hay=r=>r.text+(wide.checked&&full&&full.has(r.id)?' '+full.get(r.id):'');
       current=[];
       for(const record of reverse?refs:lessons){
         if(reverse&&!allowed(record))continue;
         const related=reverse?record.lessons:record.refs.filter(allowed);
-        if(related.length&&(exact||ok(hay(record))||related.some(t=>ok(hay(record)+' '+hay(t))))){
+        if(related.length&&(exact||byCollection||concordance||ok(hay(record))||related.some(t=>ok(hay(record)+' '+hay(t))))){
           current.push({record,related});
         }
       }
@@ -111,6 +129,12 @@
     for(const filter of [kind,mode])filter.addEventListener('change',render);
     el('reset').onclick=()=>{query.value='';kind.value='';mode.value='lessons';wide.checked=false;render();query.focus()};
     more.onclick=()=>page(true);
+    for(const shortcut of el('controls').querySelectorAll('[data-find]')){
+      shortcut.onclick=()=>{
+        mode.value='sources';kind.value='Hadis';query.value=shortcut.dataset.find;
+        render();query.focus();
+      };
+    }
     render();el('controls').hidden=false;
   }catch{
     el('matches').replaceChildren();el('controls').hidden=true;more.hidden=true;

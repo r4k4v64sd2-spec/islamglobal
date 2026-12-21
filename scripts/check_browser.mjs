@@ -326,6 +326,120 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,js:false,steps:9};
   }finally{await ctx.close()}
  });
+ await check(engine+' read workshops offline after load and reveal explanations without scripts',async()=>{
+  const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage();
+   const offsite=[];
+   tab.on('request',r=>{if(new URL(r.url()).origin!==new URL(base).origin)offsite.push(r.url())});
+   const fit=async()=>assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),tab.url());
+   await go(tab,'/');
+   assert.equal(await tab.locator('.ig-series nav a').count(),4);
+   const link=tab.locator('.ig-series [href="/tecvid-dersleri.html"]');
+   await link.focus();await tab.keyboard.press('Enter');
+   await tab.locator('#mahrec h2').waitFor({state:'visible',timeout:6000});
+   assert.equal(await tab.locator('#mahrec p[lang="ar"][dir="rtl"]').count(),2);
+   const answer=tab.locator('#izhar .ig-option').nth(1);
+   await tab.locator('.ig-chapter-nav a[href="#izhar"]').click();
+   await ctx.setOffline(true);
+   await answer.locator('summary').focus();await tab.keyboard.press('Enter');
+   assert.match(await answer.locator('p').innerText(),/Doğru/);
+   await tab.locator('#izhar .practice-question summary').click();
+   assert(await tab.locator('#izhar .practice-question details p').isVisible());
+   await fit();await ctx.setOffline(false);
+   await tab.locator('#hocayla-uygulama .next').click();
+   await tab.locator('.ig-map summary').click();
+   assert.equal(await tab.locator('.ig-map li a:visible').count(),8);
+   assert.equal(await tab.locator('#tirmizi .ig-option').count(),3);
+   await fit();
+   await tab.locator('#hadis-serhleri .next').click();
+   await tab.locator('#merfu-mevkuf-maktu .ig-option summary').last().click();
+   assert.match(await tab.locator('#merfu-mevkuf-maktu .ig-option[open] p').innerText(),/Doğru/);
+   await tab.locator('#rivayet-farklari .next').click();
+   assert.equal(await tab.locator('#salavat [lang=ar]').count(),1);
+   await fit();assert.deepEqual(offsite,[]);
+   return {width,scriptless:true,offlineAnswer:true,comparisons:8,automaticExternalRequests:offsite.length};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' distinguish hadith collections, grading and Arabic digits in full-text mode',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/bilgi-bankasi.html');
+   const samples=tab.locator('[data-find]');
+   await samples.first().click();
+   const links=tab.locator('#matches h2 a');
+   assert.equal(await links.count(),8);
+   const ids=await links.evaluateAll(rows=>rows.map(r=>r.getAttribute('href')));
+   assert.equal(new Set(ids.map(u=>new URL(u).pathname.split(':')[0])).size,7);
+   assert.equal(await tab.locator('#matches .ig-grade').count(),5);
+   await samples.last().click();
+   const notes=tab.locator('#matches .ig-grade p');
+   assert.deepEqual(await notes.allTextContents(),['Tirmizî · Hasen sahih','Dârüsselâm · Sahih']);
+   await tab.locator('#wide').check();
+   await tab.waitForFunction(()=>!document.querySelector('#wide').disabled);
+   assert(await tab.locator('#wide').isChecked());
+   const calls=[];tab.on('request',r=>calls.push(r.url()));
+   const cases=[
+    ['Ebû Dâvûd 61','abudawud:61'],['Tirmizî ١٦٤٧','tirmidhi:1647'],['النسائي ٧٥','nasai:75'],
+    ['İbn Mâce 224','ibnmajah:224'],['Muvatta 1/1','malik/1/1'],['Ahmed b. Hanbel 168','ahmad:168'],
+    ['Müslim 1907b','muslim:1907b'],['البخاري ٥٤','bukhari:54']
+   ];
+   for(const [term,key] of cases){
+    await tab.locator('#lookup').fill(term);
+    assert.deepEqual(await links.evaluateAll(a=>a.map(n=>n.href)),['https://sunnah.com/'+key],term);
+   }
+   await tab.locator('#lookup').fill('Tirmizî 164');
+   assert.equal(await links.count(),0);
+   await tab.locator('#reset').click();
+   assert.equal(await tab.locator('#view').inputValue(),'lessons');
+   assert(!new URL(tab.url()).search&&!new URL(tab.url()).hash);
+   assert.deepEqual(calls,[]);
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   return {width,references:cases.length,gradeRows:2,networkDuringTyping:calls.length};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' find each workshop from the academy and check all practice options',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   await go(tab,'/akademi');
+   const urls=await tab.locator('.ig-series nav a').evaluateAll(a=>a.map(n=>n.getAttribute('href')));
+   assert.equal(urls.length,4);
+   await tab.locator('#only-lessons').check();
+   await tab.locator('#search').fill('tahric');
+   assert(await tab.locator('#a9 .sublesson[href$="#tahric"]').isVisible());
+   await tab.locator('#ig-clear-search').click();
+   let total=0,choices=0;
+   for(const url of urls){
+    await go(tab,url);
+    const ids=await tab.locator('article').evaluateAll(items=>items.map(x=>x.id));
+    assert.deepEqual(await tab.locator('.ig-chapter-nav a').evaluateAll(a=>a.map(x=>x.hash.slice(1))),ids);
+    await tab.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+    total+=ids.length;choices+=await tab.locator('.ig-option p:visible').count();
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),url);
+   }
+   assert.equal(total,35);assert.equal(choices,11);
+   return {width,total,choices};
+  }finally{await ctx.close()}
+ });
+ if(engine==='chromium-desktop'){
+  for(const section of ['tecvid-dersleri','hadis-kulliyati-dersleri','hadis-usulu-dersleri','sunnet-dersleri','bilgi-bankasi']){
+   await check('axe WCAG A/AA '+section,async()=>{
+    const ctx=await browser.newContext(contextOptions);
+    try{
+     const tab=await ctx.newPage();await go(tab,'/'+section+'.html');
+     if(section==='bilgi-bankasi')await tab.locator('[data-find]').last().click();
+     await tab.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+     await tab.evaluate(axe.source);
+     const failures=await tab.evaluate(async()=>{
+      const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});
+      return r.violations.map(v=>[v.id,v.nodes.slice(0,2).map(n=>[n.target,n.failureSummary])]);
+     });
+     assert.deepEqual(failures,[]);return {section,violations:0};
+    }finally{await ctx.close()}
+   });
+  }
+ }
  await check(engine+' home reading continuity and voluntary prayer',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{

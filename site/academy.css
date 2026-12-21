@@ -123,3 +123,34 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 .ig-academy .area ol:has(.sublesson) li{background:var(--bg);color:var(--muted);padding:.15rem .7rem;font-size:.94rem;border:1px solid var(--line);border-radius:.75rem;overflow-wrap:anywhere}
 .ig-academy .area:has(.sublesson) .study-index{font-size:.91rem;padding-bottom:.5rem}
 .ig-academy .area .sublesson:focus-visible{outline-color:var(--green)}
+
+/* A single, keyboard-accessible path through four linked chapters. */
+.ig-series{padding-block:.75rem;margin-block:.75rem 1rem;color:var(--ink);overflow-wrap:anywhere}
+.ig-series h2{font:600 clamp(1.4rem,3vw,1.95rem)/1.22 Georgia,serif;letter-spacing:-.02em;color:var(--ink);margin:0 0 .85rem}
+.ig-series nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:1rem;background:var(--card);padding:0;gap:0}
+.ig-series nav a{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:1fr auto;text-decoration:none;gap:.27rem .8rem;padding:1rem;align-items:center;min-height:60px;color:var(--ink);font:inherit;line-height:1.35}
+.ig-series nav a+a{border-inline-start:1px solid var(--line)}
+.ig-series nav a span{grid-row:1/3;font:normal 1.45rem Georgia,serif;color:var(--muted);font-variant-numeric:tabular-nums}
+.ig-series nav a b{font-size:1rem}
+.ig-series nav a small{color:var(--muted);font-size:.9rem}
+.ig-series nav a:hover b{text-decoration:underline;text-underline-offset:.2em}
+.ig-series nav a:focus-visible,.ig-first>summary:focus-visible{outline:3px solid currentColor;outline-offset:-4px;border-radius:.85rem}
+.ig-first{background:var(--card);border-radius:1rem;border:1px solid var(--line);margin:0 0 .75rem}
+.ig-first>summary{padding:.8rem 1rem;cursor:pointer;font-weight:650;color:var(--ink);min-height:48px}
+.ig-first>.lesson-nav{padding:0 1rem 1rem;margin:0}
+.ig-academy #main .section>h1{font-size:clamp(1.95rem,5vw,3.1rem);text-wrap:balance;line-height:1.12;letter-spacing:-.03em}
+.ig-academy #main .toolbar{margin-block:1.1rem .6rem}
+.ig-academy #results{margin-block:.6rem;font-size:.94rem}
+.ig-academy #main:has(#search:not(:placeholder-shown)) .ig-series,.ig-academy #main:has(#only-lessons:checked) .ig-series{display:none}
+@media(max-width:960px){
+ .ig-series nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ig-series nav a:nth-child(3){border-inline-start:0}
+ .ig-series nav a:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(max-width:560px){
+ .ig-series nav a{grid-template-columns:auto minmax(0,1fr);gap:.4rem;padding:.78rem;align-content:start}
+ .ig-series nav a span{font-size:1rem;grid-column:1;grid-row:1}
+ .ig-series nav a b{grid-row:2;grid-column:1/3;align-self:start;font-size:.93rem}
+ .ig-series nav a small{grid-column:2;grid-row:1;font-size:.8rem;justify-self:end}
+ .ig-series nav{grid-auto-rows:1fr}
+}
