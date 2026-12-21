@@ -200,6 +200,31 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,foundation:11,areas:44,topicIndex:418,search:'body without URL',deepLinks:true};
   }finally{await ctx.close()}
  });
+ await check(engine+' academy topic 14 opens individual practice lessons',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage();
+   await go(tab,'/akademi#a14');
+   const links=tab.locator('#a14 .sublesson');
+   assert.equal(await links.count(),14);
+   await links.first().focus();await tab.keyboard.press('Enter');
+   const lesson=tab.locator('#abdest');
+   await lesson.locator('ol').waitFor({state:'visible'});
+   assert.equal(new URL(tab.url()).hash,'#abdest');
+   assert.equal(await lesson.locator('ol li').count(),5);
+   await lesson.locator('summary').focus();await tab.keyboard.press('Enter');
+   assert(await lesson.locator('details p').isVisible());
+   await lesson.locator('nav a').last().click();
+   assert.equal(new URL(tab.url()).hash,'#gusul');
+   assert.equal(await tab.locator('article').count(),14);
+   await tab.evaluate(()=>document.querySelectorAll('details').forEach(el=>el.open=true));
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await tab.locator('footer a').click();
+   await tab.locator('#a14 .sublesson').first().waitFor({state:'visible'});
+   assert.equal(new URL(tab.url()).hash,'#a14');
+   return {width,lessons:14,keyboard:true,theme:'dark',backToTopic:true};
+  }finally{await ctx.close()}
+ });
  await check(engine+' home reading continuity and voluntary prayer',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{

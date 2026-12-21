@@ -320,6 +320,21 @@ for doc,count in ((faith_page_text,11),(academy,44)):
         assert '<summary>Cevabı göster</summary><p>' in body
         lesson_sections.append(re.search(r'<h4>(.*?)</h4>',body)[1])
 assert len(set(lesson_sections))==55
+practice=(site/'taharet-namaz.html').read_text(encoding='utf-8')
+study_page=Page(practice)
+study_targets=re.findall(r'<article id="([^"]+)"',practice)
+assert len(study_targets)==len(set(study_targets))==14
+assert '<script' not in practice and not study_page.forms and 'noindex,nofollow' in practice
+assert 'bağımsız ilmî inceleme bekliyor' in practice
+assert len(study_page.ids)==len(set(study_page.ids))
+assert all(url[1:] in study_page.ids for url in study_page.links if url.startswith('#'))
+study_links=re.findall(r'<li>14\.(\d+) · <a class="sublesson" href="/taharet-namaz.html#([^"]+)">([^<]+)</a></li>',academy)
+assert study_links==[(str(i+1),slug,data['areas'][13]['topics'][i]) for i,slug in enumerate(study_targets)]
+for card in re.findall(r'<article .*?</article>',practice,re.S):
+    assert '<ol>' in card and card.count('<li>')>=3 and '<summary>Cevabı göster</summary>' in card
+    assert 'https://sunnah.com/' in card
+print("14 individual Taharet ve namaz topics, practice steps, source links and self-checks passed.")
+
 assert 'Ramazan’ın ilk günü açılış' not in home
 assert '/akademi#a5' in h.links and '/iman-islam.html#sehadet' in h.links
 print('55 distinct draft lessons and their source links are present. Independent review is still pending.')

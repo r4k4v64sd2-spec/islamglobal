@@ -107,3 +107,6 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 @media (prefers-color-scheme:dark){.ig-faith{--bg:#101b16;--card:#182a21;--ink:#e5ede3;--muted:#becbbd;--line:#415046;--green:#a7d2b6}.ig-faith .notice{background:#29372e;color:#d8e1d4;border-color:#516050}}
 @media(max-width:480px){.ig-academy .area>summary{padding:.85rem .65rem;gap:.55rem}.ig-faith .wrap{width:calc(100% - 24px)}.ig-faith .nav{gap:.7rem}.ig-lesson .example{padding:.75rem}.ig-academy .area>.ig-lesson{padding-inline:.85rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.ig-academy #a14 .sublesson{display:inline-flex;min-height:44px;align-items:center;text-decoration:underline;text-underline-offset:3px;color:var(--green);font-weight:650}
+.ig-faith .card a.practice{display:inline-flex;align-items:center;min-height:48px;line-height:1.5;margin:1rem 0;padding:.7rem 1rem;background:var(--green);color:var(--card);border-radius:.75rem;font-weight:650}
