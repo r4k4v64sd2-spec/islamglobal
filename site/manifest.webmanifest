@@ -1,0 +1,13 @@
+{
+  "name": "ISLAMGLOBAL",
+  "short_name": "ISLAMGLOBAL",
+  "lang": "tr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#fffbed",
+  "theme_color": "#123d2e",
+  "icons": [
+    {"src": "/ig-book.svg", "type": "image/svg+xml", "sizes": "any"}
+  ]
+}

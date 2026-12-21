@@ -12,7 +12,7 @@
     ['tirmizi','tirmidhi'],['tirmidhi','tirmidhi'],['الترمذي','tirmidhi'],['nesai','nasai'],['nasai','nasai'],['النسائي','nasai'],
     ['ibn mace','ibnmajah'],['ibnmajah','ibnmajah'],['ابن ماجه','ibnmajah'],['ahmed b. hanbel','ahmad'],['ahmed','ahmad'],
     ['ahmad','ahmad'],['musned','ahmad'],['احمد','ahmad'],['muvatta','malik'],['malik','malik'],['الموطا','malik']
-  ]);
+  ].map(([name,key])=>[norm(name),key]));
   const node=(r,source)=>{
     const a=make('a',source?r.label:r.title);
     a.href=r.url;
