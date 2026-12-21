@@ -114,14 +114,14 @@ def fill(db):
                    [(x['id'], x['area_id'], int(x['id'].split('-T')[1]), x['title']) for x in rows])
     add_plan(db)
     files = {'curriculum.json', 'ders-katalogu.json', 'ders-metinleri.json', 'ders-okuma.css',
-             'academy.js', 'academy.css', 'bilgi-bankasi.js', 'bilgi-bankasi.html', 'manifest.webmanifest', 'ig-book.svg'}
+             'academy.js', 'academy.css', 'bilgi-bankasi.js', 'bilgi-bankasi.html', 'ig-reader.webmanifest', 'ig-book.svg'}
     # A WebKit preview used to request the production manifest without any user action.
     for page in ('index.html', 'akademi.html'):
         head = (SITE / page).read_text(encoding='utf-8').split('</head>')[0]
-        assert '<link rel="manifest" href="/manifest.webmanifest">' in head
+        assert '<link rel="manifest" href="/ig-reader.webmanifest">' in head
         assert '<link rel="icon" href="/ig-book.svg">' in head
         assert not re.search(r'<(?:link|script) [^>]*(?:href|src)="(?:https?:)?//', head, re.I)
-    manifest = doc(SITE / 'manifest.webmanifest')
+    manifest = doc(SITE / 'ig-reader.webmanifest')
     assert manifest['start_url'] == manifest['scope'] == '/'
     assert [i['src'] for i in manifest['icons']] == ['/ig-book.svg']
     revisions = {}
