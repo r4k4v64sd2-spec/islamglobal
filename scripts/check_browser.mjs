@@ -723,6 +723,30 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+ await check(engine+' retain the unsaved goal on initial pageshow and refresh it on history restore',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   await go(tab,'/privacy');
+   const goal=tab.locator('#learning-goal');
+   await goal.selectOption('20');
+   const state=await tab.evaluate(()=>{
+    const select=document.querySelector('#learning-goal');
+    const read=()=>localStorage.getItem('islamglobal-learning-goal-v1');
+    const fire=persisted=>window.dispatchEvent(new PageTransitionEvent('pageshow',{persisted}));
+    const chosen=select.value;
+    fire(false);
+    const afterLoad=select.value;
+    const notYetSaved=read();
+    localStorage.setItem('islamglobal-learning-goal-v1','15');
+    fire(true);
+    return {chosen,afterLoad,notYetSaved,history:select.value,stored:read()};
+   });
+   assert.deepEqual(state,{chosen:'20',afterLoad:'20',notYetSaved:null,history:'15',stored:'15'});
+   assert(await tab.evaluate(()=>[...document.querySelectorAll('link[rel=icon],link[rel=manifest]')].every(l=>new URL(l.href).origin===location.origin)));
+   return {width,preservedSelection:true,explicitSaveOnly:true,historySync:true};
+  }finally{await ctx.close()}
+ });
  await check(engine+' local daily goal persists and is explicitly exported or cleared',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{

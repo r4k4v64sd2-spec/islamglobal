@@ -68,7 +68,9 @@
       try{localStorage.removeItem(goalKey);renderGoal()}catch{goalStatus.textContent='Hedef silinemedi.'}
     });
     window.addEventListener('storage',e=>{if(e.key===null||e.key===goalKey)renderGoal()});
-    window.addEventListener('pageshow',renderGoal);
+    // A normal pageshow can fire after a learner has already picked a value.
+    // Only a document restored from the back/forward cache needs a fresh snapshot.
+    window.addEventListener('pageshow',event=>{if(event.persisted)renderGoal()});
     renderGoal();
     controls.hidden=false;
   }
