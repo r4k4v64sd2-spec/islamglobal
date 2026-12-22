@@ -453,7 +453,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   try{
    const tab=await ctx.newPage();
    await go(tab,'/');
-   const path=tab.locator('.ig-path:not(.ig-worship)');
+   const path=tab.locator('.ig-path:not(.ig-worship):not(.ig-history)');
    assert.equal(await path.locator('nav a').count(),3);
    await path.locator('nav a').first().focus();await tab.keyboard.press('Enter');
    const jump=tab.locator('.ig-chapter-nav a[href="#cumle-gorevi"]');
@@ -499,8 +499,12 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    const matches=tab.locator('#matches h2 a');
    assert.deepEqual(await matches.evaluateAll(a=>a.map(n=>n.getAttribute('href'))),['https://quran.com/17:23?translations=77']);
    await input.fill('');await tab.locator('#kind').selectOption({label:'Tefsir'});
-   assert.equal(await matches.count(),3);
-   assert(await matches.evaluateAll(a=>a.every(n=>n.href.endsWith('/tafsirs/16'))));
+   const published=JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).sources.filter(x=>x.kind==='Tefsir');
+   while(await tab.locator('#more').isVisible())await tab.locator('#more').click();
+   const urls=await matches.evaluateAll(a=>a.map(n=>n.href));
+   assert.deepEqual(urls,published.map(t=>t.url));
+   for(const key of ['1:5','2:183','17:23'])assert(urls.includes('https://quran.com/'+key+'/tafsirs/16'));
+   assert(urls.length>=43&&urls.every(u=>/\/tafsirs\/(16|91)$/.test(u)));
    assert.deepEqual(calls,[]);
    assert(!new URL(tab.url()).search&&!new URL(tab.url()).hash);
    await tab.locator('#reset').click();
@@ -561,6 +565,125 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,keyboard:true,passage:'40:78'};
   }finally{await ctx.close()}
  });
+ await check(engine+' history chapters with scripts disabled, sources and offline answers',async()=>{
+  const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage(),outside=[];
+   tab.on('request',r=>{if(new URL(r.url()).origin!==new URL(base).origin)outside.push(r.url())});
+   let total=0,options=0;
+   for(const [stem,size] of [['peygamberler',9],['siyer',11]]){
+    await go(tab,'/'+stem+'-dersleri.html');
+    const ids=await tab.locator('article').evaluateAll(a=>a.map(t=>t.id));
+    assert.equal(ids.length,size);
+    assert.deepEqual(await tab.locator('.ig-chapter-nav a').evaluateAll(a=>a.map(t=>t.hash.slice(1))),ids);
+    for(const sel of ['.ig-case p','.try p','.ig-trace>p','.practice-question summary',
+                       '.ig-trace a[href$="/tafsirs/16"]','.ig-trace a[href$="/tafsirs/91"]'])
+      assert.equal(await tab.locator('article '+sel).count(),size,sel);
+    assert(await tab.locator('article .ig-cited a').evaluateAll(nodes=>nodes.every(t=>t.rel.includes('noreferrer'))));
+    await ctx.setOffline(true);
+    const first=tab.locator('article .practice-question summary').first();
+    await first.focus();await tab.keyboard.press('Enter');
+    assert(await tab.locator('.practice-question p').first().isVisible());
+    await tab.evaluate(()=>document.querySelectorAll('details').forEach(x=>x.open=true));
+    assert.equal(await tab.locator('.practice-question p:visible').count(),size);
+    options+=await tab.locator('.ig-option p:visible').count();total+=size;
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),stem);
+    await ctx.setOffline(false);
+   }
+   assert.equal(options,16);assert.deepEqual(outside,[]);
+   return {width,total,options,outside:outside.length,scriptless:true,offlineAnswers:true};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' filter history topics and follow direct chapter links by keyboard',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/');
+   const jump=tab.locator('.ig-history a[href="/peygamberler-dersleri.html"]');
+   await jump.focus();await tab.keyboard.press('Enter');
+   await tab.locator('.ig-chapter-nav a[href="#kissa-kaynagi"]').focus();await tab.keyboard.press('Enter');
+   assert.equal(new URL(tab.url()).hash,'#kissa-kaynagi');
+   await tab.locator('#kissa-kaynagi .next').click();
+   await tab.locator('#ilk-vahiy h2').waitFor({state:'visible'});
+   await tab.locator('header a[href="/akademi#a22"]').click();
+   await tab.locator('#a22 .sublesson').first().waitFor({state:'visible'});
+   await tab.locator('#only-lessons').check();
+   const requests=[];tab.on('request',r=>requests.push(r.url()));
+   await tab.locator('#search').fill('Hudeybiye');
+   const match=tab.locator('#a22 a[href$="#hudeybiye"]');
+   assert(await match.isVisible());assert.deepEqual(requests,[]);
+   await match.focus();await tab.keyboard.press('Enter');
+   await tab.locator('#hudeybiye .ig-trace').waitFor({state:'visible'});
+   assert.equal(new URL(tab.url()).hash,'#hudeybiye');
+   return {width,keyboard:true,filterRequests:0};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' exact ayah and tafsir filters and combined Bukhari reports',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();await go(tab,'/bilgi-bankasi.html');
+   const input=tab.locator('#lookup'),kind=tab.locator('#kind');
+   await input.waitFor({state:'visible'});
+   await tab.locator('#view').selectOption('sources');
+   const urls=()=>tab.locator('#matches h2 a').evaluateAll(a=>a.map(n=>n.href));
+   const req=[];tab.on('request',r=>req.push(r.url()));
+   await ctx.setOffline(true);
+   await input.fill('١٨:٢٢');assert.deepEqual(await urls(),['https://quran.com/18:22?translations=77']);
+   await kind.selectOption({label:'Tefsir'});
+   const expected=['https://quran.com/18:22/tafsirs/16','https://quran.com/18:22/tafsirs/91'];
+   assert.deepEqual(await urls(),expected);
+   await input.fill('Kehf 22');assert.deepEqual(await urls(),expected);
+   await input.fill('18:2');assert.deepEqual(await urls(),[]);
+   await kind.selectOption({label:'Hadis'});
+   for(const [term,number] of [['Buhârî 2732',2731],['البخاري ٤٤٥٣',4452],['Bukhari 4454',4452]]){
+    await input.fill(term);assert.deepEqual(await urls(),['https://sunnah.com/bukhari:'+number],term);
+   }
+   await input.fill('Müslim 4454');assert.deepEqual(await urls(),[]);
+   assert.deepEqual(req,[]);assert(!new URL(tab.url()).search);
+   return {width,aliases:3,editions:2,networkDuringTyping:req.length};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' use all three private practice activities offline with keyboard',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage(),req=[];
+   tab.on('request',r=>{if(new URL(r.url()).origin!==new URL(base).origin)req.push(r.url())});
+   await go(tab,'/uygulama.html');
+   const use=async id=>{await tab.locator('#'+id).focus();await tab.keyboard.press('Enter')};
+   await tab.locator('#tools-nav').waitFor({state:'visible'});
+   await ctx.setOffline(true);
+   for(const n of [0,12,18]){
+    await use('city'+n);assert.equal((await tab.locator('#clockAnswer').innerText()).startsWith('Doğru'),n===18);
+   }
+   for(const [i,n] of [1,2,1,0].entries()){
+    await tab.locator('#exampleSet').selectOption({index:i});
+    assert((await tab.locator('#assetAnswer').innerText()).endsWith('Fark '+n+' birim.'));
+   }
+   for(let i=1;i<=7;i++){
+    await use('walkNext');
+    assert((await tab.locator('#walkAnswer').innerText()).startsWith(i+' / 7 · '+(i%2?'Merve':'Safâ')));
+    assert.equal(await tab.locator('.tally .reached').count(),i);
+   }
+   assert(await tab.locator('#walkNext').isDisabled());
+   assert.equal(await tab.evaluate(()=>document.activeElement.id),'walkUndo');
+   await use('walkUndo');assert.equal(await tab.locator('.tally .reached').count(),6);
+   await use('walkReset');assert.equal(await tab.evaluate(()=>document.activeElement.id),'walkNext');
+   assert.equal(await tab.locator('.tally .reached').count(),0);
+   assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&document.documentElement.scrollWidth<=innerWidth+1));
+   assert.deepEqual(req,[]);
+   return {width,activities:3,crossings:7,persistence:false,externalRequests:req.length};
+  }finally{await ctx.close()}
+ });
+ if(engine==='chromium-desktop'){
+  await check('axe WCAG A/AA worship activities',async()=>{
+   const ctx=await browser.newContext(contextOptions);
+   try{
+    const tab=await ctx.newPage();await go(tab,'/uygulama.html');
+    await tab.locator('#walkNext').waitFor({state:'visible'});await tab.evaluate(axe.source);
+    const v=await tab.evaluate(async()=>(await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}})).violations.map(x=>[x.id,x.nodes[0].target]));
+    assert.deepEqual(v,[]);return {violations:v.length};
+   }finally{await ctx.close()}
+  });
+ }
  await check(engine+' use all language and legal reasoning lessons with scripts disabled',async()=>{
   const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:'dark'});
   try{
@@ -586,7 +709,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
  if(engine==='chromium-desktop'){
-  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac']){
+  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer']){
    await check('axe WCAG A/AA '+chapter+'-dersleri',async()=>{
     const ctx=await browser.newContext(contextOptions);
     try{

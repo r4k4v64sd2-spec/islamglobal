@@ -33,6 +33,16 @@
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);
+    const ids=new Set(refs.map(r=>r.id)), aliases=new Map();
+    for(const item of refs){
+      for(const number of item.also_numbered||[]){
+        const prefix=item.id.match(/^(hadith:[a-z]+:)\d+$/);
+        if(!prefix||!/^\d+$/.test(number))throw Error();
+        const alias=prefix[1]+number;
+        if(ids.has(alias)||aliases.has(alias))throw Error();
+        aliases.set(alias,item.id);
+      }
+    }
     for(const l of lessons){
       if(!/^\/[a-z0-9-]+(?:\.html)?#[a-z0-9-]+$/.test(l.url)||!l.title||!l.question||!l.refs.length)throw Error();
       l.text=norm([l.id,l.title,l.question,l.term?.ar||'',l.term?.tr||''].join(' '));
@@ -106,14 +116,24 @@
       const namedVerse=named&&refs.find(r=>r.id.startsWith('q:')&&
         norm(r.label).replace(/\s+\d+\//,' ')===term);
       const direct=refs.find(r=>norm(r.id)===term);
-      const exact=verse?'q:'+verse[1]+':'+verse[2]:work?
+      const requested=verse?'q:'+verse[1]+':'+verse[2]:work?
         'hadith:'+work+':'+report[2]:
         (direct||namedVerse)?.id;
+      const exact=aliases.get(requested)||requested;
       const ok=s=>parts.every(w=>w.match(/^\d+\/\d+$/)?s.split(/[^\d/]+/).some(t=>t.replace(/^\//,'')===w):s.includes(w));
       const byCollection=collections.get(term);
       const concordance=term==='niyet hadisi';
+      // An exact verse normally selects the text only. An explicit commentary filter
+      // selects all indexed editions on that verse without mixing other passages.
+      const matchesExact=r=>{
+        if(!exact)return true;
+        if(kind.value==='Tefsir'&&exact.startsWith('q:')){
+          return r.kind==='Tefsir'&&r.id.split(':').slice(2).join(':')===exact.slice(2);
+        }
+        return r.id===exact;
+      };
       const allowed=r=>(!byCollection||r.id.startsWith('hadith:'+byCollection+':'))&&
-        (!concordance||r.concordance==='Niyet hadisi')&&(!kind.value||r.kind===kind.value)&&(!exact||r.id===exact);
+        (!concordance||r.concordance==='Niyet hadisi')&&(!kind.value||r.kind===kind.value)&&matchesExact(r);
       const hay=r=>r.text+(wide.checked&&full&&full.has(r.id)?' '+full.get(r.id):'');
       current=[];
       for(const record of reverse?refs:lessons){

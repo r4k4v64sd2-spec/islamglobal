@@ -54,6 +54,18 @@ GRADING = {
 }
 
 
+TAFSIR_EDITIONS = {'16': 'ar-muyassar', '91': 'ar-saadi'}
+
+
+def tafsir_key(parts):
+    # The edition and passage both belong in the key. Never infer an edition from a title.
+    match = re.fullmatch(r'/([1-9][0-9]{0,2}):([1-9][0-9]{0,2})/tafsirs/([1-9][0-9]*)', parts.path)
+    if (parts.scheme != 'https' or parts.netloc != 'quran.com' or not match
+            or parts.query or parts.fragment or match[3] not in TAFSIR_EDITIONS):
+        raise ValueError('Unknown commentary locator')
+    return f'tafsir:{match[3]}:{match[1]}:{match[2]}'
+
+
 def hadith_key(path):
     regular = re.fullmatch(r'/(bukhari|muslim|tirmidhi|ibnmajah|abudawud|nasai|ahmad):([1-9]\d*[a-z]?)', path)
     if regular:
@@ -96,11 +108,9 @@ def build(records=None):
             parts = urlsplit(url)
             kind = KINDS[parts.netloc]
             key = url
-            tafsir = re.fullmatch(r'/(\d+):(\d+)/tafsirs/16', parts.path)
-            if parts.netloc == 'quran.com' and tafsir:
-                assert not parts.query and not parts.fragment
+            if parts.netloc == 'quran.com' and '/tafsirs/' in parts.path:
                 kind = 'Tefsir'
-                key = 'tafsir:16:' + ':'.join(tafsir.groups())
+                key = tafsir_key(parts)
             elif parts.netloc == 'quran.com':
                 match = re.fullmatch(r'/(\d+)(?:[/:](\d+(?:-\d+)?))?', parts.path)
                 assert match, url
@@ -181,17 +191,17 @@ def build(records=None):
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
                 assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
                 assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
-            if number in (15, 16, 17):
+            if number in (15, 16, 17, 21, 22):
                 for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
                     assert marker in article, (key, marker)
             add(key, title, heading, url, article)
-            if number in (15, 16, 17):
+            if number in (15, 16, 17, 21, 22):
                 assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 242
+    assert len(lessons) >= 262
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
@@ -207,13 +217,28 @@ def build(records=None):
                 assert 'q:' + key.removeprefix('diyanet:kuran-yolu:') in keys, lesson['id']
         if lesson['id'] == 'IG-F-peygamberlere-iman':
             assert 'diyanet:kuran-yolu:40:78' in keys
-        assert all('q:'+k.removeprefix('tafsir:16:') in keys for k in keys if k.startswith('tafsir:16:'))
+        tafsirs = [key.split(':', 2) for key in keys if key.startswith('tafsir:')]
+        assert all('q:'+passage in keys for _, edition, passage in tafsirs), lesson['id']
+        if lesson['id'].startswith(('IG-21-T','IG-22-T')):
+            assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
+        if lesson['id'].startswith('IG-22-T'):
+            assert any(key.startswith('hadith:') for key in keys), lesson['id']
     book_map = read(SITE/'hadis-kulliyati-dersleri.html').split('<details class="ig-map">')[1].split('</details>')[0]
     report_links = re.findall(r'href="https://sunnah.com(/[^"]+)"',book_map)
     report_ids = {hadith_key(path) for path in report_links}
     assert len(report_links) == len(report_ids) == 8 and report_ids <= set(index)
     assert len({key.split(':')[1] for key in report_ids}) == 7
+    # A combined record is a single citation, retrievable by every number on its page.
+    combined = {'hadith:bukhari:2731': ['2732'], 'hadith:bukhari:4452': ['4453','4454']}
+    assert set(combined) <= set(index)
+    aliases = set()
     for source in sources:
+        if source['id'] in combined:
+            source['also_numbered'] = combined[source['id']]
+            for number in source['also_numbered']:
+                alias = 'hadith:bukhari:'+number
+                assert alias not in index and alias not in aliases
+                aliases.add(alias)
         if source['id'] in report_ids:
             source['concordance'] = 'Niyet hadisi'
         if source['id'] in GRADING:

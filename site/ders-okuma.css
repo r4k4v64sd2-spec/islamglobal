@@ -132,3 +132,34 @@ footer{margin-block:1.7rem 4rem}
 .ig-gloss span{font-weight:570}
 .ig-gloss summary{line-height:1.6}
 @media(max-width:460px){.ig-term{gap:.15rem .75rem}.ig-term bdi{font-size:1.66rem}.ig-case{padding-inline-start:.7rem}}
+
+.wb{margin:1.3rem 0;padding:1rem;line-height:1.55;border:1px solid var(--rule);border-radius:1rem;color:var(--ink);background:var(--soft);overflow-wrap:anywhere}
+.wb h2{margin-top:.1rem;font-size:1.16rem}
+.wb p,.wb label{font-size:.98rem;margin:.4rem 0 .8rem}
+.wb button,.wb select{padding:.57rem .72rem;font:inherit;line-height:1.4;white-space:normal;max-width:100%;min-height:46px;color:var(--ink);border:1px solid currentColor;border-radius:.7rem;background:var(--paper)}
+.wb select{width:100%;display:block;margin-top:.4rem}
+.wb .buttons{display:flex;gap:.55rem;flex-wrap:wrap;margin:.9rem 0}
+.wb button:not(:disabled){cursor:pointer}
+.wb button:first-child:not(:disabled){background:var(--green);color:var(--paper)}
+.wb button:disabled{opacity:.7}
+.wb :focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.wb .tally{display:grid;grid-template-columns:repeat(7,1fr);gap:.25rem;margin-block:.8rem}
+.wb .tally b{text-align:center;border-radius:.4rem;padding:.2rem 0;border:1px solid var(--rule);background:var(--paper)}
+.wb .tally b.reached{color:var(--paper);background:var(--green)}
+.wb [role=status]{font-weight:620}
+.wb[hidden]{display:none!important}
+@media print{.wb{display:none}}
+
+.ig-trace{margin-block:1.5rem;padding-top:.35rem;border-top:1px solid var(--rule)}
+.ig-trace>p{color:var(--mute);font-size:1rem}
+.ig-cited{display:grid;grid-template-columns:7.3rem minmax(0,1fr);gap:.8rem;padding:.65rem 0;border-top:1px solid var(--rule);align-items:baseline}
+.ig-cited h4{font:650 .92rem/1.35 system-ui,sans-serif;color:var(--gold);margin:0}
+.ig-cited .src{margin:0}
+.ig-cited a{min-width:0;overflow-wrap:anywhere}
+.wb{scroll-margin-top:5rem}
+.wb a{display:inline-flex;align-items:center;min-height:44px}
+.wb button,.wb select{font-size:1rem}
+.wb h2{font-size:1.45rem}
+.wb label{display:block}
+@media(max-width:540px){.ig-cited{display:block}.ig-cited h4{margin-bottom:.5rem}}
+#tools-nav[hidden]{display:none}#vakit,#zekat,#say{scroll-margin-top:5rem}

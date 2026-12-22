@@ -9,7 +9,8 @@ import json
 import sqlite3
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
-from build_lesson_catalog import SITE, PORT, build, doc, inventory, diyanet_tafsir_key
+from build_lesson_catalog import (SITE, PORT, build, doc, inventory, diyanet_tafsir_key,
+                                  TAFSIR_EDITIONS, tafsir_key)
 
 SCHEMA = """
 PRAGMA user_version=2;
@@ -27,6 +28,7 @@ CREATE TABLE reference_review(source TEXT PRIMARY KEY REFERENCES sources, docume
     decision TEXT NOT NULL CHECK(decision IN ('pending','needs_permission')));
 CREATE TABLE hadith_index(source TEXT PRIMARY KEY REFERENCES sources, collection TEXT NOT NULL,
                           locator TEXT NOT NULL, concordance TEXT, UNIQUE(collection,locator));
+CREATE TABLE hadith_alias(id TEXT PRIMARY KEY, source TEXT NOT NULL REFERENCES hadith_index);
 CREATE TABLE source_grading(source TEXT REFERENCES hadith_index NOT NULL,
                             authority TEXT NOT NULL, note TEXT NOT NULL, PRIMARY KEY(source,authority));
 CREATE TABLE terms(lesson TEXT PRIMARY KEY REFERENCES lessons, arabic TEXT NOT NULL UNIQUE, turkish TEXT NOT NULL);
@@ -120,7 +122,7 @@ def fill(db):
     db.executemany('INSERT INTO topics VALUES (?,?,?,?)',
                    [(x['id'], x['area_id'], int(x['id'].split('-T')[1]), x['title']) for x in rows])
     add_plan(db)
-    files = {'curriculum.json', 'ders-katalogu.json', 'ders-metinleri.json', 'ders-okuma.css',
+    files = {'uygulama.html', 'uygulama.js', 'curriculum.json', 'ders-katalogu.json', 'ders-metinleri.json', 'ders-okuma.css',
              'academy.js', 'academy.css', 'bilgi-bankasi.js', 'bilgi-bankasi.html', 'ig-reader.webmanifest', 'ig-book.svg'}
     # A WebKit preview used to request the production manifest without any user action.
     for page in ('index.html', 'akademi.html'):
@@ -136,7 +138,7 @@ def fill(db):
         key = record['id']
         # Fingerprint the reference metadata only. No remote manuscript or edition is copied.
         rev = digest('\n'.join([key,record['kind'],record['label'],record['url']]))
-        if 'assessments' in record or 'concordance' in record:
+        if 'assessments' in record or 'concordance' in record or 'also_numbered' in record:
             rev = digest(rev + json.dumps(record, ensure_ascii=False, sort_keys=True))
         revisions[key] = rev
         db.execute('INSERT INTO sources VALUES (?,?,?,?,?,NULL,NULL,NULL)',
@@ -145,6 +147,8 @@ def fill(db):
             _, collection, locator = key.split(':')
             db.execute('INSERT INTO hadith_index VALUES (?,?,?,?)',
                        (key,collection,locator,record.get('concordance')))
+            db.executemany('INSERT INTO hadith_alias VALUES (?,?)',
+                           [('hadith:'+collection+':'+n,key) for n in record.get('also_numbered',[])])
             db.executemany('INSERT INTO source_grading VALUES (?,?,?)',
                            [(key,person,note) for person,note in record.get('assessments',[])])
     # Document scope only. Permission and approval evidence must be supplied separately.
@@ -164,9 +168,10 @@ def fill(db):
         ('sa-moh:pilgrims-health','https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/default.aspx',
          'portal','Suudi Arabistan Sağlık Bakanlığı. Yolculuk türü ve sezonu kullanımdan önce yeniden kontrol edilmelidir.','pending')])
     for key in revisions:
-        if key.startswith('tafsir:16:'):
+        if key.startswith('tafsir:'):
+            _, edition, passage = key.split(':', 2)
             db.execute('INSERT INTO tafsir_index VALUES (?,?,?)',
-                       (key, 'q:'+key.removeprefix('tafsir:16:'), 'ar-muyassar'))
+                       (key, 'q:'+passage, TAFSIR_EDITIONS[edition]))
     for item in book['lessons']:
         key = item['id']
         topic = key if '-T' in key else None
@@ -203,10 +208,21 @@ def verify(db, book, directory):
     assert db.execute("SELECT SUM(planned) FROM coverage").fetchone()[0] == count('topics')
     assert db.execute("SELECT SUM(drafted) FROM coverage").fetchone()[0] + count('next_topics') == count('topics')
     assert count('terms') == count('glossary') == sum('term' in x for x in book['lessons']) >= 26
-    assert count('tafsir_index') >= 3
+    assert count('tafsir_index') == sum(s['kind']=='Tefsir' for s in book['sources']) >= 43
+    assert db.execute("SELECT count(*) FROM tafsir_index WHERE verse='q:18:22' AND edition IN ('ar-muyassar','ar-saadi')").fetchone()==(2,)
+    assert db.execute("SELECT count(*) FROM archive WHERE path IN ('uygulama.html','uygulama.js')").fetchone()==(2,)
+    for suffix in ('0:1/tafsirs/16','18:22/tafsirs/999','18:22/tafsirs/91?x=1','18:22/tafsirs/16#x','18:22/tafsirs/091'):
+        try:
+            tafsir_key(urlsplit('https://quran.com/'+suffix))
+        except ValueError:
+            continue
+        raise AssertionError('Ambiguous commentary address accepted: '+suffix)
     assert all(ar in body and tr in body for ar,tr,body in db.execute(
         'SELECT t.arabic,t.turkish,l.body FROM terms t JOIN lessons l ON l.id=t.lesson'))
     assert count('sources') == len(book['sources'])
+    assert count('hadith_alias') == sum(len(x.get('also_numbered',[])) for x in book['sources']) >= 3
+    assert not db.execute('SELECT id FROM hadith_alias INTERSECT SELECT source FROM hadith_index').fetchone()
+    assert db.execute("SELECT source FROM hadith_alias WHERE id='hadith:bukhari:4454'").fetchone()==('hadith:bukhari:4452',)
     assert count('reference_review') == 7
     root = 'https://kuran.diyanet.gov.tr/kuran?'
     assert diyanet_tafsir_key(urlsplit(root+'sure=40&ayet=78&mode=tefsir')) == 'diyanet:kuran-yolu:40:78'
