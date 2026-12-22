@@ -453,7 +453,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   try{
    const tab=await ctx.newPage();
    await go(tab,'/');
-   const path=tab.locator('.ig-path');
+   const path=tab.locator('.ig-path:not(.ig-worship)');
    assert.equal(await path.locator('nav a').count(),3);
    await path.locator('nav a').first().focus();await tab.keyboard.press('Enter');
    const jump=tab.locator('.ig-chapter-nav a[href="#cumle-gorevi"]');
@@ -513,6 +513,54 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,glossary:26,requestCountWhileTyping:0,commentary:3};
   }finally{await ctx.close()}
  });
+ await check(engine+' practise 28 worship lessons without scripts or offsite requests',async()=>{
+  const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage(),offsite=[];
+   tab.on('request',r=>{if(new URL(r.url()).origin!==new URL(base).origin)offsite.push(r.url())});
+   let total=0,choices=0;
+   for(const [name,count] of [['oruc',9],['zekat',9],['hac',10]]){
+    await go(tab,'/'+name+'-dersleri.html');
+    const articles=tab.locator('article');
+    const ids=await articles.evaluateAll(nodes=>nodes.map(n=>n.id));
+    assert.equal(ids.length,count);
+    assert.deepEqual(await tab.locator('.ig-chapter-nav a').evaluateAll(nodes=>nodes.map(n=>n.hash.slice(1))),ids);
+    for(const part of ['.ig-case p','.try p','.practice-question summary'])assert.equal(await articles.locator(part).count(),count);
+    assert(await articles.evaluateAll(nodes=>nodes.every(n=>n.querySelectorAll('.src a[rel~="noreferrer"]').length>=2)));
+    await ctx.setOffline(true);
+    await tab.locator('.practice-question summary').first().focus();
+    await tab.keyboard.press('Enter');
+    assert(await tab.locator('.practice-question details p').first().isVisible());
+    await tab.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+    assert.equal(await articles.locator('.practice-question p:visible').count(),count);
+    assert.equal(await articles.locator('.ig-option p:visible').count(),4);
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name);
+    total+=count;choices+=4;await ctx.setOffline(false);
+   }
+   assert.equal(total,28);assert.deepEqual(offsite,[]);
+   return {width,total,choices,withoutScripts:true,offlineAfterLoad:true,offsite:offsite.length};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' follow worship links and verify the Diyanet passage',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   await go(tab,'/');
+   const nav=tab.locator('.ig-worship nav a');
+   assert.equal(await nav.count(),3);
+   await nav.last().focus();await tab.keyboard.press('Enter');
+   const jump=tab.locator('.ig-chapter-nav a[href="#say"]');
+   await jump.focus();await tab.keyboard.press('Enter');
+   assert.equal(new URL(tab.url()).hash,'#say');
+   const answer=tab.locator('#say .ig-option').last();
+   await answer.locator('summary').focus();await tab.keyboard.press('Enter');
+   assert.match(await answer.locator('p').innerText(),/Doğru/);
+   await go(tab,'/iman-islam.html');
+   const url=new URL(await tab.locator('#peygamberlere-iman a[href^="https://kuran.diyanet.gov.tr/"]').getAttribute('href'));
+   assert.deepEqual(Object.fromEntries(url.searchParams),{ayet:'78',mode:'tefsir',sure:'40'});
+   return {width,keyboard:true,passage:'40:78'};
+  }finally{await ctx.close()}
+ });
  await check(engine+' use all language and legal reasoning lessons with scripts disabled',async()=>{
   const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:'dark'});
   try{
@@ -538,7 +586,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
  if(engine==='chromium-desktop'){
-  for(const chapter of ['arapca','fikih-usulu','mezhepler']){
+  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac']){
    await check('axe WCAG A/AA '+chapter+'-dersleri',async()=>{
     const ctx=await browser.newContext(contextOptions);
     try{

@@ -8,7 +8,8 @@ import re
 import json
 import sqlite3
 from tempfile import TemporaryDirectory
-from build_lesson_catalog import SITE, PORT, build, doc, inventory
+from urllib.parse import urlsplit
+from build_lesson_catalog import SITE, PORT, build, doc, inventory, diyanet_tafsir_key
 
 SCHEMA = """
 PRAGMA user_version=2;
@@ -21,6 +22,9 @@ CREATE TABLE lessons(id TEXT PRIMARY KEY, topic TEXT UNIQUE REFERENCES topics, a
                      language TEXT NOT NULL, body TEXT NOT NULL, revision TEXT NOT NULL);
 CREATE TABLE sources(id TEXT PRIMARY KEY, kind TEXT NOT NULL, label TEXT NOT NULL, url TEXT NOT NULL UNIQUE,
                      revision TEXT NOT NULL, external_edition TEXT, rights_evidence TEXT, verified_at TEXT);
+CREATE TABLE reference_review(source TEXT PRIMARY KEY REFERENCES sources, document_url TEXT NOT NULL,
+    document_type TEXT NOT NULL, scope_note TEXT NOT NULL, checked_on TEXT NOT NULL,
+    decision TEXT NOT NULL CHECK(decision IN ('pending','needs_permission')));
 CREATE TABLE hadith_index(source TEXT PRIMARY KEY REFERENCES sources, collection TEXT NOT NULL,
                           locator TEXT NOT NULL, concordance TEXT, UNIQUE(collection,locator));
 CREATE TABLE source_grading(source TEXT REFERENCES hadith_index NOT NULL,
@@ -143,6 +147,22 @@ def fill(db):
                        (key,collection,locator,record.get('concordance')))
             db.executemany('INSERT INTO source_grading VALUES (?,?,?)',
                            [(key,person,note) for person,note in record.get('assessments',[])])
+    # Document scope only. Permission and approval evidence must be supplied separately.
+    db.executemany("INSERT INTO reference_review VALUES (?,?,?,?,'2026-12-22',?)", [
+        ('diyanet:kuran-yolu:40:78','https://kuran.diyanet.gov.tr/kuran?ayet=78&mode=tefsir&sure=40',
+         'passage','Mü’min 40/78 ile eşleştirildi. Eski Bakara 2/60 bağlantısı farklı bir âyete gidiyordu.','pending'),
+        ('ms:dead-sea-scrolls:featured','https://www.deadseascrolls.org.il/terms?locale=en_US',
+         'terms','İsrail Eski Eserler Kurumunun kullanım şartları. Görsel çoğaltma ve gösterim için yazılı izin araştırılmalı.','needs_permission'),
+        ('ms:codex-sinaiticus:overview','https://codexsinaiticus.org/en/copyright.aspx',
+         'indexed_notice','Dizin kaydı. Dijital görüntü ve açıklamalar için ilgili koleksiyonun şartları ayrıca doğrulanmalı.','pending'),
+        ('diyanet:namaz-ilmihali:144','https://namaz.diyanet.gov.tr/namaz/assets/dosya/Namaz_ilmihali_2011%28SON%29.pdf#page=2',
+         'imprint','İsmail Karagöz ve Halil Altuntaş. Namaz İlmihali, DİB, 4. baskı, Ankara 2011. ISBN 978-975-19-4125-1.','pending'),
+        ('diyanet:4218:147','https://dijital.diyanet.gov.tr/File/Download?id=4218&path=4218_1.pdf#page=147',
+         'indexed_page','Temel Dinî Bilgiler. Dizinde PDF sayfa 147, basılı sayfa 146. Tam baskı ve hak bilgisi teyit bekliyor.','pending'),
+        ('diyanet:hac-umre','https://hacumre.diyanet.gov.tr/','portal',
+         'Hac ve Umre Hizmetleri. Program yılı ve hareket ülkesi kontrol edilmelidir.','pending'),
+        ('sa-moh:pilgrims-health','https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/default.aspx',
+         'portal','Suudi Arabistan Sağlık Bakanlığı. Yolculuk türü ve sezonu kullanımdan önce yeniden kontrol edilmelidir.','pending')])
     for key in revisions:
         if key.startswith('tafsir:16:'):
             db.execute('INSERT INTO tafsir_index VALUES (?,?,?)',
@@ -187,6 +207,17 @@ def verify(db, book, directory):
     assert all(ar in body and tr in body for ar,tr,body in db.execute(
         'SELECT t.arabic,t.turkish,l.body FROM terms t JOIN lessons l ON l.id=t.lesson'))
     assert count('sources') == len(book['sources'])
+    assert count('reference_review') == 7
+    root = 'https://kuran.diyanet.gov.tr/kuran?'
+    assert diyanet_tafsir_key(urlsplit(root+'sure=40&ayet=78&mode=tefsir')) == 'diyanet:kuran-yolu:40:78'
+    assert diyanet_tafsir_key(urlsplit(root+'ayet=60&mode=tefsir&sure=2')) == 'diyanet:kuran-yolu:2:60'
+    for query in ('sure=40&ayet=0','sure=040&ayet=78','sure=40&ayet=78&ayet=60','sure=40&sure=2&ayet=78',
+                  'sure=40','sure=115&ayet=78','sure=40&ayet=78&extra=x','sure=40&ayet=78&mode=translation'):
+        try:
+            diyanet_tafsir_key(urlsplit(root+query+'&mode=tefsir'))
+        except ValueError:
+            continue
+        raise AssertionError('Ambiguous passage accepted: '+query)
     assert db.execute("SELECT COUNT(DISTINCT collection) FROM hadith_index").fetchone()[0] >= 8
     assert db.execute("SELECT COUNT(*) FROM hadith_index WHERE concordance='Niyet hadisi'").fetchone() == (8,)
     assert db.execute("SELECT COUNT(*) FROM source_grading WHERE source='hadith:tirmidhi:1647'").fetchone() == (2,)

@@ -26,7 +26,7 @@
     const {schema,sources,lessons}=await response.json();
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
-      'dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+      'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
     const prepare=(r,i)=>{
       const url=new URL(r.url);
       if(url.protocol!=='https:'||url.username||url.password||!domains.has(url.host)||!r.label||!r.kind)throw Error();

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import re
 import sys
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'site'
@@ -34,7 +34,8 @@ def inventory():
     return data['topics']
 
 
-KINDS = {'quran.com': 'Ayet ve sûre', 'sunnah.com': 'Hadis',
+KINDS = {'hacumre.diyanet.gov.tr':'Diyanet', 'www.moh.gov.sa':'Suudi Arabistan Sağlık Bakanlığı',
+         'quran.com': 'Ayet ve sûre', 'sunnah.com': 'Hadis',
          'islamansiklopedisi.org.tr': 'TDV', 'namaz.diyanet.gov.tr': 'Diyanet',
          'dijital.diyanet.gov.tr': 'Diyanet', 'kuran.diyanet.gov.tr': 'Diyanet',
          'www.deadseascrolls.org.il': 'Yazma eser', 'www.codexsinaiticus.org': 'Yazma eser'}
@@ -64,6 +65,22 @@ def hadith_key(path):
     raise ValueError('Unknown hadith locator ' + path)
 
 
+def diyanet_tafsir_key(parts):
+    """Keep the passage in the identity, independent of query parameter order."""
+    args = parse_qs(parts.query, strict_parsing=True, keep_blank_values=True)
+    if (parts.scheme != 'https' or parts.netloc != 'kuran.diyanet.gov.tr'
+            or parts.path != '/kuran' or parts.fragment or set(args) != {'sure', 'ayet', 'mode'}
+            or args.get('mode') != ['tefsir']):
+        raise ValueError('Unexpected Diyanet tafsir URL')
+    pair = []
+    for key, maximum in [('sure', 114), ('ayet', 286)]:
+        values = args[key]
+        if len(values) != 1 or not re.fullmatch(r'[1-9][0-9]{0,2}', values[0]) or int(values[0]) > maximum:
+            raise ValueError('Invalid or ambiguous Diyanet passage')
+        pair.append(values[0])
+    return 'diyanet:kuran-yolu:' + ':'.join(pair)
+
+
 def build(records=None):
     """Optionally expose exact lesson fragments for the private, restorable archive."""
     topics = inventory()
@@ -91,15 +108,20 @@ def build(records=None):
             elif parts.netloc == 'sunnah.com':
                 assert not parts.query and not parts.fragment, url
                 key = hadith_key(parts.path)
+            elif parts.netloc == 'kuran.diyanet.gov.tr':
+                key = diyanet_tafsir_key(parts)
+                if key in index and sources[index[key]]['url'] != url:
+                    raise ValueError('Multiple URL forms for ' + key)
             elif kind == 'TDV':
                 key = 'tdv:' + parts.path[1:]
             else:
                 key = {
                     'www.deadseascrolls.org.il':'ms:dead-sea-scrolls:featured',
                     'www.codexsinaiticus.org':'ms:codex-sinaiticus:overview',
-                    'kuran.diyanet.gov.tr':'diyanet:kuran-yolu:2:60',
                     'namaz.diyanet.gov.tr':'diyanet:namaz-ilmihali:144',
-                    'dijital.diyanet.gov.tr':'diyanet:4218:147'
+                    'dijital.diyanet.gov.tr':'diyanet:4218:147',
+                    'hacumre.diyanet.gov.tr':'diyanet:hac-umre',
+                    'www.moh.gov.sa':'sa-moh:pilgrims-health'
                 }[parts.netloc]
                 if key in index:
                     assert sources[index[key]]['url'] == url, 'Assign a distinct locator'
@@ -159,12 +181,17 @@ def build(records=None):
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
                 assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
                 assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
+            if number in (15, 16, 17):
+                for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
+                    assert marker in article, (key, marker)
             add(key, title, heading, url, article)
+            if number in (15, 16, 17):
+                assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 214
+    assert len(lessons) >= 242
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
@@ -175,6 +202,11 @@ def build(records=None):
         (l['url'], l['term']['ar'], l['term']['tr']) for l in terms]
     for lesson in lessons:
         keys = {sources[i]['id'] for i in lesson['refs']}
+        for key in keys:
+            if key.startswith('diyanet:kuran-yolu:'):
+                assert 'q:' + key.removeprefix('diyanet:kuran-yolu:') in keys, lesson['id']
+        if lesson['id'] == 'IG-F-peygamberlere-iman':
+            assert 'diyanet:kuran-yolu:40:78' in keys
         assert all('q:'+k.removeprefix('tafsir:16:') in keys for k in keys if k.startswith('tafsir:16:'))
     book_map = read(SITE/'hadis-kulliyati-dersleri.html').split('<details class="ig-map">')[1].split('</details>')[0]
     report_links = re.findall(r'href="https://sunnah.com(/[^"]+)"',book_map)
