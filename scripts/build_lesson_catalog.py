@@ -34,7 +34,7 @@ def inventory():
     return data['topics']
 
 
-KINDS = {'hacumre.diyanet.gov.tr':'Diyanet', 'www.moh.gov.sa':'Suudi Arabistan Sağlık Bakanlığı',
+KINDS = {'dergipark.org.tr':'Makale', 'hacumre.diyanet.gov.tr':'Diyanet', 'www.moh.gov.sa':'Suudi Arabistan Sağlık Bakanlığı',
          'quran.com': 'Ayet ve sûre', 'sunnah.com': 'Hadis',
          'islamansiklopedisi.org.tr': 'TDV', 'namaz.diyanet.gov.tr': 'Diyanet',
          'dijital.diyanet.gov.tr': 'Diyanet', 'kuran.diyanet.gov.tr': 'Diyanet',
@@ -122,6 +122,10 @@ def build(records=None):
                 key = diyanet_tafsir_key(parts)
                 if key in index and sources[index[key]]['url'] != url:
                     raise ValueError('Multiple URL forms for ' + key)
+            elif kind == 'Makale':
+                if url != 'https://dergipark.org.tr/tr/pub/karataysad/article/807069':
+                    raise ValueError('Unreviewed journal locator')
+                key = 'dergipark:karataysad:807069'
             elif kind == 'TDV':
                 key = 'tdv:' + parts.path[1:]
             else:
@@ -191,17 +195,17 @@ def build(records=None):
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
                 assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
                 assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
-            if number in (15, 16, 17, 21, 22):
+            if number in (15, 16, 17, 21, 22, 23, 24):
                 for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
                     assert marker in article, (key, marker)
             add(key, title, heading, url, article)
-            if number in (15, 16, 17, 21, 22):
+            if number in (15, 16, 17, 21, 22, 23, 24):
                 assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 262
+    assert len(lessons) >= 279
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
@@ -221,7 +225,9 @@ def build(records=None):
         assert all('q:'+passage in keys for _, edition, passage in tafsirs), lesson['id']
         if lesson['id'].startswith(('IG-21-T','IG-22-T')):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
-        if lesson['id'].startswith('IG-22-T'):
+        if lesson['id'].startswith('IG-23-T') and any(x.startswith('q:') for x in keys):
+            assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
+        if lesson['id'].startswith(('IG-22-T','IG-23-T')):
             assert any(key.startswith('hadith:') for key in keys), lesson['id']
     book_map = read(SITE/'hadis-kulliyati-dersleri.html').split('<details class="ig-map">')[1].split('</details>')[0]
     report_links = re.findall(r'href="https://sunnah.com(/[^"]+)"',book_map)

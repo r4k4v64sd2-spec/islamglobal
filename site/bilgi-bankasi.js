@@ -29,7 +29,8 @@
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
     const prepare=(r,i)=>{
       const url=new URL(r.url);
-      if(url.protocol!=='https:'||url.username||url.password||!domains.has(url.host)||!r.label||!r.kind)throw Error();
+      const article=r.kind==='Makale'&&r.id==='dergipark:karataysad:807069'&&r.url==='https://dergipark.org.tr/tr/pub/karataysad/article/807069';
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);
