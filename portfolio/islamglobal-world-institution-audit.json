@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-26",
   "scope": "ISO 3166-1 alpha-2 country/area baseline (249), plus XK separately as non-ISO operational code; geographic coverage is not a sovereignty position or proof an authority exists.",
   "scope_sources": [
     "https://www.iso.org/iso-3166-country-codes.html",
@@ -37,6 +37,115 @@
   ],
   "default_state": "pending",
   "publication_policy": "Research register only; no blanket institutional authority, license, API activation, scholarly approval or release implied. Empty sources mean unresearched, not absent. Do not copy protected data; obtain per-work rights, official API permission when needed and separate independent review. No personal religious data collection.",
+  "publication_workflow": {
+    "applies_to": "all rows, including pending and XK",
+    "existing_plan_ids": [
+      "HAZ-01",
+      "HAZ-04",
+      "HAZ-06",
+      "HAZ-09",
+      "IGX-07",
+      "IG27-050"
+    ],
+    "next_priority": "BF",
+    "tasks": [
+      "Identify official remit and local or community alternatives. Mark legal status and disagreement explicitly.",
+      "Inspect institution catalogue and record item-level canonical URLs. Never infer absence from an inaccessible page.",
+      "Verify author, original title, language, publisher, edition, year, ISBN or shelfmark, and translation attribution. Distinguish catalogue, actual book, audio and authorized download.",
+      "Check terms per edition and format. Track any permission request, response, exact scope and expiry separately. No copying without evidence.",
+      "Require independent scholarly, linguistic and technical review before release."
+    ],
+    "permission_states": [
+      "not_documented",
+      "pending_response",
+      "granted_with_scope",
+      "declined",
+      "expired"
+    ],
+    "policy": "A source is a lead only. Sources and publication records are linked by country and URL. Each country may have multiple representatives. Reuse rights and approval are never assumed."
+  },
+  "publication_records": [
+    {
+      "code": "TR",
+      "title": "İslam Nedir?",
+      "publisher": "Diyanet İşleri Başkanlığı",
+      "language": "tr",
+      "category": "book",
+      "evidence": "Künye sayfası, yayın no. 1720. Telif bildirimi var. Çoğaltma izni belgelenmedi.",
+      "edition": "2. baskı, İstanbul, Aralık 2019",
+      "isbn": "978-605-7730-97-8",
+      "author_or_editor": "Huriye Martı (hazırlayan)",
+      "source_url": "https://yayin.diyanet.gov.tr/File/Download?id=571&path=islam_nedir.pdf",
+      "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "MY",
+      "title": "Buku Sukatan Pelajaran KAFA JAKIM 2.0",
+      "publisher": "JAKIM",
+      "language": "ms",
+      "category": "syllabus",
+      "evidence": "Katalogda kitap olarak tanımlı. 10 Ocak 2020, kaydın yayın tarihi. Baskı bilgisi ayrıca aranacak.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://www.islam.gov.my/ms/e-penerbitan/2164-buku-sukatan-pelajaran-kafa-jakim-2-0",
+      "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "ID",
+      "title": "Al-Qur’an dan Terjemahannya · Juz 1–10",
+      "publisher": "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama",
+      "language": "id",
+      "category": "translation_volume",
+      "evidence": "Dosya adı ve Endonezce önsöz. 14 Eylül 2019 tarihli önsöz baskının künye tarihi olarak kullanılmadı. Başlık ve baskıyı kapaktan teyit et.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://pustakalajnah.kemenag.go.id/uploads/AL-QURAN_TERJEMAH_-_JUZ_1_-_10_web.pdf",
+      "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "DZ",
+      "title": "مدرسة مازونة الفقهية الجزائرية",
+      "publisher": "وزارة الشؤون الدينية والأوقاف",
+      "language": "ar",
+      "category": "catalogue_title",
+      "evidence": "Bakanlık kataloğundaki başlık. Tekil baskı ve tam metin ayrıca araştırılacak.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://marw.gov.dz/en/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9",
+      "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "DZ",
+      "title": "دور علماء الساورة في خدمة الثقافة الجزائرية",
+      "publisher": "وزارة الشؤون الدينية والأوقاف",
+      "language": "ar",
+      "category": "catalogue_title",
+      "evidence": "Bakanlık kataloğundaki başlık. Tekil baskı ve tam metin ayrıca araştırılacak.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://marw.gov.dz/en/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9",
+      "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    }
+  ],
   "rows": [
     {
       "code": "AD",
@@ -71,10 +180,22 @@
       "code": "AF",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Guidance, Hajj and Endowments (MOHIA)",
+          "url": "https://mohia.gov.af/en",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kurumun kendi tanıtımı ve hac hizmeti duyuruları. Yayın kataloğu ve yerel kapsam açık."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "AG",
@@ -206,10 +327,22 @@
       "code": "AU",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Australian National Imams Council",
+          "url": "https://www.anic.org.au/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "İmamlar konseyinin kurumsal tanıtımı ve İslami eğitim bağlantısı. Yerel kapsam araştırılacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "AW",
@@ -283,10 +416,22 @@
       "code": "BD",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Religious Affairs",
+          "url": "https://mora.gov.bd/",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bakanlık sayfasında Islamic Foundation bağlantısı bulunuyor. Vakfın yayınlarını tek tek doğrula."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "BE",
@@ -477,10 +622,22 @@
       "code": "CA",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "National Council of Canadian Muslims",
+          "url": "https://nccm.ca/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Sivil haklar ve ayrımcılık alanındaki kuruluş. Fetva veya kamu kurumu olarak sınıflandırılmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "CC",
@@ -693,10 +850,33 @@
       "code": "DZ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "وزارة الشؤون الدينية والأوقاف",
+          "url": "https://marw.gov.dz/",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Din işleri ve vakıflar bakanlığının kurumsal sayfası. Yayın listesi ayrı kayıttır."
+        },
+        {
+          "name": "Ministry publications · مطبوعات الوزارة",
+          "url": "https://marw.gov.dz/en/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bakanlığın yayın listesinde kitap başlıkları görülüyor. Tam metin ve erişim hakkı ayrıca incelenecek."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "EC",
@@ -821,10 +1001,22 @@
       "code": "FR",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Conseil français du culte musulman",
+          "url": "https://www.cfcm-officiel.fr/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin kendi duyuru arşivi. Güncel temsil kapsamı ve diğer kuruluşlar ayrıca denetlenecek."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "GA",
@@ -839,10 +1031,22 @@
       "code": "GB",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Muslim Council of Britain",
+          "url": "https://mcb.org.uk/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin kendi açıklamaları ve kaynak başlıkları. Birleşik Krallık’taki farklı toplulukları ayrıca incele."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "GD",
@@ -1066,6 +1270,17 @@
           "reuse_rights": "unverified",
           "institutional_endorsement": "not_obtained",
           "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "Lajnah Pentashihan Mushaf Al-Qur’an · Juz 1–10",
+          "url": "https://pustakalajnah.kemenag.go.id/uploads/AL-QURAN_TERJEMAH_-_JUZ_1_-_10_web.pdf",
+          "kind": "religious_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kementerian Agama bünyesindeki birimin tercüme yayınının önsözü görüldü. Basım ve yeniden kullanım şartları açık."
         }
       ],
       "completed_dimensions": [],
@@ -1102,10 +1317,22 @@
       "code": "IN",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Minority Affairs",
+          "url": "https://www.minorityaffairs.gov.in/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Azınlık topluluklarına yönelik bakanlık. Dinî bir görüşü veya tek yetkili fetva makamını temsil ettiği varsayılmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "IO",
@@ -1204,10 +1431,22 @@
       "code": "KE",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Supreme Council of Kenya Muslims",
+          "url": "https://supkem.org/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin kayıt ve toplum hizmetleri tanıtımı. Ülke genelinde tek yetkili kurum olduğu varsayılmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "KG",
@@ -1310,10 +1549,22 @@
       "code": "KW",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Kuwait Government Online · Waqf Information Center",
+          "url": "https://e.gov.kw/sites/kgoenglish/Pages/Services/AWQAF/ServiceSearchCatalogLibraryAutomationScienceStay.aspx",
+          "kind": "government_library",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Vakıf Bilgi Merkezi kütüphane kataloğu ve ödünç alma hizmeti. Kurumun ülke çapındaki görevleri ayrı araştırılacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "KY",
@@ -1644,10 +1895,22 @@
       "code": "MV",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Islamic Affairs and Endowments",
+          "url": "https://presidency.gov.mv/Press/Article/38010?term=0",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Maldivler Cumhurbaşkanlığının 22 Aralık 2026 tarihli 2026-819 sayılı duyurusu kurum adını gösteriyor. Yayın birimi teyit bekliyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "MW",
@@ -1682,6 +1945,28 @@
           "reuse_rights": "unverified",
           "institutional_endorsement": "not_obtained",
           "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "JAKIM · Koleksi Penerbitan",
+          "url": "https://www.islam.gov.my/ms/media-penerbitan/koleksi-penerbitan-jakim",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Resmî yayın koleksiyonu. Kitapların dağıtım şartı ayrıca doğrulanacak."
+        },
+        {
+          "name": "Buku Sukatan Pelajaran KAFA JAKIM 2.0",
+          "url": "https://www.islam.gov.my/ms/e-penerbitan/2164-buku-sukatan-pelajaran-kafa-jakim-2-0",
+          "kind": "religious_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kitap kaydı ve 10 Ocak 2020 tarihli katalog bilgisi. Dosyanın lisansı teyit edilmedi."
         }
       ],
       "completed_dimensions": [],
@@ -1736,10 +2021,33 @@
       "code": "NG",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Nigerian Supreme Council for Islamic Affairs",
+          "url": "https://nscia.com.ng/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin kendi hizmet ve temsil tanıtımı. Kamu otoritesi olarak sınıflandırılmadı."
+        },
+        {
+          "name": "Constitution of the NSCIA",
+          "url": "https://www.nscia.com.ng/docs/CONSTITUTION_of_the_Nigerian_Supreme_Council.pdf",
+          "kind": "religious_resources",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin teşkilat ve üyelik belgesi. Dinî eser veya devlet kanunu olarak sayılmaz."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "NI",
@@ -1754,10 +2062,22 @@
       "code": "NL",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Contactorgaan Moslims en Overheid",
+          "url": "https://www.cmoweb.nl/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Camiler ve kuruluşlar arası iş birliği yapısı. Kurum devlet bakanlığı olarak gösterilmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "NO",
@@ -1799,10 +2119,22 @@
       "code": "NZ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Federation of Islamic Associations of New Zealand",
+          "url": "https://fianz.com/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Federasyonda hicrî ay ve toplum hizmetleri bağlantıları. Yerel farklılıklar ayrıca araştırılacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "OM",
@@ -2395,10 +2727,22 @@
       "code": "TH",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "The Central Islamic Council of Thailand",
+          "url": "https://cicot.or.th/",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Merkez konseyin kendi sitesi. Yerel kurullar ve hukukî yetki ayrıca belgelenecek."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "TJ",
@@ -2440,10 +2784,22 @@
       "code": "TN",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "وزارة الشؤون الدينية",
+          "url": "https://www.affaires-religieuses.tn/index.php/ar/pages/549356723",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bakanlığın görev, teşkilat ve Kur’an başlıkları. Eser düzeyinde inceleme açık."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "TO",
@@ -2489,6 +2845,17 @@
           "reuse_rights": "unverified",
           "institutional_endorsement": "not_obtained",
           "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "Diyanet İşleri Başkanlığı · İslam Nedir?",
+          "url": "https://yayin.diyanet.gov.tr/File/Download?id=571&path=islam_nedir.pdf",
+          "kind": "religious_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Huriye Martı tarafından hazırlanan kitabın künye sayfası. İkinci baskı, İstanbul, Aralık 2019. Hak bildirimi Diyanet İşleri Başkanlığı adına."
         }
       ],
       "completed_dimensions": [],
@@ -2710,10 +3077,22 @@
       "code": "ZA",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Muslim Judicial Council (SA)",
+          "url": "https://mjc.org.za/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin dinî hizmetleri ve vakit sayfası. Yerel yetki ve diğer temsilciler açık."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
     },
     {
       "code": "ZM",

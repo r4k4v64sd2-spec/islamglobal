@@ -774,6 +774,94 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,searches:5,networkDuringTyping:0};
   }finally{await ctx.close()}
  });
+ await check(engine+' read history and family without scripts, with private offline answers',async()=>{
+  const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage(),outside=[];
+   tab.on('request',r=>{if(new URL(r.url()).origin!==new URL(base).origin)outside.push(r.url())});
+   let articles=0,choices=0;
+   for(const [stem,count] of [['tarih',10],['aile',10]]){
+    await go(tab,'/'+stem+'-dersleri.html');
+    const rows=tab.locator('article');
+    assert.equal(await rows.count(),count);
+    assert.deepEqual(await tab.locator('.ig-chapter-nav a').evaluateAll(ns=>ns.map(n=>n.hash.slice(1))),await rows.evaluateAll(ns=>ns.map(n=>n.id)));
+    assert(await rows.evaluateAll(ns=>ns.every(n=>n.querySelector('.ig-case p')&&n.querySelector('.try p')&&n.querySelectorAll('.ig-trace a[rel~=noreferrer]').length>=2)));
+    await ctx.setOffline(true);
+    await tab.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+    assert.equal(await tab.locator('.practice-question p:visible').count(),count);
+    choices+=await tab.locator('.ig-option p:visible').count();
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    await ctx.setOffline(false);articles+=count;
+   }
+   assert.equal(choices,20);
+   await go(tab,'/tarih-seridi.html');
+   await ctx.setOffline(true);
+   const answers=tab.locator('.ig-moment summary');
+   assert.equal(await answers.count(),15);
+   assert.equal(await tab.locator('#ig-controls:visible').count(),0);
+   assert.equal(await tab.locator('.ig-moment a[rel~=noreferrer]').count(),15);
+   await answers.last().focus();await tab.keyboard.press('Enter');
+   assert(await tab.locator('.ig-moment details p').last().isVisible());
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   assert.deepEqual(outside,[]);
+   return {width,articles,choices,moments:15,offsite:0};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' timeline comparison and filters',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   const press=async n=>{await n.focus();await tab.keyboard.press('Enter')};
+   await go(tab,'/');await press(tab.locator('.ig-history a[href="/tarih-seridi.html"]'));
+   await tab.locator('#ig-controls').waitFor({state:'visible',timeout:8000});
+   await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
+   const links=new Set(JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).lessons.map(l=>l.url));
+   const refs=await tab.locator('.ig-moment .ig-lesson-ref').evaluateAll(ns=>ns.map(a=>a.getAttribute('href')));
+   assert.equal(refs.length,15);assert.equal(new Set(refs).size,10);assert(refs.every(r=>links.has(r)));
+   const gap=tab.locator('#ig-gap');
+   assert.match(await gap.textContent(),/^140 yıl/);
+   for(const [a,b,expected] of [['750','762','12 yıl'],['762','750','12 yıl'],['762','762','Aynı olay'],['1067','1071','4 yıl'],['1323','1377','54 yıl']]){
+    await tab.locator('#ig-first').selectOption(a);await tab.locator('#ig-second').selectOption(b);
+    assert((await gap.textContent()).startsWith(expected));
+   }
+   for(const [filter,n] of [['İlim',2],['Şehir',3],['Toplum',2],['Yönetim',8],['Tümü',15]]){
+    const b=tab.locator('#ig-filters button[data-filter="'+filter+'"]');await press(b);
+    assert.equal(await b.getAttribute('aria-pressed'),'true');
+    assert.equal(await tab.locator('.ig-moment:visible').count(),n);
+    assert.equal(await tab.locator('#ig-hits').textContent(),n+' olay gösteriliyor.');
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   }
+   assert.deepEqual(traffic,[]);
+   assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&!location.search));
+   return {width,events:15,lessons:10,filters:5,comparisons:5,traffic:0};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' family support links and private lookup',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage(),outside=[],requests=[];
+   tab.on('request',r=>{if(new URL(r.url()).origin!==new URL(base).origin)outside.push(r.url())});
+   const watch=r=>requests.push(r.url());
+   await go(tab,'/akademi');await tab.locator('#only-lessons').check();
+   tab.on('request',watch);await tab.locator('#search').fill('ŞÖNİM');
+   const a=tab.locator('#a26 .sublesson[href$="#guvenlik"]');
+   assert(await a.isVisible());tab.off('request',watch);
+   await a.focus();await tab.keyboard.press('Enter');
+   await tab.locator('#guvenlik').waitFor({state:'visible',timeout:8000});
+   const lesson=tab.locator('#guvenlik');
+   assert.match(await lesson.textContent(),/112.*911/);
+   await lesson.locator('.practice-question summary').focus();await tab.keyboard.press('Enter');
+   assert(await lesson.locator('.practice-question p').isVisible());
+   await go(tab,'/bilgi-bankasi.html');await tab.locator('#lookup').waitFor({state:'visible',timeout:8000});
+   tab.on('request',watch);
+   await tab.locator('#view').selectOption('sources');
+   await tab.locator('#kind').selectOption({label:'Resmî rehber'});
+   const guides=await tab.locator('#matches h2 a').evaluateAll(ns=>ns.map(n=>n.href));
+   assert.equal(new Set(guides).size,5);assert(guides.every(u=>u.startsWith('https://')));
+   assert.deepEqual(requests,[]);assert.deepEqual(outside,[]);
+   return {width,guides:5,offsite:0,networkDuringTyping:0};
+  }finally{await ctx.close()}
+ });
  await check(engine+' use all language and legal reasoning lessons with scripts disabled',async()=>{
   const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:'dark'});
   try{
@@ -799,7 +887,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
  if(engine==='chromium-desktop'){
-  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer','sahabe','alimler']){
+  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer','sahabe','alimler','tarih','aile']){
    await check('axe WCAG A/AA '+chapter+'-dersleri',async()=>{
     const ctx=await browser.newContext(contextOptions);
     try{
@@ -814,12 +902,12 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     }finally{await ctx.close()}
    });
   }
-  for(const chapter of ['kaynak-sinavi']){
+  for(const chapter of ['kaynak-sinavi','tarih-seridi']){
    await check('axe WCAG A/AA '+chapter,async()=>{
     const ctx=await browser.newContext(contextOptions);
     try{
      const tab=await ctx.newPage();await go(tab,'/'+chapter+'.html');
-     await tab.locator('#source-options button').first().click();
+     if(chapter==='kaynak-sinavi')await tab.locator('#source-options button').first().click();
      await tab.evaluate(axe.source);
      const violations=await tab.evaluate(async()=>{
       const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});

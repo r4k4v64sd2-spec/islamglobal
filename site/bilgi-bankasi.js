@@ -27,10 +27,33 @@
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const guides=new Map([
+  [
+    "https://www.aile.gov.tr/ksgm/siddete-maruz-kalindiginda/",
+    "guide:tr-help"
+  ],
+  [
+    "https://iacvawc.gov.ph/national-directory-for-vaw-services/",
+    "guide:ph-help"
+  ],
+  [
+    "https://www.aile.gov.tr/sss/kadinin-statusu-genel-mudurlugu/q-00030/",
+    "guide:tr-protection"
+  ],
+  [
+    "https://higm.adalet.gov.tr/Home/SSSorularDetay/17",
+    "guide:tr-legal"
+  ],
+  [
+    "https://carecouragechange.euro.who.int/lives",
+    "guide:who-support"
+  ]
+]);
     const prepare=(r,i)=>{
       const url=new URL(r.url);
       const article=r.kind==='Makale'&&r.id==='dergipark:karataysad:807069'&&r.url==='https://dergipark.org.tr/tr/pub/karataysad/article/807069';
-      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article)||!r.label||!r.kind)throw Error();
+      const guide=r.kind==='Resmî rehber'&&guides.has(r.url)&&guides.get(r.url)===r.id;
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);

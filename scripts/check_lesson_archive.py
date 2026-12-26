@@ -122,7 +122,7 @@ def fill(db):
     db.executemany('INSERT INTO topics VALUES (?,?,?,?)',
                    [(x['id'], x['area_id'], int(x['id'].split('-T')[1]), x['title']) for x in rows])
     add_plan(db)
-    files = {'kaynak-sinavi.html', 'kaynak-sinavi.js', 'uygulama.html', 'uygulama.js', 'curriculum.json', 'ders-katalogu.json', 'ders-metinleri.json', 'ders-okuma.css',
+    files = {'tarih-seridi.html', 'tarih-seridi.js', 'kaynak-sinavi.html', 'kaynak-sinavi.js', 'uygulama.html', 'uygulama.js', 'curriculum.json', 'ders-katalogu.json', 'ders-metinleri.json', 'ders-okuma.css',
              'academy.js', 'academy.css', 'bilgi-bankasi.js', 'bilgi-bankasi.html', 'ig-reader.webmanifest', 'ig-book.svg'}
     # A WebKit preview used to request the production manifest without any user action.
     for page in ('index.html', 'akademi.html'):
@@ -213,6 +213,7 @@ def verify(db, book, directory):
     assert db.execute("SELECT count(*) FROM archive WHERE path IN ('uygulama.html','uygulama.js')").fetchone()==(2,)
     assert db.execute("SELECT count(*) FROM archive WHERE path IN ('kaynak-sinavi.html','kaynak-sinavi.js','sahabe-dersleri.html','alimler-dersleri.html')").fetchone()==(4,)
     assert db.execute("SELECT count(*) FROM citations WHERE source='dergipark:karataysad:807069' AND lesson='IG-24-T009'").fetchone()==(1,)
+    assert db.execute("SELECT count(*) FROM archive WHERE path IN ('tarih-seridi.html','tarih-seridi.js','tarih-dersleri.html','aile-dersleri.html')").fetchone()==(4,)
     for suffix in ('0:1/tafsirs/16','18:22/tafsirs/999','18:22/tafsirs/91?x=1','18:22/tafsirs/16#x','18:22/tafsirs/091'):
         try:
             tafsir_key(urlsplit('https://quran.com/'+suffix))
