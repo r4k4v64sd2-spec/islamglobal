@@ -34,6 +34,31 @@ def inventory():
     return data['topics']
 
 
+LEARNING = {
+    "https://www.unicef.org/child-rights-convention/convention-text": "education:rights",
+    "https://www.unicef.org/asia-pacific/blog/power-playful-parenting": "education:play",
+    "https://www.unicef.org/parenting/child-care/keep-your-child-safe-online": "education:online",
+    "https://www.nspcc.org.uk/media/pilh5ucp/pants-parents-guide.pdf#page=7": "education:pants",
+    "https://learning.nspcc.org.uk/research-resources/2019/let-children-know-you-re-listening": "education:listen",
+    "https://www.nhs.uk/conditions/early-or-delayed-puberty/": "education:puberty",
+    "https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know": "education:teen",
+    "https://www.nichd.nih.gov/health/topics/neuro/conditioninfo/parts": "education:nerves",
+    "https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf#page=2": "education:focus",
+    "https://ies.ed.gov/ncee/WWC/PracticeGuide/1/Published": "education:memory",
+    "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health": "education:care",
+    "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health": "education:adolescent",
+    "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts/": "education:reframe",
+    "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd": "education:ocd",
+    "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over": "education:ocdguide",
+    "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders": "education:anxiety",
+    "https://www.who.int/news-room/questions-and-answers/item/stress": "education:stress",
+    "https://www.who.int/news-room/fact-sheets/detail/depression": "education:depression",
+    "https://www.nimh.nih.gov/health/publications/teen-depression": "education:teendep",
+    "https://www.who.int/news-room/questions-and-answers/item/suicide": "education:urgent",
+    "https://www.apa.org/topics/resilience/building-your-resilience": "education:resilience",
+    "https://www.nimh.nih.gov/health/topics/psychotherapies": "education:therapy"
+}
+
 GUIDES = {
     "https://www.aile.gov.tr/ksgm/siddete-maruz-kalindiginda/": "guide:tr-help",
     "https://iacvawc.gov.ph/national-directory-for-vaw-services/": "guide:ph-help",
@@ -114,7 +139,7 @@ def build(records=None):
         for url, label in re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', body):
             url, label = unescape(url), visible(label)
             parts = urlsplit(url)
-            kind = 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
+            kind = 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
             key = url
             if parts.netloc == 'quran.com' and '/tafsirs/' in parts.path:
                 kind = 'Tefsir'
@@ -130,6 +155,8 @@ def build(records=None):
                 key = diyanet_tafsir_key(parts)
                 if key in index and sources[index[key]]['url'] != url:
                     raise ValueError('Multiple URL forms for ' + key)
+            elif kind == 'Eğitim ve sağlık':
+                key = LEARNING[url]
             elif kind == 'Resmî rehber':
                 key = GUIDES[url]
             elif kind == 'Makale':
@@ -205,17 +232,17 @@ def build(records=None):
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
                 assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
                 assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28):
                 for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
                     assert marker in article, (key, marker)
             add(key, title, heading, url, article)
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28):
                 assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 299
+    assert len(lessons) >= 318
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
@@ -235,12 +262,19 @@ def build(records=None):
         assert all('q:'+passage in keys for _, edition, passage in tafsirs), lesson['id']
         if lesson['id'].startswith(('IG-21-T','IG-22-T')):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
-        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T')) and any(x.startswith('q:') for x in keys):
+        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T')) and any(x.startswith('q:') for x in keys):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
         if lesson['id'].startswith(('IG-22-T','IG-23-T')):
             assert any(key.startswith('hadith:') for key in keys), lesson['id']
         if lesson['id'] in ('IG-26-T009','IG-26-T010'):
             assert {'guide:tr-help','guide:ph-help'} <= keys
+        if lesson['id'].startswith('IG-28-T'):
+            assert any(k.startswith('education:') for k in keys)
+        if lesson['id']=='IG-27-T008':
+            assert {'education:pants','education:listen','education:rights'} <= keys
+        if lesson['id']=='IG-28-T006':
+            assert {'education:ocd','education:ocdguide','tdv:vesvese','hadith:bukhari:5269'} <= keys
+    assert set(LEARNING.values()) <= set(index)
     assert set(GUIDES.values()) <= set(index)
     book_map = read(SITE/'hadis-kulliyati-dersleri.html').split('<details class="ig-map">')[1].split('</details>')[0]
     report_links = re.findall(r'href="https://sunnah.com(/[^"]+)"',book_map)

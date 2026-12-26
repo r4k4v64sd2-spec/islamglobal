@@ -27,6 +27,96 @@
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const learning=new Map([
+  [
+    "https://www.unicef.org/child-rights-convention/convention-text",
+    "education:rights"
+  ],
+  [
+    "https://www.unicef.org/asia-pacific/blog/power-playful-parenting",
+    "education:play"
+  ],
+  [
+    "https://www.unicef.org/parenting/child-care/keep-your-child-safe-online",
+    "education:online"
+  ],
+  [
+    "https://www.nspcc.org.uk/media/pilh5ucp/pants-parents-guide.pdf#page=7",
+    "education:pants"
+  ],
+  [
+    "https://learning.nspcc.org.uk/research-resources/2019/let-children-know-you-re-listening",
+    "education:listen"
+  ],
+  [
+    "https://www.nhs.uk/conditions/early-or-delayed-puberty/",
+    "education:puberty"
+  ],
+  [
+    "https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know",
+    "education:teen"
+  ],
+  [
+    "https://www.nichd.nih.gov/health/topics/neuro/conditioninfo/parts",
+    "education:nerves"
+  ],
+  [
+    "https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf#page=2",
+    "education:focus"
+  ],
+  [
+    "https://ies.ed.gov/ncee/WWC/PracticeGuide/1/Published",
+    "education:memory"
+  ],
+  [
+    "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health",
+    "education:care"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health",
+    "education:adolescent"
+  ],
+  [
+    "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts/",
+    "education:reframe"
+  ],
+  [
+    "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd",
+    "education:ocd"
+  ],
+  [
+    "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over",
+    "education:ocdguide"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders",
+    "education:anxiety"
+  ],
+  [
+    "https://www.who.int/news-room/questions-and-answers/item/stress",
+    "education:stress"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/depression",
+    "education:depression"
+  ],
+  [
+    "https://www.nimh.nih.gov/health/publications/teen-depression",
+    "education:teendep"
+  ],
+  [
+    "https://www.who.int/news-room/questions-and-answers/item/suicide",
+    "education:urgent"
+  ],
+  [
+    "https://www.apa.org/topics/resilience/building-your-resilience",
+    "education:resilience"
+  ],
+  [
+    "https://www.nimh.nih.gov/health/topics/psychotherapies",
+    "education:therapy"
+  ]
+]);
     const guides=new Map([
   [
     "https://www.aile.gov.tr/ksgm/siddete-maruz-kalindiginda/",
@@ -53,7 +143,8 @@
       const url=new URL(r.url);
       const article=r.kind==='Makale'&&r.id==='dergipark:karataysad:807069'&&r.url==='https://dergipark.org.tr/tr/pub/karataysad/article/807069';
       const guide=r.kind==='Resmî rehber'&&guides.has(r.url)&&guides.get(r.url)===r.id;
-      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide)||!r.label||!r.kind)throw Error();
+      const edu=r.kind==='Eğitim ve sağlık'&&learning.has(r.url)&&learning.get(r.url)===r.id;
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);

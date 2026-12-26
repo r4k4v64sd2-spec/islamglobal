@@ -211,3 +211,21 @@ footer{margin-block:1.7rem 4rem}
 @media(max-width:680px){#ig-filters{grid-template-columns:repeat(2,minmax(0,1fr))}#ig-filters button:first-child{grid-column:1/-1}}
 @media(max-width:560px){.ig-moment,.ig-pair{grid-template-columns:minmax(0,1fr);gap:.5rem}.ig-moment{padding-inline-start:1rem}.ig-compare{padding:.75rem}.ig-out{gap:0 .9rem}}
 @media print{#ig-controls{display:none}.ig-moment{break-inside:avoid}#zaman li.ig-moment[hidden]{display:grid!important}}
+#delil{scroll-margin-top:5rem}
+#delil [hidden]{display:none!important}
+#delil :is(h2,h3):not(:first-child){margin-top:1.55rem}
+#delil h3{font:600 1.4rem/1.25 Georgia,serif;color:var(--green)}
+#delil .src,#delil details{margin-block:1rem}
+#letter-grid,.letter-list{display:grid;gap:.42rem;grid-template-columns:repeat(auto-fit,minmax(48px,1fr));padding:0}
+#letter-grid{direction:rtl}
+#letter-tools button,.letter-list a{min-height:48px;border-radius:.68rem;border:1px solid var(--mute);padding:.35rem;color:var(--green);background:var(--paper);font:inherit;cursor:pointer}
+#letter-tools button[lang=ar]{font:1.52rem/1.3 serif}
+#letter-tools button[aria-pressed=true]{background:var(--green);color:var(--paper)}
+#letter-all{display:block;margin:.7rem auto;width:100%}
+#letter-hits{font-weight:bold;color:var(--green)}
+.letter-list{list-style:none;grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}
+.letter-list li{padding:0;margin:0;min-width:0}
+.letter-list a{display:grid;place-items:center;background:var(--soft);border-color:var(--rule);font-weight:600;text-decoration:none}
+.letter-list bdi{font:1.42rem/1.65 serif}
+.letter-list span{font-size:.88rem;color:var(--mute)}
+#delil a:hover{text-decoration:underline}

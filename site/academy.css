@@ -167,3 +167,17 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 .ig-path nav span{color:var(--muted);font-size:.9rem}
 .ig-academy #main:has(#search:not(:placeholder-shown)) .ig-path,.ig-academy #main:has(#only-lessons:checked) .ig-path{display:none}
 @media(max-width:680px){.ig-path nav{grid-template-columns:minmax(0,1fr);gap:0}.ig-path nav a{padding-block:.7rem}.ig-path{padding:.6rem .85rem .5rem}}
+
+.ig-study{margin:1.35rem 0;padding:clamp(.9rem,3vw,1.6rem);background:#103e35;color:#f9f7eb;border-radius:1rem;overflow-wrap:anywhere}
+.ig-study>div{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap}
+.ig-study strong{font:600 1.41rem/1.2 Georgia,serif}
+.ig-study a{display:flex;min-height:44px;align-items:center;color:#fff;text-underline-offset:.2em}
+.ig-study nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;padding:0;margin:.7rem 0 0}
+.ig-study nav a{display:block;padding:.8rem 0 .4rem;line-height:1.4;border-top:1px solid #83a097;text-decoration:none}
+.ig-study nav b{display:block;color:#fff}
+.ig-study nav span{display:block;color:#eed9a2;font-size:.92rem;margin-top:.27rem}
+.ig-study nav a:hover b{text-decoration:underline}
+.ig-study a:focus-visible{outline:3px solid #f4db91;outline-offset:3px}
+.ig-academy #main:has(#search:not(:placeholder-shown)) .ig-study,.ig-academy #main:has(#only-lessons:checked) .ig-study{display:none}
+@media(max-width:840px){.ig-study nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:400px){.ig-study nav{grid-template-columns:minmax(0,1fr);gap:.35rem}.ig-study nav a{padding:.6rem 0}.ig-study nav span{margin-top:.05rem}}

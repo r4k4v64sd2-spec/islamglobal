@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "scope": "ISO 3166-1 alpha-2 country/area baseline (249), plus XK separately as non-ISO operational code; geographic coverage is not a sovereignty position or proof an authority exists.",
   "scope_sources": [
     "https://www.iso.org/iso-3166-country-codes.html",
@@ -47,7 +47,7 @@
       "IGX-07",
       "IG27-050"
     ],
-    "next_priority": "BF",
+    "next_priority": "AD",
     "tasks": [
       "Identify official remit and local or community alternatives. Mark legal status and disagreement explicitly.",
       "Inspect institution catalogue and record item-level canonical URLs. Never infer absence from an inaccessible page.",
@@ -62,7 +62,15 @@
       "declined",
       "expired"
     ],
-    "policy": "A source is a lead only. Sources and publication records are linked by country and URL. Each country may have multiple representatives. Reuse rights and approval are never assumed."
+    "policy": "A source is a lead only. Sources and publication records are linked by country and URL. Each country may have multiple representatives. Reuse rights and approval are never assumed.",
+    "triage": "For the 57 OIC rows, retain source leads and seek missing primary records and edition details. Continue across all unreferenced areas in code order. A government or community mention never counts as coverage of a whole country.",
+    "follow_up": [
+      "BF",
+      "GW",
+      "TD",
+      "BH",
+      "LY"
+    ]
   },
   "publication_records": [
     {
@@ -141,6 +149,70 @@
       "author_or_editor": null,
       "source_url": "https://marw.gov.dz/en/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9",
       "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "BH",
+      "title": "ملخص عمدة البيان في تجويد القرآن",
+      "publisher": "وزارة العدل والشؤون الإسلامية والأوقاف",
+      "language": "ar",
+      "category": "book",
+      "evidence": "Adı önsöz ve takdim metinlerinden alındı. Kapak okuması ve müellifin tam adı ayrıca kontrol edilecek. Haklar saklı kaydı var.",
+      "edition": "12. baskı · 1440/2019",
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://islam.gov.bh/files/omda12.pdf#page=1",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "LY",
+      "title": "المنهج العلمي في أحكام التجويد وأصول رواية الإمام حفص",
+      "publisher": "الهيئة العامة للأوقاف والشؤون الإسلامية",
+      "language": "ar",
+      "category": "catalogue_title",
+      "evidence": "Libya vakıflar portalında kitap tanıtımı. Basılı nüsha künyesi ve izin kapsamı doğrulanmadı.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://awqaf.gov.ly/research/%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-%D9%81%D9%8A-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%B1/",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "LY",
+      "title": "المنهج العلمي في أحكام التجويد وأصول رواية الإمام قالون",
+      "publisher": "الهيئة العامة للأوقاف والشؤون الإسلامية",
+      "language": "ar",
+      "category": "catalogue_title",
+      "evidence": "Libya vakıflar portalında kitap tanıtımı. Basılı nüsha künyesi ve izin kapsamı doğrulanmadı.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://awqaf.gov.ly/research/%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-%D9%81%D9%8A-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%B1-2/",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "LY",
+      "title": "شرح مقدمة ابن أبي زيد القيرواني",
+      "publisher": "الهيئة العامة للأوقاف والشؤون الإسلامية",
+      "language": "ar",
+      "category": "catalogue_title",
+      "evidence": "Libya vakıflar portalında kitap tanıtımı. Basılı nüsha künyesi ve izin kapsamı doğrulanmadı.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://awqaf.gov.ly/research/%D8%B4%D8%B1%D8%AD-%D9%85%D9%82%D8%AF%D9%85%D8%A9-%D8%A7%D8%A8%D9%86-%D8%A3%D8%A8%D9%8A-%D8%B2%D9%8A%D8%AF-%D8%A7%D9%84%D9%82%D9%8A%D8%B1%D9%88%D8%A7%D9%86%D9%8A/",
+      "review_date": "2026-12-27",
       "redistribution": "unverified",
       "independent_review": "pending",
       "full_text_copied": false
@@ -446,10 +518,33 @@
       "code": "BF",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Direction générale des affaires religieuses, coutumières et traditionnelles",
+          "url": "https://www.securite.gov.bf/default-title?cHash=572ea32d9fb1de5e928fe1652d802419&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=407",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bakanlığın tarihli teşkilat haberi. Güncel bağlılık ayrıca incelenecek."
+        },
+        {
+          "name": "Fédération des associations islamiques du Burkina (FAIB)",
+          "url": "https://gouvernement.gov.bf/actualites/3e-congres-ordinaire-de-la-faib-sous-le-signe-du-renouveau-face-aux-defis/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Hükûmetin Temmuz 2026 kongre haberi. Yayın kataloğu araştırılacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "BG",
@@ -464,10 +559,22 @@
       "code": "BH",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "وزارة العدل والشؤون الإسلامية والأوقاف · البحرين",
+          "url": "https://islam.gov.bh/files/omda12.pdf#page=1",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Tecvid kitabının kurumsal künyesi, önsöz ve baskı bilgisi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "BI",
@@ -482,10 +589,22 @@
       "code": "BJ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Union islamique du Bénin",
+          "url": "https://www.gouv.bj/article/2435/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Benin hükûmetinin Cadjèhoun Camii kaydında anılan birlik."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "BL",
@@ -688,10 +807,22 @@
       "code": "CI",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "COSIM · Côte d’Ivoire",
+          "url": "https://www.sante.gouv.ci/index.php/actualite/partenariat-le-cosim-signe-une-convention-avec-le-ministere-de-la-sante-2017",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Sağlık Bakanlığı ile iş birliği haberinde adı geçen kurul."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "CK",
@@ -715,10 +846,22 @@
       "code": "CM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Commission nationale du Hadj · Cameroun",
+          "url": "https://minat.gov.cm/wp-content/uploads/2023/08/Communique-Oumra.pdf#page=1",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bakanlığın umre duyurusu, 2023. Kapsam hac ve umre."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "CN",
@@ -814,10 +957,22 @@
       "code": "DJ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministère des Affaires musulmanes et des Biens wakfs",
+          "url": "https://presidence.dj/conseil-des-ministres/2026-03-24",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "24 Mart 2026 tarihli Bakanlar Kurulu gündemi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "DK",
@@ -1022,10 +1177,22 @@
       "code": "GA",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Conseil supérieur des affaires islamiques du Gabon",
+          "url": "https://www.primature.gouv.ga/2-actualites/1409-politique/2309-gabon-le-nouveau-bureau-du-conseil-islamique-chez-le-premier-ministre/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Başbakanlık görüşmesi, Haziran 2024."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "GB",
@@ -1115,19 +1282,43 @@
       "code": "GM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Gambia Supreme Islamic Council",
+          "url": "https://mofa.gov.gm/%F0%9D%90%86%F0%9D%90%9A%F0%9D%90%A6%F0%9D%90%9B%F0%9D%90%A2%F0%9D%90%9A-%F0%9D%90%86%F0%9D%90%A8%F0%9D%90%AF%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%A7%F0%9D%90%A6%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AD/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Dışişleri Bakanlığı haberinde adı geçiyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "GN",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Secrétariat général des affaires religieuses · Guinée",
+          "url": "https://affairesreligieuses.gov.gn/mission-et-attributions/",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Resmî görev tanımı ve dinî derneklerin gözetimi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "GP",
@@ -1187,19 +1378,43 @@
       "code": "GW",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Conselho Nacional Islâmico · Conselho Superior Islâmico · Associação de Imames",
+          "url": "https://agencia.ecclesia.pt/portal/guine-bissau-lideres-religiosos-assinam-mensagem-de-paz-reconciliacao-e-harmonia/",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Agência Ecclesia ortak mesaj haberi. Kurumların kendi kayıtları aranacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "GY",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Central Islamic Organisation of Guyana",
+          "url": "https://op.gov.gy/president-granger-participates-in-ciog-21st-annual-fun-day-for-orphans-and-vulnerable-children/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Devlet başkanlığı arşivinde 2015 tarihli kurum tanıtımı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "HK",
@@ -1347,19 +1562,43 @@
       "code": "IQ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "ديوان الوقف السني · العراق",
+          "url": "https://dws.gov.iq/",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Sünnî vakıf portalı. Diğer mezhepler ayrıca araştırılacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "IR",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "سازمان فرهنگ و ارتباطات اسلامی",
+          "url": "https://fa.icro.ir/About-Us-International",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "İran İslam Kültür ve İlişkiler Kurumunun tanıtımı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "IS",
@@ -1513,10 +1752,22 @@
       "code": "KM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Grand Mufti de l’Union des Comores",
+          "url": "https://beit-salam.km/discours-du-president/discours-excellence-monsieur-azali-a-loccasion-de-l%E2%80%99a%C3%AFd-el-fitr-1437-et-du-41%C3%A8me-anniversaire.html",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Cumhurbaşkanlığı arşivinde hilâl gözlemi görevi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "KN",
@@ -1631,10 +1882,22 @@
       "code": "LB",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "مفتي الجمهورية اللبنانية · دار الفتوى",
+          "url": "https://presidency.gov.lb/media/news/983",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Cumhurbaşkanlığının müftülük etkinliği kaydı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "LC",
@@ -1712,10 +1975,55 @@
       "code": "LY",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "الهيئة العامة للأوقاف والشؤون الإسلامية · ليبيا",
+          "url": "https://awqaf.gov.ly/about/",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kurumsal görev tanımı. Bölgesel yetki ayrıca doğrulanacak."
+        },
+        {
+          "name": "المنهج العلمي في أحكام التجويد وأصول رواية الإمام حفص",
+          "url": "https://awqaf.gov.ly/research/%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-%D9%81%D9%8A-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%B1/",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Hafs rivayeti için kitap tanıtımı."
+        },
+        {
+          "name": "المنهج العلمي في أحكام التجويد وأصول رواية الإمام قالون",
+          "url": "https://awqaf.gov.ly/research/%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-%D9%81%D9%8A-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF-%D9%88%D8%A3%D8%B5%D9%88%D9%84-%D8%B1-2/",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kālûn rivayeti için kitap tanıtımı."
+        },
+        {
+          "name": "شرح مقدمة ابن أبي زيد القيرواني",
+          "url": "https://awqaf.gov.ly/research/%D8%B4%D8%B1%D8%AD-%D9%85%D9%82%D8%AF%D9%85%D8%A9-%D8%A7%D8%A8%D9%86-%D8%A3%D8%A8%D9%8A-%D8%B2%D9%8A%D8%AF-%D8%A7%D9%84%D9%82%D9%8A%D8%B1%D9%88%D8%A7%D9%86%D9%8A/",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "İbn Ebû Zeyd el-Kayrevânî ile ilgili şerh kaydı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "MA",
@@ -1805,10 +2113,22 @@
       "code": "ML",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministère des Affaires religieuses et du Culte · Mali",
+          "url": "https://budget.gouv.ml/sites/default/files/DPPD-PAP_2018-2020.pdf#page=243",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2018–2020 bütçe belgesi, tarihî görev tanımı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "MM",
@@ -1859,10 +2179,22 @@
       "code": "MR",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministère des Affaires islamiques · Mauritanie",
+          "url": "https://ami.mr/fr/archives/269821",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "AMI haberinde bakanlığın genel sekreteri."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "MS",
@@ -1976,10 +2308,22 @@
       "code": "MZ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Conselho Islâmico de Moçambique · CISLAMO",
+          "url": "https://plasoc.org.mz/conselho-islamico-de-mocambique-delegacao-de-niassa-3/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "PLASOC sivil toplum dizininde Niassa kaydı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "NA",
@@ -2003,10 +2347,22 @@
       "code": "NE",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Association Islamique du Niger",
+          "url": "https://anp.ne/le-president-de-lassociation-islamique-du-niger-tire-sa-reverence/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "ANP haber arşivi. Güncel yönetim teyit edilecek."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "NF",
@@ -2327,10 +2683,22 @@
       "code": "PS",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "وزارة الأوقاف والشؤون الدينية · فلسطين",
+          "url": "https://www.palwakf.ps/ar/index.php/contact",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Öğretim, irşad ve zekât bölümleri."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "PT",
@@ -2478,10 +2846,22 @@
       "code": "SD",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "وزارة الشؤون الدينية والأوقاف · ديوان الزكاة",
+          "url": "https://zakat-chamber.gov.sd/2026/5742",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Zekât kurumunun bakanlıkla görüşme kaydı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "SE",
@@ -2592,10 +2972,22 @@
       "code": "SL",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Directorate of Social and Religious Affairs · Sierra Leone",
+          "url": "https://mosw.gov.sl/social-and-religious-affairs/",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "İbadethaneler hakkında genel görev. Yerel Müslüman kurumlar ayrıca aranacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "SM",
@@ -2610,28 +3002,64 @@
       "code": "SN",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Direction des affaires religieuses et de l’insertion des diplômés en langue arabe",
+          "url": "https://primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-18-septembre-2024",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "18 Eylül 2024 tarihli Bakanlar Kurulu görev kaydı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "SO",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Endowments and Religious Affairs · Somalia",
+          "url": "https://cabinet.gov.so/en/government-directory/ministry-of-endowments-and-religious-affairs",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Federal hükûmetin bakanlık rehberi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "SR",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Surinaamse Islamitische Vereniging (SIV)",
+          "url": "https://gov.sr/siv-en-president-simons-in-dialoog-over-maatschappelijke-vraagstukken/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Nisan 2026 görüşme duyurusu."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "SS",
@@ -2673,10 +3101,22 @@
       "code": "SY",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "وزارة الأوقاف · المجلس العلمي لشؤون القرآن",
+          "url": "https://sana.sy/locals/2353156/",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "SANA’nın Kur’an öğretimi ve müfredatı ile ilgili kurul haberi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "SZ",
@@ -2700,10 +3140,22 @@
       "code": "TD",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Conseil supérieur des affaires islamiques du Tchad",
+          "url": "https://www.alwihdainfo.com/tchad-la-delegation-de-la-fayda-tijaniya-echange-avec-le-president-du-csai-a103890/",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Alwihda Info haberindeki kurul adı. Birincil kaynak ayrıca aranacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "TF",
@@ -2718,10 +3170,22 @@
       "code": "TG",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Union musulmane du Togo",
+          "url": "https://archive.presidence.gouv.tg/2018/08/22/lumt-renouvelle-sa-gratitude-au-chef-de-letat/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Cumhurbaşkanlığı arşivi, 2018."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "TH",
@@ -2748,10 +3212,22 @@
       "code": "TJ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Кумитаи дин ва танзими ҷашну маросими назди Ҳукумати Ҷумҳурии Тоҷикистон",
+          "url": "https://egov.tj/site/kumitaidin?lang=tg",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "E-devlet portalında din işleri komitesi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "TK",
@@ -2775,10 +3251,22 @@
       "code": "TM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Office of the Mufti of Turkmenistan",
+          "url": "https://turkmenistan.gov.tm/index.php/en/post/107676/head-state-replaced-mufti-turkmenistan",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Resmî haber portalında müftülük kaydı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "TN",
@@ -2910,10 +3398,22 @@
       "code": "UG",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Uganda Muslim Supreme Council",
+          "url": "https://statehouse.go.ug/president-museveni-meets-umsc-leadership/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Mayıs 2024 devlet başkanlığı görüşmesi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "UM",
@@ -3059,10 +3559,22 @@
       "code": "YE",
       "code_type": "iso3166_1_alpha2",
       "oic_member": true,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "قطاع الحج والعمرة · صنعاء",
+          "url": "https://haj.gov.ye/contact",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "San‘a iletişim sayfası. Hac ve umre. Tüm Yemen için yetki varsayılmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
     },
     {
       "code": "YT",
