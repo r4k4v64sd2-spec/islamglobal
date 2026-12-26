@@ -1,0 +1,187 @@
+'use strict';
+(async () => {
+  const el=id=>document.getElementById(id);
+  const make=(tag,text)=>{const item=document.createElement(tag);item.textContent=text;return item};
+  const result=el('found'), query=el('lookup'), mode=el('view'), kind=el('kind'), more=el('more');
+  const norm=s=>s.toLocaleLowerCase('tr').normalize('NFKD').replace(/\p{M}/gu,'')
+    .replace(/[٠-٩۰-۹]/g,d=>String(d.charCodeAt(0)&15)).replace(/ـ/g,'').replace(/ٱ/g,'ا').replace(/ى/g,'ي')
+    .replace(/ı/g,'i').replace(/[’'‘]/g,'').replace(/(\d+):(?=\d)/g,'$1/').trim();
+  const collections=new Map([
+    ['buhari','bukhari'],['bukhari','bukhari'],['البخاري','bukhari'],['muslim','muslim'],['مسلم','muslim'],
+    ['ebu davud','abudawud'],['ebu davut','abudawud'],['abudawud','abudawud'],['ابو داود','abudawud'],
+    ['tirmizi','tirmidhi'],['tirmidhi','tirmidhi'],['الترمذي','tirmidhi'],['nesai','nasai'],['nasai','nasai'],['النسائي','nasai'],
+    ['ibn mace','ibnmajah'],['ibnmajah','ibnmajah'],['ابن ماجه','ibnmajah'],['ahmed b. hanbel','ahmad'],['ahmed','ahmad'],
+    ['ahmad','ahmad'],['musned','ahmad'],['احمد','ahmad'],['muvatta','malik'],['malik','malik'],['الموطا','malik']
+  ].map(([name,key])=>[norm(name),key]));
+  const node=(r,source)=>{
+    const a=make('a',source?r.label:r.title);
+    a.href=r.url;
+    if(source)a.rel='noopener noreferrer';
+    return a;
+  };
+  result.textContent='Dizin açılıyor…';
+  try {
+    const response=await fetch('/ders-katalogu.json',{credentials:'same-origin',referrerPolicy:'no-referrer'});
+    if(!response.ok)throw Error();
+    const {schema,sources,lessons}=await response.json();
+    if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
+    const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
+      'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const guides=new Map([
+  [
+    "https://www.aile.gov.tr/ksgm/siddete-maruz-kalindiginda/",
+    "guide:tr-help"
+  ],
+  [
+    "https://iacvawc.gov.ph/national-directory-for-vaw-services/",
+    "guide:ph-help"
+  ],
+  [
+    "https://www.aile.gov.tr/sss/kadinin-statusu-genel-mudurlugu/q-00030/",
+    "guide:tr-protection"
+  ],
+  [
+    "https://higm.adalet.gov.tr/Home/SSSorularDetay/17",
+    "guide:tr-legal"
+  ],
+  [
+    "https://carecouragechange.euro.who.int/lives",
+    "guide:who-support"
+  ]
+]);
+    const prepare=(r,i)=>{
+      const url=new URL(r.url);
+      const article=r.kind==='Makale'&&r.id==='dergipark:karataysad:807069'&&r.url==='https://dergipark.org.tr/tr/pub/karataysad/article/807069';
+      const guide=r.kind==='Resmî rehber'&&guides.has(r.url)&&guides.get(r.url)===r.id;
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide)||!r.label||!r.kind)throw Error();
+      return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
+    };
+    const refs=sources.map(prepare);
+    const ids=new Set(refs.map(r=>r.id)), aliases=new Map();
+    for(const item of refs){
+      for(const number of item.also_numbered||[]){
+        const prefix=item.id.match(/^(hadith:[a-z]+:)\d+$/);
+        if(!prefix||!/^\d+$/.test(number))throw Error();
+        const alias=prefix[1]+number;
+        if(ids.has(alias)||aliases.has(alias))throw Error();
+        aliases.set(alias,item.id);
+      }
+    }
+    for(const l of lessons){
+      if(!/^\/[a-z0-9-]+(?:\.html)?#[a-z0-9-]+$/.test(l.url)||!l.title||!l.question||!l.refs.length)throw Error();
+      l.text=norm([l.id,l.title,l.question,l.term?.ar||'',l.term?.tr||''].join(' '));
+      l.refs=l.refs.map(i=>{if(!Number.isInteger(i)||!refs[i])throw Error();refs[i].lessons.push(l);return refs[i]});
+    }
+    for(const type of [...new Set(refs.map(r=>r.kind))])kind.append(new Option(type,type));
+    const list=el('matches'), wide=el('wide');
+    let full=null;
+    wide.onchange=async()=>{
+      if(wide.checked&&!full){
+        wide.disabled=true;
+        result.textContent='Ders metinleri açılıyor…';
+        try{
+          const r=await fetch('/ders-metinleri.json',{credentials:'same-origin',referrerPolicy:'no-referrer'});
+          if(!r.ok)throw Error();
+          const text=await r.json();
+          const next=new Map();
+          for(const l of lessons){
+            if(typeof text[l.id]!=='string'||!text[l.id].includes(l.question))throw Error();
+            next.set(l.id,norm(text[l.id]));
+          }
+          full=next;
+        }catch{
+          wide.checked=false;render();
+          result.textContent='Tam metin açılamadı. Başlık ve kaynak araması kullanılabilir.';
+          return;
+        }finally{wide.disabled=false}
+      }
+      render();
+    };
+    let current=[],shown=0,reverse=false;
+    function page(advance=false){
+      const start=shown;
+      for(const {record,related} of current.slice(shown,shown+12)){
+        const card=document.createElement('article');
+        const info=make('div',reverse?record.kind+' · '+record.id:record.id);
+        info.className='label';
+        const heading=document.createElement('h2');
+        heading.append(node(record,reverse));
+        card.append(info,heading);
+        if(!reverse)card.append(make('p',record.question));
+        if(reverse&&record.assessments){
+          const grade=make('div','');grade.className='ig-grade';
+          grade.append(make('strong','Bağlantılı kayıttaki değerlendirme'));
+          for(const [who,what] of record.assessments)grade.append(make('p',who+' · '+what));
+          card.append(grade);
+        }
+        const links=document.createElement('div');links.className='src';
+        for(const item of related){
+          const a=node(item,!reverse);
+          if(reverse)a.textContent+=' · '+item.id;
+          links.append(a);
+        }
+        card.append(make('h3',reverse?'Bu kaynağı kullanan dersler':'Dersin kaynakları'),links);
+        list.append(card);shown++;
+      }
+      more.hidden=shown===current.length;
+      result.textContent=current.length?current.length+(reverse?' kaynak':' ders')+' bulundu. '+shown+' kayıt gösteriliyor.':
+        'Eşleşme bulunamadı. Bir kelimeyle ara veya kaynak türünü değiştir.';
+      if(advance)list.children[start]?.querySelector('a')?.focus();
+    }
+    function render(){
+      reverse=mode.value==='sources';
+      const term=norm(query.value);
+      const parts=term.split(/\s+/).filter(Boolean);
+      // A precise citation selects that source, never a neighbouring citation in the same lesson.
+      const verse=term.match(/^(?:q:)?(\d+)\/(\d+(?:-\d+)?)$/);
+      const report=term.match(/^(?:hadith:|sahih-i\s+)?(.+?)(?::\s*|\s+)([0-9]+(?:\/[0-9]+|[a-z])?)$/);
+      const work=report&&collections.get(report[1]);
+      const named=term.match(/^([a-z ]+)\s+(\d+)$/);
+      const namedVerse=named&&refs.find(r=>r.id.startsWith('q:')&&
+        norm(r.label).replace(/\s+\d+\//,' ')===term);
+      const direct=refs.find(r=>norm(r.id)===term);
+      const requested=verse?'q:'+verse[1]+':'+verse[2]:work?
+        'hadith:'+work+':'+report[2]:
+        (direct||namedVerse)?.id;
+      const exact=aliases.get(requested)||requested;
+      const ok=s=>parts.every(w=>w.match(/^\d+\/\d+$/)?s.split(/[^\d/]+/).some(t=>t.replace(/^\//,'')===w):s.includes(w));
+      const byCollection=collections.get(term);
+      const concordance=term==='niyet hadisi';
+      // An exact verse normally selects the text only. An explicit commentary filter
+      // selects all indexed editions on that verse without mixing other passages.
+      const matchesExact=r=>{
+        if(!exact)return true;
+        if(kind.value==='Tefsir'&&exact.startsWith('q:')){
+          return r.kind==='Tefsir'&&r.id.split(':').slice(2).join(':')===exact.slice(2);
+        }
+        return r.id===exact;
+      };
+      const allowed=r=>(!byCollection||r.id.startsWith('hadith:'+byCollection+':'))&&
+        (!concordance||r.concordance==='Niyet hadisi')&&(!kind.value||r.kind===kind.value)&&matchesExact(r);
+      const hay=r=>r.text+(wide.checked&&full&&full.has(r.id)?' '+full.get(r.id):'');
+      current=[];
+      for(const record of reverse?refs:lessons){
+        if(reverse&&!allowed(record))continue;
+        const related=reverse?record.lessons:record.refs.filter(allowed);
+        if(related.length&&(exact||byCollection||concordance||ok(hay(record))||related.some(t=>ok(hay(record)+' '+hay(t))))){
+          current.push({record,related});
+        }
+      }
+      list.replaceChildren();shown=0;page();
+    }
+    query.addEventListener('input',render);
+    for(const filter of [kind,mode])filter.addEventListener('change',render);
+    el('reset').onclick=()=>{query.value='';kind.value='';mode.value='lessons';wide.checked=false;render();query.focus()};
+    more.onclick=()=>page(true);
+    for(const shortcut of el('controls').querySelectorAll('[data-find]')){
+      shortcut.onclick=()=>{
+        mode.value='sources';kind.value='Hadis';query.value=shortcut.dataset.find;
+        render();query.focus();
+      };
+    }
+    render();el('controls').hidden=false;
+  }catch{
+    el('matches').replaceChildren();el('controls').hidden=true;more.hidden=true;
+    result.textContent='Dizin açılamadı. Temel dersler ve konu dizini üzerinden okumaya devam edebilirsin.';
+  }
+})();

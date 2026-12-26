@@ -1,0 +1,1626 @@
+{
+  "schema_version": 1,
+  "scope": "ISLAMGLOBAL acceptance crosswalk only; never additive to the canonical 257-task queue",
+  "baseline": {
+    "operational_source": "14 December 2026 operational tracker, sheet 100 İş (only project requirements and acceptance criteria; no private correspondence)",
+    "operational_count": 100,
+    "source_revision": "fe1d78ba372b87c0227bb520b097054db933d3eb8139cf508fb4b28ba6a379fa",
+    "area_ids": [
+      "IG-01",
+      "IG-02",
+      "IG-03",
+      "IG-04",
+      "IG-05",
+      "IG-06",
+      "IG-07",
+      "IG-08",
+      "IG-09",
+      "IG-10",
+      "IG-11",
+      "IG-12",
+      "IG-13",
+      "IG-14",
+      "IG-15",
+      "IG-16",
+      "IG-17",
+      "IG-18",
+      "IG-19",
+      "IG-20",
+      "IG-21",
+      "IG-22",
+      "IG-23",
+      "IG-24",
+      "IG-25",
+      "IG-26",
+      "IG-27",
+      "IG-28",
+      "IG-29",
+      "IG-30",
+      "IG-31",
+      "IG-32",
+      "IG-33",
+      "IG-34",
+      "IG-35",
+      "IG-36",
+      "IG-37",
+      "IG-38",
+      "IG-39",
+      "IG-40",
+      "IG-41",
+      "IG-42",
+      "IG-43",
+      "IG-44"
+    ],
+    "expansion_ids": [
+      "IGX-01",
+      "IGX-02",
+      "IGX-03",
+      "IGX-04",
+      "IGX-05",
+      "IGX-06",
+      "IGX-07",
+      "IGX-08",
+      "IGX-09",
+      "IGX-10",
+      "IGX-11",
+      "IGX-12",
+      "IGX-13",
+      "IGX-14",
+      "IGX-15",
+      "IGX-16",
+      "IGX-17",
+      "IGX-18",
+      "IGX-19",
+      "IGX-20",
+      "IGX-21",
+      "IGX-22",
+      "IGX-23",
+      "IGX-24",
+      "IGX-25",
+      "IGX-26",
+      "IGX-27",
+      "IGX-28",
+      "IGX-29",
+      "IGX-30"
+    ],
+    "feature_ids": [
+      "IG27-001",
+      "IG27-002",
+      "IG27-003",
+      "IG27-004",
+      "IG27-005",
+      "IG27-006",
+      "IG27-007",
+      "IG27-008",
+      "IG27-009",
+      "IG27-010",
+      "IG27-011",
+      "IG27-012",
+      "IG27-013",
+      "IG27-014",
+      "IG27-015",
+      "IG27-016",
+      "IG27-017",
+      "IG27-018",
+      "IG27-019",
+      "IG27-020",
+      "IG27-021",
+      "IG27-022",
+      "IG27-023",
+      "IG27-024",
+      "IG27-025",
+      "IG27-026",
+      "IG27-027",
+      "IG27-028",
+      "IG27-029",
+      "IG27-030",
+      "IG27-031",
+      "IG27-032",
+      "IG27-033",
+      "IG27-034",
+      "IG27-035",
+      "IG27-036",
+      "IG27-037",
+      "IG27-038",
+      "IG27-039",
+      "IG27-040",
+      "IG27-041",
+      "IG27-042",
+      "IG27-043",
+      "IG27-044",
+      "IG27-045",
+      "IG27-046",
+      "IG27-047",
+      "IG27-048",
+      "IG27-049",
+      "IG27-050",
+      "IG27-051",
+      "IG27-052",
+      "IG27-053",
+      "IG27-054",
+      "IG27-055",
+      "IG27-056",
+      "IG27-057",
+      "IG27-058",
+      "IG27-059",
+      "IG27-060",
+      "IG27-061",
+      "IG27-062",
+      "IG27-063",
+      "IG27-064",
+      "IG27-065",
+      "IG27-066",
+      "IG27-067",
+      "IG27-068",
+      "IG27-069",
+      "IG27-070",
+      "IG27-071",
+      "IG27-072",
+      "IG27-073",
+      "IG27-074",
+      "IG27-075",
+      "IG27-076",
+      "IG27-077",
+      "IG27-078",
+      "IG27-079",
+      "IG27-080",
+      "IG27-081",
+      "IG27-082",
+      "IG27-083",
+      "IG27-084",
+      "IG27-085",
+      "IG27-086",
+      "IG27-087",
+      "IG27-088",
+      "IG27-089",
+      "IG27-090",
+      "IG27-091",
+      "IG27-092",
+      "IG27-093",
+      "IG27-094",
+      "IG27-095",
+      "IG27-096",
+      "IG27-097",
+      "IG27-098",
+      "IG27-099",
+      "IG27-100",
+      "IG27-101",
+      "IG27-102",
+      "IG27-103",
+      "IG27-104",
+      "IG27-105"
+    ],
+    "curriculum_topic_baseline": 418,
+    "targets": {
+      "locales": 181,
+      "marifetullah_lessons": 365,
+      "topics": 2000
+    }
+  },
+  "coverage_limit": "Accessible historical project requirements only; no guarantee of complete conversation archive, no new canonical tasks, no implementation or approval implied.",
+  "operational": [
+    {
+      "id": "YAY-01",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "Mevcut üretim sürümünü ve tüm yönlendirmeleri envantere al; yedek/geri dönüş kanıtını oluştur.",
+      "acceptance": "Mevcut dosya, URL, başlık ve güvenlik ayarları ile geri yükleme testi kayıtlı.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Engelli",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-02",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "Direct Upload projesinin mevcut islamglobal.pages.dev adresini koruyarak dağıtım yolunu çöz.",
+      "acceptance": "Yeni site açmadan yetkili yükleme yolu ve önizleme çalışıyor.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Engelli",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-03",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "PR #27 ve #22'nin güncel farklarını, bağımlılıklarını ve CI sonuçlarını karşılaştır; mükerrer işi kaldır.",
+      "acceptance": "Aynı revizyona ait test ve inceleme kayıtları var.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-04",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "Tam yayın paketini üret; eski dosyaları ve 31 kurtarılan dil rehberini kaybetme.",
+      "acceptance": "Dosya manifesti, SHA-256, yerel bağlantılar ve 33 Kur’ân fihristi doğrulanmış.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-05",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "Tasarım güncellemesini dinî içerik değişikliklerinden ayıran minimal güvenli sürüm hazırla.",
+      "acceptance": "Değişiklik farkı sınırlı; incelenmemiş dinî içerik üretime taşınmıyor.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-06",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "Ayrı Cloudflare önizlemesini yayımla ve cihazlarda denetle.",
+      "acceptance": "Önizleme URL'si, doğru revizyon, ekran görüntüleri ve HTTP sonuçları kayıtlı.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Engelli",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-07",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "GitHub Actions üzerinden güvenli Direct Upload yayın sürecini kur.",
+      "acceptance": "Yetkili gizli değişkenler, sabitlenmiş bağımlılıklar ve doğru statik çıktı kullanılıyor; anahtarlar kodda yok.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-08",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "Gerçek check-run kontrolleri ve insan onayıyla korunan main/yayın ortamını yapılandır.",
+      "acceptance": "Başarısız/eksik/iptal edilmiş kontrol veya gereken onay eksikse dağıtım engelleniyor; kendi kendini onaylama yok.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-09",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "İlmî, dil, lisans, güvenlik ve üretim kabulü kapılarını tamamla.",
+      "acceptance": "Yetkili inceleme kayıtları, tam olarak yayımlanacak revizyona bağlı.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Engelli",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-10",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "Onaylı paketi üretime dağıt; canlı ana sayfa ve kritik rotaları denetle.",
+      "acceptance": "Canlı adres ve revizyon eşleşiyor; HTTP, içerik, mobil ve geri dönüş kabulü var.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Engelli",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-11",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "Dağıtım sonrası eski cache ve service worker sürümlerini güvenli yenile.",
+      "acceptance": "Yeni sürüm normal ve önbellekli ziyaretlerde açılıyor; kişisel okuma verisi silinmiyor.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "YAY-12",
+      "group": "Yayın ve geri dönüş",
+      "priority": "P0",
+      "requirement": "Yayın günlüğünü oluştur; teknik test, önizleme ve üretim durumunu ayrı göster.",
+      "acceptance": "Her kayıt tarih, SHA, URL, kabul ve rollback bilgisi taşıyor.",
+      "parents": [
+        "GW-004",
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "TAS-01",
+      "group": "Tasarım ve erişilebilirlik",
+      "priority": "P0",
+      "requirement": "Canlı site ve geliştirme sürümünün gerçek ekran görüntüsü üzerinden karşılaştırmalı tasarım denetimi.",
+      "acceptance": "Masaüstü, dar mobil, tablet, koyu tema ve RTL ekranları incelenmiş.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "TAS-02",
+      "group": "Tasarım ve erişilebilirlik",
+      "priority": "P1",
+      "requirement": "Ana sayfayı Allah’ı tanıma, Kur’ân, sünnet, akademi ve kütüphane odaklı özgün tasarımla düzenle.",
+      "acceptance": "Ana içerik ve bağlantılar korunuyor, görsel kabul alınmış.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "TAS-03",
+      "group": "Tasarım ve erişilebilirlik",
+      "priority": "P1",
+      "requirement": "Zümrüt, fildişi ve ölçülü altınla tutarlı tasarım sistemi oluştur.",
+      "acceptance": "Renk, yazı, boşluk, kart, menü, form, odak ve koyu tema kuralları tüm sayfalarda tutarlı.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "TAS-04",
+      "group": "Tasarım ve erişilebilirlik",
+      "priority": "P1",
+      "requirement": "Sol üst dil seçici, ana gezinme, mobil menü ve footer bütünlüğü.",
+      "acceptance": "Dil ve ana bölüm seçimleri klavye/dokunma ile erişilebilir.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "TAS-05",
+      "group": "Tasarım ve erişilebilirlik",
+      "priority": "P1",
+      "requirement": "Kur’ân okuma, dinleme, akademi ve kütüphane sayfalarının görsel uyumunu sağla.",
+      "acceptance": "Her şablonun gerçek cihaz/viewport görüntüleri ve görev akışları incelenmiş.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "TAS-06",
+      "group": "Tasarım ve erişilebilirlik",
+      "priority": "P1",
+      "requirement": "İlim Hazinesi eser kartları, filtreler, kitap ayrıntısı ve boş sonuç tasarımı.",
+      "acceptance": "Gerçek veriyle çalışıyor; sahte onay rozeti ve işlevsiz düğme yok.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "TAS-07",
+      "group": "Tasarım ve erişilebilirlik",
+      "priority": "P1",
+      "requirement": "WCAG 2.2 AA hedefi; ekran okuyucu, klavye, kontrast, odak, yazı büyütme.",
+      "acceptance": "Otomatik ve manuel sonuçlar ayrı; uygunluk iddiası kanıta bağlı.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "TAS-08",
+      "group": "Tasarım ve erişilebilirlik",
+      "priority": "P1",
+      "requirement": "RTL, karma yönlü Arapça/Latin metinler ve tüm yazı sistemleri.",
+      "acceptance": "Ayet, sayı, kaynak, bağlantı ve kartlarda taşma/yön sorunu yok.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "TAS-09",
+      "group": "Tasarım ve erişilebilirlik",
+      "priority": "P1",
+      "requirement": "Düşük bant ve performans bütçesi; gerekli varlıkları küçült, gereksiz dış font/izleyici kullanma.",
+      "acceptance": "Ölçülmüş LCP/INP/CLS ve ağ boyutları; dış bağımlılıkların etkisi kayıtlı.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "TAS-10",
+      "group": "Tasarım ve erişilebilirlik",
+      "priority": "P1",
+      "requirement": "Hareket azaltma, müziksiz tasarım, otomatik ses/video yok, kullanıcı kontrollü oynatma.",
+      "acceptance": "Gerçek tarayıcıda davranış doğrulanmış; yalnız statik tarama yeterli değil.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-01",
+      "group": "İlmî güvenilirlik",
+      "priority": "P0",
+      "requirement": "Kaynak hiyerarşisini tüm içerikte uygula: Kur’ân, sahih sünnet, sahâbe, tefsir/şerh, fıkıh/usul, güvenilir âlim.",
+      "acceptance": "Kaynak, rivayet türü, görüş ve yorum birbirinden ayrılıyor.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-02",
+      "group": "İlmî güvenilirlik",
+      "priority": "P0",
+      "requirement": "Kur’ân asıl Arapça metninin değişmez kaynak nüshası ve bütünlük kontrolü.",
+      "acceptance": "Kaynak nüsha, ayet numaraları, versiyon, lisans ve hash; hash tek başına sahihlik kanıtı sayılmıyor.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-03",
+      "group": "İlmî güvenilirlik",
+      "priority": "P0",
+      "requirement": "Hadis kayıtlarında eser, bab, numara/edisyon, isnad, metin, derecelendiren ve görüş farkı.",
+      "acceptance": "Sahih/hasen/zayıf/mevzu etiketleri kanıtlı; bütün kitap tek dereceye indirgenmiyor.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-04",
+      "group": "İlmî güvenilirlik",
+      "priority": "P0",
+      "requirement": "Her içerik için müellif, nüsha, kaynak URL, alıntı konumu, lisans ve erişim zamanı kaydı.",
+      "acceptance": "Eksik bilgi null/gerekçeli; kaynak uydurma yok.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-05",
+      "group": "İlmî güvenilirlik",
+      "priority": "P0",
+      "requirement": "İlmî uzman ve dil uzmanı inceleme iş akışı; kimlik, kapsam, tarih ve düzeltme geçmişi.",
+      "acceptance": "Gerçek yetkin inceleme; yapay zekâ kendine uzman onayı vermiyor.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-06",
+      "group": "İlmî güvenilirlik",
+      "priority": "P0",
+      "requirement": "Kaynak düzeltmesi sonrası ilgili ders, çeviri ve arama kayıtlarını geçersiz kıl ve yeniden incele.",
+      "acceptance": "Sürüm bağımlılıkları ve düzeltme geçmişi korunuyor.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-07",
+      "group": "İlmî güvenilirlik",
+      "priority": "P1",
+      "requirement": "44 alan ve 418 konu başlığını kaynaklı gerçek derslere dönüştür.",
+      "acceptance": "Her konu asıl metin, açıklama, ihtilaf, uygulama, öğrenme sorusu, hak ve inceleme içeriyor.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-08",
+      "group": "İlmî güvenilirlik",
+      "priority": "P1",
+      "requirement": "2.000 nitelikli konu ara hedefi; yeni başlıkları kanıta göre büyüt ve tekrarları birleştir.",
+      "acceptance": "Kalıcı konu ID'leri, gerçek ders ve başlık sayısı ayrı; hedef üst sınır değil.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-09",
+      "group": "İlmî güvenilirlik",
+      "priority": "P1",
+      "requirement": "İslam ansiklopedisini kavram, kişi, olay, eser, yer, kaynak ve konu ilişkileriyle kur.",
+      "acceptance": "Çapraz bağlantılar ve çok dilli arama doğrulanmış.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-10",
+      "group": "İlmî güvenilirlik",
+      "priority": "P1",
+      "requirement": "Mezhep ve ilmî ihtilafları saygılı, kaynaklı ve bağlama uygun sun.",
+      "acceptance": "Görüş, vahiy ve kesin sonuç ayrımı; ayrımcılık ve tekfir yok.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-11",
+      "group": "İlmî güvenilirlik",
+      "priority": "P1",
+      "requirement": "Sağlık, hukuk, finans ve bilim konularında meslek uzmanı ve bağımsız kanıt kapısı.",
+      "acceptance": "Bilimsel bulgu ile dinî açıklama ayrılmış; bireysel fetva/tedavi garantisi yok.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "ILM-12",
+      "group": "İlmî güvenilirlik",
+      "priority": "P1",
+      "requirement": "Kullanıcıların hata bildirimini ve düzeltme kanalını kur.",
+      "acceptance": "Mahremiyeti koruyan, kötüye kullanıma dayanıklı, izlenebilir düzeltme süreci.",
+      "parents": [
+        "GW-004",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "MAR-01",
+      "group": "Mârifetullah ve eğitim",
+      "priority": "P1",
+      "requirement": "Mârifetullah ana merkezini genişlet; tevhid, iman, ihlas, ihsan, kulluk, tevekkül ve Allah sevgisi.",
+      "acceptance": "İlmî kaynaklı, anlaşılır, bölüm bölüm incelenmiş içerik.",
+      "parents": [
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "MAR-02",
+      "group": "Mârifetullah ve eğitim",
+      "priority": "P1",
+      "requirement": "Esmâü’l-Hüsnâ ve sıfatlar ansiklopedisi; delil, anlam, bağlam ve ihtilaf.",
+      "acceptance": "İsim listelerinin sıhhati ve farklılıkları açık; temelsiz sayısal/frekans iddiaları yok.",
+      "parents": [
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "MAR-03",
+      "group": "Mârifetullah ve eğitim",
+      "priority": "P1",
+      "requirement": "Mevcut 30 Mârifetullah çalışma kartını ayrı ayrı incele.",
+      "acceptance": "30 kartın ders/inceleme durumu kayıtlı; tamamlanmış ders olarak varsayılmıyor.",
+      "parents": [
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "MAR-04",
+      "group": "Mârifetullah ve eğitim",
+      "priority": "P1",
+      "requirement": "335 ilave çalışma kartı ile 365 günlük programı oluştur.",
+      "acceptance": "365 benzersiz gün ve konuların kaynakları; bütün günlerin uzman incelemesi ayrı.",
+      "parents": [
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "MAR-05",
+      "group": "Mârifetullah ve eğitim",
+      "priority": "P1",
+      "requirement": "Her ders için seviyeli açıklama, ilgili deliller, günlük uygulama ve isteğe bağlı tekrar.",
+      "acceptance": "Kullanıcı öğrenmesi destekleniyor; iman derecesi veya ibadet kabulü puanlanmıyor.",
+      "parents": [
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "MAR-06",
+      "group": "Mârifetullah ve eğitim",
+      "priority": "P1",
+      "requirement": "365 günlük Kur’ân okuma planı, sure/ayet bağlantıları ve günlük ilerleme.",
+      "acceptance": "365 gün/6.236 numaralı ayet/472 bağlantı, kaynak sırası ve tarayıcı işlevi korunmuş.",
+      "parents": [
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "MAR-07",
+      "group": "Mârifetullah ve eğitim",
+      "priority": "P1",
+      "requirement": "Okuma planında tüm dil menülerinden doğru rota; aynı cihazdaki ilerleme diller arası korunur.",
+      "acceptance": "33 dil çift yönlü geçiş testi; farklı dilde hedef açık.",
+      "parents": [
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "MAR-08",
+      "group": "Mârifetullah ve eğitim",
+      "priority": "P1",
+      "requirement": "Dua, zikir, istiğfar ve Kur’ân duaları merkezi; kaynak ve sıhhat ayrımı.",
+      "acceptance": "Ayet/hadis numarası, dua metni ve serbest dua ayrımı.",
+      "parents": [
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "MAR-09",
+      "group": "Mârifetullah ve eğitim",
+      "priority": "P1",
+      "requirement": "Emeği geçenler için isteğe bağlı dua alanı; özel isim yalnız uygun açık tercih doğrultusunda.",
+      "acceptance": "Dua kayıt altına alınmış, kabul edilmiş veya manevi sonuç üretmiş gibi iddia yok.",
+      "parents": [
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "MAR-10",
+      "group": "Mârifetullah ve eğitim",
+      "priority": "P1",
+      "requirement": "Başlangıç, çocuk/genç, ileri seviye ve yeni Müslüman öğrenme yolları.",
+      "acceptance": "Seviyeye uygun, erişilebilir, uzman incelemeli öğrenme akışı.",
+      "parents": [
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "KUR-01",
+      "group": "Kur’ân, hadis, medya",
+      "priority": "P1",
+      "requirement": "114 sûre, ayet ve cüz fihristini eksiksiz, kaynaklı ve arama yapılabilir hale getir.",
+      "acceptance": "Ayet numarası ve orijinal referanslar korunuyor.",
+      "parents": [
+        "GW-011"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "KUR-02",
+      "group": "Kur’ân, hadis, medya",
+      "priority": "P1",
+      "requirement": "Yetkili meal kaynakları kataloğu; dil, mütercim, edisyon, hak ve kapsam.",
+      "acceptance": "Her dilde gerçek yetkili tercüme; yapay zekâ meal olarak sunulmuyor.",
+      "parents": [
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "KUR-03",
+      "group": "Kur’ân, hadis, medya",
+      "priority": "P1",
+      "requirement": "Tefsir külliyatını genişlet; kaynak ve esere özgü açıklama ve ihtilaf.",
+      "acceptance": "Tefsir, Kur’ân metni ve meal birbirine karışmıyor.",
+      "parents": [
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "KUR-04",
+      "group": "Kur’ân, hadis, medya",
+      "priority": "P1",
+      "requirement": "Sesli Kur’ân tilaveti ve tercüme sesini ayrı sun; mevcut 11 sesli meal kaynak dilini doğrula.",
+      "acceptance": "Kaynak, kâri/okuyan, mütercim, ses hakkı ve gerçek oynatma kanıtı.",
+      "parents": [
+        "GW-011"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "KUR-05",
+      "group": "Kur’ân, hadis, medya",
+      "priority": "P1",
+      "requirement": "Sesli meal dil kapsamını genişlet; ses yoksa açıkça belirt.",
+      "acceptance": "Lisanslı kaynak ve cihaz testi; sahte ses veya uydurma tercüme yok.",
+      "parents": [
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "KUR-06",
+      "group": "Kur’ân, hadis, medya",
+      "priority": "P1",
+      "requirement": "Oynat/duraklat, devam, sonraki ayet, hız, hata ve ağ durumları.",
+      "acceptance": "iOS Safari, Android Chrome ve masaüstünde gerçek ses testi; otomatik başlangıç yok.",
+      "parents": [
+        "GW-011"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "KUR-07",
+      "group": "Kur’ân, hadis, medya",
+      "priority": "P1",
+      "requirement": "Tecvid, kıraat, ezber ve tekrar eğitimleri.",
+      "acceptance": "Yetkin kaynak, eğitim sınırları, kaynaklı örnekler.",
+      "parents": [
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "KUR-08",
+      "group": "Kur’ân, hadis, medya",
+      "priority": "P1",
+      "requirement": "Hadis arama motoru; eser, ravi, bab, derecelendirme, konu ve dil filtresi.",
+      "acceptance": "Arama sonuçları doğrulanabilir hadis kimliğine bağlanıyor.",
+      "parents": [
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "KUR-09",
+      "group": "Kur’ân, hadis, medya",
+      "priority": "P1",
+      "requirement": "İzinli resmî Hayalhanem ve Risale-i Nur video seçkisini kontrol et.",
+      "acceptance": "Doğru video, izinli bağlantı, altyazı ve otomatik oynatma denetimi.",
+      "parents": [
+        "GW-011"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "KUR-10",
+      "group": "Kur’ân, hadis, medya",
+      "priority": "P1",
+      "requirement": "İzinli kitap/ders seslendirmeleri ve transkriptleri; kaynak ve çeviri sürümü.",
+      "acceptance": "Seslendirme izni, gerçek metin eşleşmesi ve erişilebilir transkript.",
+      "parents": [
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "HAZ-01",
+      "group": "İlim Hazinesi",
+      "priority": "P1",
+      "requirement": "Mevcut kütüphaneyi koru ve tüm gerçek kaynak bağlantılarını envanterle.",
+      "acceptance": "Eser kayıtları ile bibliyografya/arşiv portalı/gerçek tam metin ayrımı var.",
+      "parents": [
+        "GW-011",
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "HAZ-02",
+      "group": "İlim Hazinesi",
+      "priority": "P1",
+      "requirement": "Türkçe/Arapça eser araması; müellif, konu, kategori, yaklaşım ve erişim filtresi.",
+      "acceptance": "Gerçek kaynakla çalışan filtreler; işlevsiz düğme yok.",
+      "parents": [
+        "GW-011",
+        "GW-010"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "HAZ-03",
+      "group": "İlim Hazinesi",
+      "priority": "P1",
+      "requirement": "İbn Kesîr tefsiri, İhyâ, el-Muvatta, el-Hidâye, Şerhu’l-akāid gibi eserlerin tam künyelerini doğrula.",
+      "acceptance": "Doğru nüsha; toptan sahihlik iddiası yok, yanlış arşiv ID'si yok.",
+      "parents": [
+        "GW-011",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "HAZ-04",
+      "group": "İlim Hazinesi",
+      "priority": "P1",
+      "requirement": "TDV, İSAM, Yazma Eserler, Shamela, Waqfeya ve diğer katalogları kaynak/izin bazında doğrula.",
+      "acceptance": "Kurum, gerçek URL, erişim şartı ve kayıt tarihi; katalog linki eser sayfası gibi sunulmuyor.",
+      "parents": [
+        "GW-011",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "HAZ-05",
+      "group": "İlim Hazinesi",
+      "priority": "P1",
+      "requirement": "El yazması kayıtları: koleksiyon, demirbaş, varak, tarih, müellif, dil, dijital nüsha.",
+      "acceptance": "Belge kimliği ve görüntü hakları doğrulanmış; belirsiz alan açık.",
+      "parents": [
+        "GW-011",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "HAZ-06",
+      "group": "İlim Hazinesi",
+      "priority": "P1",
+      "requirement": "Nadir eser/kitap bibliyografyası; tekrar baskı, farklı nüsha, tahkik, yazar otoritesi.",
+      "acceptance": "Tekil kayıt kimlikleri; baskı ve çeviri ayrı varlıklar.",
+      "parents": [
+        "GW-011",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "HAZ-07",
+      "group": "İlim Hazinesi",
+      "priority": "P1",
+      "requirement": "Sahâbe, Ehl-i beyt, tâbiîn ve âlimler için kaynaklı biyografi ve eser ilişkileri.",
+      "acceptance": "İddia ve tarihi kaynak ayrımı; kişilere atfedilen sözler doğrulanmış.",
+      "parents": [
+        "GW-011",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "HAZ-08",
+      "group": "İlim Hazinesi",
+      "priority": "P1",
+      "requirement": "Kişisel okuma listesi, yer imi, okuma durumu; cihazda saklama ve silme.",
+      "acceptance": "Gerçek işlev, açık mahremiyet; sahte kaydetme mesajı yok.",
+      "parents": [
+        "GW-011",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "HAZ-09",
+      "group": "İlim Hazinesi",
+      "priority": "P1",
+      "requirement": "İzinli tam metin/indirme; hak yoksa bibliyografik yönlendirme.",
+      "acceptance": "Telif ve erişim şartına uygun, kapalı arşiv erişimi aşılmıyor.",
+      "parents": [
+        "GW-011",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "HAZ-10",
+      "group": "İlim Hazinesi",
+      "priority": "P1",
+      "requirement": "Katalog büyüme ve bağlantı düzeltme döngüsü.",
+      "acceptance": "Her yeni kaynak kimlik, mükerrerlik, hak ve içerik denetiminden geçiyor.",
+      "parents": [
+        "GW-011",
+        "GW-010"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DIL-01",
+      "group": "Dünya dilleri",
+      "priority": "P1",
+      "requirement": "Mevcut 33 dili ve doğru BCP 47 kodlarını koru; ana dil adı ve yazı yönü.",
+      "acceptance": "33 dil arayüzü, fihrist, dinleme ve plan rotaları tekil envanterde.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DIL-02",
+      "group": "Dünya dilleri",
+      "priority": "P1",
+      "requirement": "TR/EN tam ana sayfa ve eğitim içeriği kapsamını tamamla; diğer 31 dilde ana sayfa farklarını gider.",
+      "acceptance": "Her dilde gerçek içerik ve işlev, başka dile düşüş etiketli.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DIL-03",
+      "group": "Dünya dilleri",
+      "priority": "P1",
+      "requirement": "33 dilde 365 günlük planın mevcut ve yeni 14 taslağını incele.",
+      "acceptance": "Kaynak URL, gün, sayılar, metin, işlev ve dil uzmanı incelemesi.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DIL-04",
+      "group": "Dünya dilleri",
+      "priority": "P1",
+      "requirement": "44 alan ve 418 başlığın tüm dillerde ders/çeviri envanterini kur.",
+      "acceptance": "Karşılık gelen konu ID, kaynak SHA ve çeviri durumu izleniyor.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified",
+      "implementation_note": {
+        "status": "review_only_inventory",
+        "artifact": "portfolio/islamglobal-topic-locale-index.json",
+        "test": "scripts/check_topic_locale_index.py",
+        "scope": "418 baseline topic IDs × 181 target locales. Translation status unknown; title hash is not full lesson hash. Full translation and expert review remain pending."
+      }
+    },
+    {
+      "id": "DIL-05",
+      "group": "Dünya dilleri",
+      "priority": "P1",
+      "requirement": "Dünya dillerine kademeli genişleme; az konuşulan dilleri dışlama.",
+      "acceptance": "Dil/lehçe/yazı sistemi ayrımı ve inceleme olanağı; desteklenmeyen dil desteklenmiş sayılmıyor.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DIL-06",
+      "group": "Dünya dilleri",
+      "priority": "P1",
+      "requirement": "Çok dilli İslam terminolojisi sözlüğü, Arapça asıl ve alternatif terimler.",
+      "acceptance": "Yetkin dil ve alan incelemesi; bağlam, anlam ve ihtilaf korunuyor.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DIL-07",
+      "group": "Dünya dilleri",
+      "priority": "P1",
+      "requirement": "Ayet, hadis, sayılar, ölçüler, isimler ve kaynak referansları için çapraz dil denetimi.",
+      "acceptance": "Kanonik kimlikler ve kaynak bağlantıları aynı.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DIL-08",
+      "group": "Dünya dilleri",
+      "priority": "P1",
+      "requirement": "Menü, arama, form, hata, erişilebilirlik etiketleri, metadata ve yardım çevirileri.",
+      "acceptance": "Eksik anahtar, karışık dil, yanlış yön, taşma ve fallback testleri.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DIL-09",
+      "group": "Dünya dilleri",
+      "priority": "P1",
+      "requirement": "Çeviri revizyonu, çevirmen incelemesi ve güncellenen asıl içeriğe bağlı yeniden inceleme.",
+      "acceptance": "Taslak, incelenmiş, eski ve canlı durumları ayrı.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DIL-10",
+      "group": "Dünya dilleri",
+      "priority": "P1",
+      "requirement": "Dil kapsama eşitliği raporu; arayüz, ders, ses, kitap, altyazı ve işlev ayrı.",
+      "acceptance": "Gerçek pay/payda ve tarih; otomatik çeviri tam uzman onayı sayılmaz.",
+      "parents": [
+        "GW-040"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "VER-01",
+      "group": "Veri bankası",
+      "priority": "P1",
+      "requirement": "Merkezi kaynak, kişi, eser, nüsha, ayet, hadis, konu, ders, çeviri ve inceleme kayıt şeması.",
+      "acceptance": "Kalıcı ID, ilişkiler, sürüm, kaynak, hak ve belirsizlik alanları; gerçek verilerle doğrulanmış.",
+      "parents": [
+        "GW-010",
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "VER-02",
+      "group": "Veri bankası",
+      "priority": "P1",
+      "requirement": "Mevcut JSON/HTML kaynaklarını kayıpsız envanter ve şemaya eşle.",
+      "acceptance": "Sayım, ilişki, sıra, hash, geri dönüş ve mükerrerlik testleri.",
+      "parents": [
+        "GW-010",
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "VER-03",
+      "group": "Veri bankası",
+      "priority": "P1",
+      "requirement": "Site geneli arama; Türkçe, Arapça ve diğer yazı sistemleri, alternatif yazım ve diakritik.",
+      "acceptance": "Arama asıl metni değiştirmiyor; kaynak bağlantısı ve filtreler doğru.",
+      "parents": [
+        "GW-010",
+        "GW-011"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "VER-04",
+      "group": "Veri bankası",
+      "priority": "P1",
+      "requirement": "Ayet/hadis/eser/konu aramasını ayrı kimliklerle birleştir.",
+      "acceptance": "Kaynak türü, referans, çeviri ve yorum ayrımı; cevapsız sorgu açıkça belirtiliyor.",
+      "parents": [
+        "GW-010",
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "VER-05",
+      "group": "Veri bankası",
+      "priority": "P1",
+      "requirement": "İzinli kaynağa dayanan özet ve açıklamalar; tahmin ve yorum etiketi.",
+      "acceptance": "Doğrulanamayan iddia oluşturulmuş kesin bilgi gibi gösterilmiyor.",
+      "parents": [
+        "GW-010",
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "VER-06",
+      "group": "Veri bankası",
+      "priority": "P1",
+      "requirement": "Veri aktarımı ve değişiklik tarihi; bütünlük kontrolü, yedek ve doğrulanabilir geri yükleme.",
+      "acceptance": "Gerçek geri yükleme ve bütünlük testi, kişisel veri yok.",
+      "parents": [
+        "GW-010",
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "VER-07",
+      "group": "Veri bankası",
+      "priority": "P1",
+      "requirement": "Kaynak keşfi ve araştırma kuyruğu; sürüm, son kontrol, hata, gerekçe, yeni kanıt.",
+      "acceptance": "Mükerrer tarama yok; erişim şartları ve hız sınırlarına uyum.",
+      "parents": [
+        "GW-010",
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "VER-08",
+      "group": "Veri bankası",
+      "priority": "P1",
+      "requirement": "İçerik ilişkileri ve çapraz referansları kalite kontrolünden geçir.",
+      "acceptance": "Boş kayıt, bozuk bağlantı, yanlış kişi/eser birleştirme ve döngü testleri.",
+      "parents": [
+        "GW-010",
+        "GW-011"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "APP-01",
+      "group": "Mobil ve güvenlik",
+      "priority": "P1",
+      "requirement": "PWA manifest, ikonlar, başlangıç adresi ve kapsamı doğrula.",
+      "acceptance": "Gerçek iPhone/Android kurulum ve başlangıç testi; mağaza yayını iddiası yok.",
+      "parents": [
+        "GW-050",
+        "GW-004"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "APP-02",
+      "group": "Mobil ve güvenlik",
+      "priority": "P1",
+      "requirement": "Çevrimdışı okuma ve son onaylı içerik cache'i; hata ve güncelleme davranışı.",
+      "acceptance": "Uçak modu, kaynak sürümü, eski içerik uyarısı ve geri dönüş testleri.",
+      "parents": [
+        "GW-050",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "APP-03",
+      "group": "Mobil ve güvenlik",
+      "priority": "P1",
+      "requirement": "Android ve iOS dağıtım seçeneklerini PWA önceliği ile değerlendir.",
+      "acceptance": "Gerçek cihaz kanıtı; native/store ancak ayrıca kabul ve gerekli onaylarla.",
+      "parents": [
+        "GW-050",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "APP-04",
+      "group": "Mobil ve güvenlik",
+      "priority": "P0",
+      "requirement": "HTTPS, CSP, güvenli bağlantı, XSS, form ve dış içerik denetimi.",
+      "acceptance": "Gerçek güvenlik başlıkları, testler, izinsiz script ve secret yok.",
+      "parents": [
+        "GW-050",
+        "GW-004"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "APP-05",
+      "group": "Mobil ve güvenlik",
+      "priority": "P0",
+      "requirement": "Bağımlılık ve hassas veri taraması; güvenlik açığı çözümü ve geri dönüş.",
+      "acceptance": "Doğrulanmış bulgular ve testli düzeltmeler; anahtar/token paylaşılmıyor.",
+      "parents": [
+        "GW-050",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "APP-06",
+      "group": "Mobil ve güvenlik",
+      "priority": "P0",
+      "requirement": "Gereksiz hesap, kişisel veri, reklam ve izleyiciler yok; yerel öğrenme verisi.",
+      "acceptance": "Mahremiyet bildirimi gerçek uygulamayla eşleşiyor; kullanıcı silme kontrolü.",
+      "parents": [
+        "GW-050",
+        "GW-004"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "APP-07",
+      "group": "Mobil ve güvenlik",
+      "priority": "P1",
+      "requirement": "Giriş ancak gerçekten gerekli ve önceki proje şartlarına uygun ise; Gmail/Apple opsiyonları ayrı değerlendir.",
+      "acceptance": "Açık izin, minimum veri ve güvenlik; ilme erişim girişe bağlanmıyor.",
+      "parents": [
+        "GW-050",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "APP-08",
+      "group": "Mobil ve güvenlik",
+      "priority": "P1",
+      "requirement": "Tarayıcı/cihaz matrisini test et: iOS Safari, Android Chrome, masaüstü ve dar ekran.",
+      "acceptance": "Gerçek cihaz, otomatik tarayıcı ve manuel kabul ayrımı kayıtlı.",
+      "parents": [
+        "GW-050",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DEN-01",
+      "group": "Denetim ve keşif",
+      "priority": "P0",
+      "requirement": "Tüm yerel ve haricî bağlantıları gerçek HTTP ve içerik kimliğiyle denetle.",
+      "acceptance": "Yerel ve dış sonuçlar ayrı; 403/429/timeout/yanlış hedef onay sayılmıyor.",
+      "parents": [
+        "GW-041",
+        "GW-004"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DEN-02",
+      "group": "Denetim ve keşif",
+      "priority": "P0",
+      "requirement": "Mevcut canlı sitedeki bütün rotalarla yeni sürümün rotalarını karşılaştır.",
+      "acceptance": "Kayıp sayfa/404/yanlış dil yok; yönlendirme ve geri dönüş kayıtlı.",
+      "parents": [
+        "GW-041",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DEN-03",
+      "group": "Denetim ve keşif",
+      "priority": "P1",
+      "requirement": "Sitemap, canonical, hreflang, robots, llms.txt ve indeksleme denetimi.",
+      "acceptance": "Yalnız onaylı sayfalar indekslenir; taslak noindex korunur.",
+      "parents": [
+        "GW-041",
+        "GW-004"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DEN-04",
+      "group": "Denetim ve keşif",
+      "priority": "P1",
+      "requirement": "Arama motorları ve yapay zekâ kaynak keşfi için doğru, izinli metadata ve kaynak bilgisi.",
+      "acceptance": "Sahte görünürlük, spam, sahte trafik veya sıralama garantisi yok.",
+      "parents": [
+        "GW-041",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DEN-05",
+      "group": "Denetim ve keşif",
+      "priority": "P1",
+      "requirement": "Gerçek ziyaret, ülke ve zaman istatistiklerini toplu ve mahremiyetli tut.",
+      "acceptance": "İstek ve ziyaretçi ayrımı; bot/örnekleme/kapsam açık, kişisel profil yok.",
+      "parents": [
+        "GW-041",
+        "GW-004"
+      ],
+      "baseline_status": "Kısmi",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DEN-06",
+      "group": "Denetim ve keşif",
+      "priority": "P1",
+      "requirement": "İçerik, kaynak, çeviri, dil, ses, ders, açık hata ve yayın kapsamı paneli.",
+      "acceptance": "Her metrik gerçek sayım, revizyon, tarih ve kanıt; gelir/ticaret yok.",
+      "parents": [
+        "GW-041",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DEN-07",
+      "group": "Denetim ve keşif",
+      "priority": "P0",
+      "requirement": "Mevcut saatlik otomasyon ISLAMGLOBAL v6.0 talimatını ve çalışmasını doğrula.",
+      "acceptance": "Her tur gerçek kontrol kapsamı ve sonuç; etkinlik, başarı garantisi değildir.",
+      "parents": [
+        "GW-041",
+        "GW-004"
+      ],
+      "baseline_status": "Aktif",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DEN-08",
+      "group": "Denetim ve keşif",
+      "priority": "P0",
+      "requirement": "Saatlik kritik rota, güvenlik, CI, bağlantı, kaynak ve hata kontrolü; kapsamı döngüsel genişlet.",
+      "acceptance": "Son kontrol tarihi, engeller, test ve değişiklik kanıtı; boş rapor yok.",
+      "parents": [
+        "GW-041",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DEN-09",
+      "group": "Denetim ve keşif",
+      "priority": "P1",
+      "requirement": "Günlük kapsam raporu ve haftalık derin ilmî/teknik inceleme.",
+      "acceptance": "Sadece doğrulanmış ilerleme, tekrarlar birleştirilir; diğer site işleri dahil değil.",
+      "parents": [
+        "GW-041",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DEN-10",
+      "group": "Denetim ve keşif",
+      "priority": "P0",
+      "requirement": "Tek görev sahibi, benzersiz ID, öncelik, bağımlılık, kanıt ve tamamlanma kabulü; değişiklik çakışmasını önle.",
+      "acceptance": "Mevcut GW/IG görevleriyle eşleme; sahte kapanış yok, yeni paralel kuyruk değil.",
+      "parents": [
+        "GW-041",
+        "GW-004"
+      ],
+      "baseline_status": "Açık",
+      "acceptance_state": "unverified"
+    }
+  ],
+  "refinements": [
+    {
+      "id": "DET-01",
+      "operational": [
+        "TAS-04",
+        "DEN-10"
+      ],
+      "features": [
+        "IG27-105"
+      ],
+      "requirement": "Yöneticiye özel mobil uyumlu sabit alt ateşleme düğmesi; tıklama mevcut iş komutunu açar, gerçekten yürütülen işler ve testler ayrı gösterilir. Kamu ziyaretçisine yönetim yetkisi verilmez.",
+      "acceptance": "Gerçek yetki sınırı ve dokunmatik/klavye testleri; tek işlem ilerleme halkası, nihai tamamlanma halkası yok; sahte başlatma yok.",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DET-02",
+      "operational": [
+        "KUR-09"
+      ],
+      "features": [
+        "IG27-090"
+      ],
+      "requirement": "Resmî Hayalhanem kanalının en çok izlenen videoları önce; geçerli izlenme sırası ve kaynak tarihi, mevcut altyazı bağlantıları.",
+      "acceptance": "Yetkili güncel kanal verisiyle sıralama; sayı yoksa YouTube popüler sıralamasına açık yönlendirme, yerel doğrulanmış sıralama iddiası yok. Eğitim seçkisi ve haricî müzik ayrı.",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DET-03",
+      "operational": [
+        "MAR-09"
+      ],
+      "features": [
+        "IG27-029",
+        "IG27-031"
+      ],
+      "requirement": "İsteğe bağlı dua gönder düğmesi ve açıkça istenmiş özel dua alanı; mevcut metnin kayıpsız korunması ve incelemesi.",
+      "acceptance": "Dua metnini açan erişilebilir işlev; kişisel bilgi, dua sayacı, kabul bildirimi veya ağ gönderimi yok. Mevcut metin ayrı incelenir; erişilemeyen eski metin uydurulmaz.",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DET-04",
+      "operational": [
+        "DEN-05",
+        "DEN-06",
+        "DEN-07",
+        "DEN-08"
+      ],
+      "features": [
+        "IG27-077",
+        "IG27-105"
+      ],
+      "requirement": "Güncel veri en fazla bir saat gecikme hedefi; ülke/gün bazında izinli toplu istatistik ve son gözlem zamanı.",
+      "acceptance": "Kaynak zamanını ayrı göster; bir saati aşan veya alınamayan veriyi eski/bilinmiyor olarak etiketle. Saatlik plan tek başına güncellik kanıtı değildir.",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DET-05",
+      "operational": [
+        "DEN-10",
+        "YAY-03"
+      ],
+      "features": [
+        "IG27-098"
+      ],
+      "requirement": "Altı çalışma rolü: yazılım ve yayın; dünya dilleri; Kur’an-hadis-medya; İslam ilimleri; İlim Hazinesi; tasarım ve kalite.",
+      "acceptance": "Her rol mevcut görevleri sahiplenir; gerçek teslim, bağımsız test ve kabul kanıtı olmadan çalışıyor/tamamlandı gösterilmez. Haricî GPT erişimi veya atama yapılmış sayılmaz.",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DET-06",
+      "operational": [
+        "ILM-12",
+        "DEN-10"
+      ],
+      "features": [
+        "IG27-097"
+      ],
+      "requirement": "Her sayfadan güvenli öneri/hata bildirim yolu, DATAGLOBAL özel inceleme listesine izinli ve mükerrer olmayan aktarım.",
+      "acceptance": "Kişisel veri istemeyen ve kötüye kullanıma dayanıklı süreç; başarı yalnız gerçek kayıt sonrası, kamuya özel yönetim bilgisi yok.",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DET-07",
+      "operational": [
+        "DEN-04",
+        "ILM-05"
+      ],
+      "features": [
+        "IG27-094",
+        "IG27-095"
+      ],
+      "requirement": "Gönüllü ilim, çeviri, kütüphane, erişilebilirlik ve yazılım katkı duyurusu ve resmî kaynak sahibinden inceleme/izin talebi.",
+      "acceptance": "İzinli duyuru kanalı, gerçek yayın kanıtı; bağış, sponsor, ticari talep veya kurum onayı iddiası yok.",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DET-08",
+      "operational": [
+        "TAS-03",
+        "DEN-06",
+        "DEN-10"
+      ],
+      "features": [
+        "IG27-105"
+      ],
+      "requirement": "Windows tarzı okunaklı mobil iş takip panosu; olumlu ve enerjik buton dili, tek gerçek iş ilerleme halkası.",
+      "acceptance": "Kaynağa bağlı benzersiz iş sayısı, tarih, kabul ve engel ayrımı; tasarım inceleme ve mobil klavye testi; nihai tamamlanma halkası yok.",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DET-09",
+      "operational": [
+        "YAY-01",
+        "YAY-05",
+        "YAY-06",
+        "YAY-10",
+        "DEN-01",
+        "DEN-02"
+      ],
+      "features": [
+        "IG27-098",
+        "IG27-104"
+      ],
+      "requirement": "Mevcut gerçek site adresi, tüm eski bağlantılar ve içerik korunur; yeni tasarım özel demoda görülür, canlı sürüm ancak kabulden sonra değiştirilir.",
+      "acceptance": "Gerçek rota ve cihaz matrisi, aynı revizyon, geri dönüş ve yetkili yayın kabulü. İnceleme dalı canlı kabul değildir.",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DET-10",
+      "operational": [
+        "DIL-01",
+        "DIL-05",
+        "DIL-10"
+      ],
+      "features": [
+        "IG27-071",
+        "IG27-073",
+        "IG27-077"
+      ],
+      "requirement": "181 dil/yazı sistemi hedefi; önceki 33 giriş korunur, az konuşulan diller dışlanmaz.",
+      "acceptance": "181 hedef kimliği, arayüz/öğretim/ses/çeviri/yayın ayrı; hiçbir otomatik çeviri ilmî onay sayılmaz.",
+      "acceptance_state": "unverified"
+    },
+    {
+      "id": "DET-11",
+      "operational": [
+        "TAS-10",
+        "KUR-09"
+      ],
+      "features": [
+        "IG27-090"
+      ],
+      "requirement": "Elfabex Türkiye ve Elfabex Sounds yalnız ayrı isteğe bağlı haricî YouTube yönlendirmesi; yerel müzik ve otomatik oynatma yok.",
+      "acceptance": "Mevcut medya istisnası ve ilmî/lisans incelemesi korunur; doğrulanmamış şifa iddiası veya otomatik oynatma yok.",
+      "acceptance_state": "unverified"
+    }
+  ]
+}

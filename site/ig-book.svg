@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>ISLAMGLOBAL</title>
+  <rect width="64" height="64" rx="14" fill="#123d2e"/>
+  <path fill="#f0ce85" d="m32 7 2.8 6.2L41 16l-6.2 2.8L32 25l-2.8-6.2L23 16l6.2-2.8Z"/>
+  <path fill="#fffbed" d="M11 24q11 0 19 7v21q-9-6-19-6Zm42 0q-11 0-19 7v21q9-6 19-6Z"/>
+</svg>

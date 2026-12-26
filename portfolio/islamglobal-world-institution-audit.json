@@ -1,0 +1,3125 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-26",
+  "scope": "ISO 3166-1 alpha-2 country/area baseline (249), plus XK separately as non-ISO operational code; geographic coverage is not a sovereignty position or proof an authority exists.",
+  "scope_sources": [
+    "https://www.iso.org/iso-3166-country-codes.html",
+    "https://unstats.un.org/unsd/methodology/m49/overview/",
+    "https://www.un.org/about-us/member-states",
+    "https://iifa-aifi.org/en/member-states"
+  ],
+  "oic_source": "https://www.mfa.gov.tr/OIC.en.mfa",
+  "parents": [
+    "GW-004",
+    "GW-010",
+    "GW-011",
+    "GW-040",
+    "GW-050"
+  ],
+  "requirements": [
+    "ILM-04",
+    "ILM-09",
+    "ILM-10"
+  ],
+  "audit_dimensions": [
+    "official_authority_and_local_jurisdiction",
+    "minority_community_and_independent_scholars",
+    "quran_hadith_tafsir_and_publications",
+    "fatwa_method_and_school_differences",
+    "prayer_times_qibla_and_calculation_method",
+    "hijri_calendar_and_moon_sighting",
+    "mosques_hajj_umrah_and_education",
+    "zakat_and_halal_reference",
+    "languages_accessibility_and_devices",
+    "copyright_api_terms_and_data_freshness",
+    "independent_scholarly_and_technical_approval",
+    "feature_gap_existing_task_and_release_evidence"
+  ],
+  "default_state": "pending",
+  "publication_policy": "Research register only; no blanket institutional authority, license, API activation, scholarly approval or release implied. Empty sources mean unresearched, not absent. Do not copy protected data; obtain per-work rights, official API permission when needed and separate independent review. No personal religious data collection.",
+  "publication_workflow": {
+    "applies_to": "all rows, including pending and XK",
+    "existing_plan_ids": [
+      "HAZ-01",
+      "HAZ-04",
+      "HAZ-06",
+      "HAZ-09",
+      "IGX-07",
+      "IG27-050"
+    ],
+    "next_priority": "BF",
+    "tasks": [
+      "Identify official remit and local or community alternatives. Mark legal status and disagreement explicitly.",
+      "Inspect institution catalogue and record item-level canonical URLs. Never infer absence from an inaccessible page.",
+      "Verify author, original title, language, publisher, edition, year, ISBN or shelfmark, and translation attribution. Distinguish catalogue, actual book, audio and authorized download.",
+      "Check terms per edition and format. Track any permission request, response, exact scope and expiry separately. No copying without evidence.",
+      "Require independent scholarly, linguistic and technical review before release."
+    ],
+    "permission_states": [
+      "not_documented",
+      "pending_response",
+      "granted_with_scope",
+      "declined",
+      "expired"
+    ],
+    "policy": "A source is a lead only. Sources and publication records are linked by country and URL. Each country may have multiple representatives. Reuse rights and approval are never assumed."
+  },
+  "publication_records": [
+    {
+      "code": "TR",
+      "title": "İslam Nedir?",
+      "publisher": "Diyanet İşleri Başkanlığı",
+      "language": "tr",
+      "category": "book",
+      "evidence": "Künye sayfası, yayın no. 1720. Telif bildirimi var. Çoğaltma izni belgelenmedi.",
+      "edition": "2. baskı, İstanbul, Aralık 2019",
+      "isbn": "978-605-7730-97-8",
+      "author_or_editor": "Huriye Martı (hazırlayan)",
+      "source_url": "https://yayin.diyanet.gov.tr/File/Download?id=571&path=islam_nedir.pdf",
+      "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "MY",
+      "title": "Buku Sukatan Pelajaran KAFA JAKIM 2.0",
+      "publisher": "JAKIM",
+      "language": "ms",
+      "category": "syllabus",
+      "evidence": "Katalogda kitap olarak tanımlı. 10 Ocak 2020, kaydın yayın tarihi. Baskı bilgisi ayrıca aranacak.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://www.islam.gov.my/ms/e-penerbitan/2164-buku-sukatan-pelajaran-kafa-jakim-2-0",
+      "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "ID",
+      "title": "Al-Qur’an dan Terjemahannya · Juz 1–10",
+      "publisher": "Lajnah Pentashihan Mushaf Al-Qur’an, Kementerian Agama",
+      "language": "id",
+      "category": "translation_volume",
+      "evidence": "Dosya adı ve Endonezce önsöz. 14 Eylül 2019 tarihli önsöz baskının künye tarihi olarak kullanılmadı. Başlık ve baskıyı kapaktan teyit et.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://pustakalajnah.kemenag.go.id/uploads/AL-QURAN_TERJEMAH_-_JUZ_1_-_10_web.pdf",
+      "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "DZ",
+      "title": "مدرسة مازونة الفقهية الجزائرية",
+      "publisher": "وزارة الشؤون الدينية والأوقاف",
+      "language": "ar",
+      "category": "catalogue_title",
+      "evidence": "Bakanlık kataloğundaki başlık. Tekil baskı ve tam metin ayrıca araştırılacak.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://marw.gov.dz/en/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9",
+      "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "DZ",
+      "title": "دور علماء الساورة في خدمة الثقافة الجزائرية",
+      "publisher": "وزارة الشؤون الدينية والأوقاف",
+      "language": "ar",
+      "category": "catalogue_title",
+      "evidence": "Bakanlık kataloğundaki başlık. Tekil baskı ve tam metin ayrıca araştırılacak.",
+      "edition": null,
+      "isbn": null,
+      "author_or_editor": null,
+      "source_url": "https://marw.gov.dz/en/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9",
+      "review_date": "2026-12-26",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    }
+  ],
+  "rows": [
+    {
+      "code": "AD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "General Authority of Islamic Affairs, Endowments and Zakat",
+          "url": "https://www.awqaf.gov.ae/",
+          "kind": "government",
+          "verification": "candidate_unreadable",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "AF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Guidance, Hajj and Endowments (MOHIA)",
+          "url": "https://mohia.gov.af/en",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kurumun kendi tanıtımı ve hac hizmeti duyuruları. Yayın kataloğu ve yerel kapsam açık."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "AG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Muslim Community of Albania (KMSH)",
+          "url": "https://www.kmsh.al/en",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Institution's own English-language portal."
+        },
+        {
+          "name": "KMSH 2026 calendar",
+          "url": "https://www.kmsh.al/al/kalendari",
+          "kind": "prayer_timetable",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official 2026 annual calendar listing prayer and Hijri dates; no dates imported."
+        },
+        {
+          "name": "KMSH prayer times",
+          "url": "https://namaz.kmsh.al/",
+          "kind": "prayer_timetable",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official service linked by KMSH announcement; observed page displayed 15 December 2026, so live freshness not established."
+        },
+        {
+          "name": "KMSH publications",
+          "url": "https://www.kmsh.al/en/botime",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Institutional publications catalogue; no download rights assumed."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify timetable freshness, calculation conventions, local authority, app privacy and publication-specific rights; no timetable or book import."
+    },
+    {
+      "code": "AM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AQ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Australian National Imams Council",
+          "url": "https://www.anic.org.au/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "İmamlar konseyinin kurumsal tanıtımı ve İslami eğitim bağlantısı. Yerel kapsam araştırılacak."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "AW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AX",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "AZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "State Committee on Affairs with Religious Associations",
+          "url": "https://scara.gov.az/en/details/haqqimizda/komite-haqqinda/komitenin-tarixi",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party history and remit of state religious affairs regulator; not a fatwa authority designation."
+        },
+        {
+          "name": "State Committee duties",
+          "url": "https://scara.gov.az/en/details/haqqimizda/komite-haqqinda/komitenin-vezifeleri",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official description of duties; separate religious scholarly bodies and their permissions remain to be identified."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Distinguish government regulation from Islamic scholarly bodies; verify local authority and source-specific rights."
+    },
+    {
+      "code": "BA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BB",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Religious Affairs",
+          "url": "https://mora.gov.bd/",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bakanlık sayfasında Islamic Foundation bağlantısı bulunuyor. Vakfın yayınlarını tek tek doğrula."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "BE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BJ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Religious Affairs",
+          "url": "https://www.mora.gov.bn/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official ministry portal."
+        },
+        {
+          "name": "Islamic Religious Council Department",
+          "url": "https://www.mora.gov.bn/SitePages/Jabatan%20Majlis%20Ugama%20Islam.aspx",
+          "kind": "government_council",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official council department describes its administrative remit."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "BO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BQ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "BZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "National Council of Canadian Muslims",
+          "url": "https://nccm.ca/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Sivil haklar ve ayrımcılık alanındaki kuruluş. Fetva veya kamu kurumu olarak sınıflandırılmadı."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "CC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CX",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "CZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DJ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "DZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "وزارة الشؤون الدينية والأوقاف",
+          "url": "https://marw.gov.dz/",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Din işleri ve vakıflar bakanlığının kurumsal sayfası. Yayın listesi ayrı kayıttır."
+        },
+        {
+          "name": "Ministry publications · مطبوعات الوزارة",
+          "url": "https://marw.gov.dz/en/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bakanlığın yayın listesinde kitap başlıkları görülüyor. Tam metin ve erişim hakkı ayrıca incelenecek."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "EC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "EE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "EG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Dar al-Ifta al-Misriyyah",
+          "url": "https://www.dar-alifta.org/ar",
+          "kind": "fatwa_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "EH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ER",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ES",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ET",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FJ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "FR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Conseil français du culte musulman",
+          "url": "https://www.cfcm-officiel.fr/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin kendi duyuru arşivi. Güncel temsil kapsamı ve diğer kuruluşlar ayrıca denetlenecek."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "GA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GB",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Muslim Council of Britain",
+          "url": "https://mcb.org.uk/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin kendi açıklamaları ve kaynak başlıkları. Birleşik Krallık’taki farklı toplulukları ayrıca incele."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "GD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GP",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GQ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "GY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "HU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ID",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Kementerian Agama",
+          "url": "https://kemenag.go.id/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "Lajnah Pentashihan Mushaf Al-Qur’an · Juz 1–10",
+          "url": "https://pustakalajnah.kemenag.go.id/uploads/AL-QURAN_TERJEMAH_-_JUZ_1_-_10_web.pdf",
+          "kind": "religious_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kementerian Agama bünyesindeki birimin tercüme yayınının önsözü görüldü. Basım ve yeniden kullanım şartları açık."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "IE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Minority Affairs",
+          "url": "https://www.minorityaffairs.gov.in/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Azınlık topluluklarına yönelik bakanlık. Dinî bir görüşü veya tek yetkili fetva makamını temsil ettiği varsayılmadı."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "IO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IQ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "IT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "JE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "JM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "JO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "General Iftaa Department",
+          "url": "https://aliftaa.jo/DefaultEn",
+          "kind": "fatwa_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official department identifies its establishment and fatwa approach."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "JP",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Supreme Council of Kenya Muslims",
+          "url": "https://supkem.org/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin kayıt ve toplum hizmetleri tanıtımı. Ülke genelinde tek yetkili kurum olduğu varsayılmadı."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "KG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Spiritual Administration of Muslims of Kyrgyzstan",
+          "url": "https://muftiyat.kg/kg/muftiyat/info/",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party institutional description."
+        },
+        {
+          "name": "Prayer timetable API documentation",
+          "url": "https://www.muftiyat.kg/kg/calendar/api/",
+          "kind": "prayer_api_documentation",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party API documentation; no endpoint called or redistribution permission established."
+        },
+        {
+          "name": "Bishkek prayer timetable",
+          "url": "https://muftiyat.kg/kg/calendar/?end=31-12-2026&start=16-12-2026",
+          "kind": "prayer_timetable",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party dated timetable viewed; no schedule data imported."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, date/timezone method and source-specific permissions; compare feature inventory without importing schedules."
+    },
+    {
+      "code": "KH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KP",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Kuwait Government Online · Waqf Information Center",
+          "url": "https://e.gov.kw/sites/kgoenglish/Pages/Services/AWQAF/ServiceSearchCatalogLibraryAutomationScienceStay.aspx",
+          "kind": "government_library",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Vakıf Bilgi Merkezi kütüphane kataloğu ve ödünç alma hizmeti. Kurumun ülke çapındaki görevleri ayrı araştırılacak."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "KY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "KZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Kazakhstan Spiritual Administration of Muslims (QMDB)",
+          "url": "https://www.muftyat.kz/kk/kmdb/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party description of national religious association and remit."
+        },
+        {
+          "name": "QMDB digital services",
+          "url": "https://digital.muftyat.kz/",
+          "kind": "religious_services_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party digital directory includes regional representation and fatwa services."
+        },
+        {
+          "name": "QMDB prayer-time API documentation",
+          "url": "https://namaz.muftyat.kz/kk/namaz/api/",
+          "kind": "prayer_api_documentation",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Documented coordinate/year API; example is historical (2022); redistribution terms and current timezone behavior not verified. No API request made."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, source-specific rights and current service behavior; compare feature inventory. Do not import schedules or claim approval."
+    },
+    {
+      "code": "LA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LB",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "LY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Habous and Islamic Affairs",
+          "url": "https://www.habous.gov.ma/",
+          "kind": "government_prayer_portal",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official portal offers prayer schedules and Friday sermons."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "MC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ME",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ML",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MP",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MQ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Islamic Affairs and Endowments",
+          "url": "https://presidency.gov.mv/Press/Article/38010?term=0",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Maldivler Cumhurbaşkanlığının 22 Aralık 2026 tarihli 2026-819 sayılı duyurusu kurum adını gösteriyor. Yayın birimi teyit bekliyor."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "MW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MX",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "MY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "JAKIM e-Solat",
+          "url": "https://www.e-solat.gov.my/",
+          "kind": "government_prayer_portal",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "JAKIM · Koleksi Penerbitan",
+          "url": "https://www.islam.gov.my/ms/media-penerbitan/koleksi-penerbitan-jakim",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Resmî yayın koleksiyonu. Kitapların dağıtım şartı ayrıca doğrulanacak."
+        },
+        {
+          "name": "Buku Sukatan Pelajaran KAFA JAKIM 2.0",
+          "url": "https://www.islam.gov.my/ms/e-penerbitan/2164-buku-sukatan-pelajaran-kafa-jakim-2-0",
+          "kind": "religious_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kitap kaydı ve 10 Ocak 2020 tarihli katalog bilgisi. Dosyanın lisansı teyit edilmedi."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "MZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Nigerian Supreme Council for Islamic Affairs",
+          "url": "https://nscia.com.ng/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin kendi hizmet ve temsil tanıtımı. Kamu otoritesi olarak sınıflandırılmadı."
+        },
+        {
+          "name": "Constitution of the NSCIA",
+          "url": "https://www.nscia.com.ng/docs/CONSTITUTION_of_the_Nigerian_Supreme_Council.pdf",
+          "kind": "religious_resources",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin teşkilat ve üyelik belgesi. Dinî eser veya devlet kanunu olarak sayılmaz."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "NI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Contactorgaan Moslims en Overheid",
+          "url": "https://www.cmoweb.nl/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Camiler ve kuruluşlar arası iş birliği yapısı. Kurum devlet bakanlığı olarak gösterilmedi."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "NO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NP",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "NZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Federation of Islamic Associations of New Zealand",
+          "url": "https://fianz.com/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Federasyonda hicrî ay ve toplum hizmetleri bağlantıları. Yerel farklılıklar ayrıca araştırılacak."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "OM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Endowments and Religious Affairs",
+          "url": "https://www.mara.gov.om/Pages.aspx",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official ministry service directory."
+        },
+        {
+          "name": "Oman Calendar",
+          "url": "https://www.mara.gov.om/calendar.html",
+          "kind": "government_prayer_portal",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official daily prayer time display."
+        },
+        {
+          "name": "Oman Ministry e-library",
+          "url": "https://elibrary.mara.gov.om/",
+          "kind": "government_library",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official library includes prayer times and mosque statistics."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "PA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "National Commission on Muslim Filipinos — statutory mandate",
+          "url": "https://ldr.senate.gov.ph/legislative%2Bissuances/Republic%20Act%20No.%209997",
+          "kind": "government_mandate",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "NCMF National Capital Region",
+          "url": "https://www.ncmf.ph/",
+          "kind": "regional_office",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "Republic Act No. 12304 — Shari’ah court access amendment to RA 9997",
+          "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/99894",
+          "kind": "government_mandate",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Compare RA 9997 with RA 12304; verify current regional jurisdiction and service coverage. Do not treat statutory agency as universal fatwa authority. Obtain individual rights and review."
+    },
+    {
+      "code": "PK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Religious Affairs and Interfaith Harmony",
+          "url": "https://mora.gov.pk/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official government ministry portal."
+        },
+        {
+          "name": "Functions of the Ministry",
+          "url": "https://mora.gov.pk/Detail/Mjg0YjA4OTEtY2JmMy00ODBkLTliMzYtZTJkMzNhZGNmNzc1",
+          "kind": "government_mandate",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official functions include Hajj administration and religious affairs."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "PL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "PY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "QA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Endowments and Islamic Affairs",
+          "url": "https://www.islam.gov.qa/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official ministry describes mosque and religious education services."
+        },
+        {
+          "name": "Quran and its sciences department",
+          "url": "https://alquran.islam.gov.qa/",
+          "kind": "government_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Official education portal includes Quran teaching and audio library reports."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "RE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "RO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "RS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "RU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "RW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ministry of Islamic Affairs — government directory",
+          "url": "https://mot.gov.sa/en/government-agencies",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "SB",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Majlis Ugama Islam Singapura",
+          "url": "https://www.muis.gov.sg/",
+          "kind": "statutory_religious_council",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "MUIS Muslim Prayer Timetable 2026",
+          "url": "https://data.gov.sg/datasets?resultId=d_d441e7242e78efc566024dd5b0d9829c",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "MUIS — statutory roles and functions",
+          "url": "https://www.muis.gov.sg/about-us/roles-and-functions/",
+          "kind": "statutory_religious_council",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "MUIS — Islamic calendar and prayer timetable",
+          "url": "https://www.muis.gov.sg/resources/islamic-calendar/",
+          "kind": "prayer_calendar",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "MUIS — khutbah, religious advice and public resources directory",
+          "url": "https://www.muis.gov.sg/resources/",
+          "kind": "religious_resources",
+          "verification": "source_inspected",
+          "review_date": "2026-12-17",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify local timetable calculation, resource-specific reuse rights and qualified review; Singapore scope does not imply global jurisdiction."
+    },
+    {
+      "code": "SH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SJ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ST",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SX",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "SZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TD",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TH",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "The Central Islamic Council of Thailand",
+          "url": "https://cicot.or.th/",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Merkez konseyin kendi sitesi. Yerel kurullar ve hukukî yetki ayrıca belgelenecek."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "TJ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TK",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TL",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "وزارة الشؤون الدينية",
+          "url": "https://www.affaires-religieuses.tn/index.php/ar/pages/549356723",
+          "kind": "government_religious_affairs",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bakanlığın görev, teşkilat ve Kur’an başlıkları. Eser düzeyinde inceleme açık."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "TO",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TR",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Diyanet İşleri Başkanlığı",
+          "url": "https://www.diyanet.gov.tr/",
+          "kind": "government",
+          "verification": "prior_reference",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "Diyanet Namaz Vakti API",
+          "url": "https://awqatsalah.diyanet.gov.tr/",
+          "kind": "government_data",
+          "verification": "prior_reference",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "TDV İslâm Ansiklopedisi / İSAM",
+          "url": "https://islamansiklopedisi.org.tr/",
+          "kind": "scholarly_reference",
+          "verification": "prior_reference",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "Diyanet İşleri Başkanlığı · İslam Nedir?",
+          "url": "https://yayin.diyanet.gov.tr/File/Download?id=571&path=islam_nedir.pdf",
+          "kind": "religious_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Huriye Martı tarafından hazırlanan kitabın künye sayfası. İkinci baskı, İstanbul, Aralık 2019. Hak bildirimi Diyanet İşleri Başkanlığı adına."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Verify jurisdiction, individual source rights and service coverage; compare current feature inventory."
+    },
+    {
+      "code": "TT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TV",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "TZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "UA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "UG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "UM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "US",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "UY",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "UZ",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Muslim Board of Uzbekistan",
+          "url": "https://muslim.uz/en",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party board portal includes prayer times and educational sections; the retrieved page displays an older date and test-mode notice, not live timing evidence."
+        },
+        {
+          "name": "Muslim Board prayer education",
+          "url": "https://muslim.uz/uz/c/prayer",
+          "kind": "religious_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-16",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "First-party educational section; no text or schedule imported."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Prayer education page rechecked on 2026-12-16; current official timetable date/timezone not independently verified. Verify freshness and rights before importing schedules."
+    },
+    {
+      "code": "VA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VC",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VG",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VI",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VN",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "VU",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "WF",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "WS",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "YE",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": true,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "YT",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ZA",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Muslim Judicial Council (SA)",
+          "url": "https://mjc.org.za/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-26",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Konseyin dinî hizmetleri ve vakit sayfası. Yerel yetki ve diğer temsilciler açık."
+        }
+      ],
+      "completed_dimensions": [],
+      "next_action": "Check legal remit and regional alternatives, identify publication catalogue and edition records, verify per-work rights and independent review."
+    },
+    {
+      "code": "ZM",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "ZW",
+      "code_type": "iso3166_1_alpha2",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    },
+    {
+      "code": "XK",
+      "code_type": "non_iso_operational",
+      "oic_member": false,
+      "status": "pending",
+      "sources": [],
+      "completed_dimensions": [],
+      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+    }
+  ]
+}

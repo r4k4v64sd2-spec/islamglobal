@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {prayerTimes} from '../review/prayer/prayer-core.mjs';
+const base={date:'2026-12-16',latitude:41.0082,longitude:28.9784,timeZone:'Europe/Istanbul',method:'MWL',asrFactor:1};
+const calc=(x={})=>prayerTimes({...base,...x});
+const stamp=x=>Date.parse(x.utc);
+const cases=[];
+function check(name,fn){fn();cases.push(name);}
+check('ordinary event order',()=>{const r=calc();assert.ok(r.ok);const a=Object.values(r.events).map(stamp);assert.ok(a.every(Number.isFinite));assert.ok(a.every((v,i)=>!i||v>a[i-1]));});
+check('hanafi later',()=>assert.ok(stamp(calc({asrFactor:2}).events.asr)>stamp(calc().events.asr)));
+check('angle methods differ',()=>{assert.ok(stamp(calc({method:'ISNA'}).events.fajr)>stamp(calc().events.fajr));assert.ok(stamp(calc({method:'ISNA'}).events.isha)<stamp(calc().events.isha));});
+check('New York DST',()=>{const x={latitude:40.7128,longitude:-74.006,timeZone:'America/New_York'};assert.equal(calc({...x,date:'2026-03-07'}).events.dhuhr.offset,'GMT-05:00');assert.equal(calc({...x,date:'2026-03-08'}).events.dhuhr.offset,'GMT-04:00');});
+check('half hour zone',()=>assert.equal(calc({latitude:28.61,longitude:77.21,timeZone:'Asia/Kolkata'}).events.dhuhr.offset,'GMT+05:30'));
+check('date line east',()=>assert.equal(calc({latitude:1.87,longitude:-157.4,timeZone:'Pacific/Kiritimati'}).events.dhuhr.date,base.date));
+check('date line west',()=>assert.equal(calc({latitude:-14.28,longitude:-170.7,timeZone:'Pacific/Pago_Pago'}).events.dhuhr.date,base.date));
+check('polar no fabricated times',()=>{for(const date of ['2026-06-21','2026-12-21']){const r=calc({latitude:78.22,longitude:15.65,timeZone:'Arctic/Longyearbyen',date});assert.ok(r.ok);assert.equal(r.events.sunrise,null);assert.equal(r.events.fajr,null);assert.equal(r.events.isha,null);}});
+check('missing twilight',()=>{const r=calc({latitude:59.91,longitude:10.75,timeZone:'Europe/Oslo',date:'2026-06-21'});assert.ok(r.ok);assert.ok(r.events.sunrise);assert.equal(r.events.fajr,null);assert.ok(r.warnings.includes('twilight_unresolved_no_high_latitude_substitution'));});
+check('invalid input',()=>{for(const v of [{date:'2026-02-30'},{date:'2026-13-01'},{latitude:90},{latitude:NaN},{longitude:181},{asrFactor:3},{method:'Diyanet'},{timeZone:'+03:00'},{timeZone:'Invalid/Zone'},{highLatitude:'invented'}])assert.equal(calc(v).ok,false);});
+check('same physical instants across zone display',()=>{const x=calc({timeZone:'UTC'});assert.equal(x.events.dhuhr.utc,calc().events.dhuhr.utc);});
+check('equatorial daylight plausibility',()=>{const r=calc({date:'2026-03-20',latitude:0,longitude:0,timeZone:'UTC'});const hours=(stamp(r.events.maghrib)-stamp(r.events.sunrise))/3600000;assert.ok(hours>12&&hours<12.3);});
+console.log('Prayer review core:',cases.length,'test groups passed:',cases.join('; '));

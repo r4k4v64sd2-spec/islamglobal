@@ -1,0 +1,292 @@
+"""Build a local, reversible source/lesson index. Run --check after editing lesson HTML."""
+from collections import Counter
+from html import unescape
+import json
+from pathlib import Path
+import re
+import sys
+from urllib.parse import parse_qs, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = ROOT / 'site'
+PORT = ROOT / 'portfolio'
+read = lambda path: path.read_text(encoding='utf-8')
+doc = lambda path: json.loads(read(path))
+visible = lambda s: ' '.join(unescape(re.sub(r'<[^>]+>', ' ', s)).split())
+
+
+def inventory():
+    def ids(file, key, minimum):
+        items = doc(PORT / f'islamglobal-{file}.json')[key]
+        keys = {v['id'] for v in items}
+        assert len(keys) == len(items) >= minimum, key
+        return keys
+    base = ids('requirement-crosswalk', 'operational', 100)
+    features = ids('2027-features', 'features', 105)
+    ids('2027-features', 'centers', 15)
+    ids('expansion-30', 'areas', 30)
+    ids('requirement-crosswalk', 'refinements', 11)
+    for row in doc(PORT / 'islamglobal-requirement-crosswalk.json')['refinements']:
+        assert set(row['operational']) <= base and set(row['features']) <= features, row['id']
+    data = doc(PORT / 'islamglobal-topic-locale-index.json')
+    assert len(set(data['locale_tags'])) == len(data['locale_tags']) >= 181
+    assert len({x['id'] for x in data['topics']}) == len(data['topics']) >= 418
+    return data['topics']
+
+
+GUIDES = {
+    "https://www.aile.gov.tr/ksgm/siddete-maruz-kalindiginda/": "guide:tr-help",
+    "https://iacvawc.gov.ph/national-directory-for-vaw-services/": "guide:ph-help",
+    "https://www.aile.gov.tr/sss/kadinin-statusu-genel-mudurlugu/q-00030/": "guide:tr-protection",
+    "https://higm.adalet.gov.tr/Home/SSSorularDetay/17": "guide:tr-legal",
+    "https://carecouragechange.euro.who.int/lives": "guide:who-support"
+}
+
+KINDS = {'dergipark.org.tr':'Makale', 'hacumre.diyanet.gov.tr':'Diyanet', 'www.moh.gov.sa':'Suudi Arabistan Sağlık Bakanlığı',
+         'quran.com': 'Ayet ve sûre', 'sunnah.com': 'Hadis',
+         'islamansiklopedisi.org.tr': 'TDV', 'namaz.diyanet.gov.tr': 'Diyanet',
+         'dijital.diyanet.gov.tr': 'Diyanet', 'kuran.diyanet.gov.tr': 'Diyanet',
+         'www.deadseascrolls.org.il': 'Yazma eser', 'www.codexsinaiticus.org': 'Yazma eser'}
+
+
+# Attributed catalogue notes for the specific linked records. Not local approvals.
+GRADING = {
+    'hadith:abudawud:61': [['Elbânî','Hasen sahih']],
+    'hadith:abudawud:2201': [['Elbânî','Sahih']],
+    'hadith:tirmidhi:1647': [['Tirmizî','Hasen sahih'],['Dârüsselâm','Sahih']],
+    'hadith:tirmidhi:1987': [['Dârüsselâm','Hasen']],
+    'hadith:nasai:75': [['Dârüsselâm','Sahih']],
+    'hadith:ibnmajah:224': [['Dârüsselâm','Bu isnad çok zayıf. İlk cümleye ilişkin notu ayrıca okuyun.']],
+    'hadith:ibnmajah:4227': [['Dârüsselâm','Sahih']],
+    'hadith:ahmad:168': [['Dârüsselâm','Sahih']],
+}
+
+
+TAFSIR_EDITIONS = {'16': 'ar-muyassar', '91': 'ar-saadi'}
+
+
+def tafsir_key(parts):
+    # The edition and passage both belong in the key. Never infer an edition from a title.
+    match = re.fullmatch(r'/([1-9][0-9]{0,2}):([1-9][0-9]{0,2})/tafsirs/([1-9][0-9]*)', parts.path)
+    if (parts.scheme != 'https' or parts.netloc != 'quran.com' or not match
+            or parts.query or parts.fragment or match[3] not in TAFSIR_EDITIONS):
+        raise ValueError('Unknown commentary locator')
+    return f'tafsir:{match[3]}:{match[1]}:{match[2]}'
+
+
+def hadith_key(path):
+    regular = re.fullmatch(r'/(bukhari|muslim|tirmidhi|ibnmajah|abudawud|nasai|ahmad):([1-9]\d*[a-z]?)', path)
+    if regular:
+        return 'hadith:' + ':'.join(regular.groups())
+    # The Muwatta uses book and report numbers, not a global number.
+    local = re.fullmatch(r'/malik/([1-9]\d*)/([1-9]\d*)', path)
+    if local:
+        return 'hadith:malik:' + '/'.join(local.groups())
+    raise ValueError('Unknown hadith locator ' + path)
+
+
+def diyanet_tafsir_key(parts):
+    """Keep the passage in the identity, independent of query parameter order."""
+    args = parse_qs(parts.query, strict_parsing=True, keep_blank_values=True)
+    if (parts.scheme != 'https' or parts.netloc != 'kuran.diyanet.gov.tr'
+            or parts.path != '/kuran' or parts.fragment or set(args) != {'sure', 'ayet', 'mode'}
+            or args.get('mode') != ['tefsir']):
+        raise ValueError('Unexpected Diyanet tafsir URL')
+    pair = []
+    for key, maximum in [('sure', 114), ('ayet', 286)]:
+        values = args[key]
+        if len(values) != 1 or not re.fullmatch(r'[1-9][0-9]{0,2}', values[0]) or int(values[0]) > maximum:
+            raise ValueError('Invalid or ambiguous Diyanet passage')
+        pair.append(values[0])
+    return 'diyanet:kuran-yolu:' + ':'.join(pair)
+
+
+def build(records=None):
+    """Optionally expose exact lesson fragments for the private, restorable archive."""
+    topics = inventory()
+    areas = doc(SITE / 'curriculum.json')['areas']
+    academy = read(SITE / 'akademi.html')
+    foundations = read(SITE / 'iman-islam.html')
+    sources, index, lessons, chapters, order = [], {}, [], {}, []
+    def add(code, title, question, path, body):
+        assert '<summary>Cevabı göster</summary>' in body, code
+        refs = []
+        for url, label in re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', body):
+            url, label = unescape(url), visible(label)
+            parts = urlsplit(url)
+            kind = 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
+            key = url
+            if parts.netloc == 'quran.com' and '/tafsirs/' in parts.path:
+                kind = 'Tefsir'
+                key = tafsir_key(parts)
+            elif parts.netloc == 'quran.com':
+                match = re.fullmatch(r'/(\d+)(?:[/:](\d+(?:-\d+)?))?', parts.path)
+                assert match, url
+                key = 'q:' + ':'.join(filter(None, match.groups()))
+            elif parts.netloc == 'sunnah.com':
+                assert not parts.query and not parts.fragment, url
+                key = hadith_key(parts.path)
+            elif parts.netloc == 'kuran.diyanet.gov.tr':
+                key = diyanet_tafsir_key(parts)
+                if key in index and sources[index[key]]['url'] != url:
+                    raise ValueError('Multiple URL forms for ' + key)
+            elif kind == 'Resmî rehber':
+                key = GUIDES[url]
+            elif kind == 'Makale':
+                if url != 'https://dergipark.org.tr/tr/pub/karataysad/article/807069':
+                    raise ValueError('Unreviewed journal locator')
+                key = 'dergipark:karataysad:807069'
+            elif kind == 'TDV':
+                key = 'tdv:' + parts.path[1:]
+            else:
+                key = {
+                    'www.deadseascrolls.org.il':'ms:dead-sea-scrolls:featured',
+                    'www.codexsinaiticus.org':'ms:codex-sinaiticus:overview',
+                    'namaz.diyanet.gov.tr':'diyanet:namaz-ilmihali:144',
+                    'dijital.diyanet.gov.tr':'diyanet:4218:147',
+                    'hacumre.diyanet.gov.tr':'diyanet:hac-umre',
+                    'www.moh.gov.sa':'sa-moh:pilgrims-health'
+                }[parts.netloc]
+                if key in index:
+                    assert sources[index[key]]['url'] == url, 'Assign a distinct locator'
+            if key not in index:
+                index[key] = len(sources)
+                sources.append(dict(id=key, kind=kind, label=label, url=url))
+            elif parts.netloc == 'quran.com' and parts.query == 'translations=77':
+                # Same passage. Prefer a named surah and the explicitly selected Turkish translation.
+                sources[index[key]].update(label=label, url=url)
+            if index[key] not in refs:
+                refs.append(index[key])
+        assert refs, code
+        if records is not None:
+            records[code] = body
+        lessons.append(dict(id=code, title=title, question=visible(question), url=path, refs=refs))
+        if re.fullmatch(r'IG-1[123]-T[0-9]{3}', code):
+            term = re.search(r'<div class="ig-term"><bdi lang="ar" dir="rtl">([^<]+)</bdi><span>([^<]+)</span></div>', body)
+            assert term and '<section class="ig-case">' in body and len(refs) >= 2, code
+            ar, tr = (unescape(x) for x in term.groups())
+            assert ar and tr and ar in visible(body) and tr in visible(body)
+            lessons[-1]['term'] = dict(ar=ar, tr=tr)
+
+    for slug, title, body in re.findall(r'<article class="card" id="([^"]+)">.*?<h3>(.*?)</h3>(.*?)</article>', foundations, re.S):
+        add('IG-F-'+slug, visible(title), re.search(r'<h4>(.*?)</h4>', body)[1],
+            '/iman-islam.html#'+slug, body)
+    assert len(lessons) == 11
+    matches = re.findall(r'<details class="area" id="a(\d+)">(.*?)</ol>', academy, re.S)
+    assert len(matches) == len(areas) >= 44
+    for (num, body), area in zip(matches, areas):
+        number = int(num)
+        assert number == area['id']
+        intro = body.split('<ol', 1)[0]
+        add(f'IG-{number:02d}', area['title'], re.search(r'<h4>(.*?)</h4>', intro)[1],
+            '/akademi#a'+num, intro)
+        rows = re.findall(r'<li>(\d+)\.(\d+) · (.*?)</li>', body)
+        assert len(rows) == len(area['topics'])
+        for i, (n, m, cell) in enumerate(rows, 1):
+            key = f'IG-{number:02d}-T{i:03d}'
+            title = visible(cell)
+            assert (n, int(m), title) == (num, i, area['topics'][i-1]), key
+            order.append((key, number, title))
+            if '<a ' not in cell:
+                continue
+            url = re.search(r'class="sublesson" href="(/[-a-z0-9]+\.html#[-a-z0-9]+)"', cell)[1]
+            filename, slug = url[1:].split('#')
+            if filename not in chapters:
+                page = read(SITE / filename)
+                assert 'noindex,nofollow' in page and '<script' not in page and '<form' not in page
+                assert 'bağımsız ilmî inceleme bekliyor' in page.lower(), filename
+                anchors = re.findall(r' id="([^"]+)"', page)
+                assert len(anchors) == len(set(anchors))
+                assert set(re.findall(r'href="#([^"]+)"', page)) <= set(anchors)
+                chapters[filename] = dict(re.findall(r'<article id="([^"]+)"[^>]*>(.*?)</article>', page, re.S))
+            article = chapters[filename].pop(slug)
+            heading = re.search(r'<h2>(.*?)</h2>', article)[1]
+            if number != 14:
+                assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
+                assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
+                assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26):
+                for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
+                    assert marker in article, (key, marker)
+            add(key, title, heading, url, article)
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26):
+                assert len(lessons[-1]['refs']) >= 2, key
+    assert not any(chapters.values()), 'A chapter contains an unlinked article'
+    assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
+    assert len(lessons) >= 299
+    linked = {item['id'] for item in lessons}
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10)]:
+        assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
+    assert len(sources) == len({s['id'] for s in sources}) >= 354
+    terms = [l for l in lessons if 'term' in l]
+    assert len(terms) >= 26 and len(terms) == len({l['term']['ar'] for l in terms})
+    glossary = read(SITE/'bilgi-bankasi.html').split('id="terimler"', 1)[1].split('</section>', 1)[0]
+    glossary_rows = re.findall(r'<a href="([^"]+)"><bdi dir="rtl" lang="ar">([^<]+)</bdi><span>([^<]+)</span></a>', glossary)
+    assert [(url, unescape(ar), unescape(tr)) for url,ar,tr in glossary_rows] == [
+        (l['url'], l['term']['ar'], l['term']['tr']) for l in terms]
+    for lesson in lessons:
+        keys = {sources[i]['id'] for i in lesson['refs']}
+        for key in keys:
+            if key.startswith('diyanet:kuran-yolu:'):
+                assert 'q:' + key.removeprefix('diyanet:kuran-yolu:') in keys, lesson['id']
+        if lesson['id'] == 'IG-F-peygamberlere-iman':
+            assert 'diyanet:kuran-yolu:40:78' in keys
+        tafsirs = [key.split(':', 2) for key in keys if key.startswith('tafsir:')]
+        assert all('q:'+passage in keys for _, edition, passage in tafsirs), lesson['id']
+        if lesson['id'].startswith(('IG-21-T','IG-22-T')):
+            assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
+        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T')) and any(x.startswith('q:') for x in keys):
+            assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
+        if lesson['id'].startswith(('IG-22-T','IG-23-T')):
+            assert any(key.startswith('hadith:') for key in keys), lesson['id']
+        if lesson['id'] in ('IG-26-T009','IG-26-T010'):
+            assert {'guide:tr-help','guide:ph-help'} <= keys
+    assert set(GUIDES.values()) <= set(index)
+    book_map = read(SITE/'hadis-kulliyati-dersleri.html').split('<details class="ig-map">')[1].split('</details>')[0]
+    report_links = re.findall(r'href="https://sunnah.com(/[^"]+)"',book_map)
+    report_ids = {hadith_key(path) for path in report_links}
+    assert len(report_links) == len(report_ids) == 8 and report_ids <= set(index)
+    assert len({key.split(':')[1] for key in report_ids}) == 7
+    # A combined record is a single citation, retrievable by every number on its page.
+    combined = {'hadith:bukhari:2731': ['2732'], 'hadith:bukhari:4452': ['4453','4454']}
+    assert set(combined) <= set(index)
+    aliases = set()
+    for source in sources:
+        if source['id'] in combined:
+            source['also_numbered'] = combined[source['id']]
+            for number in source['also_numbered']:
+                alias = 'hadith:bukhari:'+number
+                assert alias not in index and alias not in aliases
+                aliases.add(alias)
+        if source['id'] in report_ids:
+            source['concordance'] = 'Niyet hadisi'
+        if source['id'] in GRADING:
+            source['assessments'] = GRADING[source['id']]
+    assert set(GRADING) <= set(index)
+    for field in ('id', 'url', 'question'):
+        counts = Counter(row[field] for row in lessons)
+        assert max(counts.values()) == 1, [key for key in counts if counts[key] > 1]
+    for path in ('index.html', 'akademi.html'):
+        assert 'href="/bilgi-bankasi.html"' in read(SITE / path)
+    return dict(schema=2, language='tr', review='pending', rights_review='pending',
+                production_ready=False, lessons=lessons, sources=sources)
+
+
+if __name__ == '__main__':
+    records = {}
+    data = build(records)
+    text = {key: visible(re.sub(r'<nav\b.*?</nav>', '', body, flags=re.S)) for key, body in records.items()}
+    fulltext = json.dumps(text, ensure_ascii=False, separators=(',', ':')) + '\n'
+    search = SITE / 'ders-metinleri.json'
+    contents = json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n'
+    dest = SITE / 'ders-katalogu.json'
+    if sys.argv[1:] == ['--check']:
+        assert read(search) == fulltext, 'Out-of-date search index'
+        assert read(dest) == contents, 'Run python scripts/build_lesson_catalog.py and review the diff'
+    elif len(sys.argv) == 1:
+        search.write_text(fulltext, encoding='utf-8')
+        dest.write_text(contents, encoding='utf-8')
+    else:
+        raise SystemExit('Usage: build_lesson_catalog.py [--check]')
+    print(len(data['lessons']), 'draft lessons,', len(data['sources']), 'source records,',
+          sum(len(x['refs']) for x in data['lessons']), 'distinct lesson/source pairs')

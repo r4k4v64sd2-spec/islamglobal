@@ -1,0 +1,2282 @@
+{
+  "schema_version": 1,
+  "source_revision": "638e2af5d50e7b68ec89fc7082cd3e5d577acc021a0e4ddd1b959414346e8552",
+  "source_blob": "dd0a6761af8432ba780665b37669e6bf23b24b4f938471991997a064e2337e8f",
+  "locale_source_blob": "d0acaed979aaaa83962bf05a57e888904961d75accb3f5f82ad3ad8d8623ec47",
+  "policy": "Stable baseline topic IDs. Existing titles are inventory, not complete lessons. Missing translation evidence is unknown, not zero or approved. New topics receive new IDs; retain prior identities on rename or reorder.",
+  "topics": [
+    {
+      "id": "IG-01-T001",
+      "area_id": 1,
+      "title": "Allah’ı tanımak"
+    },
+    {
+      "id": "IG-01-T002",
+      "area_id": 1,
+      "title": "Yaratılışın gayesi"
+    },
+    {
+      "id": "IG-01-T003",
+      "area_id": 1,
+      "title": "Allah sevgisi"
+    },
+    {
+      "id": "IG-01-T004",
+      "area_id": 1,
+      "title": "Havf ve recâ"
+    },
+    {
+      "id": "IG-01-T005",
+      "area_id": 1,
+      "title": "İhsan"
+    },
+    {
+      "id": "IG-01-T006",
+      "area_id": 1,
+      "title": "Murakabe"
+    },
+    {
+      "id": "IG-01-T007",
+      "area_id": 1,
+      "title": "Allah’a yakınlık"
+    },
+    {
+      "id": "IG-01-T008",
+      "area_id": 1,
+      "title": "Kulluk bilinci"
+    },
+    {
+      "id": "IG-02-T001",
+      "area_id": 2,
+      "title": "Rubûbiyet ve ulûhiyet"
+    },
+    {
+      "id": "IG-02-T002",
+      "area_id": 2,
+      "title": "İbadette ihlas"
+    },
+    {
+      "id": "IG-02-T003",
+      "area_id": 2,
+      "title": "Şirk kavramı"
+    },
+    {
+      "id": "IG-02-T004",
+      "area_id": 2,
+      "title": "Riya"
+    },
+    {
+      "id": "IG-02-T005",
+      "area_id": 2,
+      "title": "Tevekkül"
+    },
+    {
+      "id": "IG-02-T006",
+      "area_id": 2,
+      "title": "Allah’ın isimleri ve sıfatları"
+    },
+    {
+      "id": "IG-02-T007",
+      "area_id": 2,
+      "title": "Tenzih"
+    },
+    {
+      "id": "IG-02-T008",
+      "area_id": 2,
+      "title": "Tevhidin günlük hayata etkisi"
+    },
+    {
+      "id": "IG-03-T001",
+      "area_id": 3,
+      "title": "İman esasları"
+    },
+    {
+      "id": "IG-03-T002",
+      "area_id": 3,
+      "title": "Melekler"
+    },
+    {
+      "id": "IG-03-T003",
+      "area_id": 3,
+      "title": "İlahi kitaplar"
+    },
+    {
+      "id": "IG-03-T004",
+      "area_id": 3,
+      "title": "Peygamberlere iman"
+    },
+    {
+      "id": "IG-03-T005",
+      "area_id": 3,
+      "title": "Ahirete iman"
+    },
+    {
+      "id": "IG-03-T006",
+      "area_id": 3,
+      "title": "Kader ve irade"
+    },
+    {
+      "id": "IG-03-T007",
+      "area_id": 3,
+      "title": "İman amel ilişkisi"
+    },
+    {
+      "id": "IG-03-T008",
+      "area_id": 3,
+      "title": "Kelâm ekolleri"
+    },
+    {
+      "id": "IG-03-T009",
+      "area_id": 3,
+      "title": "Gayb bilgisi"
+    },
+    {
+      "id": "IG-04-T001",
+      "area_id": 4,
+      "title": "İsimlerin Kur’an ve sünnetteki delilleri"
+    },
+    {
+      "id": "IG-04-T002",
+      "area_id": 4,
+      "title": "İsim ve sıfatların anlaşılması"
+    },
+    {
+      "id": "IG-04-T003",
+      "area_id": 4,
+      "title": "Dua ile bağlantısı"
+    },
+    {
+      "id": "IG-04-T004",
+      "area_id": 4,
+      "title": "Rahmet ve adalet"
+    },
+    {
+      "id": "IG-04-T005",
+      "area_id": 4,
+      "title": "İsimlerin sayısı hakkındaki rivayetler"
+    },
+    {
+      "id": "IG-04-T006",
+      "area_id": 4,
+      "title": "İhtilaflı isim listeleri"
+    },
+    {
+      "id": "IG-05-T001",
+      "area_id": 5,
+      "title": "114 sûre"
+    },
+    {
+      "id": "IG-05-T002",
+      "area_id": 5,
+      "title": "Ayet ve cüz fihristi"
+    },
+    {
+      "id": "IG-05-T003",
+      "area_id": 5,
+      "title": "Arapça mushaf"
+    },
+    {
+      "id": "IG-05-T004",
+      "area_id": 5,
+      "title": "Meal ve tercüme"
+    },
+    {
+      "id": "IG-05-T005",
+      "area_id": 5,
+      "title": "Kur’an kıssaları"
+    },
+    {
+      "id": "IG-05-T006",
+      "area_id": 5,
+      "title": "Tilavet"
+    },
+    {
+      "id": "IG-05-T007",
+      "area_id": 5,
+      "title": "Ezber"
+    },
+    {
+      "id": "IG-05-T008",
+      "area_id": 5,
+      "title": "Kur’an ahlakı"
+    },
+    {
+      "id": "IG-05-T009",
+      "area_id": 5,
+      "title": "Hatim ve mukabele"
+    },
+    {
+      "id": "IG-06-T001",
+      "area_id": 6,
+      "title": "Vahiy ve nüzul"
+    },
+    {
+      "id": "IG-06-T002",
+      "area_id": 6,
+      "title": "Mushaf tarihi"
+    },
+    {
+      "id": "IG-06-T003",
+      "area_id": 6,
+      "title": "Mekkî ve Medenî sûreler"
+    },
+    {
+      "id": "IG-06-T004",
+      "area_id": 6,
+      "title": "Esbâb-ı nüzûl"
+    },
+    {
+      "id": "IG-06-T005",
+      "area_id": 6,
+      "title": "Muhkem ve müteşâbih"
+    },
+    {
+      "id": "IG-06-T006",
+      "area_id": 6,
+      "title": "Nesih tartışmaları"
+    },
+    {
+      "id": "IG-06-T007",
+      "area_id": 6,
+      "title": "Tefsir usulü"
+    },
+    {
+      "id": "IG-06-T008",
+      "area_id": 6,
+      "title": "Rivayet ve dirayet tefsiri"
+    },
+    {
+      "id": "IG-06-T009",
+      "area_id": 6,
+      "title": "İsrailiyat"
+    },
+    {
+      "id": "IG-06-T010",
+      "area_id": 6,
+      "title": "Tefsir kaynakları"
+    },
+    {
+      "id": "IG-07-T001",
+      "area_id": 7,
+      "title": "Harflerin mahreçleri"
+    },
+    {
+      "id": "IG-07-T002",
+      "area_id": 7,
+      "title": "Harf sıfatları"
+    },
+    {
+      "id": "IG-07-T003",
+      "area_id": 7,
+      "title": "Medler"
+    },
+    {
+      "id": "IG-07-T004",
+      "area_id": 7,
+      "title": "İdgam"
+    },
+    {
+      "id": "IG-07-T005",
+      "area_id": 7,
+      "title": "İhfa"
+    },
+    {
+      "id": "IG-07-T006",
+      "area_id": 7,
+      "title": "İzhar"
+    },
+    {
+      "id": "IG-07-T007",
+      "area_id": 7,
+      "title": "Vakf ve ibtidâ"
+    },
+    {
+      "id": "IG-07-T008",
+      "area_id": 7,
+      "title": "Kıraatler ve rivayetler"
+    },
+    {
+      "id": "IG-07-T009",
+      "area_id": 7,
+      "title": "Öğretmenle uygulama"
+    },
+    {
+      "id": "IG-08-T001",
+      "area_id": 8,
+      "title": "Sahîh-i Buhârî"
+    },
+    {
+      "id": "IG-08-T002",
+      "area_id": 8,
+      "title": "Sahîh-i Müslim"
+    },
+    {
+      "id": "IG-08-T003",
+      "area_id": 8,
+      "title": "Sünen-i Ebû Dâvûd"
+    },
+    {
+      "id": "IG-08-T004",
+      "area_id": 8,
+      "title": "Tirmizî"
+    },
+    {
+      "id": "IG-08-T005",
+      "area_id": 8,
+      "title": "Nesâî"
+    },
+    {
+      "id": "IG-08-T006",
+      "area_id": 8,
+      "title": "İbn Mâce"
+    },
+    {
+      "id": "IG-08-T007",
+      "area_id": 8,
+      "title": "Muvatta"
+    },
+    {
+      "id": "IG-08-T008",
+      "area_id": 8,
+      "title": "Müsned"
+    },
+    {
+      "id": "IG-08-T009",
+      "area_id": 8,
+      "title": "Hadis şerhleri"
+    },
+    {
+      "id": "IG-09-T001",
+      "area_id": 9,
+      "title": "İsnad ve metin"
+    },
+    {
+      "id": "IG-09-T002",
+      "area_id": 9,
+      "title": "Cerh ve ta‘dîl"
+    },
+    {
+      "id": "IG-09-T003",
+      "area_id": 9,
+      "title": "Sahih ve hasen"
+    },
+    {
+      "id": "IG-09-T004",
+      "area_id": 9,
+      "title": "Zayıf ve mevzû"
+    },
+    {
+      "id": "IG-09-T005",
+      "area_id": 9,
+      "title": "Mütevatir ve âhâd"
+    },
+    {
+      "id": "IG-09-T006",
+      "area_id": 9,
+      "title": "Merfû mevkuf maktû"
+    },
+    {
+      "id": "IG-09-T007",
+      "area_id": 9,
+      "title": "Hadis tahrici"
+    },
+    {
+      "id": "IG-09-T008",
+      "area_id": 9,
+      "title": "İlletler"
+    },
+    {
+      "id": "IG-09-T009",
+      "area_id": 9,
+      "title": "Rivayet farklılıkları"
+    },
+    {
+      "id": "IG-10-T001",
+      "area_id": 10,
+      "title": "Sünnetin delil değeri"
+    },
+    {
+      "id": "IG-10-T002",
+      "area_id": 10,
+      "title": "Söz fiil takrir"
+    },
+    {
+      "id": "IG-10-T003",
+      "area_id": 10,
+      "title": "İbadette sünnet"
+    },
+    {
+      "id": "IG-10-T004",
+      "area_id": 10,
+      "title": "Günlük hayat sünnetleri"
+    },
+    {
+      "id": "IG-10-T005",
+      "area_id": 10,
+      "title": "Şemâil"
+    },
+    {
+      "id": "IG-10-T006",
+      "area_id": 10,
+      "title": "Sünnetin bağlamı"
+    },
+    {
+      "id": "IG-10-T007",
+      "area_id": 10,
+      "title": "Sünnet ile örf ayrımı"
+    },
+    {
+      "id": "IG-10-T008",
+      "area_id": 10,
+      "title": "Salavat"
+    },
+    {
+      "id": "IG-11-T001",
+      "area_id": 11,
+      "title": "Arap alfabesi"
+    },
+    {
+      "id": "IG-11-T002",
+      "area_id": 11,
+      "title": "Sarf"
+    },
+    {
+      "id": "IG-11-T003",
+      "area_id": 11,
+      "title": "Nahiv"
+    },
+    {
+      "id": "IG-11-T004",
+      "area_id": 11,
+      "title": "Belâgat"
+    },
+    {
+      "id": "IG-11-T005",
+      "area_id": 11,
+      "title": "Kur’an sözlüğü"
+    },
+    {
+      "id": "IG-11-T006",
+      "area_id": 11,
+      "title": "Hadis terminolojisi"
+    },
+    {
+      "id": "IG-11-T007",
+      "area_id": 11,
+      "title": "Klasik metin okuma"
+    },
+    {
+      "id": "IG-11-T008",
+      "area_id": 11,
+      "title": "Tercümede anlam kaybı"
+    },
+    {
+      "id": "IG-12-T001",
+      "area_id": 12,
+      "title": "Kur’an ve sünnetten hüküm"
+    },
+    {
+      "id": "IG-12-T002",
+      "area_id": 12,
+      "title": "İcmâ"
+    },
+    {
+      "id": "IG-12-T003",
+      "area_id": 12,
+      "title": "Kıyas"
+    },
+    {
+      "id": "IG-12-T004",
+      "area_id": 12,
+      "title": "İstihsan ve maslahat"
+    },
+    {
+      "id": "IG-12-T005",
+      "area_id": 12,
+      "title": "Örf"
+    },
+    {
+      "id": "IG-12-T006",
+      "area_id": 12,
+      "title": "Makâsıd"
+    },
+    {
+      "id": "IG-12-T007",
+      "area_id": 12,
+      "title": "Mezhep metodolojileri"
+    },
+    {
+      "id": "IG-12-T008",
+      "area_id": 12,
+      "title": "Fetva adabı"
+    },
+    {
+      "id": "IG-12-T009",
+      "area_id": 12,
+      "title": "İctihad ve taklit"
+    },
+    {
+      "id": "IG-12-T010",
+      "area_id": 12,
+      "title": "Hüküm ve görüş ayrımı"
+    },
+    {
+      "id": "IG-13-T001",
+      "area_id": 13,
+      "title": "Hanefî"
+    },
+    {
+      "id": "IG-13-T002",
+      "area_id": 13,
+      "title": "Şâfiî"
+    },
+    {
+      "id": "IG-13-T003",
+      "area_id": 13,
+      "title": "Mâlikî"
+    },
+    {
+      "id": "IG-13-T004",
+      "area_id": 13,
+      "title": "Hanbelî"
+    },
+    {
+      "id": "IG-13-T005",
+      "area_id": 13,
+      "title": "Caferî fıkhına giriş"
+    },
+    {
+      "id": "IG-13-T006",
+      "area_id": 13,
+      "title": "İtikad ekolleri"
+    },
+    {
+      "id": "IG-13-T007",
+      "area_id": 13,
+      "title": "İhtilaf adabı"
+    },
+    {
+      "id": "IG-13-T008",
+      "area_id": 13,
+      "title": "Farklı görüşlerin delilleri"
+    },
+    {
+      "id": "IG-14-T001",
+      "area_id": 14,
+      "title": "Abdest"
+    },
+    {
+      "id": "IG-14-T002",
+      "area_id": 14,
+      "title": "Gusül"
+    },
+    {
+      "id": "IG-14-T003",
+      "area_id": 14,
+      "title": "Teyemmüm"
+    },
+    {
+      "id": "IG-14-T004",
+      "area_id": 14,
+      "title": "Necaset"
+    },
+    {
+      "id": "IG-14-T005",
+      "area_id": 14,
+      "title": "Namaz vakitleri"
+    },
+    {
+      "id": "IG-14-T006",
+      "area_id": 14,
+      "title": "Farz namazlar"
+    },
+    {
+      "id": "IG-14-T007",
+      "area_id": 14,
+      "title": "Cemaat"
+    },
+    {
+      "id": "IG-14-T008",
+      "area_id": 14,
+      "title": "Cuma"
+    },
+    {
+      "id": "IG-14-T009",
+      "area_id": 14,
+      "title": "Bayram"
+    },
+    {
+      "id": "IG-14-T010",
+      "area_id": 14,
+      "title": "Sefer ve hastalık"
+    },
+    {
+      "id": "IG-14-T011",
+      "area_id": 14,
+      "title": "Kaza"
+    },
+    {
+      "id": "IG-14-T012",
+      "area_id": 14,
+      "title": "Sehiv"
+    },
+    {
+      "id": "IG-14-T013",
+      "area_id": 14,
+      "title": "Cenaze namazı"
+    },
+    {
+      "id": "IG-14-T014",
+      "area_id": 14,
+      "title": "Engellilikte kolaylıklar"
+    },
+    {
+      "id": "IG-15-T001",
+      "area_id": 15,
+      "title": "Oruç şartları"
+    },
+    {
+      "id": "IG-15-T002",
+      "area_id": 15,
+      "title": "Sahur ve iftar"
+    },
+    {
+      "id": "IG-15-T003",
+      "area_id": 15,
+      "title": "Orucu bozan durumlar"
+    },
+    {
+      "id": "IG-15-T004",
+      "area_id": 15,
+      "title": "Kaza ve kefaret"
+    },
+    {
+      "id": "IG-15-T005",
+      "area_id": 15,
+      "title": "Fidye"
+    },
+    {
+      "id": "IG-15-T006",
+      "area_id": 15,
+      "title": "Teravih"
+    },
+    {
+      "id": "IG-15-T007",
+      "area_id": 15,
+      "title": "İtikâf"
+    },
+    {
+      "id": "IG-15-T008",
+      "area_id": 15,
+      "title": "Kadir gecesi"
+    },
+    {
+      "id": "IG-15-T009",
+      "area_id": 15,
+      "title": "Hastalık ve sefer"
+    },
+    {
+      "id": "IG-16-T001",
+      "area_id": 16,
+      "title": "Zekât şartları"
+    },
+    {
+      "id": "IG-16-T002",
+      "area_id": 16,
+      "title": "Nisap"
+    },
+    {
+      "id": "IG-16-T003",
+      "area_id": 16,
+      "title": "Zekât malları"
+    },
+    {
+      "id": "IG-16-T004",
+      "area_id": 16,
+      "title": "Zekâtın verileceği gruplar"
+    },
+    {
+      "id": "IG-16-T005",
+      "area_id": 16,
+      "title": "Fitre"
+    },
+    {
+      "id": "IG-16-T006",
+      "area_id": 16,
+      "title": "Sadaka"
+    },
+    {
+      "id": "IG-16-T007",
+      "area_id": 16,
+      "title": "Vakıf hukuku"
+    },
+    {
+      "id": "IG-16-T008",
+      "area_id": 16,
+      "title": "İnfak"
+    },
+    {
+      "id": "IG-16-T009",
+      "area_id": 16,
+      "title": "Hesaplamada mezhep farkları"
+    },
+    {
+      "id": "IG-17-T001",
+      "area_id": 17,
+      "title": "İhram"
+    },
+    {
+      "id": "IG-17-T002",
+      "area_id": 17,
+      "title": "Tavaf"
+    },
+    {
+      "id": "IG-17-T003",
+      "area_id": 17,
+      "title": "Sa‘y"
+    },
+    {
+      "id": "IG-17-T004",
+      "area_id": 17,
+      "title": "Arafat"
+    },
+    {
+      "id": "IG-17-T005",
+      "area_id": 17,
+      "title": "Hac türleri"
+    },
+    {
+      "id": "IG-17-T006",
+      "area_id": 17,
+      "title": "Umre"
+    },
+    {
+      "id": "IG-17-T007",
+      "area_id": 17,
+      "title": "Kurban"
+    },
+    {
+      "id": "IG-17-T008",
+      "area_id": 17,
+      "title": "Vekâlet"
+    },
+    {
+      "id": "IG-17-T009",
+      "area_id": 17,
+      "title": "Sağlık ve yolculuk"
+    },
+    {
+      "id": "IG-17-T010",
+      "area_id": 17,
+      "title": "Menâsik kaynakları"
+    },
+    {
+      "id": "IG-18-T001",
+      "area_id": 18,
+      "title": "Kur’an duaları"
+    },
+    {
+      "id": "IG-18-T002",
+      "area_id": 18,
+      "title": "Sahih hadis duaları"
+    },
+    {
+      "id": "IG-18-T003",
+      "area_id": 18,
+      "title": "Sabah akşam zikirleri"
+    },
+    {
+      "id": "IG-18-T004",
+      "area_id": 18,
+      "title": "İstiğfar"
+    },
+    {
+      "id": "IG-18-T005",
+      "area_id": 18,
+      "title": "Tesbih"
+    },
+    {
+      "id": "IG-18-T006",
+      "area_id": 18,
+      "title": "Tehlil"
+    },
+    {
+      "id": "IG-18-T007",
+      "area_id": 18,
+      "title": "Tahmid"
+    },
+    {
+      "id": "IG-18-T008",
+      "area_id": 18,
+      "title": "Tekbir"
+    },
+    {
+      "id": "IG-18-T009",
+      "area_id": 18,
+      "title": "Dua adabı"
+    },
+    {
+      "id": "IG-18-T010",
+      "area_id": 18,
+      "title": "Rukye ve sınırları"
+    },
+    {
+      "id": "IG-19-T001",
+      "area_id": 19,
+      "title": "Niyet"
+    },
+    {
+      "id": "IG-19-T002",
+      "area_id": 19,
+      "title": "İhlas"
+    },
+    {
+      "id": "IG-19-T003",
+      "area_id": 19,
+      "title": "Tevbe"
+    },
+    {
+      "id": "IG-19-T004",
+      "area_id": 19,
+      "title": "Nefis muhasebesi"
+    },
+    {
+      "id": "IG-19-T005",
+      "area_id": 19,
+      "title": "Sabır"
+    },
+    {
+      "id": "IG-19-T006",
+      "area_id": 19,
+      "title": "Şükür"
+    },
+    {
+      "id": "IG-19-T007",
+      "area_id": 19,
+      "title": "Haset"
+    },
+    {
+      "id": "IG-19-T008",
+      "area_id": 19,
+      "title": "Kibir"
+    },
+    {
+      "id": "IG-19-T009",
+      "area_id": 19,
+      "title": "Riya"
+    },
+    {
+      "id": "IG-19-T010",
+      "area_id": 19,
+      "title": "Ümitsizlik"
+    },
+    {
+      "id": "IG-19-T011",
+      "area_id": 19,
+      "title": "Tasavvuf geleneği"
+    },
+    {
+      "id": "IG-19-T012",
+      "area_id": 19,
+      "title": "Manevi rehberlik ve istismar"
+    },
+    {
+      "id": "IG-20-T001",
+      "area_id": 20,
+      "title": "Doğruluk"
+    },
+    {
+      "id": "IG-20-T002",
+      "area_id": 20,
+      "title": "Emanet"
+    },
+    {
+      "id": "IG-20-T003",
+      "area_id": 20,
+      "title": "Adalet"
+    },
+    {
+      "id": "IG-20-T004",
+      "area_id": 20,
+      "title": "Merhamet"
+    },
+    {
+      "id": "IG-20-T005",
+      "area_id": 20,
+      "title": "Haya"
+    },
+    {
+      "id": "IG-20-T006",
+      "area_id": 20,
+      "title": "Affetmek"
+    },
+    {
+      "id": "IG-20-T007",
+      "area_id": 20,
+      "title": "Gıybet ve iftira"
+    },
+    {
+      "id": "IG-20-T008",
+      "area_id": 20,
+      "title": "İsraf"
+    },
+    {
+      "id": "IG-20-T009",
+      "area_id": 20,
+      "title": "Komşuluk"
+    },
+    {
+      "id": "IG-20-T010",
+      "area_id": 20,
+      "title": "Misafirlik"
+    },
+    {
+      "id": "IG-20-T011",
+      "area_id": 20,
+      "title": "Dil ahlakı"
+    },
+    {
+      "id": "IG-20-T012",
+      "area_id": 20,
+      "title": "Dijital adab"
+    },
+    {
+      "id": "IG-21-T001",
+      "area_id": 21,
+      "title": "Hz. Âdem"
+    },
+    {
+      "id": "IG-21-T002",
+      "area_id": 21,
+      "title": "Hz. Nuh"
+    },
+    {
+      "id": "IG-21-T003",
+      "area_id": 21,
+      "title": "Hz. İbrahim"
+    },
+    {
+      "id": "IG-21-T004",
+      "area_id": 21,
+      "title": "Hz. Yusuf"
+    },
+    {
+      "id": "IG-21-T005",
+      "area_id": 21,
+      "title": "Hz. Musa"
+    },
+    {
+      "id": "IG-21-T006",
+      "area_id": 21,
+      "title": "Hz. İsa"
+    },
+    {
+      "id": "IG-21-T007",
+      "area_id": 21,
+      "title": "Kur’an’da adı geçen diğer peygamberler"
+    },
+    {
+      "id": "IG-21-T008",
+      "area_id": 21,
+      "title": "Kavimler"
+    },
+    {
+      "id": "IG-21-T009",
+      "area_id": 21,
+      "title": "Kıssaların kaynak değerlendirmesi"
+    },
+    {
+      "id": "IG-22-T001",
+      "area_id": 22,
+      "title": "Peygamberlik öncesi"
+    },
+    {
+      "id": "IG-22-T002",
+      "area_id": 22,
+      "title": "İlk vahiy"
+    },
+    {
+      "id": "IG-22-T003",
+      "area_id": 22,
+      "title": "Mekke dönemi"
+    },
+    {
+      "id": "IG-22-T004",
+      "area_id": 22,
+      "title": "Hicret"
+    },
+    {
+      "id": "IG-22-T005",
+      "area_id": 22,
+      "title": "Medine toplumu"
+    },
+    {
+      "id": "IG-22-T006",
+      "area_id": 22,
+      "title": "Aile hayatı"
+    },
+    {
+      "id": "IG-22-T007",
+      "area_id": 22,
+      "title": "Tebliğ"
+    },
+    {
+      "id": "IG-22-T008",
+      "area_id": 22,
+      "title": "Antlaşmalar"
+    },
+    {
+      "id": "IG-22-T009",
+      "area_id": 22,
+      "title": "Veda haccı"
+    },
+    {
+      "id": "IG-22-T010",
+      "area_id": 22,
+      "title": "Vefat"
+    },
+    {
+      "id": "IG-22-T011",
+      "area_id": 22,
+      "title": "Siyer kaynaklarının değerlendirilmesi"
+    },
+    {
+      "id": "IG-23-T001",
+      "area_id": 23,
+      "title": "Muhacir ve ensar"
+    },
+    {
+      "id": "IG-23-T002",
+      "area_id": 23,
+      "title": "Dört halife"
+    },
+    {
+      "id": "IG-23-T003",
+      "area_id": 23,
+      "title": "Peygamberimizin ailesi"
+    },
+    {
+      "id": "IG-23-T004",
+      "area_id": 23,
+      "title": "Kadın sahâbîler"
+    },
+    {
+      "id": "IG-23-T005",
+      "area_id": 23,
+      "title": "Hadis râvileri"
+    },
+    {
+      "id": "IG-23-T006",
+      "area_id": 23,
+      "title": "Sahâbe ihtilaflarının tarihi"
+    },
+    {
+      "id": "IG-23-T007",
+      "area_id": 23,
+      "title": "Tâbiîn"
+    },
+    {
+      "id": "IG-23-T008",
+      "area_id": 23,
+      "title": "Sahâbe rivayetlerinin sıhhati"
+    },
+    {
+      "id": "IG-24-T001",
+      "area_id": 24,
+      "title": "Tefsir âlimleri"
+    },
+    {
+      "id": "IG-24-T002",
+      "area_id": 24,
+      "title": "Hadis âlimleri"
+    },
+    {
+      "id": "IG-24-T003",
+      "area_id": 24,
+      "title": "Fıkıh âlimleri"
+    },
+    {
+      "id": "IG-24-T004",
+      "area_id": 24,
+      "title": "Kelâm âlimleri"
+    },
+    {
+      "id": "IG-24-T005",
+      "area_id": 24,
+      "title": "Tasavvuf âlimleri"
+    },
+    {
+      "id": "IG-24-T006",
+      "area_id": 24,
+      "title": "İslam düşünürleri"
+    },
+    {
+      "id": "IG-24-T007",
+      "area_id": 24,
+      "title": "Bilim insanları"
+    },
+    {
+      "id": "IG-24-T008",
+      "area_id": 24,
+      "title": "Klasik eserler"
+    },
+    {
+      "id": "IG-24-T009",
+      "area_id": 24,
+      "title": "Çağdaş araştırma"
+    },
+    {
+      "id": "IG-25-T001",
+      "area_id": 25,
+      "title": "İlk İslam toplumu"
+    },
+    {
+      "id": "IG-25-T002",
+      "area_id": 25,
+      "title": "Emevîler"
+    },
+    {
+      "id": "IG-25-T003",
+      "area_id": 25,
+      "title": "Abbasîler"
+    },
+    {
+      "id": "IG-25-T004",
+      "area_id": 25,
+      "title": "Endülüs"
+    },
+    {
+      "id": "IG-25-T005",
+      "area_id": 25,
+      "title": "Selçuklular"
+    },
+    {
+      "id": "IG-25-T006",
+      "area_id": 25,
+      "title": "Osmanlı"
+    },
+    {
+      "id": "IG-25-T007",
+      "area_id": 25,
+      "title": "Afrika ve Asya’da İslam"
+    },
+    {
+      "id": "IG-25-T008",
+      "area_id": 25,
+      "title": "Bilim ve eğitim kurumları"
+    },
+    {
+      "id": "IG-25-T009",
+      "area_id": 25,
+      "title": "Mimari"
+    },
+    {
+      "id": "IG-25-T010",
+      "area_id": 25,
+      "title": "Tarih yazıcılığı"
+    },
+    {
+      "id": "IG-26-T001",
+      "area_id": 26,
+      "title": "Eş seçimi"
+    },
+    {
+      "id": "IG-26-T002",
+      "area_id": 26,
+      "title": "Nikâh"
+    },
+    {
+      "id": "IG-26-T003",
+      "area_id": 26,
+      "title": "Mehir"
+    },
+    {
+      "id": "IG-26-T004",
+      "area_id": 26,
+      "title": "Eşlerin hak ve sorumlulukları"
+    },
+    {
+      "id": "IG-26-T005",
+      "area_id": 26,
+      "title": "Aile içi iletişim"
+    },
+    {
+      "id": "IG-26-T006",
+      "area_id": 26,
+      "title": "Boşanma"
+    },
+    {
+      "id": "IG-26-T007",
+      "area_id": 26,
+      "title": "İddet"
+    },
+    {
+      "id": "IG-26-T008",
+      "area_id": 26,
+      "title": "Velayet"
+    },
+    {
+      "id": "IG-26-T009",
+      "area_id": 26,
+      "title": "Aile içi şiddetten korunma"
+    },
+    {
+      "id": "IG-26-T010",
+      "area_id": 26,
+      "title": "Hukuki başvuru"
+    },
+    {
+      "id": "IG-27-T001",
+      "area_id": 27,
+      "title": "Yaşa uygun iman eğitimi"
+    },
+    {
+      "id": "IG-27-T002",
+      "area_id": 27,
+      "title": "Oyunla öğrenme"
+    },
+    {
+      "id": "IG-27-T003",
+      "area_id": 27,
+      "title": "Ergenlik"
+    },
+    {
+      "id": "IG-27-T004",
+      "area_id": 27,
+      "title": "Çocuk hakları"
+    },
+    {
+      "id": "IG-27-T005",
+      "area_id": 27,
+      "title": "Ebeveyn sorumluluğu"
+    },
+    {
+      "id": "IG-27-T006",
+      "area_id": 27,
+      "title": "Akran ilişkileri"
+    },
+    {
+      "id": "IG-27-T007",
+      "area_id": 27,
+      "title": "Dijital güvenlik"
+    },
+    {
+      "id": "IG-27-T008",
+      "area_id": 27,
+      "title": "Çocuk istismarından korunma"
+    },
+    {
+      "id": "IG-27-T009",
+      "area_id": 27,
+      "title": "Gençlikte hayat amacı"
+    },
+    {
+      "id": "IG-28-T001",
+      "area_id": 28,
+      "title": "Sinir sistemi"
+    },
+    {
+      "id": "IG-28-T002",
+      "area_id": 28,
+      "title": "Hafıza"
+    },
+    {
+      "id": "IG-28-T003",
+      "area_id": 28,
+      "title": "Dikkat"
+    },
+    {
+      "id": "IG-28-T004",
+      "area_id": 28,
+      "title": "Duygular"
+    },
+    {
+      "id": "IG-28-T005",
+      "area_id": 28,
+      "title": "Bilişsel süreçler"
+    },
+    {
+      "id": "IG-28-T006",
+      "area_id": 28,
+      "title": "Vesvese ve OKB ayrımı"
+    },
+    {
+      "id": "IG-28-T007",
+      "area_id": 28,
+      "title": "Kaygı"
+    },
+    {
+      "id": "IG-28-T008",
+      "area_id": 28,
+      "title": "Depresyon"
+    },
+    {
+      "id": "IG-28-T009",
+      "area_id": 28,
+      "title": "Psikolojik dayanıklılık"
+    },
+    {
+      "id": "IG-28-T010",
+      "area_id": 28,
+      "title": "Kanıta dayalı yardım"
+    },
+    {
+      "id": "IG-29-T001",
+      "area_id": 29,
+      "title": "Anatomi"
+    },
+    {
+      "id": "IG-29-T002",
+      "area_id": 29,
+      "title": "Fizyoloji"
+    },
+    {
+      "id": "IG-29-T003",
+      "area_id": 29,
+      "title": "Uyku"
+    },
+    {
+      "id": "IG-29-T004",
+      "area_id": 29,
+      "title": "Egzersiz"
+    },
+    {
+      "id": "IG-29-T005",
+      "area_id": 29,
+      "title": "Bağışıklık"
+    },
+    {
+      "id": "IG-29-T006",
+      "area_id": 29,
+      "title": "Koruyucu sağlık"
+    },
+    {
+      "id": "IG-29-T007",
+      "area_id": 29,
+      "title": "İlk yardım"
+    },
+    {
+      "id": "IG-29-T008",
+      "area_id": 29,
+      "title": "Kronik hastalıklar"
+    },
+    {
+      "id": "IG-29-T009",
+      "area_id": 29,
+      "title": "Engellilik"
+    },
+    {
+      "id": "IG-29-T010",
+      "area_id": 29,
+      "title": "Tıbbi etik"
+    },
+    {
+      "id": "IG-29-T011",
+      "area_id": 29,
+      "title": "Yaşlanma"
+    },
+    {
+      "id": "IG-30-T001",
+      "area_id": 30,
+      "title": "Dengeli beslenme"
+    },
+    {
+      "id": "IG-30-T002",
+      "area_id": 30,
+      "title": "Gıda güvenliği"
+    },
+    {
+      "id": "IG-30-T003",
+      "area_id": 30,
+      "title": "Helal kesim"
+    },
+    {
+      "id": "IG-30-T004",
+      "area_id": 30,
+      "title": "Gıda katkıları"
+    },
+    {
+      "id": "IG-30-T005",
+      "area_id": 30,
+      "title": "İçki ve sarhoş ediciler"
+    },
+    {
+      "id": "IG-30-T006",
+      "area_id": 30,
+      "title": "İsrafı önleme"
+    },
+    {
+      "id": "IG-30-T007",
+      "area_id": 30,
+      "title": "Beslenme iddialarının denetimi"
+    },
+    {
+      "id": "IG-30-T008",
+      "area_id": 30,
+      "title": "Gıda sertifikaları"
+    },
+    {
+      "id": "IG-31-T001",
+      "area_id": 31,
+      "title": "Öğrenme yöntemleri"
+    },
+    {
+      "id": "IG-31-T002",
+      "area_id": 31,
+      "title": "Eleştirel düşünme"
+    },
+    {
+      "id": "IG-31-T003",
+      "area_id": 31,
+      "title": "Hafıza teknikleri"
+    },
+    {
+      "id": "IG-31-T004",
+      "area_id": 31,
+      "title": "Dil öğrenme"
+    },
+    {
+      "id": "IG-31-T005",
+      "area_id": 31,
+      "title": "Zaman yönetimi"
+    },
+    {
+      "id": "IG-31-T006",
+      "area_id": 31,
+      "title": "Alışkanlıklar"
+    },
+    {
+      "id": "IG-31-T007",
+      "area_id": 31,
+      "title": "Karar verme"
+    },
+    {
+      "id": "IG-31-T008",
+      "area_id": 31,
+      "title": "İrade"
+    },
+    {
+      "id": "IG-31-T009",
+      "area_id": 31,
+      "title": "Meslek ahlakı"
+    },
+    {
+      "id": "IG-31-T010",
+      "area_id": 31,
+      "title": "Ömür boyu öğrenme"
+    },
+    {
+      "id": "IG-32-T001",
+      "area_id": 32,
+      "title": "Rızık ve bereket"
+    },
+    {
+      "id": "IG-32-T002",
+      "area_id": 32,
+      "title": "Helal kazanç"
+    },
+    {
+      "id": "IG-32-T003",
+      "area_id": 32,
+      "title": "Faiz"
+    },
+    {
+      "id": "IG-32-T004",
+      "area_id": 32,
+      "title": "Garar"
+    },
+    {
+      "id": "IG-32-T005",
+      "area_id": 32,
+      "title": "Meysir"
+    },
+    {
+      "id": "IG-32-T006",
+      "area_id": 32,
+      "title": "Ticaret ahlakı"
+    },
+    {
+      "id": "IG-32-T007",
+      "area_id": 32,
+      "title": "Ortaklık"
+    },
+    {
+      "id": "IG-32-T008",
+      "area_id": 32,
+      "title": "İslami finans"
+    },
+    {
+      "id": "IG-32-T009",
+      "area_id": 32,
+      "title": "Yatırım"
+    },
+    {
+      "id": "IG-32-T010",
+      "area_id": 32,
+      "title": "Borç"
+    },
+    {
+      "id": "IG-32-T011",
+      "area_id": 32,
+      "title": "İşçi hakları"
+    },
+    {
+      "id": "IG-32-T012",
+      "area_id": 32,
+      "title": "Dijital varlıkların fıkhı"
+    },
+    {
+      "id": "IG-33-T001",
+      "area_id": 33,
+      "title": "Sözleşmeler"
+    },
+    {
+      "id": "IG-33-T002",
+      "area_id": 33,
+      "title": "Alım satım"
+    },
+    {
+      "id": "IG-33-T003",
+      "area_id": 33,
+      "title": "Kira"
+    },
+    {
+      "id": "IG-33-T004",
+      "area_id": 33,
+      "title": "Vekâlet"
+    },
+    {
+      "id": "IG-33-T005",
+      "area_id": 33,
+      "title": "Kefalet"
+    },
+    {
+      "id": "IG-33-T006",
+      "area_id": 33,
+      "title": "Miras"
+    },
+    {
+      "id": "IG-33-T007",
+      "area_id": 33,
+      "title": "Vasiyet"
+    },
+    {
+      "id": "IG-33-T008",
+      "area_id": 33,
+      "title": "Hibe"
+    },
+    {
+      "id": "IG-33-T009",
+      "area_id": 33,
+      "title": "Kul hakları"
+    },
+    {
+      "id": "IG-33-T010",
+      "area_id": 33,
+      "title": "Uyuşmazlık çözümü"
+    },
+    {
+      "id": "IG-33-T011",
+      "area_id": 33,
+      "title": "Ülke hukuku ile fıkıh ayrımı"
+    },
+    {
+      "id": "IG-34-T001",
+      "area_id": 34,
+      "title": "Adalet"
+    },
+    {
+      "id": "IG-34-T002",
+      "area_id": 34,
+      "title": "Kadın ve erkek hakları"
+    },
+    {
+      "id": "IG-34-T003",
+      "area_id": 34,
+      "title": "Anne baba hakları"
+    },
+    {
+      "id": "IG-34-T004",
+      "area_id": 34,
+      "title": "Yoksulluk"
+    },
+    {
+      "id": "IG-34-T005",
+      "area_id": 34,
+      "title": "Yetim hakları"
+    },
+    {
+      "id": "IG-34-T006",
+      "area_id": 34,
+      "title": "Komşuluk"
+    },
+    {
+      "id": "IG-34-T007",
+      "area_id": 34,
+      "title": "Engelli hakları"
+    },
+    {
+      "id": "IG-34-T008",
+      "area_id": 34,
+      "title": "Azınlıklarla birlikte yaşam"
+    },
+    {
+      "id": "IG-34-T009",
+      "area_id": 34,
+      "title": "Barış"
+    },
+    {
+      "id": "IG-34-T010",
+      "area_id": 34,
+      "title": "Toplumsal sorumluluk"
+    },
+    {
+      "id": "IG-35-T001",
+      "area_id": 35,
+      "title": "Davet adabı"
+    },
+    {
+      "id": "IG-35-T002",
+      "area_id": 35,
+      "title": "Din özgürlüğü"
+    },
+    {
+      "id": "IG-35-T003",
+      "area_id": 35,
+      "title": "Dinler tarihi"
+    },
+    {
+      "id": "IG-35-T004",
+      "area_id": 35,
+      "title": "Yahudilik"
+    },
+    {
+      "id": "IG-35-T005",
+      "area_id": 35,
+      "title": "Hristiyanlık"
+    },
+    {
+      "id": "IG-35-T006",
+      "area_id": 35,
+      "title": "Diğer inanç gelenekleri"
+    },
+    {
+      "id": "IG-35-T007",
+      "area_id": 35,
+      "title": "Ateizm"
+    },
+    {
+      "id": "IG-35-T008",
+      "area_id": 35,
+      "title": "Deizm"
+    },
+    {
+      "id": "IG-35-T009",
+      "area_id": 35,
+      "title": "İnanç soruları"
+    },
+    {
+      "id": "IG-35-T010",
+      "area_id": 35,
+      "title": "Yeni Müslüman rehberi"
+    },
+    {
+      "id": "IG-36-T001",
+      "area_id": 36,
+      "title": "Bitkiler"
+    },
+    {
+      "id": "IG-36-T002",
+      "area_id": 36,
+      "title": "Hayvanlar"
+    },
+    {
+      "id": "IG-36-T003",
+      "area_id": 36,
+      "title": "Ekosistemler"
+    },
+    {
+      "id": "IG-36-T004",
+      "area_id": 36,
+      "title": "Su"
+    },
+    {
+      "id": "IG-36-T005",
+      "area_id": 36,
+      "title": "Toprak"
+    },
+    {
+      "id": "IG-36-T006",
+      "area_id": 36,
+      "title": "Biyoçeşitlilik"
+    },
+    {
+      "id": "IG-36-T007",
+      "area_id": 36,
+      "title": "Genetik"
+    },
+    {
+      "id": "IG-36-T008",
+      "area_id": 36,
+      "title": "İklim"
+    },
+    {
+      "id": "IG-36-T009",
+      "area_id": 36,
+      "title": "Çevre ahlakı"
+    },
+    {
+      "id": "IG-36-T010",
+      "area_id": 36,
+      "title": "Hayvan refahı"
+    },
+    {
+      "id": "IG-37-T001",
+      "area_id": 37,
+      "title": "Kozmoloji"
+    },
+    {
+      "id": "IG-37-T002",
+      "area_id": 37,
+      "title": "Galaksiler"
+    },
+    {
+      "id": "IG-37-T003",
+      "area_id": 37,
+      "title": "Yıldızlar"
+    },
+    {
+      "id": "IG-37-T004",
+      "area_id": 37,
+      "title": "Güneş sistemi"
+    },
+    {
+      "id": "IG-37-T005",
+      "area_id": 37,
+      "title": "Dünya"
+    },
+    {
+      "id": "IG-37-T006",
+      "area_id": 37,
+      "title": "Uzay zaman"
+    },
+    {
+      "id": "IG-37-T007",
+      "area_id": 37,
+      "title": "Bilimsel modeller"
+    },
+    {
+      "id": "IG-37-T008",
+      "area_id": 37,
+      "title": "Metafizik ile bilim ayrımı"
+    },
+    {
+      "id": "IG-38-T001",
+      "area_id": 38,
+      "title": "Bilimsel yöntem"
+    },
+    {
+      "id": "IG-38-T002",
+      "area_id": 38,
+      "title": "Fizik"
+    },
+    {
+      "id": "IG-38-T003",
+      "area_id": 38,
+      "title": "Kimya"
+    },
+    {
+      "id": "IG-38-T004",
+      "area_id": 38,
+      "title": "Biyoloji"
+    },
+    {
+      "id": "IG-38-T005",
+      "area_id": 38,
+      "title": "Matematik"
+    },
+    {
+      "id": "IG-38-T006",
+      "area_id": 38,
+      "title": "Mantık"
+    },
+    {
+      "id": "IG-38-T007",
+      "area_id": 38,
+      "title": "Deney ve gözlem"
+    },
+    {
+      "id": "IG-38-T008",
+      "area_id": 38,
+      "title": "Korelasyon ve nedensellik"
+    },
+    {
+      "id": "IG-38-T009",
+      "area_id": 38,
+      "title": "Bilimsel yanılgılar"
+    },
+    {
+      "id": "IG-38-T010",
+      "area_id": 38,
+      "title": "Kanıt düzeyi"
+    },
+    {
+      "id": "IG-39-T001",
+      "area_id": 39,
+      "title": "Yapay zekâ"
+    },
+    {
+      "id": "IG-39-T002",
+      "area_id": 39,
+      "title": "İnternet"
+    },
+    {
+      "id": "IG-39-T003",
+      "area_id": 39,
+      "title": "Siber güvenlik"
+    },
+    {
+      "id": "IG-39-T004",
+      "area_id": 39,
+      "title": "Blockchain"
+    },
+    {
+      "id": "IG-39-T005",
+      "area_id": 39,
+      "title": "Dijital ekonomi"
+    },
+    {
+      "id": "IG-39-T006",
+      "area_id": 39,
+      "title": "Dijital bağımlılık"
+    },
+    {
+      "id": "IG-39-T007",
+      "area_id": 39,
+      "title": "Mahremiyet"
+    },
+    {
+      "id": "IG-39-T008",
+      "area_id": 39,
+      "title": "Teknoloji etiği"
+    },
+    {
+      "id": "IG-40-T001",
+      "area_id": 40,
+      "title": "Epistemoloji"
+    },
+    {
+      "id": "IG-40-T002",
+      "area_id": 40,
+      "title": "Etik"
+    },
+    {
+      "id": "IG-40-T003",
+      "area_id": 40,
+      "title": "Varlık ve bilgi"
+    },
+    {
+      "id": "IG-40-T004",
+      "area_id": 40,
+      "title": "Mantık hataları"
+    },
+    {
+      "id": "IG-40-T005",
+      "area_id": 40,
+      "title": "İslam düşüncesi"
+    },
+    {
+      "id": "IG-40-T006",
+      "area_id": 40,
+      "title": "Bilgi kaynakları"
+    },
+    {
+      "id": "IG-40-T007",
+      "area_id": 40,
+      "title": "Yanlış bilgi"
+    },
+    {
+      "id": "IG-40-T008",
+      "area_id": 40,
+      "title": "Propaganda"
+    },
+    {
+      "id": "IG-40-T009",
+      "area_id": 40,
+      "title": "İddiaların kaynak denetimi"
+    },
+    {
+      "id": "IG-41-T001",
+      "area_id": 41,
+      "title": "Doğum"
+    },
+    {
+      "id": "IG-41-T002",
+      "area_id": 41,
+      "title": "Çocukluk"
+    },
+    {
+      "id": "IG-41-T003",
+      "area_id": 41,
+      "title": "Gençlik"
+    },
+    {
+      "id": "IG-41-T004",
+      "area_id": 41,
+      "title": "Yetişkinlik"
+    },
+    {
+      "id": "IG-41-T005",
+      "area_id": 41,
+      "title": "Aile ve iş"
+    },
+    {
+      "id": "IG-41-T006",
+      "area_id": 41,
+      "title": "Hastalık"
+    },
+    {
+      "id": "IG-41-T007",
+      "area_id": 41,
+      "title": "Bakım sorumluluğu"
+    },
+    {
+      "id": "IG-41-T008",
+      "area_id": 41,
+      "title": "Emeklilik"
+    },
+    {
+      "id": "IG-41-T009",
+      "area_id": 41,
+      "title": "Yaşlılık"
+    },
+    {
+      "id": "IG-41-T010",
+      "area_id": 41,
+      "title": "Hayat muhasebesi"
+    },
+    {
+      "id": "IG-42-T001",
+      "area_id": 42,
+      "title": "Ölüme hazırlık"
+    },
+    {
+      "id": "IG-42-T002",
+      "area_id": 42,
+      "title": "Vasiyet"
+    },
+    {
+      "id": "IG-42-T003",
+      "area_id": 42,
+      "title": "Hasta ziyareti"
+    },
+    {
+      "id": "IG-42-T004",
+      "area_id": 42,
+      "title": "Cenaze işlemleri"
+    },
+    {
+      "id": "IG-42-T005",
+      "area_id": 42,
+      "title": "Defin"
+    },
+    {
+      "id": "IG-42-T006",
+      "area_id": 42,
+      "title": "Taziye"
+    },
+    {
+      "id": "IG-42-T007",
+      "area_id": 42,
+      "title": "Yas ve destek"
+    },
+    {
+      "id": "IG-42-T008",
+      "area_id": 42,
+      "title": "Ölenler için dua"
+    },
+    {
+      "id": "IG-43-T001",
+      "area_id": 43,
+      "title": "Berzah"
+    },
+    {
+      "id": "IG-43-T002",
+      "area_id": 43,
+      "title": "Kıyamet"
+    },
+    {
+      "id": "IG-43-T003",
+      "area_id": 43,
+      "title": "Diriliş"
+    },
+    {
+      "id": "IG-43-T004",
+      "area_id": 43,
+      "title": "Mahşer"
+    },
+    {
+      "id": "IG-43-T005",
+      "area_id": 43,
+      "title": "Hesap"
+    },
+    {
+      "id": "IG-43-T006",
+      "area_id": 43,
+      "title": "Mizan"
+    },
+    {
+      "id": "IG-43-T007",
+      "area_id": 43,
+      "title": "Cennet"
+    },
+    {
+      "id": "IG-43-T008",
+      "area_id": 43,
+      "title": "Cehennem"
+    },
+    {
+      "id": "IG-43-T009",
+      "area_id": 43,
+      "title": "Gayb rivayetlerinin sıhhati"
+    },
+    {
+      "id": "IG-43-T010",
+      "area_id": 43,
+      "title": "Kıyamet tarihi iddialarından sakınma"
+    },
+    {
+      "id": "IG-44-T001",
+      "area_id": 44,
+      "title": "Organ nakli"
+    },
+    {
+      "id": "IG-44-T002",
+      "area_id": 44,
+      "title": "Tüp bebek"
+    },
+    {
+      "id": "IG-44-T003",
+      "area_id": 44,
+      "title": "Tıbbi kararlar"
+    },
+    {
+      "id": "IG-44-T004",
+      "area_id": 44,
+      "title": "Çalışma hayatı"
+    },
+    {
+      "id": "IG-44-T005",
+      "area_id": 44,
+      "title": "Göç ve sefer"
+    },
+    {
+      "id": "IG-44-T006",
+      "area_id": 44,
+      "title": "Azınlık fıkhı"
+    },
+    {
+      "id": "IG-44-T007",
+      "area_id": 44,
+      "title": "Çevrimiçi ibadet araçları"
+    },
+    {
+      "id": "IG-44-T008",
+      "area_id": 44,
+      "title": "Yeni finans ürünleri"
+    },
+    {
+      "id": "IG-44-T009",
+      "area_id": 44,
+      "title": "Kişisel veriler"
+    },
+    {
+      "id": "IG-44-T010",
+      "area_id": 44,
+      "title": "Uzman fetvasına başvuru"
+    }
+  ],
+  "locale_tags": [
+    "ady",
+    "af",
+    "ak",
+    "am",
+    "ar",
+    "as",
+    "ast",
+    "az",
+    "ba",
+    "bal-Latn",
+    "be",
+    "bg",
+    "bgc",
+    "bho",
+    "blo",
+    "bn",
+    "br",
+    "brx",
+    "bs",
+    "bs-Cyrl",
+    "bua",
+    "ca",
+    "ceb",
+    "chr",
+    "ckb",
+    "cs",
+    "csw",
+    "cv",
+    "cy",
+    "da",
+    "de",
+    "doi",
+    "dsb",
+    "ee",
+    "el",
+    "en",
+    "es",
+    "et",
+    "eu",
+    "fa",
+    "ff-Adlm",
+    "fi",
+    "fil",
+    "fo",
+    "fr",
+    "fy",
+    "ga",
+    "gaa",
+    "gd",
+    "gl",
+    "gu",
+    "ha",
+    "he",
+    "hi",
+    "hi-Latn",
+    "hr",
+    "hsb",
+    "hu",
+    "hy",
+    "id",
+    "ig",
+    "ii",
+    "is",
+    "it",
+    "ja",
+    "jv",
+    "ka",
+    "kbd",
+    "kea",
+    "kek",
+    "kgp",
+    "ki",
+    "kk",
+    "kk-Arab",
+    "km",
+    "kn",
+    "ko",
+    "kok",
+    "kok-Latn",
+    "ks",
+    "ks-Deva",
+    "ksh",
+    "ku",
+    "kxv",
+    "kxv-Deva",
+    "kxv-Orya",
+    "kxv-Telu",
+    "ky",
+    "lb",
+    "lij",
+    "lld",
+    "lmo",
+    "lo",
+    "lt",
+    "lv",
+    "mai",
+    "mi",
+    "mk",
+    "ml",
+    "mn",
+    "mni",
+    "mr",
+    "ms",
+    "mt",
+    "my",
+    "nds",
+    "ne",
+    "nl",
+    "nn",
+    "no",
+    "nqo",
+    "nso",
+    "oc",
+    "om",
+    "or",
+    "pa",
+    "pcm",
+    "pl",
+    "pms",
+    "prg",
+    "ps",
+    "pt",
+    "qu",
+    "quc",
+    "raj",
+    "rm",
+    "ro",
+    "ru",
+    "rw",
+    "sah",
+    "sat",
+    "sc",
+    "scn",
+    "sd",
+    "sd-Deva",
+    "shn",
+    "si",
+    "sk",
+    "sl",
+    "so",
+    "sq",
+    "sr",
+    "sr-Latn",
+    "st",
+    "su",
+    "suz-Sunu",
+    "sv",
+    "sw",
+    "syr",
+    "szl",
+    "ta",
+    "te",
+    "tg",
+    "th",
+    "ti",
+    "tk",
+    "tn",
+    "to",
+    "tr",
+    "tt",
+    "tyv",
+    "ug",
+    "uk",
+    "ur",
+    "uz",
+    "uz-Cyrl",
+    "vec",
+    "vi",
+    "vmw",
+    "wo",
+    "xh",
+    "xnr",
+    "yo",
+    "yrl",
+    "yue",
+    "yue-Hans",
+    "za",
+    "zh",
+    "zh-Hans",
+    "zh-Hant",
+    "zu"
+  ]
+}

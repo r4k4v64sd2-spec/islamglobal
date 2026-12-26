@@ -50,6 +50,19 @@ def validate():
     assert len(REG["projects"])==targets["registered"]+4
     assert len({p["id"] for p in REG["projects"]})==len(REG["projects"])
     assert len(REG["locales"])==len(set(REG["locales"]))==33
+    # IslamGlobal has a separate expansion target; do not alter shared locale routes.
+    language_target = json.loads((ROOT / "portfolio/islamglobal-language-target.json").read_text(encoding="utf-8"))
+    assert language_target["project"] == "islamglobal"
+    assert language_target["language_target"] == 181
+    assert language_target["baseline_locale_count"] == 33
+    assert language_target["baseline_locale_codes"] == REG["locales"]
+    assert len(set(language_target["baseline_locale_codes"])) == 33
+    for key in ("verified_complete_language_count", "verified_published_language_count"):
+        value = language_target[key]
+        assert value is None or (type(value) is int and 0 <= value <= language_target["language_target"])
+    if language_target["inventory_status"] == "pending_validated_181_language_inventory":
+        assert language_target["verified_complete_language_count"] is None
+        assert language_target["verified_published_language_count"] is None
     assert REG["projects"][0]["id"]==REG["priority"]=="islamglobal"
     assert REG["reference"]=="vaultaglobal"
     for p in REG["projects"]:
