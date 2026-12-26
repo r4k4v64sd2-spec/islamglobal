@@ -215,6 +215,8 @@ def verify(db, book, directory):
     assert db.execute("SELECT count(*) FROM citations WHERE source='dergipark:karataysad:807069' AND lesson='IG-24-T009'").fetchone()==(1,)
     assert db.execute("SELECT count(*) FROM archive WHERE path IN ('tarih-seridi.html','tarih-seridi.js','tarih-dersleri.html','aile-dersleri.html')").fetchone()==(4,)
     assert db.execute("SELECT count(*) FROM archive WHERE path IN ('kisa.html','kisa.js','kisa.css','kuran-delil.html','kuran-delil.js','genclik-dersleri.html','psikoloji-dersleri.html')").fetchone()==(7,)
+    assert db.execute("SELECT count(*) FROM archive WHERE path IN ('saglik-dersleri.html','beslenme-dersleri.html')").fetchone()==(2,)
+    assert db.execute("SELECT count(*) FROM sources WHERE kind='Kurul ve belge'").fetchone()==(4,)
     for suffix in ('0:1/tafsirs/16','18:22/tafsirs/999','18:22/tafsirs/91?x=1','18:22/tafsirs/16#x','18:22/tafsirs/091'):
         try:
             tafsir_key(urlsplit('https://quran.com/'+suffix))

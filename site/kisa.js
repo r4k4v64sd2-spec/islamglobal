@@ -3,10 +3,22 @@
  const el=id=>document.getElementById('mini'+id);
  const rows=Array.from(el('-stack').querySelectorAll('details'));
  const toggle=el('-circle');
+ const jump=el('-jump');
+ const starts=Array.from(jump.options,option=>Number(option.value));
  let i=0;
+ jump.addEventListener('change',()=>{i=Number(jump.value);show(true)});
+ el('').addEventListener('keydown',event=>{
+  if(event.defaultPrevented||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey||!event.target.matches('summary,button'))return;
+  const move={ArrowLeft:i-1,ArrowRight:i+1,Home:0,End:rows.length-1}[event.key];
+  if(!Number.isInteger(move))return;
+  event.preventDefault();i=(move+rows.length)%rows.length;show(true);
+ });
  function show(move){
   rows.forEach((d,n)=>{d.open=false;d.hidden=n!==i});
-  el('-index').textContent=(i+1)+' / '+rows.length+' · '+(i<9?'Gençlik':'Psikoloji');
+  let group=0;
+  while(group+1<starts.length&&i>=starts[group+1])group++;
+  jump.selectedIndex=group;
+  el('-index').textContent=(i+1)+' / '+rows.length+' · '+jump.options[group].textContent;
   if(move){
    const heading=rows[i].querySelector('summary');
    heading.focus({preventScroll:true});heading.scrollIntoView({block:'center',behavior:'instant'});

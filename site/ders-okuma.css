@@ -229,3 +229,17 @@ footer{margin-block:1.7rem 4rem}
 .letter-list bdi{font:1.42rem/1.65 serif}
 .letter-list span{font-size:.88rem;color:var(--mute)}
 #delil a:hover{text-decoration:underline}
+
+#sofra{margin:2rem auto 1rem;border-top:2px solid var(--green);scroll-margin-top:5rem;overflow-wrap:anywhere}
+#sofra .sf-tag{color:var(--gold);font-size:.9rem;font-weight:700;margin:1.1rem 0 .15rem}
+#delil #sofra h2{margin:.35rem 0 .9rem}
+#sf-tools [role=group]{display:flex;flex-wrap:wrap;gap:.45rem}
+#sf-tools button{display:inline-block;cursor:pointer;min-height:46px;padding:.48rem .8rem;max-width:100%;font:inherit;line-height:1.25;border-radius:1.6rem;color:var(--green);background:var(--paper);border:1px solid var(--green);overflow-wrap:anywhere}
+#sf-tools [aria-pressed=true]{color:var(--paper);background:var(--green);font-weight:bold}
+#sf-hits{font-size:.94rem;margin:.6rem 0;color:var(--mute)}
+#delil .sf-list details{border-radius:1rem;margin:.65rem 0;padding:.55rem .85rem;background:var(--soft);border:1px solid var(--rule)}
+#sofra summary{min-height:46px;padding:.55rem 0;cursor:pointer;color:var(--green)}
+#sofra summary span{display:inline-block;color:var(--gold);font-size:.92rem;font-weight:680;margin-right:.35rem}
+#sofra .sf-go{display:inline-flex;align-items:center;min-height:44px;font-weight:bold}
+#sofra a:focus-visible,#sofra button:focus-visible,#sofra summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(forced-colors:active){#sf-tools button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:-4px}}

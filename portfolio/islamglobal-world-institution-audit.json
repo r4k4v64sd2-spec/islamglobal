@@ -47,7 +47,7 @@
       "IGX-07",
       "IG27-050"
     ],
-    "next_priority": "AD",
+    "next_priority": "AQ",
     "tasks": [
       "Identify official remit and local or community alternatives. Mark legal status and disagreement explicitly.",
       "Inspect institution catalogue and record item-level canonical URLs. Never infer absence from an inaccessible page.",
@@ -66,6 +66,15 @@
     "triage": "For the 57 OIC rows, retain source leads and seek missing primary records and edition details. Continue across all unreferenced areas in code order. A government or community mention never counts as coverage of a whole country.",
     "follow_up": [
       "BF",
+      "AQ",
+      "AS",
+      "AX",
+      "BE",
+      "BL",
+      "AR",
+      "BB",
+      "BR",
+      "NG",
       "GW",
       "TD",
       "BH",
@@ -216,6 +225,134 @@
       "redistribution": "unverified",
       "independent_review": "pending",
       "full_text_copied": false
+    },
+    {
+      "code": "BF",
+      "title": "L’islam au Burkina Faso : cas du Mouvement Sunnite 1973-2013 (genèse-parcours-perspectives)",
+      "author_or_editor": "Idrissa Semdé",
+      "publisher": "Barka Office",
+      "language": "fr",
+      "category": "book",
+      "edition": null,
+      "isbn": null,
+      "evidence": "2015 · 284 sayfa. IWAC 0000732. Baskı ve hak sahibi teyit bekliyor.",
+      "source_url": "https://islam.zmo.de/westafrica/item/iwac-reference-0000732",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "BF",
+      "title": "Réislamisations au Burkina Faso. Questions de genre et enjeux sociaux",
+      "author_or_editor": "Maud Saint-Lary",
+      "publisher": "Karthala",
+      "language": "fr",
+      "category": "book",
+      "edition": null,
+      "isbn": "9782811118730",
+      "evidence": "Burkina Faso hakkında Fransa’da yayımlanmış araştırma. Karthala ve IWAC 0000734 başlık, yayın yılı ve 300 sayfa bilgisinde örtüşüyor. ISBN yayınevi kaydından.",
+      "source_url": "https://www.karthala.com/accueil/3311-7374-reislamisations-au-burkina-faso-9782811118730.html",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "BF",
+      "title": "Croyances religieuses et vie quotidienne : Islam et Christianisme à Ouagadougou",
+      "author_or_editor": "Raymond Deniel",
+      "publisher": "CNRS Éditions",
+      "language": "fr",
+      "category": "book",
+      "edition": null,
+      "isbn": null,
+      "evidence": "1970 · 360 sayfa. IWAC kataloğundaki yayınevi bilgisi nüshanın iç kapağıyla karşılaştırılmalı.",
+      "source_url": "https://islam.zmo.de/westafrica/item/iwac-reference-0000669",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "BF",
+      "title": "Allah est-il avec moi ?",
+      "author_or_editor": "Moumouni Zina",
+      "publisher": "Éditions Plum’Afrik",
+      "language": "fr",
+      "category": "catalogue_title",
+      "edition": null,
+      "isbn": null,
+      "evidence": "Sunum haberinde 133 sayfa. Haber tarihi basım yılı olarak kabul edilmedi.",
+      "source_url": "https://lefaso.net/?id_article=126605&page=impression",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "AT",
+      "title": "Das islamische Erbe Österreichs",
+      "author_or_editor": "Gernot Galib Stanfel",
+      "publisher": null,
+      "language": "de",
+      "category": "catalogue_title",
+      "edition": null,
+      "isbn": null,
+      "evidence": "IGGÖ söyleşisinden ad ve eser eşleşmesi. Künye ve yayım izni henüz eksik.",
+      "source_url": "https://www.derislam.at/aktuelles/lesung-im-innenhof-der-igg-oe-das-islamische-erbe-oesterreichs/",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "BA",
+      "title": "Glasnik 1-2 2023",
+      "author_or_editor": null,
+      "publisher": "El-Kalem",
+      "language": "bs",
+      "category": "periodical",
+      "edition": "1–2/2023",
+      "isbn": null,
+      "evidence": "Süreli yayın. RBGL00055 ürün kodu ISBN yerine kullanılmadı.",
+      "source_url": "https://elkalem.ba/proizvod/glasnik-1-2-2023/",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "BG",
+      "title": "Ислямско право (Фъкъх)",
+      "author_or_editor": "д-р Мустафа Хаджи",
+      "publisher": "Главно мюфтийство",
+      "language": "bg",
+      "category": "book",
+      "edition": "İlk basılı baskı · 2022",
+      "isbn": null,
+      "evidence": "Başmüftülük kataloğu 435 sayfa ve ilk basılı baskı kaydı veriyor. Fiziksel nüsha kontrolü açık.",
+      "source_url": "https://www.grandmufti.bg/bg/e-knizharnitza/religiya/11647-25-8.html",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
+    },
+    {
+      "code": "NG",
+      "title": "A CRITICAL EDITION, TRANSLATION AND COMMENTRY OF SHAYKH UTHMAN B. FODIO'S 'USUL AL-WLLAYAH",
+      "author_or_editor": "MUHAMMAD, HARUNA",
+      "publisher": null,
+      "language": "en",
+      "category": "thesis",
+      "edition": null,
+      "isbn": null,
+      "evidence": "Nisan 1993 · M.Ed. Başlık arşiv alanındaki yazımla aktarıldı. Asıl eser, tez ve çeviri ayrı doğrulanmalı.",
+      "source_url": "https://kubanni.abu.edu.ng/items/7db9803b-d2b9-4f33-94a3-a8a2ab3328dd/full",
+      "review_date": "2026-12-27",
+      "redistribution": "unverified",
+      "independent_review": "pending",
+      "full_text_copied": false
     }
   ],
   "rows": [
@@ -223,10 +360,22 @@
       "code": "AD",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "AVERROES · Govern d’Andorra",
+          "url": "https://www.govern.ad/documents/d/guest/entitats_de_voluntariat_i_tasca_que_realitzen_2024-pdf#page=8",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2024 gönüllülük dizini s. 8. Arap ve Müslüman topluluğunun katılımını ve kültürler arası iletişimi destekleyen dernek. Güncel temsil yetkisi teyit bekliyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "AE",
@@ -273,19 +422,43 @@
       "code": "AG",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "International Islamic Society Masjid · Antigua",
+          "url": "https://directory.alfafaa.com/listing/antigua-barduda-international-islamic-society-masjid/",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Alfafaa dizininde adın yazımında tutarsızlık var. Yerel birincil kayıt gerekli."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "AI",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "The Islamic Society of Anguilla · Masjid An Nur",
+          "url": "https://dawa.center/islamic_centre/1760",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Dawa merkez dizini kaydı. Güncel unvan ve faaliyet teyidi bekleniyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "AL",
@@ -345,19 +518,43 @@
       "code": "AM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Blue Mosque · Erivan",
+          "url": "https://www.yerevan.am/en/news/erewanowm-kapowyt-mzkit-e/",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Belediye sayfasındaki cami tanıtımı. Yönetim, yayıncı ve temsil yetkisi ayrıca araştırılacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "AO",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "COIA ve CISA · Luanda",
+          "url": "https://jornalf8.net/2026/muculmanos-unem-se-e-aguardam-legalizacao-da-sua-religiao/",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Folha 8, Cazenga’daki birleşme açıklamasını aktarıyor. Tüzel kişilik ve resmî tanınma hakkında çıkarım yapılmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "AQ",
@@ -366,16 +563,28 @@
       "status": "pending",
       "sources": [],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check polar programme records on faith accommodations. No resident body inferred. Do not treat a general station page as religious evidence."
     },
     {
       "code": "AR",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Centro Islámico de la República Argentina",
+          "url": "https://islam.com.ar/institucional/",
+          "kind": "religious_association",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "CIRA’nın kurumsal sayfasının dizin özeti derneğin eğitim ve kültür faaliyetlerini anlatıyor. Canlı sayfaya yeniden erişim gerekli."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "AS",
@@ -384,16 +593,39 @@
       "status": "pending",
       "sources": [],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Seek primary American Samoa local community records. Exclude Samoa and unrelated prayer-time calculators."
     },
     {
       "code": "AT",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Islamische Glaubensgemeinschaft in Österreich",
+          "url": "https://www.derislam.at/service/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "IGGÖ hizmet sayfasında yapı, tüzük ve faaliyet raporları için bağlantılar var."
+        },
+        {
+          "name": "IGGÖ · Eser tanıtımı",
+          "url": "https://www.derislam.at/aktuelles/lesung-im-innenhof-der-igg-oe-das-islamische-erbe-oesterreichs/",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Eylül 2025 duyurusunda yazarın kitap tanıtımı kaydedilmiş. Yayınevi ve ISBN ayrıca sorulacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "AU",
@@ -420,10 +652,22 @@
       "code": "AW",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Stichting Aruba Islamic Foundation",
+          "url": "https://arubaislamicfoundation.com/",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kuruluşun etkinlik ve eğitim sayfalarına giden ana dizini. Kurumsal yetki ve ders materyallerinin hakları açık."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "AX",
@@ -432,7 +676,7 @@
       "status": "pending",
       "sources": [],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check local associations in Åland. A visiting event alone is insufficient to establish a local institution."
     },
     {
       "code": "AZ",
@@ -470,19 +714,43 @@
       "code": "BA",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "El-Kalem · Izdavački centar Islamske zajednice u BiH",
+          "url": "https://elkalem.ba/proizvod/glasnik-1-2-2023/",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Yayıncının Glasnik sayı kaydında içerik listesi ve ürün kodu yer alıyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "BB",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Barbados Muslim Association",
+          "url": "https://gisbarbados.gov.bb/blog/muslim-association-donates-water-coolers/",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Barbados hükümetinin 23 Mart 2018 tarihli haberinin dizin özeti. Dernek faaliyeti hakkında tarihî iz. Güncel görev kapsamı ayrıca kontrol edilecek."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "BD",
@@ -512,7 +780,7 @@
       "status": "pending",
       "sources": [],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Check current Belgian federal recognition records. Historical appointment notices do not establish the current mandate."
     },
     {
       "code": "BF",
@@ -541,19 +809,108 @@
           "institutional_endorsement": "not_obtained",
           "scholarly_approval": "not_obtained",
           "evidence_note": "Hükûmetin Temmuz 2026 kongre haberi. Yayın kataloğu araştırılacak."
+        },
+        {
+          "name": "IWAC · Idrissa Semdé",
+          "url": "https://islam.zmo.de/westafrica/item/iwac-reference-0000732",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Barka Office, 2015. Ouagadougou ve 284 sayfa bilgileri IWAC künyesinde yer alıyor."
+        },
+        {
+          "name": "IWAC · Maud Saint-Lary",
+          "url": "https://islam.zmo.de/westafrica/item/iwac-reference-0000734",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Burkina Faso üzerine çalışma. Paris, Karthala, 2019. IWAC künyesi yayınevi sayfasıyla karşılaştırıldı."
+        },
+        {
+          "name": "Karthala · Réislamisations au Burkina Faso",
+          "url": "https://www.karthala.com/accueil/3311-7374-reislamisations-au-burkina-faso-9782811118730.html",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Yayınevinin başlık, yazar, 12 Temmuz 2019, 300 sayfa ve ISBN kaydı. Baskıya özgü çoğaltma izni belgelenmedi."
+        },
+        {
+          "name": "IWAC · Raymond Deniel",
+          "url": "https://islam.zmo.de/westafrica/item/iwac-reference-0000669",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Ouagadougou üzerine din araştırması. Başlık ve eser bilgileri IWAC 0000669 kaydından."
+        },
+        {
+          "name": "LeFaso.net · Moumouni Zina",
+          "url": "https://lefaso.net/?id_article=126605&page=impression",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Ouagadougou’da Aralık 2023’teki kitap sunumunun haberi. Birincil baskı kanıtı aranıyor."
+        },
+        {
+          "name": "IWAC · Mooré dilinde çeviri haberi",
+          "url": "https://islam.zmo.de/westafrica/item/iwac-article-0016309",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Faso Actu, 28 Mart 2025. Haber kaydı. Mütercim, baskı, ilmî değerlendirme ve kullanım koşulları araştırılacak. Çeviri dosyası alınmadı."
         }
       ],
       "completed_dimensions": [],
-      "next_action": "Verify current remit and alternative representatives. Check publisher catalogue, edition record, rights and independent review for each work."
+      "next_action": "Verify edition statements and publisher rights for the four bibliographic leads, then verify the Mooré translation separately."
     },
     {
       "code": "BG",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Главно мюфтийство · Е-Книжарница",
+          "url": "https://www.grandmufti.bg/bg/e-knizharnitza.html",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bulgaristan Başmüftülüğünün yayın dizininde fıkıh ve kültür konulu kitaplar sıralanıyor."
+        },
+        {
+          "name": "Главно мюфтийство · Fıkıh",
+          "url": "https://www.grandmufti.bg/bg/e-knizharnitza/religiya/11647-25-8.html",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kitaba özgü sayfa. Genel katalog tarihinden ayrı olarak künye içindeki 2022 yılı esas alındı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "BH",
@@ -580,10 +937,22 @@
       "code": "BI",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Communauté Islamique du Burundi · COMIBU",
+          "url": "https://communebutihinda.gov.bi/butihinda-le-mufti-de-la-communaute-islamique-du-burundiappelle-les-musulmans-a-lamour-de-la-patrie-et-au-renforcement-des-liens-familiaux/",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Butihinda yerel yönetim portalı müftünün toplulukla görüşmesini kaydediyor. Ülke çapında temsil yetkisi çıkarılmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "BJ",
@@ -613,16 +982,28 @@
       "status": "pending",
       "sources": [],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Resolve island versus same-name places in France. No directory hit accepted without a local institution."
     },
     {
       "code": "BM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Masjid Muhammad · Bermuda",
+          "url": "https://www.gov.bm/news/premier-burt-eid-observances",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bermuda hükümetinin 2026 bayram buluşması kaydında caminin adı yer alıyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "BN",
@@ -660,10 +1041,22 @@
       "code": "BO",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Centro Islámico Boliviano",
+          "url": "https://connect2dialogue.org/dkh_organization/bolivian-islamic-center/",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Connect2Dialogue kayıt yeri Santa Cruz de la Sierra. Birincil kurum belgesi ayrıca gerekiyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "BQ",
@@ -678,10 +1071,22 @@
       "code": "BR",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "FAMBRAS · Livros Grátis",
+          "url": "https://www.fambras.org.br/livro-alcorao-sagrado",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Sayfa başlığı ile indirme alanındaki eser adı farklı. Dosya açılmadı. Başlık ve haklar doğrulanana kadar eser kaydı eklenmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "BS",
@@ -723,10 +1128,22 @@
       "code": "BY",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "islam.by · Topluluk tanıtımı",
+          "url": "https://islam.by/ob-obshine",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Belarus’taki portalın kendi yayın amaçlarını açıkladığı sayfa. Kurumsal yetki teyit edilmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "BZ",
@@ -753,6 +1170,17 @@
           "institutional_endorsement": "not_obtained",
           "scholarly_approval": "not_obtained",
           "evidence_note": "Sivil haklar ve ayrımcılık alanındaki kuruluş. Fetva veya kamu kurumu olarak sınıflandırılmadı."
+        },
+        {
+          "name": "National Council of Canadian Muslims · Publications",
+          "url": "https://nccm.ca/publications/",
+          "kind": "publication_catalogue",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Önceki kurum kaydına ek olarak yayın ve araştırma dizini. Her raporun izni ayrı kontrol edilecek."
         }
       ],
       "completed_dimensions": [],
@@ -798,10 +1226,22 @@
       "code": "CH",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Föderation islamischer Dachorganisationen Schweiz",
+          "url": "https://fids.ch/die-fids/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "FIDS’nin tarihçe ve amaçlar sayfası. Kapsadığı üye kuruluşlara ayrıca bakılmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "CI",
@@ -2400,6 +2840,17 @@
           "institutional_endorsement": "not_obtained",
           "scholarly_approval": "not_obtained",
           "evidence_note": "Konseyin teşkilat ve üyelik belgesi. Dinî eser veya devlet kanunu olarak sayılmaz."
+        },
+        {
+          "name": "Ahmadu Bello University · Kubanni",
+          "url": "https://kubanni.abu.edu.ng/items/7db9803b-d2b9-4f33-94a3-a8a2ab3328dd/full",
+          "kind": "scholarly_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-27",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kurumsal akademik arşivde İslam araştırmaları tez kaydı. Künye, basılı nüsha veya yeniden yayım izni yerine geçmez."
         }
       ],
       "completed_dimensions": [],

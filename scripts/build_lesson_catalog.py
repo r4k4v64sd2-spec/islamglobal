@@ -34,7 +34,47 @@ def inventory():
     return data['topics']
 
 
+DOCUMENTS = {
+    "https://iifa-aifi.org/en/33421.html": "record:iifa",
+    "https://iifa-aifi.org/en/56077.html": "record:iifa2",
+    "https://www.muis.gov.sg/halal/for-consumers/": "record:muis",
+    "https://halal.muis.gov.sg/verify": "record:validate"
+}
+
 LEARNING = {
+    "https://www.nhlbi.nih.gov/health/heart": "education:hx",
+    "https://www.nhlbi.nih.gov/health/heart/blood-flow": "education:flow",
+    "https://www.nhlbi.nih.gov/health/lungs": "education:lung",
+    "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits": "education:resp",
+    "https://www.cdc.gov/sleep/about/index.html": "education:sleep",
+    "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits": "education:sleep2",
+    "https://www.who.int/news-room/fact-sheets/detail/physical-activity": "education:activity",
+    "https://www.cdc.gov/physical-activity-basics/adding-adults/index.html": "education:move",
+    "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work": "education:immune",
+    "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination": "education:vac",
+    "https://www.who.int/europe/publications/i/item/9789289054782": "education:screen",
+    "https://www.cdc.gov/chronic-disease/prevention/index.html": "education:prevention",
+    "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps": "education:aid",
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines": "education:ems",
+    "https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases": "education:chronic",
+    "https://www.who.int/publications/i/item/WHO-HIS-SDS-2019.4": "education:prescribe",
+    "https://www.who.int/initiatives/medication-without-harm": "education:meds",
+    "https://www.who.int/news-room/fact-sheets/detail/disability-and-health": "education:access",
+    "https://www.ada.gov/resources/effective-communication/": "education:awards",
+    "https://www.who.int/publications/i/item/9789240093249": "education:patient",
+    "https://www.nhs.uk/tests-and-treatments/consent-to-treatment/": "education:consent",
+    "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health": "education:age",
+    "https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability": "education:healthy",
+    "https://www.who.int/news-room/fact-sheets/detail/healthy-diet": "education:food",
+    "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label": "education:labels",
+    "https://www.who.int/publications/i/item/9789241594639": "education:safe",
+    "https://www.who.int/news-room/fact-sheets/detail/food-safety": "education:food2",
+    "https://www.who.int/news-room/fact-sheets/detail/food-additives": "education:add",
+    "https://www.efsa.europa.eu/en/topics/topic/food-additives": "education:addf",
+    "https://www.who.int/news-room/fact-sheets/detail/alcohol": "education:alcohol",
+    "https://www.fao.org/newsroom/story/15-quick-tips-for-reducing-food-waste-and-becoming-a-Food-hero/en": "education:tips",
+    "https://medlineplus.gov/evaluatinghealthinformation.html": "education:healthinfo"
+,
     "https://www.unicef.org/child-rights-convention/convention-text": "education:rights",
     "https://www.unicef.org/asia-pacific/blog/power-playful-parenting": "education:play",
     "https://www.unicef.org/parenting/child-care/keep-your-child-safe-online": "education:online",
@@ -139,7 +179,7 @@ def build(records=None):
         for url, label in re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', body):
             url, label = unescape(url), visible(label)
             parts = urlsplit(url)
-            kind = 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
+            kind = 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
             key = url
             if parts.netloc == 'quran.com' and '/tafsirs/' in parts.path:
                 kind = 'Tefsir'
@@ -155,6 +195,8 @@ def build(records=None):
                 key = diyanet_tafsir_key(parts)
                 if key in index and sources[index[key]]['url'] != url:
                     raise ValueError('Multiple URL forms for ' + key)
+            elif kind == 'Kurul ve belge':
+                key = DOCUMENTS[url]
             elif kind == 'Eğitim ve sağlık':
                 key = LEARNING[url]
             elif kind == 'Resmî rehber':
@@ -232,17 +274,17 @@ def build(records=None):
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
                 assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
                 assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30):
                 for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
                     assert marker in article, (key, marker)
             add(key, title, heading, url, article)
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30):
                 assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 318
+    assert len(lessons) >= 337
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
@@ -262,7 +304,7 @@ def build(records=None):
         assert all('q:'+passage in keys for _, edition, passage in tafsirs), lesson['id']
         if lesson['id'].startswith(('IG-21-T','IG-22-T')):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
-        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T')) and any(x.startswith('q:') for x in keys):
+        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T','IG-30-T')) and any(x.startswith('q:') for x in keys):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
         if lesson['id'].startswith(('IG-22-T','IG-23-T')):
             assert any(key.startswith('hadith:') for key in keys), lesson['id']
@@ -274,6 +316,17 @@ def build(records=None):
             assert {'education:pants','education:listen','education:rights'} <= keys
         if lesson['id']=='IG-28-T006':
             assert {'education:ocd','education:ocdguide','tdv:vesvese','hadith:bukhari:5269'} <= keys
+        if lesson['id'].startswith('IG-29-T'):
+            assert sum(k.startswith('education:') for k in keys) >= 2
+        if lesson['id'].startswith('IG-30-T'):
+            assert any(k.startswith(('education:', 'record:')) for k in keys)
+        if lesson['id']=='IG-29-T007':
+            assert {'education:aid','education:ems'} <= keys
+        if lesson['id']=='IG-30-T003':
+            assert {'q:5:3','hadith:muslim:1955a','record:iifa','record:iifa2'} <= keys
+        if lesson['id']=='IG-30-T008':
+            assert {'record:muis','record:validate'} <= keys
+    assert set(DOCUMENTS.values()) <= set(index)
     assert set(LEARNING.values()) <= set(index)
     assert set(GUIDES.values()) <= set(index)
     book_map = read(SITE/'hadis-kulliyati-dersleri.html').split('<details class="ig-map">')[1].split('</details>')[0]

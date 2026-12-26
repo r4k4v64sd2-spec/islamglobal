@@ -14,3 +14,20 @@
  el('letter-all').addEventListener('click',()=>select());
  el('letter-tools').hidden=false;
 })();
+(()=>{
+ 'use strict';
+ const tools=document.getElementById('sf-tools'),cards=Array.from(document.querySelectorAll('#sofra [data-scope]'));
+ const controls=Array.from(tools.querySelectorAll('[data-sf]'));
+ function choose(target){
+  const key=target.dataset.sf;
+  let count=0;
+  for(const b of controls)b.setAttribute('aria-pressed',String(b===target));
+  for(const card of cards){
+   card.hidden=key!=='all'&&card.dataset.scope!==key;
+   if(!card.hidden)count++;
+  }
+  document.getElementById('sf-hits').textContent=count+' âyet · '+target.textContent;
+ }
+ for(const b of controls)b.addEventListener('click',()=>choose(b));
+ tools.hidden=false;
+})();

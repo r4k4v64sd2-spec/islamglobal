@@ -28,3 +28,10 @@
 @media(prefers-color-scheme:dark){.mini-page{color:#dbf5e5;background:#071811}#mini{--forest:#b2ecd4;--tone:#f5faf5;--tint:#1a3c34;--surface:#0d241e;--accent:#ffd289}}
 @media(forced-colors:active){#mini .mini-card{border:1px solid CanvasText}}
 @media print{#mini #mini-tools,#mini #mini-nav{display:none}#mini details.mini-card[hidden]{display:block!important}}
+
+#mini-jump{display:block;margin:.1rem auto .5rem;font:inherit;font-size:max(16px,1rem);min-height:46px;max-width:100%;width:100%;border:1px solid var(--forest);border-radius:.55rem;padding:.3rem .15rem;background:var(--surface);color:var(--tone)}
+#mini-tools>label[for]{display:block;font-size:.88rem}
+#mini-nav button,#mini summary,#mini a,#mini-jump{touch-action:manipulation;scroll-margin-block:2rem}
+@media(prefers-reduced-motion:reduce){.mini-page *{scroll-behavior:auto!important}}
+@media(forced-colors:active){#mini-jump,#mini button,#mini summary{border:1px solid ButtonText}#mini :focus-visible{outline-color:Highlight}}
+@supports(padding:max(0px)){.mini-page{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}}

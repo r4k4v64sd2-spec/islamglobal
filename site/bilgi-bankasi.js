@@ -27,7 +27,154 @@
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const records=new Map([
+  [
+    "https://iifa-aifi.org/en/33421.html",
+    "record:iifa"
+  ],
+  [
+    "https://iifa-aifi.org/en/56077.html",
+    "record:iifa2"
+  ],
+  [
+    "https://www.muis.gov.sg/halal/for-consumers/",
+    "record:muis"
+  ],
+  [
+    "https://halal.muis.gov.sg/verify",
+    "record:validate"
+  ]
+]);
     const learning=new Map([
+  [
+    "https://www.nhlbi.nih.gov/health/heart",
+    "education:hx"
+  ],
+  [
+    "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "education:flow"
+  ],
+  [
+    "https://www.nhlbi.nih.gov/health/lungs",
+    "education:lung"
+  ],
+  [
+    "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+    "education:resp"
+  ],
+  [
+    "https://www.cdc.gov/sleep/about/index.html",
+    "education:sleep"
+  ],
+  [
+    "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+    "education:sleep2"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "education:activity"
+  ],
+  [
+    "https://www.cdc.gov/physical-activity-basics/adding-adults/index.html",
+    "education:move"
+  ],
+  [
+    "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work",
+    "education:immune"
+  ],
+  [
+    "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination",
+    "education:vac"
+  ],
+  [
+    "https://www.who.int/europe/publications/i/item/9789289054782",
+    "education:screen"
+  ],
+  [
+    "https://www.cdc.gov/chronic-disease/prevention/index.html",
+    "education:prevention"
+  ],
+  [
+    "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps",
+    "education:aid"
+  ],
+  [
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+    "education:ems"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases",
+    "education:chronic"
+  ],
+  [
+    "https://www.who.int/publications/i/item/WHO-HIS-SDS-2019.4",
+    "education:prescribe"
+  ],
+  [
+    "https://www.who.int/initiatives/medication-without-harm",
+    "education:meds"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/disability-and-health",
+    "education:access"
+  ],
+  [
+    "https://www.ada.gov/resources/effective-communication/",
+    "education:awards"
+  ],
+  [
+    "https://www.who.int/publications/i/item/9789240093249",
+    "education:patient"
+  ],
+  [
+    "https://www.nhs.uk/tests-and-treatments/consent-to-treatment/",
+    "education:consent"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health",
+    "education:age"
+  ],
+  [
+    "https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability",
+    "education:healthy"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "education:food"
+  ],
+  [
+    "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+    "education:labels"
+  ],
+  [
+    "https://www.who.int/publications/i/item/9789241594639",
+    "education:safe"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/food-safety",
+    "education:food2"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/food-additives",
+    "education:add"
+  ],
+  [
+    "https://www.efsa.europa.eu/en/topics/topic/food-additives",
+    "education:addf"
+  ],
+  [
+    "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+    "education:alcohol"
+  ],
+  [
+    "https://www.fao.org/newsroom/story/15-quick-tips-for-reducing-food-waste-and-becoming-a-Food-hero/en",
+    "education:tips"
+  ],
+  [
+    "https://medlineplus.gov/evaluatinghealthinformation.html",
+    "education:healthinfo"
+  ]
+,
   [
     "https://www.unicef.org/child-rights-convention/convention-text",
     "education:rights"
@@ -144,7 +291,8 @@
       const article=r.kind==='Makale'&&r.id==='dergipark:karataysad:807069'&&r.url==='https://dergipark.org.tr/tr/pub/karataysad/article/807069';
       const guide=r.kind==='Resmî rehber'&&guides.has(r.url)&&guides.get(r.url)===r.id;
       const edu=r.kind==='Eğitim ve sağlık'&&learning.has(r.url)&&learning.get(r.url)===r.id;
-      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu)||!r.label||!r.kind)throw Error();
+      const doc=r.kind==='Kurul ve belge'&&records.get(r.url)===r.id&&records.has(r.url);
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);
