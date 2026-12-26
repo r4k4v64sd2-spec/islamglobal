@@ -7,8 +7,12 @@
  const buttons=[...find('filters').querySelectorAll('button')];
  function compare(){
   const a=Number(first.value),b=Number(second.value);
+  const describe=year=>{
+   const row=rows.find(item=>Number(item.dataset.year)===year);
+   return row.querySelector('.ig-year').textContent+' · '+row.querySelector('h2,h3').textContent;
+  };
   find('gap').textContent=a===b?'Aynı olay seçildi. Karşılaştırmak için farklı bir yıl seç.':
-    Math.abs(b-a)+' yıl fark var. '+Math.min(a,b)+' önce, '+Math.max(a,b)+' sonra.';
+    Math.abs(b-a)+' yıl fark var. '+Math.min(a,b)+' önce, '+Math.max(a,b)+' sonra. '+describe(a)+' / '+describe(b)+'.';
  }
  function show(button){
   const theme=button.dataset.filter;

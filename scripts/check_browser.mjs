@@ -829,7 +829,12 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert.equal(await b.getAttribute('aria-pressed'),'true');
     assert.equal(await tab.locator('.ig-moment:visible').count(),n);
     assert.equal(await tab.locator('#ig-hits').textContent(),n+' olay gösteriliyor.');
-    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    const geometry=await tab.evaluate(()=>({
+     viewport:innerWidth,scroll:document.documentElement.scrollWidth,
+     outside:[...document.querySelectorAll('#zaman *:not(option)')].filter(n=>n.getBoundingClientRect().right>innerWidth+1).slice(0,5).map(n=>[n.id||n.className||n.tagName,n.getBoundingClientRect().right])
+    }));
+    assert(geometry.scroll<=geometry.viewport+1,JSON.stringify({filter,...geometry}));
+    assert.deepEqual(geometry.outside,[]);
    }
    assert.deepEqual(traffic,[]);
    assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&!location.search));
