@@ -458,7 +458,11 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await path.locator('nav a').first().focus();await tab.keyboard.press('Enter');
    const jump=tab.locator('.ig-chapter-nav a[href="#cumle-gorevi"]');
    await jump.waitFor({state:'visible',timeout:8000});
-   await jump.focus();await tab.keyboard.press('Enter');
+   await jump.focus();
+   await Promise.all([
+    tab.waitForURL(url=>url.hash==='#cumle-gorevi',{timeout:8000}),
+    tab.keyboard.press('Enter')
+   ]);
    const item=tab.locator('#cumle-gorevi');
    assert.equal(new URL(tab.url()).hash,'#cumle-gorevi');
    const choice=item.locator('.ig-option').first();
@@ -1088,10 +1092,10 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    for(const [v,...urls] of verses)assert.deepEqual(urls,['q:','tafsir:16:','tafsir:91:'].map(p=>refs.get(p+v)));
    const paths=await tab.locator('#emek .sf-go').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')));
    assert.equal(paths.length,8);assert(paths.every(p=>lessons.has(p)));
-   await press(tab.locator('[data-pair]').first().locator('summary').first());
-   await press(tab.locator('.em-answer summary').first());
+   await tab.locator('[data-pair]').first().locator('summary').first().press('Enter');
+   await tab.locator('.em-answer summary').first().press('Enter');
    for(const [s,n] of [['is',3],['mal',3],['bilgi',2],['all',8]]){
-    await press(tab.locator('[data-em="'+s+'"]'));
+    await tab.locator('[data-em="'+s+'"]').press('Enter');
     assert.equal(await tab.locator('#emek [data-pair]:visible').count(),n);
     assert.equal(await tab.locator('#em-tools [aria-pressed=true]').count(),1);
     assert((await tab.locator('#em-hits').textContent()).startsWith(n+' soru'));
