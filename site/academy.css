@@ -172,7 +172,7 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 .ig-study>div{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap}
 .ig-study strong{font:600 1.41rem/1.2 Georgia,serif}
 .ig-study a{display:flex;min-height:44px;align-items:center;color:#fff;text-underline-offset:.2em}
-.ig-study nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding:0;margin:.7rem 0 0}
+.ig-study nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;padding:0;margin:.7rem 0 0}
 .ig-study nav a{display:block;padding:.8rem 0 .4rem;line-height:1.4;border-top:1px solid #83a097;text-decoration:none}
 .ig-study nav b{display:block;color:#fff}
 .ig-study nav span{display:block;color:#eed9a2;font-size:.92rem;margin-top:.27rem}

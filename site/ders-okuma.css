@@ -243,3 +243,22 @@ footer{margin-block:1.7rem 4rem}
 #sofra .sf-go{display:inline-flex;align-items:center;min-height:44px;font-weight:bold}
 #sofra a:focus-visible,#sofra button:focus-visible,#sofra summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media(forced-colors:active){#sf-tools button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:-4px}}
+
+#emek{margin:2rem auto 1rem;border-top:2px solid var(--green);scroll-margin-top:5rem;overflow-wrap:anywhere}
+#emek .sf-tag{color:var(--gold);font-size:.9rem;font-weight:700;margin:1.1rem 0 .15rem}
+#delil #emek h2{margin:.35rem 0 .9rem}
+#em-tools [role=group]{display:flex;flex-wrap:wrap;gap:.45rem}
+#em-tools button{display:inline-block;cursor:pointer;min-height:46px;padding:.48rem .8rem;max-width:100%;font:inherit;line-height:1.25;border-radius:1.6rem;color:var(--green);background:var(--paper);border:1px solid var(--green);overflow-wrap:anywhere}
+#em-tools [aria-pressed=true]{color:var(--paper);background:var(--green);font-weight:bold}
+#em-hits{font-size:.94rem;margin:.6rem 0;color:var(--mute)}
+#emek summary{min-height:46px;padding:.55rem 0;cursor:pointer;color:var(--green)}
+#emek summary span{display:inline-block;color:var(--gold);font-size:.92rem;font-weight:680;margin-right:.35rem}
+#emek .sf-go{display:inline-flex;align-items:center;min-height:44px;font-weight:bold}
+#emek a:focus-visible,#emek button:focus-visible,#emek summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(forced-colors:active){#em-tools button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:-4px}}
+#emek .em-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem;margin:.6rem 0}
+#emek .em-grid>div{display:flex;flex-direction:column;padding:.85rem;border:1px solid var(--rule);border-radius:.8rem;background:var(--paper);min-width:0}
+#emek .em-grid .src{margin-top:auto}
+#emek .src a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:normal}
+#emek .em-answer{border-inline-start:3px solid var(--gold);background:var(--paper)}
+#emek [hidden]{display:none!important}

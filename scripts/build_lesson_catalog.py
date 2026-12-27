@@ -34,6 +34,29 @@ def inventory():
     return data['topics']
 
 
+STUDY = {
+    "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation": "study:self",
+    "https://cor.inquirygroup.org/blog/lateral-reading-current-events/": "study:crit",
+    "https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid": "study:lang",
+    "https://learnenglish.britishcouncil.org/english-levels/improve-your-english-level/five-tips-busy-learners-listening-speaking": "study:lang2",
+    "https://www.uil.unesco.org/en/unesco-institute/mandate/lifelong-learning": "study:life",
+    "https://www.open.edu/openlearn/mod/oucontent/view.php?id=8553&section=1.1": "study:choice",
+    "https://www.learningscientists.org/blog/2016/6/23-1": "study:recall",
+    "https://learningcenter.unc.edu/tips-and-tools/using-planners/": "study:time",
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ejsp.674": "study:habit2",
+    "https://cancercontrol.cancer.gov/sites/default/files/2020-06/goal_intent_attain.pdf#page=1": "study:goals",
+    "https://www.ilo.org/resource/ilos-2016-general-principles-and-operational-guidelines-fair-recruitment": "study:wages2",
+    "https://www.investor.gov/introduction-investing/investing-basics/what-risk": "study:risk",
+    "https://www.investor.gov/introduction-investing/getting-started/understanding-fees": "study:fees",
+    "https://www.investor.gov/protect-your-investments/fraud/protect-your-money": "study:fund",
+    "https://www.sc.com.my/development/icm/shariah-compliant-securities": "study:sharia",
+    "https://iifa-aifi.org/en/33163.html": "study:coins",
+    "https://www.sc.com.my/api/documentms/download.ashx?id=19e924bb-3d3f-405f-9fc2-0008f02fdd2a#page=4": "study:coins2",
+    "https://iifa-aifi.org/en/54164.html": "study:debt",
+    "https://iifa-aifi.org/en/32844.html": "study:profit",
+    "https://iifa-aifi.org/en/32332.html": "study:mur"
+}
+
 DOCUMENTS = {
     "https://iifa-aifi.org/en/33421.html": "record:iifa",
     "https://iifa-aifi.org/en/56077.html": "record:iifa2",
@@ -179,7 +202,7 @@ def build(records=None):
         for url, label in re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', body):
             url, label = unescape(url), visible(label)
             parts = urlsplit(url)
-            kind = 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
+            kind = 'Araştırma ve ekonomi' if url in STUDY else 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
             key = url
             if parts.netloc == 'quran.com' and '/tafsirs/' in parts.path:
                 kind = 'Tefsir'
@@ -195,6 +218,8 @@ def build(records=None):
                 key = diyanet_tafsir_key(parts)
                 if key in index and sources[index[key]]['url'] != url:
                     raise ValueError('Multiple URL forms for ' + key)
+            elif kind == 'Araştırma ve ekonomi':
+                key = STUDY[url]
             elif kind == 'Kurul ve belge':
                 key = DOCUMENTS[url]
             elif kind == 'Eğitim ve sağlık':
@@ -274,17 +299,17 @@ def build(records=None):
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
                 assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
                 assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32):
                 for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
                     assert marker in article, (key, marker)
             add(key, title, heading, url, article)
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32):
                 assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 337
+    assert len(lessons) >= 359
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8),(31,10),(32,12)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
@@ -304,7 +329,7 @@ def build(records=None):
         assert all('q:'+passage in keys for _, edition, passage in tafsirs), lesson['id']
         if lesson['id'].startswith(('IG-21-T','IG-22-T')):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
-        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T','IG-30-T')) and any(x.startswith('q:') for x in keys):
+        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T','IG-30-T','IG-31-T','IG-32-T')) and any(x.startswith('q:') for x in keys):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
         if lesson['id'].startswith(('IG-22-T','IG-23-T')):
             assert any(key.startswith('hadith:') for key in keys), lesson['id']
@@ -326,6 +351,14 @@ def build(records=None):
             assert {'q:5:3','hadith:muslim:1955a','record:iifa','record:iifa2'} <= keys
         if lesson['id']=='IG-30-T008':
             assert {'record:muis','record:validate'} <= keys
+        if lesson['id'].startswith(('IG-31-T','IG-32-T')):
+            for key in (k[2:] for k in keys if k.startswith('q:')):
+                assert {'tafsir:16:'+key, 'tafsir:91:'+key} <= keys, lesson['id']
+        if lesson['id']=='IG-32-T012':
+            assert {'study:coins','study:coins2','q:17:36'} <= keys
+        if lesson['id']=='IG-32-T010':
+            assert {'q:2:280','q:2:282','hadith:bukhari:2400'} <= keys
+    assert set(STUDY.values()) <= set(index)
     assert set(DOCUMENTS.values()) <= set(index)
     assert set(LEARNING.values()) <= set(index)
     assert set(GUIDES.values()) <= set(index)

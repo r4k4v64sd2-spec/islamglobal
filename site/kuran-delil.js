@@ -31,3 +31,18 @@
  for(const b of controls)b.addEventListener('click',()=>choose(b));
  tools.hidden=false;
 })();
+
+(()=>{
+ 'use strict';
+ const nav=document.getElementById('em-tools');
+ const controls=Array.from(nav.querySelectorAll('[data-em]'));
+ const rows=Array.from(document.querySelectorAll('#emek [data-pair]'));
+ function apply(button){
+  for(const b of controls)b.setAttribute('aria-pressed',String(b===button));
+  const key=button.dataset.em;
+  for(const card of rows)card.hidden=key!=='all'&&card.dataset.pair!==key;
+  document.getElementById('em-hits').textContent=rows.filter(r=>!r.hidden).length+' soru · '+button.textContent;
+ }
+ for(const b of controls)b.addEventListener('click',()=>apply(b));
+ nav.hidden=false;
+})();

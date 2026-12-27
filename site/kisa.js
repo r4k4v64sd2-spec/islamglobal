@@ -9,7 +9,8 @@
  jump.addEventListener('change',()=>{i=Number(jump.value);show(true)});
  el('').addEventListener('keydown',event=>{
   if(event.defaultPrevented||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey||!event.target.matches('summary,button'))return;
-  const move={ArrowLeft:i-1,ArrowRight:i+1,Home:0,End:rows.length-1}[event.key];
+  const group=jump.selectedIndex;
+  const move={PageUp:starts[Math.max(0,group-1)],PageDown:starts[Math.min(starts.length-1,group+1)],ArrowLeft:i-1,ArrowRight:i+1,Home:0,End:rows.length-1}[event.key];
   if(!Number.isInteger(move))return;
   event.preventDefault();i=(move+rows.length)%rows.length;show(true);
  });

@@ -27,6 +27,88 @@
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const study=new Map([
+  [
+    "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation",
+    "study:self"
+  ],
+  [
+    "https://cor.inquirygroup.org/blog/lateral-reading-current-events/",
+    "study:crit"
+  ],
+  [
+    "https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid",
+    "study:lang"
+  ],
+  [
+    "https://learnenglish.britishcouncil.org/english-levels/improve-your-english-level/five-tips-busy-learners-listening-speaking",
+    "study:lang2"
+  ],
+  [
+    "https://www.uil.unesco.org/en/unesco-institute/mandate/lifelong-learning",
+    "study:life"
+  ],
+  [
+    "https://www.open.edu/openlearn/mod/oucontent/view.php?id=8553&section=1.1",
+    "study:choice"
+  ],
+  [
+    "https://www.learningscientists.org/blog/2016/6/23-1",
+    "study:recall"
+  ],
+  [
+    "https://learningcenter.unc.edu/tips-and-tools/using-planners/",
+    "study:time"
+  ],
+  [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ejsp.674",
+    "study:habit2"
+  ],
+  [
+    "https://cancercontrol.cancer.gov/sites/default/files/2020-06/goal_intent_attain.pdf#page=1",
+    "study:goals"
+  ],
+  [
+    "https://www.ilo.org/resource/ilos-2016-general-principles-and-operational-guidelines-fair-recruitment",
+    "study:wages2"
+  ],
+  [
+    "https://www.investor.gov/introduction-investing/investing-basics/what-risk",
+    "study:risk"
+  ],
+  [
+    "https://www.investor.gov/introduction-investing/getting-started/understanding-fees",
+    "study:fees"
+  ],
+  [
+    "https://www.investor.gov/protect-your-investments/fraud/protect-your-money",
+    "study:fund"
+  ],
+  [
+    "https://www.sc.com.my/development/icm/shariah-compliant-securities",
+    "study:sharia"
+  ],
+  [
+    "https://iifa-aifi.org/en/33163.html",
+    "study:coins"
+  ],
+  [
+    "https://www.sc.com.my/api/documentms/download.ashx?id=19e924bb-3d3f-405f-9fc2-0008f02fdd2a#page=4",
+    "study:coins2"
+  ],
+  [
+    "https://iifa-aifi.org/en/54164.html",
+    "study:debt"
+  ],
+  [
+    "https://iifa-aifi.org/en/32844.html",
+    "study:profit"
+  ],
+  [
+    "https://iifa-aifi.org/en/32332.html",
+    "study:mur"
+  ]
+]);
     const records=new Map([
   [
     "https://iifa-aifi.org/en/33421.html",
@@ -292,7 +374,8 @@
       const guide=r.kind==='Resmî rehber'&&guides.has(r.url)&&guides.get(r.url)===r.id;
       const edu=r.kind==='Eğitim ve sağlık'&&learning.has(r.url)&&learning.get(r.url)===r.id;
       const doc=r.kind==='Kurul ve belge'&&records.get(r.url)===r.id&&records.has(r.url);
-      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc)||!r.label||!r.kind)throw Error();
+      const research=r.kind==='Araştırma ve ekonomi'&&study.has(r.url)&&study.get(r.url)===r.id;
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);
