@@ -7,6 +7,12 @@ const locales=JSON.parse(fs.readFileSync('site/locales/navigation.json','utf8'))
 const report=[];
 async function check(name,fn){try{const detail=await fn();report.push({name,status:'PASS',detail:detail??null})}catch(e){report.push({name,status:'FAIL',detail:String(e).slice(0,1800)})}}
 const routes=['/','/akademi','/kuran','/dinle','/marifetullah','/365-okuma'];
+// A keyboard event can resolve before a same-document navigation is observable.
+async function expectFragment(tab,fragment){
+ await tab.waitForURL(url=>url.hash===fragment,{timeout:8000,waitUntil:'domcontentloaded'});
+ assert.equal(new URL(tab.url()).hash,fragment);
+ await tab.locator(fragment).waitFor({state:'attached',timeout:8000});
+}
 async function go(page,path){const r=await page.goto(base+path,{waitUntil:'domcontentloaded'});assert(r?.ok(),path+' HTTP '+r?.status())}
 for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chromium,1280,800,false],['chromium-small',chromium,320,740,true],['webkit-mobile',webkit,390,844,true]]){
  const browser=await browserType.launch({headless:true});
@@ -168,18 +174,18 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await go(tab,'/');
    await tab.locator('.lesson-start a').first().click();
    await tab.locator('#sehadet .explain').waitFor({state:'visible'});
-   assert.equal(new URL(tab.url()).hash,'#sehadet');
+   await expectFragment(tab,'#sehadet');
    assert.equal(await tab.locator('.ig-lesson .answer').count(),11);
    const q=tab.locator('#sehadet .answer');
    assert.equal(await q.locator('p').isVisible(),false);
    await q.locator('summary').focus();await tab.keyboard.press('Enter');
    assert(await q.locator('p').isVisible());await fits();
    await tab.locator('#sehadet .lesson-next').click();
-   assert.equal(new URL(tab.url()).hash,'#namaz');
+   await expectFragment(tab,'#namaz');
    await go(tab,'/');
    await tab.locator('.lesson-start a').last().click();
    await tab.locator('#a5 .explain').waitFor({state:'visible'});
-   assert.equal(new URL(tab.url()).hash,'#a5');
+   await expectFragment(tab,'#a5');
    assert.equal(await tab.locator('.area .ig-lesson').count(),44);
    assert.equal(await tab.locator('.area ol li').count(),418);
    await fits();
@@ -210,18 +216,18 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await links.first().focus();await tab.keyboard.press('Enter');
    const lesson=tab.locator('#abdest');
    await lesson.locator('ol').waitFor({state:'visible'});
-   assert.equal(new URL(tab.url()).hash,'#abdest');
+   await expectFragment(tab,'#abdest');
    assert.equal(await lesson.locator('ol li').count(),5);
    await lesson.locator('summary').focus();await tab.keyboard.press('Enter');
    assert(await lesson.locator('details p').isVisible());
    await lesson.locator('nav a').last().click();
-   assert.equal(new URL(tab.url()).hash,'#gusul');
+   await expectFragment(tab,'#gusul');
    assert.equal(await tab.locator('article').count(),14);
    await tab.evaluate(()=>document.querySelectorAll('details').forEach(el=>el.open=true));
    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    await tab.locator('footer a').click();
    await tab.locator('#a14 .sublesson').first().waitFor({state:'visible'});
-   assert.equal(new URL(tab.url()).hash,'#a14');
+   await expectFragment(tab,'#a14');
    return {width,lessons:14,keyboard:true,theme:'dark',backToTopic:true};
   }finally{await ctx.close()}
  });
@@ -243,7 +249,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    const answer=tab.locator('#rukye details');
    await answer.locator('summary').focus();await tab.keyboard.press('Enter');
    assert(await answer.locator('p').isVisible());
-   assert.equal(new URL(tab.url()).hash,'#rukye');
+   await expectFragment(tab,'#rukye');
    assert(await tab.locator('#kuran-dualari [dir=rtl][lang=ar]').isVisible());
    const pages=[...new Set(detailed.map(l=>l.url.split('#')[0]))].filter(u=>u.endsWith('-dersleri.html'));
    let count=0;
@@ -321,7 +327,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('#iki-rekat').waitFor({state:'visible'});
    assert.equal(await tab.locator('#iki-rekat li').count(),9);
    await tab.locator('#iki-rekat a[href="#ikinci-rekat"]').click();
-   assert.equal(new URL(tab.url()).hash,'#ikinci-rekat');
+   await expectFragment(tab,'#ikinci-rekat');
    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    return {width,js:false,steps:9};
   }finally{await ctx.close()}
@@ -459,12 +465,9 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    const jump=tab.locator('.ig-chapter-nav a[href="#cumle-gorevi"]');
    await jump.waitFor({state:'visible',timeout:8000});
    await jump.focus();
-   await Promise.all([
-    tab.waitForURL(url=>url.hash==='#cumle-gorevi',{timeout:8000}),
-    tab.keyboard.press('Enter')
-   ]);
+   await tab.keyboard.press('Enter');
    const item=tab.locator('#cumle-gorevi');
-   assert.equal(new URL(tab.url()).hash,'#cumle-gorevi');
+   await expectFragment(tab,'#cumle-gorevi');
    const choice=item.locator('.ig-option').first();
    await choice.locator('summary').focus();await tab.keyboard.press('Enter');
    assert.match(await choice.locator('p').innerText(),/Doğru/);
@@ -517,7 +520,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await group.locator('summary').click();
    await group.locator('a[href$="#caferi"]').click();
    await tab.locator('#caferi .ig-case').waitFor({state:'visible',timeout:8000});
-   assert.equal(new URL(tab.url()).hash,'#caferi');
+   await expectFragment(tab,'#caferi');
    return {width,glossary:26,requestCountWhileTyping:0,commentary:3};
   }finally{await ctx.close()}
  });
@@ -559,7 +562,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await nav.last().focus();await tab.keyboard.press('Enter');
    const jump=tab.locator('.ig-chapter-nav a[href="#say"]');
    await jump.focus();await tab.keyboard.press('Enter');
-   assert.equal(new URL(tab.url()).hash,'#say');
+   await expectFragment(tab,'#say');
    const answer=tab.locator('#say .ig-option').last();
    await answer.locator('summary').focus();await tab.keyboard.press('Enter');
    assert.match(await answer.locator('p').innerText(),/Doğru/);
@@ -605,7 +608,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    const jump=tab.locator('.ig-history a[href="/peygamberler-dersleri.html"]');
    await jump.focus();await tab.keyboard.press('Enter');
    await tab.locator('.ig-chapter-nav a[href="#kissa-kaynagi"]').focus();await tab.keyboard.press('Enter');
-   assert.equal(new URL(tab.url()).hash,'#kissa-kaynagi');
+   await expectFragment(tab,'#kissa-kaynagi');
    await tab.locator('#kissa-kaynagi .next').click();
    await tab.locator('#ilk-vahiy h2').waitFor({state:'visible'});
    await tab.locator('header a[href="/akademi#a22"]').click();
@@ -617,7 +620,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert(await match.isVisible());assert.deepEqual(requests,[]);
    await match.focus();await tab.keyboard.press('Enter');
    await tab.locator('#hudeybiye .ig-trace').waitFor({state:'visible'});
-   assert.equal(new URL(tab.url()).hash,'#hudeybiye');
+   await expectFragment(tab,'#hudeybiye');
    return {width,keyboard:true,filterRequests:0};
   }finally{await ctx.close()}
  });
@@ -1065,7 +1068,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('.ig-study a[href="/saglik-dersleri.html"]').press('Enter');
    await tab.locator('#ilk-yardim').waitFor({state:'attached',timeout:8000});
    await tab.locator('.ig-tip a[href="#ilk-yardim"]').press('Enter');
-   assert.equal(new URL(tab.url()).hash,'#ilk-yardim');
+   await expectFragment(tab,'#ilk-yardim');
    await go(tab,'/akademi');
    await tab.locator('#only-lessons').check();
    const queries=[];
@@ -1684,7 +1687,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.equal(await page.locator('#search').inputValue(),'inheritance');
    await page.locator('#ig-clear-search').press('Enter');
    assert.equal(new URL(page.url()).search,'?keep=1');
-   assert.equal(new URL(page.url()).hash,'#a33');
+   await expectFragment(page,'#a33');
    assert.equal(await page.evaluate(()=>document.activeElement.id),'search');
    await page.reload({waitUntil:'domcontentloaded'});
    assert.equal(await page.locator('#search').inputValue(),'');
