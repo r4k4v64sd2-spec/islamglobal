@@ -46,3 +46,32 @@
  for(const b of controls)b.addEventListener('click',()=>apply(b));
  nav.hidden=false;
 })();
+
+(()=>{
+ 'use strict';
+ const nav=document.getElementById('hk-tools');
+ const controls=Array.from(nav.querySelectorAll('[data-hk]'));
+ const rows=Array.from(document.querySelectorAll('#hak [data-lawpair]'));
+ function apply(button){
+  for(const b of controls)b.setAttribute('aria-pressed',String(b===button));
+  const key=button.dataset.hk;
+  for(const card of rows)card.hidden=key!=='all'&&card.dataset.lawpair!==key;
+  document.getElementById('hk-hits').textContent=rows.filter(r=>!r.hidden).length+' soru · '+button.textContent;
+ }
+ for(const b of controls)b.addEventListener('click',()=>apply(b));
+ nav.hidden=false;
+ const net=document.getElementById('net-step');
+ function compare(){
+  const n=Number(net.value);
+  if(![120,240,480].includes(n))return;
+  const first=n/8,rest=(n-first)/3,second=n/4,each=(n-second)/2;
+  if(first+3*rest!==n||second+2*each!==n)return;
+  const put=(id,t)=>{document.getElementById(id).textContent=t;};
+  put('net-size',n+' birim');
+  put('fiqh-out','Eş '+first+' · Oğul '+2*rest+' · Kız '+rest);
+  put('legal-out','Eş '+second+' · Oğul '+each+' · Kız '+each);
+ }
+ net.addEventListener('change',compare);
+ compare();
+ document.getElementById('net-tools').hidden=false;
+})();

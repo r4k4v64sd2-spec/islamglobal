@@ -34,6 +34,16 @@ def inventory():
     return data['topics']
 
 
+LAW = {
+    "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6098.pdf": "law:tbk",
+    "https://mevzuat.gov.tr/mevzuatmetin/1.5.4721.htm": "law:tmk",
+    "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6325.pdf": "law:arabul",
+    "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2709.pdf": "law:anayasa",
+    "https://aile.gov.tr/media/12073/engellilerin_haklarina_iliskin_sozlesme.pdf#page=6": "law:eris",
+    "https://www.w3.org/TR/WCAG22/": "law:klavye",
+    "https://india.un.org/sites/default/files/2023-11/UDHR%202017%20text%20English_print%20%281%29.pdf#page=11": "law:bildirge"
+}
+
 STUDY = {
     "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation": "study:self",
     "https://cor.inquirygroup.org/blog/lateral-reading-current-events/": "study:crit",
@@ -202,7 +212,7 @@ def build(records=None):
         for url, label in re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', body):
             url, label = unescape(url), visible(label)
             parts = urlsplit(url)
-            kind = 'Araştırma ve ekonomi' if url in STUDY else 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
+            kind = 'Hukuk ve haklar' if url in LAW else 'Araştırma ve ekonomi' if url in STUDY else 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
             key = url
             if parts.netloc == 'quran.com' and '/tafsirs/' in parts.path:
                 kind = 'Tefsir'
@@ -218,6 +228,8 @@ def build(records=None):
                 key = diyanet_tafsir_key(parts)
                 if key in index and sources[index[key]]['url'] != url:
                     raise ValueError('Multiple URL forms for ' + key)
+            elif kind == 'Hukuk ve haklar':
+                key = LAW[url]
             elif kind == 'Araştırma ve ekonomi':
                 key = STUDY[url]
             elif kind == 'Kurul ve belge':
@@ -299,17 +311,17 @@ def build(records=None):
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
                 assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
                 assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34):
                 for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
                     assert marker in article, (key, marker)
             add(key, title, heading, url, article)
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34):
                 assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 359
+    assert len(lessons) >= 380
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8),(31,10),(32,12)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8),(31,10),(32,12),(33,11),(34,10)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
@@ -329,7 +341,7 @@ def build(records=None):
         assert all('q:'+passage in keys for _, edition, passage in tafsirs), lesson['id']
         if lesson['id'].startswith(('IG-21-T','IG-22-T')):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
-        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T','IG-30-T','IG-31-T','IG-32-T')) and any(x.startswith('q:') for x in keys):
+        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T','IG-30-T','IG-31-T','IG-32-T','IG-33-T','IG-34-T')) and any(x.startswith('q:') for x in keys):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
         if lesson['id'].startswith(('IG-22-T','IG-23-T')):
             assert any(key.startswith('hadith:') for key in keys), lesson['id']
@@ -351,13 +363,18 @@ def build(records=None):
             assert {'q:5:3','hadith:muslim:1955a','record:iifa','record:iifa2'} <= keys
         if lesson['id']=='IG-30-T008':
             assert {'record:muis','record:validate'} <= keys
-        if lesson['id'].startswith(('IG-31-T','IG-32-T')):
+        if lesson['id'].startswith(('IG-31-T','IG-32-T','IG-33-T','IG-34-T')):
             for key in (k[2:] for k in keys if k.startswith('q:')):
                 assert {'tafsir:16:'+key, 'tafsir:91:'+key} <= keys, lesson['id']
         if lesson['id']=='IG-32-T012':
             assert {'study:coins','study:coins2','q:17:36'} <= keys
         if lesson['id']=='IG-32-T010':
             assert {'q:2:280','q:2:282','hadith:bukhari:2400'} <= keys
+        if lesson['id']=='IG-33-T006':
+            assert {'q:4:7','q:4:11','q:4:12'} <= keys
+        if lesson['id']=='IG-33-T011':
+            assert {'law:tmk','q:4:11','q:4:12'} <= keys
+    assert set(LAW.values()) <= set(index)
     assert set(STUDY.values()) <= set(index)
     assert set(DOCUMENTS.values()) <= set(index)
     assert set(LEARNING.values()) <= set(index)

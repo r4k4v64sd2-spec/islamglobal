@@ -27,6 +27,36 @@
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const laws=new Map([
+  [
+    "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6098.pdf",
+    "law:tbk"
+  ],
+  [
+    "https://mevzuat.gov.tr/mevzuatmetin/1.5.4721.htm",
+    "law:tmk"
+  ],
+  [
+    "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6325.pdf",
+    "law:arabul"
+  ],
+  [
+    "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2709.pdf",
+    "law:anayasa"
+  ],
+  [
+    "https://aile.gov.tr/media/12073/engellilerin_haklarina_iliskin_sozlesme.pdf#page=6",
+    "law:eris"
+  ],
+  [
+    "https://www.w3.org/TR/WCAG22/",
+    "law:klavye"
+  ],
+  [
+    "https://india.un.org/sites/default/files/2023-11/UDHR%202017%20text%20English_print%20%281%29.pdf#page=11",
+    "law:bildirge"
+  ]
+]);
     const study=new Map([
   [
     "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation",
@@ -375,7 +405,8 @@
       const edu=r.kind==='Eğitim ve sağlık'&&learning.has(r.url)&&learning.get(r.url)===r.id;
       const doc=r.kind==='Kurul ve belge'&&records.get(r.url)===r.id&&records.has(r.url);
       const research=r.kind==='Araştırma ve ekonomi'&&study.has(r.url)&&study.get(r.url)===r.id;
-      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research)||!r.label||!r.kind)throw Error();
+      const law=r.kind==='Hukuk ve haklar'&&laws.has(r.url)&&laws.get(r.url)===r.id;
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);

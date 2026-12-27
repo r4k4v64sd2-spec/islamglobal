@@ -219,6 +219,8 @@ def verify(db, book, directory):
     assert db.execute("SELECT count(*) FROM sources WHERE kind='Kurul ve belge'").fetchone()==(4,)
     assert db.execute("SELECT count(*) FROM archive WHERE path IN ('egitim-dersleri.html','ekonomi-dersleri.html')").fetchone()==(2,)
     assert db.execute("SELECT count(*) FROM sources WHERE kind='Araştırma ve ekonomi'").fetchone()==(20,)
+    assert db.execute("SELECT count(*) FROM archive WHERE path IN ('muamelat-dersleri.html','toplum-dersleri.html')").fetchone()==(2,)
+    assert db.execute("SELECT count(*) FROM sources WHERE kind='Hukuk ve haklar'").fetchone()==(7,)
     for suffix in ('0:1/tafsirs/16','18:22/tafsirs/999','18:22/tafsirs/91?x=1','18:22/tafsirs/16#x','18:22/tafsirs/091'):
         try:
             tafsir_key(urlsplit('https://quran.com/'+suffix))

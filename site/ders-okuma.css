@@ -262,3 +262,27 @@ footer{margin-block:1.7rem 4rem}
 #emek .src a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:normal}
 #emek .em-answer{border-inline-start:3px solid var(--gold);background:var(--paper)}
 #emek [hidden]{display:none!important}
+
+:is(#hak,#pay){margin:2rem auto 1rem;border-top:2px solid var(--green);scroll-margin-top:5rem;overflow-wrap:anywhere}
+:is(#hak,#pay) .sf-tag{color:var(--gold);font-size:.9rem;font-weight:700;margin:1.1rem 0 .15rem}
+#delil :is(#hak,#pay) h2{margin:.35rem 0 .9rem}
+#hk-tools [role=group]{display:flex;flex-wrap:wrap;gap:.45rem}
+#hk-tools button{display:inline-block;cursor:pointer;min-height:46px;padding:.48rem .8rem;max-width:100%;font:inherit;line-height:1.25;border-radius:1.6rem;color:var(--green);background:var(--paper);border:1px solid var(--green);overflow-wrap:anywhere}
+#hk-tools [aria-pressed=true]{color:var(--paper);background:var(--green);font-weight:bold}
+#hk-hits{font-size:.94rem;margin:.6rem 0;color:var(--mute)}
+:is(#hak,#pay) summary{min-height:46px;padding:.55rem 0;cursor:pointer;color:var(--green)}
+:is(#hak,#pay) summary span{display:inline-block;color:var(--gold);font-size:.92rem;font-weight:680;margin-right:.35rem}
+:is(#hak,#pay) .sf-go{display:inline-flex;align-items:center;min-height:44px;font-weight:bold}
+:is(#hak,#pay) a:focus-visible,:is(#hak,#pay) button:focus-visible,:is(#hak,#pay) summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(forced-colors:active){#hk-tools button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:-4px}}
+:is(#hak,#pay) .hk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem;margin:.6rem 0}
+:is(#hak,#pay) .hk-grid>div{display:flex;flex-direction:column;padding:.85rem;border:1px solid var(--rule);border-radius:.8rem;background:var(--paper);min-width:0}
+:is(#hak,#pay) .hk-grid .src{margin-top:auto}
+:is(#hak,#pay) .src a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:normal}
+:is(#hak,#pay) .hk-answer{border-inline-start:3px solid var(--gold);background:var(--paper)}
+:is(#hak,#pay) [hidden]{display:none!important}
+
+#pay select{color:var(--green);background:var(--paper);min-height:44px;border-radius:.6rem;padding:.4rem;font:inherit;border:1px solid currentColor;max-width:100%}
+#pay select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#pay a{display:inline-flex;margin-top:auto;min-height:44px;align-items:center}
+#pay #fiqh-out,#pay #legal-out{font-size:1.1em;font-weight:bold;color:var(--green);font-variant-numeric:tabular-nums}
