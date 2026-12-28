@@ -119,3 +119,42 @@
  input.addEventListener('input',show);input.addEventListener('change',show);show();
  document.getElementById('sky-controls').hidden=false;
 })();
+(()=>{
+ 'use strict';
+ const nav=document.getElementById('pusula-tools');
+ const controls=Array.from(nav.querySelectorAll('[data-pusula]'));
+ const rows=Array.from(document.querySelectorAll('#pusula [data-tracepair]'));
+ function apply(button){
+  for(const b of controls)b.setAttribute('aria-pressed',String(b===button));
+  const key=button.dataset.pusula;
+  for(const card of rows)card.hidden=key!=='all'&&card.dataset.tracepair!==key;
+  document.getElementById('pusula-hits').textContent=rows.filter(r=>!r.hidden).length+' soru · '+button.textContent;
+ }
+ for(const b of controls)b.addEventListener('click',()=>apply(b));
+ nav.hidden=false;
+})();
+
+(()=>{
+ 'use strict';
+ const root=document.getElementById('iz-sur');
+ if(!root)return;
+ const choices=[...root.querySelectorAll('button[data-roots]')];
+ const answer=root.querySelector('#trail-feedback'),initial=answer.textContent;
+ const hints={
+  '1':'C kaydında öğrenci kendi sayımını yapıyor. Onu ayrıca düşün.',
+  '2':'Doğru. A ve B aynı bülteni kullandı. C ayrı bir gözleme dayanıyor. Sayılar farklıysa tarihleri ve ölçütleri karşılaştır.',
+  '3':'Üç yazı var. A ile B kartlarını açıp bülten numaralarını karşılaştır.'
+ };
+ function choose(value){
+  for(const b of choices)b.setAttribute('aria-pressed',String(b.dataset.roots===value));
+  answer.textContent=hints[value]||initial;
+  answer.dataset.solved=String(value==='2');
+ }
+ for(const b of choices)b.addEventListener('click',()=>choose(b.dataset.roots));
+ choose('');
+ root.querySelector('#trail-reset').addEventListener('click',()=>{
+  root.querySelectorAll('details').forEach(d=>d.open=false);choose('');
+  root.querySelector('summary').focus();
+ });
+ root.querySelector('#trail-interactive').hidden=false;
+})();

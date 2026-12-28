@@ -893,7 +893,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     choices+=await tab.locator('.ig-option p:visible').count();
     total+=n;await ctx.setOffline(false);
    }
-   assert.equal(choices,20);await go(tab,'/kisa.html');assert.equal(await tab.locator('.mini-card:visible').count(),119);
+   assert.equal(choices,20);await go(tab,'/kisa.html');assert.equal(await tab.locator('.mini-card:visible').count(),136);
    await go(tab,'/kuran-delil.html');assert.equal(await tab.locator('[data-seq]:visible').count(),29);
    assert.deepEqual(outside,[]);
    return {width,total,choices,offsite:0,scriptless:true};
@@ -954,7 +954,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,refs:sourceList.length,privateQueries:3,requests:0};
   }finally{await ctx.close()}
  });
- for(const [file,number,size] of [['saglik',29,11],['beslenme',30,8],['egitim',31,10],['ekonomi',32,12],['muamelat',33,11],['toplum',34,10],['davet',35,10],['doga',36,10],['evren',37,8],['bilim',38,10]]){
+ for(const [file,number,size] of [['saglik',29,11],['beslenme',30,8],['egitim',31,10],['ekonomi',32,12],['muamelat',33,11],['toplum',34,10],['davet',35,10],['doga',36,10],['evren',37,8],['bilim',38,10],['teknoloji',39,8],['felsefe',40,9]]){
   await check(engine+' '+file+' casework, references and offline answers',async()=>{
    const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:mobile?'dark':'light'});
    try{
@@ -1025,10 +1025,10 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await sel.waitFor({state:'visible',timeout:8000});
    await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
    const expectCard=async n=>{assert.equal(await tab.locator('.mini-card:visible').count(),1);assert.equal(await tab.locator('.mini-card').nth(n).isVisible(),true);assert.equal(await tab.evaluate(()=>document.activeElement.tagName),'SUMMARY')};
-   for(const n of [19,30,38,48,60,71,81,91,101,109,9,0]){
+   for(const n of [19,30,38,48,60,71,81,91,101,109,119,127,9,0]){
     await sel.selectOption(String(n));await expectCard(n);
    }
-   for(const [key,index] of [['End',118],['ArrowRight',0],['ArrowLeft',118],['Home',0]]){
+   for(const [key,index] of [['End',135],['ArrowRight',0],['ArrowLeft',135],['Home',0]]){
     await tab.keyboard.press(key);await expectCard(index);
    }
    await sel.selectOption('19');
@@ -1041,7 +1041,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     const fit=await tab.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,control:document.querySelector('#mini-jump').getBoundingClientRect().height}));
     assert(fit.control>=44&&fit.scroll<=fit.viewport+1,JSON.stringify(fit));
    }
-   assert.deepEqual(traffic,[]);return {width,keys:4,groups:12,text:'150%',requests:0};
+   assert.deepEqual(traffic,[]);return {width,keys:4,groups:14,text:'150%',requests:0};
   }finally{await ctx.close()}
  });
  await check(engine+' certification document allowlist and private search',async()=>{
@@ -1289,6 +1289,81 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+ await check(engine+' digital paired reading and local scope filters',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/kuran-delil.html#pusula');
+   await tab.locator('#pusula-tools').waitFor({state:'visible',timeout:8000});
+   tab.on('request',r=>traffic.push(r.url()));await ctx.setOffline(true);
+   const catalog=JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8'));
+   const refs=new Map(catalog.sources.map(r=>[r.id,r.url]));
+   const lessons=new Set(catalog.lessons.map(r=>r.url));
+   const verses=await tab.locator('#pusula [data-verse]').evaluateAll(ns=>ns.map(n=>[n.dataset.verse,...Array.from(n.querySelectorAll('a[rel~=noreferrer]'),a=>a.getAttribute('href'))]));
+   assert.equal(new Set(verses.map(row=>row[0])).size,16);
+   for(const [v,...urls] of verses)assert.deepEqual(urls,['q:','tafsir:16:','tafsir:91:'].map(p=>refs.get(p+v)));
+   const paths=await tab.locator('#pusula .sf-go').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')));
+   assert.equal(paths.length,8);assert(paths.every(p=>lessons.has(p)));
+   await tab.locator('[data-tracepair]').first().locator('summary').first().press('Enter');
+   await tab.locator('.pusula-answer summary').first().press('Enter');
+   for(const [s,n] of [['hak',3],['bilgi',2],['haber',3],['all',8]]){
+    await tab.locator('[data-pusula="'+s+'"]').press('Enter');
+    assert.equal(await tab.locator('#pusula [data-tracepair]:visible').count(),n);
+    assert.equal(await tab.locator('#pusula-tools [aria-pressed=true]').count(),1);
+    assert((await tab.locator('#pusula-hits').textContent()).startsWith(n+' soru'));
+   }
+   assert(await tab.locator('.pusula-answer p').first().isVisible());
+   await tab.evaluate(()=>document.querySelectorAll('#pusula details').forEach(d=>d.open=true));
+   assert.equal(await tab.locator('#pusula .src a:visible').count(),48);
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   assert.deepEqual(traffic,[]);return {width,pairs:8,verses:16,tafsirs:32,requests:0};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' digital source lookup',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/bilgi-bankasi.html');
+   await tab.locator('#kind option').nth(1).waitFor({state:'attached',timeout:8000});
+   await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
+   const list=JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).sources.filter(x=>x.kind==='Dijital dünya ve felsefe');
+   assert.equal(list.length,17);
+   await tab.locator('#view').selectOption('sources');
+   await tab.locator('#kind').selectOption({label:'Dijital dünya ve felsefe'});
+   while(await tab.locator('#more').isVisible())await tab.locator('#more').click();
+   const urls=async()=>tab.locator('#matches h2 a').evaluateAll(ns=>ns.map(a=>a.getAttribute('href')));
+   assert.deepEqual(await urls(),list.map(x=>x.url));
+   for(const key of ['digital:ai','digital:testimony','digital:lateral','digital:ethai']){
+    await tab.locator('#lookup').fill(key);
+    assert.deepEqual(await urls(),[list.find(x=>x.id===key).url]);
+   }
+   assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&!location.search));
+   assert.deepEqual(traffic,[]);return {width,refs:17,queries:4,requests:0};
+  }finally{await ctx.close()}
+ });
+
+
+ await check(engine+' independent sources keyboard workshop',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:mobile?'dark':'light'});
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/kuran-delil.html#iz-sur');
+   await tab.locator('#trail-interactive').waitFor({state:'visible',timeout:6000});
+   await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
+   for(const id of ['a','b','c'])await tab.locator('#trail-'+id+' summary').press('Enter');
+   assert.equal(await tab.locator('.trail-cards p:visible').count(),3);
+   for(const n of [1,3,2]){
+    await tab.locator('[data-roots="'+n+'"]').press('Enter');
+    assert.equal(await tab.locator('#trail-feedback').getAttribute('data-solved'),String(n===2));
+    assert.equal(await tab.locator('#iz-sur [aria-pressed=true]').count(),1);
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   }
+   await tab.locator('#trail-reset').press('Enter');
+   assert(await tab.evaluate(()=>document.activeElement===document.querySelector('#trail-a summary')&&!document.querySelector('#iz-sur details[open]')&&!localStorage.length&&!sessionStorage.length));
+   assert.deepEqual(traffic,[]);
+   return {width,choices:3,requests:0,reset:true};
+  }finally{await ctx.close()}
+ });
  await check(engine+' starlight distance accessible lab',async()=>{
   const ctx=await browser.newContext({...contextOptions,colorScheme:mobile?'dark':'light'});
   try{
@@ -1360,12 +1435,12 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    }
    const cases=[response(),response({...valid,transactionHash:'0x00'}),response({...valid,to:'0x00'}),response({...valid,status:'0x0'}),response(valid,'0x1','0x2a'),null,response(valid,'0x5'),response(null),response({...valid,blockHash:null}),response().map(r=>({...r,id:1})),{error:{code:-32000,message:'private error'}},response().slice(1)];
    const expectRequest=['eth_chainId','eth_getTransactionReceipt','eth_blockNumber'].map((method,i)=>({jsonrpc:'2.0',method,params:i===1?[hash]:[],id:i+1}));
-   await tab.route('https://ethereum-rpc.publicnode.com/**',async route=>{
+   await tab.route(/^https:\/\/(?:ethereum-rpc\.publicnode\.com|eth\.drpc\.org)\//,async route=>{
     const req=route.request();
     const headers={'access-control-allow-origin':'*','access-control-allow-methods':'POST,OPTIONS','access-control-allow-headers':'content-type','content-type':'application/json'};
     if(req.method()==='OPTIONS')return route.fulfill({status:204,headers,body:''});
     calls.push([req.method(),req.url(),req.headers().referer||'',req.postData()]);
-    const data=cases[calls.length-1];
+    const data=calls.length===cases.length+1?cases[0]:cases[calls.length-1];
     if(!data)return route.abort();
     return route.fulfill({status:200,headers,body:JSON.stringify(data)});
    });
@@ -1389,7 +1464,15 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert.equal(await tab.locator('#result').getAttribute('data-state'),j===0?'local':'bad');
    }
    assert.equal(calls.length,cases.length);
-   return {width,simulated:true,rejected:cases.length-1,noAutomaticRequest:true,localChecks:3};
+   await tab.locator('#ig-provider').selectOption('second');
+   assert.equal(calls.length,cases.length);
+   assert((await tab.locator('#result').textContent()).includes('henüz'));
+   await tab.locator('#chain').press('Enter');
+   await tab.waitForFunction(()=>document.querySelector('#result').dataset.state==='ok',{},{timeout:6000});
+   assert((await tab.locator('#result').textContent()).startsWith('dRPC'));
+   assert.equal(calls.length,cases.length+1);
+   assert.deepEqual(calls.at(-1),['POST','https://eth.drpc.org/','',JSON.stringify(expectRequest)]);
+   return {width,providers:2,simulated:true,rejected:cases.length-1,noAutomaticRequest:true,localChecks:3};
   }finally{await ctx.close()}
  });
  await check(engine+' net estate exercise in both frameworks without external requests',async()=>{
@@ -1423,13 +1506,13 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await ctx.setOffline(true);
    await tab.evaluate(()=>document.documentElement.style.fontSize='150%');
    await select.selectOption('30');
-   for(const [key,n] of [['PageDown',38],['PageDown',48],['PageUp',38],['PageDown',48],['PageDown',60],['PageDown',71],['PageDown',81],['PageDown',91],['PageDown',101],['PageDown',109],['End',118]]){
+   for(const [key,n] of [['PageDown',38],['PageDown',48],['PageUp',38],['PageDown',48],['PageDown',60],['PageDown',71],['PageDown',81],['PageDown',91],['PageDown',101],['PageDown',109],['PageDown',119],['PageDown',127],['End',135]]){
     await tab.keyboard.press(key);
     const card=tab.locator('.mini-card').nth(n);
     assert(await card.isVisible());await tab.keyboard.press('Enter');assert(await card.locator('p').isVisible());
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    }
-   assert.equal(await select.inputValue(),'109');return {chapters:12,text:'150%',width:184};
+   assert.equal(await select.inputValue(),'127');return {chapters:14,text:'150%',width:184};
   }finally{await ctx.close()}
  });
  await check(engine+' compact review cards at watch sizes and round layout',async()=>{
@@ -1440,8 +1523,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await go(tab,'/kisa.html');
    await tab.locator('#mini-tools').waitFor({state:'visible',timeout:8000});
    await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
-   const links=new Set(JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).lessons.filter(x=>/^IG-(?:2[789]|3[012345678])-T/.test(x.id)).map(x=>x.url));
-   assert.equal(links.size,119);
+   const links=new Set(JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).lessons.filter(x=>/^IG-(?:2[789]|3[0-9]|40)-T/.test(x.id)).map(x=>x.url));
+   assert.equal(links.size,136);
    assert.deepEqual(new Set(await tab.locator('.mini-card a').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')))),links);
    const sizes=[[156,184],[184,224],[192,192],[240,240]];
    const checkFit=async()=>{const result=await tab.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,targets:[...document.querySelectorAll('#mini button,#mini summary,#mini a')].map(n=>n.getBoundingClientRect()).filter(r=>r.height).every(r=>r.height>=44&&r.width>=44)}));assert(result.targets&&result.scroll<=result.viewport+1,JSON.stringify(result))};
@@ -1450,18 +1533,18 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     await tab.locator('#mini-circle').setChecked(w===h);
     await checkFit();
    }
-   for(let i=0;i<119;i++){
+   for(let i=0;i<136;i++){
     assert.equal(await tab.locator('.mini-card:visible').count(),1);
-    assert((await tab.locator('#mini-index').textContent()).startsWith((i+1)+' / 119'));
+    assert((await tab.locator('#mini-index').textContent()).startsWith((i+1)+' / 136'));
     const summary=tab.locator('.mini-card:visible summary');
     await press(summary);assert(await tab.locator('.mini-card:visible p').isVisible());
     await checkFit();await press(tab.locator('#mini-next'));
     assert(await tab.evaluate(()=>document.activeElement.tagName==='SUMMARY'));
    }
-   assert((await tab.locator('#mini-index').textContent()).startsWith('1 / 119'));
-   await press(tab.locator('#mini-back'));assert((await tab.locator('#mini-index').textContent()).startsWith('119 / 119'));
+   assert((await tab.locator('#mini-index').textContent()).startsWith('1 / 136'));
+   await press(tab.locator('#mini-back'));assert((await tab.locator('#mini-index').textContent()).startsWith('136 / 136'));
    assert.deepEqual(traffic,[]);assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&!location.search));
-   return {width,cards:119,sizes,round:true,requests:0};
+   return {width,cards:136,sizes,round:true,requests:0};
   }finally{await ctx.close()}
  });
  await check(engine+' use all language and legal reasoning lessons with scripts disabled',async()=>{
@@ -1489,7 +1572,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
  if(engine==='chromium-desktop'){
-  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer','sahabe','alimler','tarih','aile','genclik','psikoloji','saglik','beslenme','egitim','ekonomi','muamelat','toplum','davet','doga','evren','bilim']){
+  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer','sahabe','alimler','tarih','aile','genclik','psikoloji','saglik','beslenme','egitim','ekonomi','muamelat','toplum','davet','doga','evren','bilim','teknoloji','felsefe']){
    await check('axe WCAG A/AA '+chapter+'-dersleri',async()=>{
     const ctx=await browser.newContext(contextOptions);
     try{
@@ -2097,9 +2180,10 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   const publicContext=await browser.newContext(contextOptions);
   try{
    const publicTab=await publicContext.newPage();
-   publicTab.on('response',r=>{if(r.url().startsWith('https://ethereum-rpc.publicnode.com/'))console.log('IG_PUBLIC_HTTP '+r.status())});
-   publicTab.on('requestfailed',r=>{if(r.url().startsWith('https://ethereum-rpc.publicnode.com/'))console.log('IG_PUBLIC_HTTP '+r.failure()?.errorText)});
+   publicTab.on('response',r=>{if(r.url().startsWith('https://eth.drpc.org/'))console.log('IG_PUBLIC_HTTP '+r.status())});
+   publicTab.on('requestfailed',r=>{if(r.url().startsWith('https://eth.drpc.org/'))console.log('IG_PUBLIC_HTTP '+r.failure()?.errorText)});
    await go(publicTab,'/yayin-kontrol.html');await publicTab.waitForFunction(()=>typeof document.querySelector('#chain').onclick==='function');
+   await publicTab.locator('#ig-provider').selectOption('second');
    await publicTab.locator('#chain').click({timeout:4000});
    await publicTab.waitForFunction(()=>!document.getElementById('chain').disabled,{},{timeout:11000});
    console.log('IG_PUBLIC_ARCHIVE_OBSERVATION '+JSON.stringify({status:await publicTab.locator('#result').getAttribute('data-state'),message:await publicTab.locator('#result').textContent()}));

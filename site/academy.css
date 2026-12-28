@@ -198,8 +198,8 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 .v4-content .v4-card{border-radius:1.15rem;box-shadow:0 .7rem 1.75rem -1.35rem #042d2b90}
 @media(forced-colors:active){.ig-study nav a{border:1px solid LinkText}}
 
-.ig-study nav a[href$="evren-dersleri.html"],.ig-study nav a[href$="bilim-dersleri.html"]{background:linear-gradient(136deg,#fdf8e8,#efdab4);color:#193731;border-color:#f3d191;box-shadow:0 1rem 1.6rem -1.3rem #101d1990}
-.ig-study nav a:is([href$="evren-dersleri.html"],[href$="bilim-dersleri.html"]):is(:hover,:focus-visible){background:#fff9e7;outline:3px solid #d89f53;outline-offset:3px}
-.ig-study nav a:is([href$="evren-dersleri.html"],[href$="bilim-dersleri.html"]) :is(span,b),.ig-study nav a:is([href$="evren-dersleri.html"],[href$="bilim-dersleri.html"]):after,.ig-study nav a:is([href$="evren-dersleri.html"],[href$="bilim-dersleri.html"]):before{color:#133b32}
-.ig-study nav a:is([href$="evren-dersleri.html"],[href$="bilim-dersleri.html"]) b{font:600 1.14rem/1.3 Georgia,serif}
-@media(min-width:760px){.ig-study nav{grid-template-columns:repeat(4,minmax(0,1fr))}.ig-study nav a:is([href$="evren-dersleri.html"],[href$="bilim-dersleri.html"]){grid-column:span 2;padding:1.4rem}.ig-study nav a:is([href$="evren-dersleri.html"],[href$="bilim-dersleri.html"]) b{font-size:1.55rem}}
+.ig-study nav a[href$="teknoloji-dersleri.html"],.ig-study nav a[href$="felsefe-dersleri.html"]{background:linear-gradient(136deg,#fdf8e8,#efdab4);color:#193731;border-color:#f3d191;box-shadow:0 1rem 1.6rem -1.3rem #101d1990}
+.ig-study nav a:is([href$="teknoloji-dersleri.html"],[href$="felsefe-dersleri.html"]):is(:hover,:focus-visible){background:#fff9e7;outline:3px solid #d89f53;outline-offset:3px}
+.ig-study nav a:is([href$="teknoloji-dersleri.html"],[href$="felsefe-dersleri.html"]) :is(span,b),.ig-study nav a:is([href$="teknoloji-dersleri.html"],[href$="felsefe-dersleri.html"]):after,.ig-study nav a:is([href$="teknoloji-dersleri.html"],[href$="felsefe-dersleri.html"]):before{color:#133b32}
+.ig-study nav a:is([href$="teknoloji-dersleri.html"],[href$="felsefe-dersleri.html"]) b{font:600 1.14rem/1.3 Georgia,serif}
+@media(min-width:760px){.ig-study nav{grid-template-columns:repeat(4,minmax(0,1fr))}.ig-study nav a:is([href$="teknoloji-dersleri.html"],[href$="felsefe-dersleri.html"]){grid-column:span 2;padding:1.4rem}.ig-study nav a:is([href$="teknoloji-dersleri.html"],[href$="felsefe-dersleri.html"]) b{font-size:1.55rem}}

@@ -34,6 +34,26 @@ def inventory():
     return data['topics']
 
 
+DIGITAL = {
+    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=10": "digital:ai",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works": "digital:net",
+    "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf#page=1": "digital:sec",
+    "https://csrc.nist.gov/pubs/ir/8202/final": "digital:chain",
+    "https://www.ftc.gov/news-events/news/press-releases/2021/10/ftc-ramp-enforcement-against-illegal-dark-patterns-trick-or-trap-consumers-subscriptions": "digital:sale",
+    "https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder": "digital:game",
+    "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en": "digital:priv",
+    "https://www.unesco.org/ethics-ai/en/recommendation": "digital:ethai",
+    "https://plato.stanford.edu/entries/epistemology/": "digital:know",
+    "https://plato.stanford.edu/entries/ethics-virtue/": "digital:eth",
+    "https://plato.stanford.edu/archives/spr2024/entries/logic-ontology/index.html": "digital:being",
+    "https://plato.stanford.edu/archives/spr2024/entries/fallacies/": "digital:fall",
+    "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/": "digital:isl",
+    "https://plato.stanford.edu/entries/testimony-episprob/": "digital:testimony",
+    "https://www.unesco.org/sites/default/files/f._jfnd_handbook_module_2.pdf#page=1": "digital:news",
+    "https://encyclopedia.ushmm.org/content/en/article/nazi-propaganda-and-censorship": "digital:prop",
+    "https://cor.inquirygroup.org/curriculum/lessons/intro-to-lateral-reading/": "digital:lateral"
+}
+
 SCIENCE = {
     "https://science.nasa.gov/universe/overview/": "science:nas1",
     "https://science.nasa.gov/universe/stars/": "science:nas2",
@@ -249,7 +269,7 @@ def build(records=None):
         for url, label in re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', body):
             url, label = unescape(url), visible(label)
             parts = urlsplit(url)
-            kind = 'Bilim ve yöntem' if url in SCIENCE else 'Dinler ve doğa' if url in FIELDS else 'Hukuk ve haklar' if url in LAW else 'Araştırma ve ekonomi' if url in STUDY else 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
+            kind = 'Dijital dünya ve felsefe' if url in DIGITAL else 'Bilim ve yöntem' if url in SCIENCE else 'Dinler ve doğa' if url in FIELDS else 'Hukuk ve haklar' if url in LAW else 'Araştırma ve ekonomi' if url in STUDY else 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
             key = url
             if parts.netloc == 'quran.com' and '/tafsirs/' in parts.path:
                 kind = 'Tefsir'
@@ -265,6 +285,8 @@ def build(records=None):
                 key = diyanet_tafsir_key(parts)
                 if key in index and sources[index[key]]['url'] != url:
                     raise ValueError('Multiple URL forms for ' + key)
+            elif kind == 'Dijital dünya ve felsefe':
+                key = DIGITAL[url]
             elif kind == 'Bilim ve yöntem':
                 key = SCIENCE[url]
             elif kind == 'Dinler ve doğa':
@@ -352,17 +374,17 @@ def build(records=None):
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
                 assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
                 assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40):
                 for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
                     assert marker in article, (key, marker)
             add(key, title, heading, url, article)
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40):
                 assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 418
+    assert len(lessons) >= 435
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8),(31,10),(32,12),(33,11),(34,10),(35,10),(36,10),(37,8),(38,10)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8),(31,10),(32,12),(33,11),(34,10),(35,10),(36,10),(37,8),(38,10),(39,8),(40,9)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
@@ -382,7 +404,7 @@ def build(records=None):
         assert all('q:'+passage in keys for _, edition, passage in tafsirs), lesson['id']
         if lesson['id'].startswith(('IG-21-T','IG-22-T')):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
-        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T','IG-30-T','IG-31-T','IG-32-T','IG-33-T','IG-34-T','IG-35-T','IG-36-T','IG-37-T','IG-38-T')) and any(x.startswith('q:') for x in keys):
+        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T','IG-30-T','IG-31-T','IG-32-T','IG-33-T','IG-34-T','IG-35-T','IG-36-T','IG-37-T','IG-38-T','IG-39-T','IG-40-T')) and any(x.startswith('q:') for x in keys):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
         if lesson['id'].startswith(('IG-22-T','IG-23-T')):
             assert any(key.startswith('hadith:') for key in keys), lesson['id']
@@ -404,7 +426,7 @@ def build(records=None):
             assert {'q:5:3','hadith:muslim:1955a','record:iifa','record:iifa2'} <= keys
         if lesson['id']=='IG-30-T008':
             assert {'record:muis','record:validate'} <= keys
-        if lesson['id'].startswith(('IG-31-T','IG-32-T','IG-33-T','IG-34-T','IG-35-T','IG-36-T','IG-37-T','IG-38-T')):
+        if lesson['id'].startswith(('IG-31-T','IG-32-T','IG-33-T','IG-34-T','IG-35-T','IG-36-T','IG-37-T','IG-38-T','IG-39-T','IG-40-T')):
             for key in (k[2:] for k in keys if k.startswith('q:')):
                 assert {'tafsir:16:'+key, 'tafsir:91:'+key} <= keys, lesson['id']
         if lesson['id']=='IG-32-T012':
@@ -425,6 +447,11 @@ def build(records=None):
             assert any(k.startswith('science:') for k in keys) and any(k.startswith('q:') for k in keys)
         if lesson['id']=='IG-37-T001':assert {'q:3:190','q:3:191','science:nas1'} <= keys
         if lesson['id']=='IG-38-T008':assert {'q:12:67','q:12:68','science:stats'} <= keys
+        if lesson['id'].startswith(('IG-39-T','IG-40-T')):
+            assert any(k.startswith('digital:') for k in keys) and any(k.startswith('q:') for k in keys)
+        if lesson['id']=='IG-39-T001':assert {'q:17:36','q:49:6','digital:ai'} <= keys
+        if lesson['id']=='IG-40-T009':assert {'q:27:27','q:49:6','digital:lateral'} <= keys
+    assert set(DIGITAL.values()) <= set(index)
     assert set(SCIENCE.values()) <= set(index)
     assert set(FIELDS.values()) <= set(index)
     assert set(LAW.values()) <= set(index)

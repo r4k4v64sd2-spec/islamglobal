@@ -27,6 +27,76 @@
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const digital=new Map([
+  [
+    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=10",
+    "digital:ai"
+  ],
+  [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
+    "digital:net"
+  ],
+  [
+    "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf#page=1",
+    "digital:sec"
+  ],
+  [
+    "https://csrc.nist.gov/pubs/ir/8202/final",
+    "digital:chain"
+  ],
+  [
+    "https://www.ftc.gov/news-events/news/press-releases/2021/10/ftc-ramp-enforcement-against-illegal-dark-patterns-trick-or-trap-consumers-subscriptions",
+    "digital:sale"
+  ],
+  [
+    "https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder",
+    "digital:game"
+  ],
+  [
+    "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+    "digital:priv"
+  ],
+  [
+    "https://www.unesco.org/ethics-ai/en/recommendation",
+    "digital:ethai"
+  ],
+  [
+    "https://plato.stanford.edu/entries/epistemology/",
+    "digital:know"
+  ],
+  [
+    "https://plato.stanford.edu/entries/ethics-virtue/",
+    "digital:eth"
+  ],
+  [
+    "https://plato.stanford.edu/archives/spr2024/entries/logic-ontology/index.html",
+    "digital:being"
+  ],
+  [
+    "https://plato.stanford.edu/archives/spr2024/entries/fallacies/",
+    "digital:fall"
+  ],
+  [
+    "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/",
+    "digital:isl"
+  ],
+  [
+    "https://plato.stanford.edu/entries/testimony-episprob/",
+    "digital:testimony"
+  ],
+  [
+    "https://www.unesco.org/sites/default/files/f._jfnd_handbook_module_2.pdf#page=1",
+    "digital:news"
+  ],
+  [
+    "https://encyclopedia.ushmm.org/content/en/article/nazi-propaganda-and-censorship",
+    "digital:prop"
+  ],
+  [
+    "https://cor.inquirygroup.org/curriculum/lessons/intro-to-lateral-reading/",
+    "digital:lateral"
+  ]
+]);
     const science=new Map([
   [
     "https://science.nasa.gov/universe/overview/",
@@ -536,7 +606,8 @@
       const law=r.kind==='Hukuk ve haklar'&&laws.has(r.url)&&laws.get(r.url)===r.id;
       const field=r.kind==='Dinler ve doğa'&&fields.has(r.url)&&fields.get(r.url)===r.id;
       const scientific=r.kind==='Bilim ve yöntem'&&science.has(r.url)&&science.get(r.url)===r.id;
-      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law&&!field&&!scientific)||!r.label||!r.kind)throw Error();
+      const isDigital=r.kind==='Dijital dünya ve felsefe'&&digital.has(r.url)&&digital.get(r.url)===r.id;
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law&&!field&&!scientific&&!isDigital)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);

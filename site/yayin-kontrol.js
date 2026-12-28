@@ -46,7 +46,7 @@
   }catch{if(n===version)say('verdict','Dosya okunamadı. Yeniden seç.','bad')}
  };
  reset();
- const button=$('chain');
+ const button=$('chain'),provider=$('ig-provider');
  const tx='0x7748759095c3b41819492f7797788b5d8d66fd89f936e6e3d9ee4d831d09a50f';
  const address='0x4d1529cdc58640405048061e42ea87bb42045121';
  // Request only three fixed, read-only mainnet methods. No file information enters the body.
@@ -68,7 +68,7 @@
   const height=Number(receipt.blockNumber),confirmations=Number(tip)-height+1;
   return confirmations>=12?{height,confirmations}:null;
  }
- function showRecord(rows,local){
+ function showRecord(rows,local,service){
   const v=review(rows);
   if(!v){
    const fields=Array.isArray(rows)?rows:[rows];
@@ -78,7 +78,7 @@
    else if(rows.some(row=>row?.id===2&&row.result===null))reason='İşlem makbuzu bulunamadı. Bu kayıtla doğrulama yapılamaz.';
    return say('result',reason,'bad');
   }
-  say('result',(local?'Seçilen yanıt örnek işlemle eşleşti. Dosyanın kaynağını ayrıca doğrula.':'PublicNode yanıtı örnek işlemle eşleşti.')+' Blok '+v.height+' · '+v.confirmations+' onay. Bu işlem ISLAMGLOBAL’a ait değildir.',local?'local':'ok');
+  say('result',(local?'Seçilen yanıt örnek işlemle eşleşti. Dosyanın kaynağını ayrıca doğrula.':service+' yanıtı örnek işlemle eşleşti.')+' Blok '+v.height+' · '+v.confirmations+' onay. Bu işlem ISLAMGLOBAL’a ait değildir.',local?'local':'ok');
  }
  const input=$('receipt-file');
  let run=0;
@@ -92,18 +92,25 @@
   }catch{if(run===k)say('result','Geçerli bir JSON yanıtı seç.','bad')}
  };
  $('receipt-code').textContent=body;
+ provider.onchange=()=>{
+  ++run;
+  say('result','Sağlayıcı değişti. Sorgu henüz gönderilmedi.');
+ };
  button.onclick=async()=>{
-  if(button.disabled)return;
+  if(button.disabled||!['primary','second'].includes(provider.value))return;
+  const second=provider.value==='second';
+  const endpoint=second?'https://eth.drpc.org/':'https://ethereum-rpc.publicnode.com/';
+  provider.disabled=true;
   const k=++run;
   button.disabled=true;input.disabled=true;input.value='';
   say('result','Örnek işlem okunuyor…');
   const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),9500);
   try{
-   const r=await fetch('https://ethereum-rpc.publicnode.com/',{method:'POST',headers:{'Content-Type':'application/json'},body,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-store',signal:ctrl.signal});
+   const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-store',signal:ctrl.signal});
    if(!r.ok||!r.headers.get('content-type')?.toLowerCase().includes('application/json'))throw Error();
-   const data=await r.json();if(run===k)showRecord(data,false);
+   const data=await r.json();if(run===k)showRecord(data,false,second?'dRPC':'PublicNode');
   }catch{
    if(k===run)say('result','Ağ yanıtı alınamadı. Etherscan bağlantısını açabilir veya kayıtlı yanıtı cihazında karşılaştırabilirsin.','bad');
-  }finally{clearTimeout(timer);button.disabled=false;input.disabled=false}
+  }finally{clearTimeout(timer);provider.disabled=false;button.disabled=false;input.disabled=false}
  };
 })();
