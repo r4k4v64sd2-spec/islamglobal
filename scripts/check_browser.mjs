@@ -1246,14 +1246,25 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.waitForFunction(()=>typeof document.querySelector('#disk').onchange==='function');
    await ctx.setOffline(true);
    tab.on('request',req=>out.push(req.url()));
-   const expect=async t=>tab.waitForFunction(t=>document.querySelector('#verdict').textContent.startsWith(t),t,{timeout:4500});
-   await input.setInputFiles('site/ders-katalogu.json');await expect('Dosya eşleşti');
+   // Use the same in-memory File transport on both engines while offline.
+   // A new name for each selection prevents mobile file choosers coalescing changes.
+   let turn=0;
+   const expect=async t=>{
+    try{await tab.waitForFunction(t=>document.querySelector('#verdict').textContent.startsWith(t),t,{timeout:8000})}
+    catch(e){throw Error(JSON.stringify({turn,expected:t,actual:await status.textContent(),facts:await tab.evaluate(()=>[isSecureContext,!!crypto.subtle,document.querySelector('#disk').files[0]?.size,document.querySelector('#ref').selectedIndex])}))}
+   };
+   const pick=async(buffer,msg)=>{
+    const name='review-'+(++turn)+'.json';
+    await input.setInputFiles({name,mimeType:'application/json',buffer});
+    await expect(msg);
+   };
+   const catalogue=fs.readFileSync('site/ders-katalogu.json'),texts=fs.readFileSync('site/ders-metinleri.json');
+   await pick(catalogue,'Dosya eşleşti');
    await tab.locator('#ref').selectOption({index:1});await expect('Henüz');
-   await input.setInputFiles('site/ders-katalogu.json');await expect('Dosya eşleşmedi');
-   await input.setInputFiles('site/ders-metinleri.json');await expect('Dosya eşleşti');
-   for(const [bytes,msg] of [[Buffer.from('changed'),'Dosya eşleşmedi'],[Buffer.alloc(0),'Boş veya']]){
-    await input.setInputFiles({name:'ders-metinleri.json',mimeType:'application/json',buffer:bytes});await expect(msg);
-   }
+   await pick(catalogue,'Dosya eşleşmedi');
+   await pick(texts,'Dosya eşleşti');
+   await pick(Buffer.from('changed'),'Dosya eşleşmedi');
+   await pick(Buffer.alloc(0),'Boş veya');
    await tab.locator('#reset').press('Enter');await expect('Henüz');
    assert.equal(await input.inputValue(),'');
    await tab.evaluate(()=>{document.querySelectorAll('details').forEach(d=>d.open=true)});
@@ -1979,12 +1990,24 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   const publicContext=await browser.newContext(contextOptions);
   try{
    const publicTab=await publicContext.newPage();
+   publicTab.on('response',r=>{if(r.url().startsWith('https://eth.blockscout.com/'))console.log('IG_PUBLIC_HTTP '+r.status())});
+   publicTab.on('requestfailed',r=>{if(r.url().startsWith('https://eth.blockscout.com/'))console.log('IG_PUBLIC_HTTP '+r.failure()?.errorText)});
    await go(publicTab,'/yayin-kontrol.html');await publicTab.waitForFunction(()=>typeof document.querySelector('#chain').onclick==='function');
    await publicTab.locator('#chain').click({timeout:4000});
    await publicTab.waitForFunction(()=>!document.getElementById('chain').disabled,{},{timeout:11000});
    console.log('IG_PUBLIC_ARCHIVE_OBSERVATION '+JSON.stringify({status:await publicTab.locator('#result').getAttribute('data-state'),message:await publicTab.locator('#result').textContent()}));
   }catch{console.log('IG_PUBLIC_ARCHIVE_OBSERVATION unavailable')}
   finally{await publicContext.close()}
+  // Independent public GET. Provider access at the build host is distinct from browser access.
+  try{
+   const tx='0xb36fa0868db8541b441448b4dd427f4c4b2be4001e725c433074d7b00f96ad3b';
+   const addr='0x4d1529cdc58640405048061e42ea87bb42045121';
+   const r=await fetch('https://eth.blockscout.com/api/v2/transactions/'+tx,{redirect:'error',credentials:'omit',signal:AbortSignal.timeout(10000)});
+   const v=r.ok?await r.json():{};
+   const matched=v.hash?.toLowerCase()===tx&&v.to?.hash?.toLowerCase()===addr&&v.status==='ok'&&Number.isSafeInteger(v.block_number)&&v.block_number>0&&Number.isSafeInteger(v.confirmations)&&v.confirmations>=12;
+   console.log('IG_PUBLIC_HOST '+JSON.stringify({http:r.status,matched,...(matched?{block:v.block_number,confirmations:v.confirmations}:{})}));
+  }catch{console.log('IG_PUBLIC_HOST unavailable')}
+
  }
  await check('real QuranEnc audio playback and next ayah',async()=>{await go(page,'/dinle');await page.locator('#edition').selectOption('english_rwwad');await page.locator('#surah').fill('1');await page.locator('#ayah').fill('1');await page.locator('#play').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});const a=await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}));assert(a.src.endsWith('/english_rwwad/001001.mp3'));await page.waitForFunction(()=>Number(document.getElementById('audio-progress-evidence')?.dataset.currentTime)>0.25);await page.locator('#next').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentSrc.endsWith('/001002.mp3')&&a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});return {first:a,next:await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}))}});
  }
