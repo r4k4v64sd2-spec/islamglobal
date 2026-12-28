@@ -1714,6 +1714,80 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.equal(await select.inputValue(),'164');return {chapters:18,text:'150%',width:184};
   }finally{await ctx.close()}
  });
+ await check(engine+' learning calendar separates starters, cycle and reading',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   const results=[];
+   for(const [path,selector,n,phrase] of [['/365-okuma','article.day',365,'gün gün'],['/marifetullah','article.card',30,'335'],['/daily-spiritual','[data-daily-index]',20,'20 başlıklı']]){
+    await go(tab,path);
+    const info=tab.locator('details.ig-program');
+    await info.locator('summary').focus();
+    await tab.keyboard.press('Enter');
+    await info.locator('p').waitFor({state:'visible',timeout:3500});
+    assert((await info.innerText()).includes(phrase));
+    assert.equal(await info.locator('nav a').count(),2);
+    assert.equal(await tab.locator(selector).count(),n);
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    results.push({path,entries:n});
+   }
+   return results;
+  }finally{await ctx.close()}
+ });
+ await check(engine+' twenty source distinctions by keyboard',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   for(const path of ['/ahiret-dersleri.html','/guncel-fikih-dersleri.html']){
+    await go(tab,path);
+    const boxes=tab.locator('article .ig-review');
+    assert.equal(await boxes.count(),10);
+    for(let i=0;i<10;i++){
+     const box=boxes.nth(i);
+     await box.locator('summary').press('Enter');
+     await box.locator('p').last().waitFor({state:'visible',timeout:3500});
+     assert.equal(await box.locator('p:visible').count(),3);
+     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    }
+   }
+   return {lessons:20,humanApproval:false};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' audio accessible controls, offline transition and last verse',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   let outbound=0;
+   await tab.route('https://d.quranenc.com/**',r=>{outbound++;return r.abort()});
+   await go(tab,'/dinle');
+   const play=tab.getByRole('button',{name:'Dinle',exact:true}),msg=tab.locator('#audio-msg');
+   await tab.waitForFunction(()=>document.getElementById('play').onclick!==null);
+   assert.equal(await play.getAttribute('aria-controls'),'audio');
+   assert.equal(await msg.getAttribute('role'),'status');
+   assert.equal(await msg.getAttribute('aria-live'),'polite');
+   assert.equal(await msg.getAttribute('aria-atomic'),'true');
+   await tab.locator('#ayah').fill('7');await tab.locator('#ayah').press('Tab');
+   const next=tab.getByRole('button',{name:'Sonraki sûre',exact:true});
+   await next.waitFor({state:'visible',timeout:3500});
+   await ctx.setOffline(true);
+   await tab.waitForFunction(()=>!navigator.onLine,undefined,{timeout:3500});
+   await play.press('Enter');
+   assert((await msg.innerText()).includes('Çevrimdışı'));
+   await next.press('Space');
+   assert.equal(await tab.locator('#surah').inputValue(),'2');
+   assert.equal(await tab.locator('#ayah').inputValue(),'1');
+   assert((await tab.locator('#audio').getAttribute('src')).endsWith('/002001.mp3'));
+   assert.equal(outbound,0);
+   await ctx.setOffline(false);
+   await tab.waitForFunction(()=>navigator.onLine,undefined,{timeout:3500});
+   assert(await tab.locator('#audio').evaluate(a=>a.paused));
+   await tab.locator('#surah').fill('114');await tab.locator('#surah').press('Tab');
+   await tab.locator('#ayah').fill('6');await tab.locator('#ayah').press('Tab');
+   assert(await tab.locator('#next').isDisabled());
+   assert.equal(outbound,0);
+   return {boundary:'1:7 → 2:1',outbound,autoResume:false,screenReader:'NOT RUN'};
+  }finally{await ctx.close()}
+ });
  await check(engine+' compact cards without JavaScript at 184 pixels',async()=>{
   const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,viewport:{width:184,height:224}});
   try{
@@ -2411,6 +2485,44 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   finally{await publicContext.close()}
 
  }
+ await check('QuranEnc real stream keyboard pause resume and second surah',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage();
+   await go(tab,'/dinle');
+   await tab.locator('#edition').selectOption('english_rwwad');
+   await tab.locator('#ayah').fill('7');await tab.locator('#ayah').press('Tab');
+   await tab.locator('#play').press('Enter');
+   await tab.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentTime>.25&&!a.paused&&a.currentSrc.endsWith('/001007.mp3')},undefined,{timeout:35000});
+   await tab.getByRole('button',{name:'Duraklat',exact:true}).press('Space',{timeout:4000});
+   const paused=await tab.locator('#audio').evaluate(a=>a.paused&&!a.ended?a.currentTime:0);
+   assert(paused>0);
+   await tab.getByRole('button',{name:'Devam et',exact:true}).press('Enter',{timeout:4000});
+   await tab.waitForFunction(p=>{const a=document.getElementById('audio');return !a.paused&&a.currentTime>p+.18},paused,{timeout:15000});
+   const resumed=await tab.locator('#audio').evaluate(a=>a.currentTime);
+   await tab.getByRole('button',{name:'Sonraki sûre',exact:true}).press('Enter',{timeout:4000});
+   await tab.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentTime>.2&&a.currentSrc.endsWith('/002001.mp3')},undefined,{timeout:35000});
+   return {translation:'english_rwwad',paused,resumed,next:await tab.locator('#audio').evaluate(a=>({time:a.currentTime,src:a.currentSrc})),humanListening:'NOT RUN'};
+  }finally{await ctx.close()}
+ });
+ await check('slow audio response, stalled feedback and edit cancellation',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  let release;
+  const hold=new Promise(r=>{release=r});
+  try{
+   const tab=await ctx.newPage();
+   await tab.route('https://d.quranenc.com/**',async r=>{await hold;await r.abort().catch(()=>{})});
+   await go(tab,'/dinle');
+   const request=tab.waitForRequest('https://d.quranenc.com/**',{timeout:6000});
+   await tab.locator('#play').press('Enter');await request;
+   await tab.waitForFunction(()=>document.getElementById('audio-msg').textContent.includes('yavaşsa'),undefined,{timeout:9500});
+   await tab.locator('#ayah').fill('8');release();
+   await tab.waitForFunction(()=>document.getElementById('audio').networkState===0,undefined,{timeout:4000});
+   assert.equal(await tab.locator('#audio').getAttribute('src'),null);
+   assert((await tab.locator('#audio-msg').innerText()).includes('Geçerli'));
+   return {response:'held by test route',cancelled:true,carrierNetwork:'NOT RUN'};
+  }finally{release();await ctx.close()}
+ });
  await check('real QuranEnc audio playback and next ayah',async()=>{await go(page,'/dinle');await page.locator('#edition').selectOption('english_rwwad');await page.locator('#surah').fill('1');await page.locator('#ayah').fill('1');await page.locator('#play').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});const a=await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}));assert(a.src.endsWith('/english_rwwad/001001.mp3'));await page.waitForFunction(()=>Number(document.getElementById('audio-progress-evidence')?.dataset.currentTime)>0.25);await page.locator('#next').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentSrc.endsWith('/001002.mp3')&&a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});return {first:a,next:await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}))}});
  }
  await context.close();await browser.close();

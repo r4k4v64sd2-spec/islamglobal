@@ -26,3 +26,9 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 .hero{background-image:var(--ig-spiral),linear-gradient(135deg,#103c2c,#16593e);background-color:var(--ig-forest);color:#fff}
 .card{box-shadow:var(--ig-shadow)}
 @media(forced-colors:active),print{.hero,.card{background-image:none;box-shadow:none}}
+
+.ig-program{margin:1rem 0;padding:.85rem 1rem;border:1px solid currentColor;border-radius:1rem;line-height:1.6;overflow-wrap:anywhere;color:inherit;background:transparent}
+.ig-program summary{font:inherit;font-weight:700;cursor:pointer;min-height:2.75rem;align-content:center}
+.ig-program nav{display:block;position:static;padding:0;color:inherit;background:none}
+.ig-program nav a{display:inline-block;max-width:100%;padding-block:.7rem;text-underline-offset:.24em;color:inherit;text-decoration:underline}
+.ig-program :focus-visible{outline:3px solid currentColor;outline-offset:3px}

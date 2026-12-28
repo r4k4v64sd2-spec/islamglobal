@@ -489,3 +489,9 @@ footer{margin-block:1.7rem 4rem}
 #dayanak small{font-size:.87rem;color:inherit}
 @media(max-width:35rem){#dayanak svg{display:none}#dayanak .dy-answers{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-color-scheme:dark){#dayanak{--dy-bg:#112c2a;--dy-ink:#f8f4e9;--dy-fill:#20423f;--dy-line:#6c8a80;--dy-accent:#ffda93}}
+
+.ig-reader article .ig-review{margin:1.15rem 0;padding:.45rem 1rem;border:1px solid currentColor;border-radius:1rem;overflow-wrap:anywhere;background:transparent;color:inherit}
+.ig-reader article .ig-review summary{padding:.7rem 0;font-weight:700;min-height:44px;cursor:pointer;color:inherit}
+.ig-reader article .ig-review summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.ig-reader article .ig-review p{line-height:1.7;font-size:1rem;color:inherit}
+.ig-reader article .ig-review p+p{padding-top:.9rem;border-top:1px dotted currentColor}
