@@ -1244,7 +1244,11 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await go(tab,'/yayin-kontrol.html');
    const input=tab.locator('#disk'),status=tab.locator('#verdict');
    await tab.waitForFunction(()=>typeof document.querySelector('#disk').onchange==='function');
-   await ctx.setOffline(true);
+   // WebKit's protocol offline toggle interferes with local blob reads.
+   // Deny every outbound request at routing level, including same-origin resources.
+   // Any attempted request still fails the empty traffic assertion below.
+   await ctx.route(/^https?:/i,route=>route.abort('internetdisconnected'));
+   if(browserType!==webkit)await ctx.setOffline(true);
    tab.on('request',req=>out.push(req.url()));
    // Use the same in-memory File transport on both engines while offline.
    // A new name for each selection prevents mobile file choosers coalescing changes.
@@ -1270,7 +1274,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.evaluate(()=>{document.querySelectorAll('details').forEach(d=>d.open=true)});
    assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&document.documentElement.scrollWidth<=innerWidth+1));
    assert.deepEqual(out,[]);
-   return {width,match:2,rejected:3,requests:0};
+   return {width,match:2,rejected:3,requests:0,network:browserType===webkit?'deny-all-http':'offline-and-deny-all-http'};
   }finally{await ctx.close()}
  });
  await check(engine+' public archive opt-in privacy and simulated provider responses',async()=>{

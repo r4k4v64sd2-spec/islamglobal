@@ -5,6 +5,18 @@
  let version=0;
  const say=(id,text,state='')=>{$(id).textContent=text;$(id).dataset.state=state};
  const hex=data=>Array.from(new Uint8Array(data),n=>n.toString(16).padStart(2,'0')).join('');
+ async function readBytes(file){
+  try{return await file.arrayBuffer()}
+  catch{
+   return new Promise((resolve,reject)=>{
+    const reader=new FileReader();
+    reader.onload=()=>resolve(reader.result);
+    reader.onerror=()=>reject(reader.error);
+    reader.onabort=()=>reject(new Error('cancelled'));
+    reader.readAsArrayBuffer(file);
+   });
+  }
+ }
  const records=Array.from($('ref').options);
  function reset(){
   ++version;
@@ -23,7 +35,10 @@
   const expected=$('ref').value;
   say('verdict','Özet hesaplanıyor…');
   try{
-   const found=hex(await crypto.subtle.digest('SHA-256',await f.arrayBuffer()));
+   const bytes=await readBytes(f);
+   if(n!==version)return;
+   if(bytes.byteLength!==f.size)throw Error('incomplete');
+   const found=hex(await crypto.subtle.digest('SHA-256',bytes));
    if(n!==version)return;
    $('actual').textContent=found;
    if(found===expected)say('verdict','Dosya eşleşti. Bu sürüm inceleme aşamasında.','ok');
