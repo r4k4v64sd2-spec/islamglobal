@@ -57,11 +57,18 @@
   if(!Array.isArray(rows)||rows.length!==3)return null;
   const m=new Map();
   for(const row of rows){
-   if(row?.jsonrpc!=='2.0'||![1,2,3].includes(row.id)||m.has(row.id)||row.error)return null;
+   if(row?.jsonrpc!=='2.0'||![1,2,3].includes(row.id)||m.has(row.id)||Object.hasOwn(row,'error')||!Object.hasOwn(row,'result'))return null;
    m.set(row.id,row.result);
   }
   const receipt=m.get(2),tip=m.get(3);
   const block=v=>typeof v==='string'&&/^0x[1-9a-f][0-9a-f]{0,11}$/i.test(v);
+  if(!receipt||typeof receipt!=='object'||Array.isArray(receipt))return null;
+  // The receipt can include optional fields. Reject inconsistent log anchors.
+  if(Object.hasOwn(receipt,'logs')&&(!Array.isArray(receipt.logs)||receipt.logs.some(log=>
+    !log||log.removed===true||typeof log.transactionHash!=='string'||log.transactionHash.toLowerCase()!==tx||
+    log.blockNumber!==receipt.blockNumber||typeof log.blockHash!=='string'||
+    typeof receipt.blockHash!=='string'||log.blockHash.toLowerCase()!==receipt.blockHash.toLowerCase()
+  )))return null;
   if(m.get(1)!=='0x1'||receipt?.status!=='0x1'||typeof receipt.transactionHash!=='string'||
    receipt.transactionHash.toLowerCase()!==tx||typeof receipt.to!=='string'||receipt.to.toLowerCase()!==address||
    !/^0x[0-9a-f]{64}$/i.test(receipt.blockHash)||!block(receipt.blockNumber)||!block(tip))return null;

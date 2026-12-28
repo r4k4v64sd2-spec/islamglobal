@@ -27,6 +27,44 @@
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const cases=new Map([
+  [
+    "https://iifa-aifi.org/en/1698.html",
+    "cases:organ"
+  ],
+  [
+    "https://iifa-aifi.org/en/1661.html",
+    "cases:ivf"
+  ],
+  [
+    "https://iifa-aifi.org/en/33637.html",
+    "cases:urgent"
+  ],
+  [
+    "https://iifa-aifi.org/en/1789.html",
+    "cases:work"
+  ],
+  [
+    "https://www.dar-alifta.org/en/fatwa/details/22363/acquiring-the-citizenship-of-a-non-muslim-country",
+    "cases:minority"
+  ],
+  [
+    "https://diykapi.diyanet.gov.tr/api/Files/ReadFile/0193c42d-d187-7b28-5d62-d6f9e37013e7#page=53",
+    "cases:online"
+  ],
+  [
+    "https://iifa-aifi.org/en/33403.html",
+    "cases:deposits"
+  ],
+  [
+    "https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/14a17049-71da-4417-a07b-961f75a0070e.PDF#page=26",
+    "cases:kvkk"
+  ],
+  [
+    "https://iifa-aifi.org/en/33591.html",
+    "cases:ifta"
+  ]
+]);
     const life=new Map([
   [
     "https://www.who.int/publications/i/item/9789240045989",
@@ -642,7 +680,8 @@
       const scientific=r.kind==='Bilim ve yöntem'&&science.has(r.url)&&science.get(r.url)===r.id;
       const isDigital=r.kind==='Dijital dünya ve felsefe'&&digital.has(r.url)&&digital.get(r.url)===r.id;
       const isLife=r.kind==='Yaşam ve bakım'&&life.has(r.url)&&life.get(r.url)===r.id;
-      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law&&!field&&!scientific&&!isDigital&&!isLife)||!r.label||!r.kind)throw Error();
+      const isCase=r.kind==='Güncel meseleler'&&cases.has(r.url)&&cases.get(r.url)===r.id;
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law&&!field&&!scientific&&!isDigital&&!isLife&&!isCase)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);
@@ -741,7 +780,8 @@
       const matchesExact=r=>{
         if(!exact)return true;
         if(kind.value==='Tefsir'&&exact.startsWith('q:')){
-          return r.kind==='Tefsir'&&r.id.split(':').slice(2).join(':')===exact.slice(2);
+          const grouped={'q:23:100':'tafsir:91:23:99','q:84:8':'tafsir:16:84:7','q:72:27':'tafsir:16:72:26'};
+          return r.kind==='Tefsir'&&(r.id===grouped[exact]||r.id.split(':').slice(2).join(':')===exact.slice(2));
         }
         return r.id===exact;
       };

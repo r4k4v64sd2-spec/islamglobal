@@ -204,3 +204,51 @@
  $('#yk-clear').addEventListener('click',()=>{open(0);$('#yk-all').open=false;topics[0].focus()});
  open(0);$('#yk-tools').hidden=false;
 })();
+
+(()=>{
+ 'use strict';
+ const nav=document.getElementById('deliller-tools');
+ const controls=Array.from(nav.querySelectorAll('[data-deliller]'));
+ const rows=Array.from(document.querySelectorAll('#deliller [data-currentpair]'));
+ function apply(button){
+  for(const b of controls)b.setAttribute('aria-pressed',String(b===button));
+  const key=button.dataset.deliller;
+  for(const card of rows)card.hidden=key!=='all'&&card.dataset.currentpair!==key;
+  document.getElementById('deliller-hits').textContent=rows.filter(r=>!r.hidden).length+' soru · '+button.textContent;
+ }
+ for(const b of controls)b.addEventListener('click',()=>apply(b));
+ nav.hidden=false;
+})();
+
+(()=>{
+ 'use strict';
+ const root=document.getElementById('dayanak');
+ if(!root)return;
+ const cases=[
+  ['“Bu hesabı on bin kişi paylaştı. Rivayetten kıyametin gününü bulmuşlar.”','İlk paylaşımı kaç kişi beğendi?','Asıl metinde tarih hangi ifadeye dayanıyor?',1,'Çok sayıda kişi aynı kaynağı aktarabilir. Paylaşım sayısı bu tarihi doğrulamaz.','Metni, açıklamayı ve sonradan yapılan hesabı ayırabilirsin. Kaynakta gün belirtilmiyorsa tarih ekleme.','/ahiret-dersleri.html#kiyamet-tarihi','IG-43-T010','Kıyamet tarihi'],
+  ['“İki sayfa için anlaştık. Yeni mesajda altı sayfa daha isteniyor.”','Ek işi, bedeli ve zamanı iki taraf da kabul etti mi?','Mesaj akşam mı geldi?',0,'Teklif ile kabulü ayırdın. İşi büyütmeden önce yeni kapsamı iki taraf da netleştirsin.','Zaman kaydı yararlı olabilir. Yine de diğer tarafın neyi kabul ettiğini göstermiyor.','/guncel-fikih-dersleri.html#calisma-hayati','IG-44-T004','Çalışma hayatı'],
+  ['“Amacımız yalnızca otuz sandalyenin kaçının boş olduğunu bilmek.”','Kimlik belgesini hangi biçimde saklayalım?','Kişileri tanımadan koltukları sayabilir miyiz?',1,'Önce kimlik belgesine ihtiyaç olup olmadığını sorgula. Belgeyi saklamanın kendisi risk doğurabilir.','İsimsiz bir sayaç yeterli olabilir. Yeni bir amaç eklenirse gerekliliği ayrıca değerlendir.','/guncel-fikih-dersleri.html#kisisel-veriler','IG-44-T009','Kişisel veriler']
+ ];
+ const find=id=>root.querySelector('#dy-'+id);
+ const tabs=Array.from(find('stops').querySelectorAll('button')),answers=Array.from(root.querySelectorAll('.dy-answers button'));
+ let current;
+ function choose(n){
+  current=cases[n];
+  tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)));
+  answers.forEach((b,i)=>{b.setAttribute('aria-pressed','false');b.textContent=current[1+i]});
+  find('case').textContent=current[0];
+  find('reason').textContent='İki soruyu da deneyip gerekçelerini karşılaştırabilirsin.';
+  find('reason').removeAttribute('data-fit');
+  find('go').href=root.hasAttribute('data-portable')?'#'+current[7]:current[6];
+  find('go').textContent=current[8]+' ↗';
+ }
+ tabs.forEach((b,i)=>b.addEventListener('click',()=>choose(i)));
+ answers.forEach((b,i)=>b.addEventListener('click',()=>{
+  answers.forEach((t,j)=>t.setAttribute('aria-pressed',String(i===j)));
+  find('reason').dataset.fit=String(current[3]===i);
+  find('reason').textContent=(current[3]===i?'Yerinde bir soru. ':'Tekrar düşün. ')+current[i+4];
+ }));
+ find('restart').addEventListener('click',()=>{choose(0);find('notes').open=false;tabs[0].focus()});
+ choose(0);
+ find('controls').hidden=false;
+})();

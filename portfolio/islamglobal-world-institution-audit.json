@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "scope": "ISO 3166-1 alpha-2 country/area baseline (249), plus XK separately as non-ISO operational code; geographic coverage is not a sovereignty position or proof an authority exists.",
   "scope_sources": [
     "https://www.iso.org/iso-3166-country-codes.html",
@@ -69,10 +69,10 @@
       "AQ",
       "AS",
       "BL",
-      "BT",
       "BV",
-      "DM",
-      "TO"
+      "FO",
+      "GD",
+      "KN"
     ]
   },
   "publication_records": [
@@ -1275,10 +1275,22 @@
       "code": "BT",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Commission for Religious Organization of Bhutan",
+          "url": "https://crob.gov.bt/",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Dinî kuruluşların kaydı için resmî başvuru noktası. Bu kayıtla yerel bir Müslüman kuruluşun varlığı veya tanındığı sonucuna varılamaz."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "BV",
@@ -1829,10 +1841,22 @@
       "code": "DM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Dominica News Online · Picard ve Goodwill",
+          "url": "https://dominicanewsonline.com/news/homepage/news/muslims-active-in-dominican-society-says-leader-speaks-on-stigma-polygamy/",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Haberde Picard ve Goodwill’deki ibadet yerleri anılıyor. Güncel iletişim ve yönetim bilgileri sorulmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "DO",
@@ -1973,10 +1997,22 @@
       "code": "ER",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Eritre Enformasyon Bakanlığı · Bayram haberi",
+          "url": "https://shabait.com/2026/05/27/eid-al-adha-celebrated-nationwide-10/",
+          "kind": "government",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "27 Mayıs 2026 tarihli haberde ülke müftüsünün namazı kıldırdığı aktarılıyor. Makamın yayın yetkisi ayrıca incelenecek."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "ES",
@@ -2186,10 +2222,22 @@
       "code": "GF",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "A2CMGF · Guyane française",
+          "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/84084487200027",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Fransız resmî dizininde derneğin 84084487200027 numaralı işyeri kaydı var. Tüzel kişilik ve temsil yetkisi ayrı incelenmeli."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "GG",
@@ -2309,19 +2357,43 @@
       "code": "GP",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Association des musulmans de la Guadeloupe",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/489402420",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Fransız dizinindeki 489402420 numaralı dernek kaydı. Güncel yayın faaliyetleri teyit bekliyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "GQ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ekvator Ginesi Hükümeti · Malabo",
+          "url": "https://www.guineaecuatorialpress.com/index.php/noticias/_inaugurada_la_nueva_mezquita_de_malabo",
+          "kind": "government",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Resmî arşiv Malabo’daki caminin açılışını belgeliyor. Güncel idaresi bu tarihî haberden çıkarılamaz."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "GR",
@@ -2471,10 +2543,22 @@
       "code": "HN",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "La Prensa · Tela",
+          "url": "https://www.laprensa.hn/fotogalerias/honduras/honduras-musulmanes-emocionados-instalacion-templo-tela-FO18523341",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Tela’daki ibadet yeriyle ilgili yerel haber. Yapının işletmecisi ve yayın sorumlusu ayrıca araştırılacak."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "HR",
@@ -2501,10 +2585,22 @@
       "code": "HT",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Le Nouvelliste · Nos musulmans",
+          "url": "https://lenouvelliste.com/article/163328/nos-musulmans",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Yerel gazete Mosquée Allah Akbar adını kaydediyor. Güncel durum ve yönetici kurum teyit bekliyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "HU",
@@ -3062,10 +3158,22 @@
       "code": "LA",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "USCIRF · Laos raporu 2019",
+          "url": "https://www.uscirf.gov/sites/default/files/Tier2_LAOS_2019.pdf#page=5",
+          "kind": "government_data",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Viyentiyan’daki camilere ilişkin tarihli bir dış gözlem. Güncel sayı ve yerel yetki çıkarılmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "LB",
@@ -3092,10 +3200,22 @@
       "code": "LC",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "The Voice · Saint Lucia",
+          "url": "https://thevoiceslu.com/2026/04/interim-executive-elected-to-lead-formation-of-saint-lucia-association-of-faith-based-organizations/",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Nisan 2026 haberine göre dinî toplulukların birlik girişimine Müslümanlar da katılmış. Geçici yönetimin varlığı tek başına resmî tanınma sağlamaz."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "LI",
@@ -3527,10 +3647,22 @@
       "code": "MQ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Association des femmes musulmanes de la Martinique",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/association-des-femmes-musulmanes-de-la-martinique-afmm-490989951",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "AFMM adına 490989951 numaralı dizin kaydı. Güncel temsilci ve kitap listesi ayrıca araştırılmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "MR",
@@ -3849,10 +3981,22 @@
       "code": "NI",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "La Prensa · Managua",
+          "url": "https://www.laprensani.com/2009/11/29/nacionales/9036-musulmanas-en-nicaragua",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2009 arşivinde Managua’daki cami ve topluluk yer alıyor. Güncel adres ve tüzel kişilik araştırılmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "NL",
@@ -4186,10 +4330,22 @@
       "code": "PR",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Comunidad Musulmana Ahmadía de Puerto Rico",
+          "url": "https://islampr.org/contacto/",
+          "kind": "religious_association",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Ahmediyye topluluğunun kendine ait kitap talep ve iletişim sayfası. Sadece bu topluluğun beyanı olarak tasnif edildi. Kitap talebi dağıtım yetkisi vermez."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "PS",
@@ -4790,10 +4946,22 @@
       "code": "SZ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Times of Swaziland · Ezulwini Islamic Centre",
+          "url": "https://times.co.sz/44051/news/muslims-to-hold-special-prayer-for-minister/",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Yerel gazetenin arşivinde merkezin bir dua etkinliği yer alıyor. Güncel faaliyeti doğrulanmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "TC",
@@ -4973,10 +5141,22 @@
       "code": "TO",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Republika · Tonga’da din eğitimi",
+          "url": "https://khazanah.republika.co.id/berita/mc4xs8/islam-mulai-bersemi-di-tonga-2",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Tonga’da İslam eğitimi girişimlerinin tarihini anlatan haber. Bugünkü eğitim kurumları ve kitapları yerel kayıtlardan araştırılmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "TR",
@@ -5260,28 +5440,64 @@
       "code": "VE",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Venezuela Dışişleri · Caracas",
+          "url": "https://mppre.gob.ve/index.php/publicacion/4399-0",
+          "kind": "government",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bakanlık, Arap Müslüman topluluğuyla görüşmeyi aktarıyor. Ulusal temsil yetkisinin kapsamı henüz açık."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "VG",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Virgin Islands News Online · Road Town",
+          "url": "https://www.virginislandsnewsonline.com/en/news/local-muslims-begin-month-of-fasting-today-",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2012 tarihli haberde Britanya Virjin Adaları’ndaki merkez anılıyor. ABD Virjin Adaları ayrı kayıtta tutuldu."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "VI",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Masjid Nur Ahl-Us Sunnah · St. Thomas",
+          "url": "https://masjidnurvi.com/about-us",
+          "kind": "religious_institution",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Merkezin kendi sitesindeki din hizmetleri tanımı St. Thomas adasına ait. Tekil temsil veya nüfus sayısı çıkarılmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "VN",
@@ -5494,11 +5710,12 @@
         "https://bbda.bf/",
         "https://bbda.bf/declarer-les-oeuvres-litteraires/",
         "https://bbda.bf/acteadhesionediteur/",
-        "https://bbda.bf/direction-de-la-documentation-generale-et-de-la-repartition/"
+        "https://bbda.bf/direction-de-la-documentation-generale-et-de-la-repartition/",
+        "https://bbda.bf/contacts/"
       ],
       "review_date": "2026-12-28",
       "finding": "Leiden kaydında yazar Semde K. Idrissa, yayıncı Barka Office ve tarih 2015. Yayın yeri bu kayıtta belirsiz. IWAC kataloğunun kullanım koşulları kitaba doğrudan taşınamaz. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Edebî eserlerin beyan süreci belgelendi. Semdé adına belirli bir baskının beyanı veya devredilen haklar bu sayfada kanıtlanmıyor. IWAC künyesi Semdé’nin Barka Office baskısını 2015 olarak doğruluyor. Kitap kaydından dağıtım lisansı tespit edilemedi. BBDA yayıncı üyeliği metni farklı hakları ayırıyor. Semdé’nin eserinin BBDA temsilinde olduğuna dair kayıt tespit edilmedi. BBDA belgeleme biriminin görevleri arasında repertuvar bilgisi ve edebî eserlerin tanımlanması var. Eserin temsil durumu açık.",
-      "next_action": "Barka Office 2015 künyesini ve yazar adını BBDA repertuvarı ile eşleştir. Dijital çoğaltma, dağıtım ve çeviri ayrı kaydedilsin.",
+      "next_action": "BBDA iletişim kanalından Semdé ile Barka Office için 2015 baskısının dijital çoğaltma ve kamuya sunma yetkisini ayrı ayrı sor. Yazılı temsil belgesi aranıyor.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -5518,7 +5735,7 @@
       ],
       "review_date": "2026-12-28",
       "finding": "Karthala satış koşullarının 12. maddesi internet sitesinin unsurlarını ele alıyor. ISBN 9782811118730 için metni dağıtma izni tespit edilmedi. Yayınevinin kuruluş bilgisi ve iletişim kanalı. İlgili baskı için dijital kullanım izni tespit edilmedi. Yerel kütüphane 78495 kaydında yazar ve başlık doğrulandı. Kütüphane kaydı dijital dağıtım izni sağlamıyor. Karthala kaydındaki 9782811118730 baskısını çevrimiçi satıştan ayrı değerlendir. Karthala yasal bildirim sayfası yayınevine aittir. 9782811118730 numaralı eser için tam metin veya tercüme yetkisini belgelemiyor. Karthala ürün sayfasında eser ve 9782811118730 kodu bulundu. Tanıtım ve satış sayfası dijital dağıtım yetkisini göstermiyor.",
-      "next_action": "Yayımcının hak dosyasında baskı, çeviri dilleri, süre ve coğrafi kapsamı teyit et.",
+      "next_action": "Karthala’dan 9782811118730 için e-kitap, okuma, indirme ve çeviri izinlerini ülke ve süre belirtilmiş olarak ayrı belgelet. Site koşulları esere özgü izin sağlamıyor.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -5534,11 +5751,12 @@
         "https://www.cnrseditions.fr/foreign-rights/",
         "https://www.africabib.org/rec.php?DB=i&RID=831909102",
         "https://www.cnrseditions.fr/contact/",
-        "https://www.cnrseditions.fr/foreign-rights/book/"
+        "https://www.cnrseditions.fr/foreign-rights/book/",
+        "https://bbda.bf/contacts/"
       ],
       "review_date": "2026-12-28",
       "finding": "1971 tarihli değerlendirme 1970 baskısında CNRS ve CVRS adlarını birlikte veriyor. CNRS sitesinin şartları bu baskıya dair lisans değildir. Çeviri ve yabancı yayın hakları için başvuru noktası. 1970 tarihli ortak yayının hak sahipliğini göstermez. 831909102 kaydında Deniel, Paris ve 1970 bilgileri bulunuyor. Ortak yayın haklarının halefleri ayrıca belgelenmeli. IWAC kaydı Deniel için 1970 ve CNRS Éditions bilgisi içeriyor. Katalogda yer alması metni kullanma izni sağlamıyor. CNRS Éditions iletişim sayfasında yabancı dil hakları için başvuru yolu bulunuyor. 1970 ortak baskısının hak zinciri ayrıca gerekli. CNRS Éditions yabancı dil hakları kataloğu incelendi. Bu araştırmada 1970 baskısı için lisans belgesi görülmedi.",
-      "next_action": "CVRS halefi ile CNRS’nin ayrı izin kapsamlarını ve yetkili imza sahiplerini belgeye bağla.",
+      "next_action": "1970 ortak baskısı için Burkina Faso’daki hak sahipliği zinciri ve CNRS’nin izin kapsamını iki ayrı belgeyle karşılaştır. BBDA iletişim kanalı, temsil araştırması için kullanılabilir.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -5552,11 +5770,12 @@
         "https://www.wipo.int/wipolex/fr/legislation/details/19510",
         "https://bbda.bf/",
         "https://mediatheques-ifbf.org/index.php?id=8397&lvl=publisher_see",
-        "https://lefaso.net/?id_article=126605&page=impression"
+        "https://lefaso.net/?id_article=126605&page=impression",
+        "https://bbda.bf/contacts/"
       ],
       "review_date": "2026-12-28",
       "finding": "Burkina24 aynı haberde Plum’Afrik ve Plum’Afrique biçimlerini kullanıyor. Tanıtım haberi yayın izni sağlamıyor. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Yayıncı dizini Plum’Afrik yazımını ve Ouagadougou yerini destekliyor. Zina’nın ilgili baskısıyla bağ için telif sayfası hâlâ gerekli. Tanıtım haberinde Plum’Afrik binası etkinlik yeri olarak geçiyor. Bu bilgi yayınevinin dijital hak sahibi olduğunu göstermiyor. LeFaso haberinde yayınevi açıkça Éditions Plum’Afrik, uzunluk 133 sayfa olarak aktarılıyor. Bu yeni künye ipucu dijital hak sahibi kanıtı değildir. BBDA üyeliğine bağlı kullanım koşulları mevcut. Bu yazarın üyeliği veya bu kitap için bedelsiz dijital kullanım yetkisi belgelenmedi.",
-      "next_action": "Önce Plum’Afrik baskısının telif sayfasını ve temsil yetkisini edin. Ücret gerektiren kullanımı başlatma.",
+      "next_action": "Zina’nın Plum’Afrik baskısına ait telif sayfasını bekle. BBDA’dan temsil kapsamı ve tercüme hak sahibinin kimliğini ayrı teyit et.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false

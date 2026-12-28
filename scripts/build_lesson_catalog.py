@@ -34,6 +34,18 @@ def inventory():
     return data['topics']
 
 
+CASES = {
+    "https://iifa-aifi.org/en/1698.html": "cases:organ",
+    "https://iifa-aifi.org/en/1661.html": "cases:ivf",
+    "https://iifa-aifi.org/en/33637.html": "cases:urgent",
+    "https://iifa-aifi.org/en/1789.html": "cases:work",
+    "https://www.dar-alifta.org/en/fatwa/details/22363/acquiring-the-citizenship-of-a-non-muslim-country": "cases:minority",
+    "https://diykapi.diyanet.gov.tr/api/Files/ReadFile/0193c42d-d187-7b28-5d62-d6f9e37013e7#page=53": "cases:online",
+    "https://iifa-aifi.org/en/33403.html": "cases:deposits",
+    "https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/14a17049-71da-4417-a07b-961f75a0070e.PDF#page=26": "cases:kvkk",
+    "https://iifa-aifi.org/en/33591.html": "cases:ifta"
+}
+
 LIFE = {
     "https://www.who.int/publications/i/item/9789240045989": "life:newborn",
     "https://cdn.who.int/media/docs/default-source/mca-documents/child/early-child-development/executive-summary-guideline-improving-early-childhood-development.pdf#page=5": "life:early",
@@ -280,7 +292,7 @@ def build(records=None):
         for url, label in re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', body):
             url, label = unescape(url), visible(label)
             parts = urlsplit(url)
-            kind = 'Yaşam ve bakım' if url in LIFE else 'Dijital dünya ve felsefe' if url in DIGITAL else 'Bilim ve yöntem' if url in SCIENCE else 'Dinler ve doğa' if url in FIELDS else 'Hukuk ve haklar' if url in LAW else 'Araştırma ve ekonomi' if url in STUDY else 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
+            kind = 'Güncel meseleler' if url in CASES else 'Yaşam ve bakım' if url in LIFE else 'Dijital dünya ve felsefe' if url in DIGITAL else 'Bilim ve yöntem' if url in SCIENCE else 'Dinler ve doğa' if url in FIELDS else 'Hukuk ve haklar' if url in LAW else 'Araştırma ve ekonomi' if url in STUDY else 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
             key = url
             if parts.netloc == 'quran.com' and '/tafsirs/' in parts.path:
                 kind = 'Tefsir'
@@ -296,6 +308,8 @@ def build(records=None):
                 key = diyanet_tafsir_key(parts)
                 if key in index and sources[index[key]]['url'] != url:
                     raise ValueError('Multiple URL forms for ' + key)
+            elif kind == 'Güncel meseleler':
+                key = CASES[url]
             elif kind == 'Yaşam ve bakım':
                 key = LIFE[url]
             elif kind == 'Dijital dünya ve felsefe':
@@ -387,17 +401,17 @@ def build(records=None):
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
                 assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
                 assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44):
                 for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
                     assert marker in article, (key, marker)
             add(key, title, heading, url, article)
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44):
                 assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 453
+    assert len(lessons) == 473
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8),(31,10),(32,12),(33,11),(34,10),(35,10),(36,10),(37,8),(38,10),(39,8),(40,9),(41,10),(42,8)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8),(31,10),(32,12),(33,11),(34,10),(35,10),(36,10),(37,8),(38,10),(39,8),(40,9),(41,10),(42,8),(43,10),(44,10)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
@@ -468,6 +482,20 @@ def build(records=None):
             assert any(k.startswith('hadith:') for k in keys) and any(k.startswith('q:') for k in keys)
         if lesson['id']=='IG-41-T001':assert {'q:16:78','hadith:bukhari:5467','life:newborn'} <= keys
         if lesson['id']=='IG-42-T008':assert {'q:59:10','hadith:muslim:1631','hadith:muslim:963a'} <= keys
+        if lesson['id'].startswith(('IG-43-T','IG-44-T')):
+            # A commentary may cover several adjacent verses at its canonical starting URL.
+            grouped = {('91','23:100'):'23:99', ('16','84:8'):'84:7', ('16','72:27'):'72:26'}
+            ayahs = {k[2:] for k in keys if k.startswith('q:')}
+            assert len(ayahs) >= 2
+            for verse in ayahs:
+                for edition in ('16','91'):
+                    passage = grouped.get((edition, verse), verse)
+                    assert 'tafsir:'+edition+':'+passage in keys, lesson['id']
+            if lesson['id'].startswith('IG-43-T'):
+                assert any(k.startswith('hadith:') for k in keys)
+        if lesson['id']=='IG-43-T001':assert {'q:23:99','q:23:100','hadith:bukhari:1379'} <= keys
+        if lesson['id']=='IG-44-T010':assert {'cases:ifta','hadith:bukhari:100','q:17:36'} <= keys
+    assert set(CASES.values()) <= set(index)
     assert set(LIFE.values()) <= set(index)
     assert set(DIGITAL.values()) <= set(index)
     assert set(SCIENCE.values()) <= set(index)

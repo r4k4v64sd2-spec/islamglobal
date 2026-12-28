@@ -640,6 +640,10 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.deepEqual(await urls(),expected);
    await input.fill('Kehf 22');assert.deepEqual(await urls(),expected);
    await input.fill('18:2');assert.deepEqual(await urls(),[]);
+   for(const [term,muyassar,saadi] of [['23:100','23:100','23:99'],['84:8','84:7','84:8'],['72:27','72:26','72:27']]){
+    await input.fill(term);
+    assert.deepEqual((await urls()).sort(),['https://quran.com/'+muyassar+'/tafsirs/16','https://quran.com/'+saadi+'/tafsirs/91'].sort());
+   }
    await kind.selectOption({label:'Hadis'});
    for(const [term,number] of [['Buhârî 2732',2731],['البخاري ٤٤٥٣',4452],['Bukhari 4454',4452]]){
     await input.fill(term);assert.deepEqual(await urls(),['https://sunnah.com/bukhari:'+number],term);
@@ -893,7 +897,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     choices+=await tab.locator('.ig-option p:visible').count();
     total+=n;await ctx.setOffline(false);
    }
-   assert.equal(choices,20);await go(tab,'/kisa.html');assert.equal(await tab.locator('.mini-card:visible').count(),154);
+   assert.equal(choices,20);await go(tab,'/kisa.html');assert.equal(await tab.locator('.mini-card:visible').count(),174);
    await go(tab,'/kuran-delil.html');assert.equal(await tab.locator('[data-seq]:visible').count(),29);
    assert.deepEqual(outside,[]);
    return {width,total,choices,offsite:0,scriptless:true};
@@ -954,7 +958,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,refs:sourceList.length,privateQueries:3,requests:0};
   }finally{await ctx.close()}
  });
- for(const [file,number,size] of [['saglik',29,11],['beslenme',30,8],['egitim',31,10],['ekonomi',32,12],['muamelat',33,11],['toplum',34,10],['davet',35,10],['doga',36,10],['evren',37,8],['bilim',38,10],['teknoloji',39,8],['felsefe',40,9],['omur',41,10],['cenaze',42,8]]){
+ for(const [file,number,size] of [['saglik',29,11],['beslenme',30,8],['egitim',31,10],['ekonomi',32,12],['muamelat',33,11],['toplum',34,10],['davet',35,10],['doga',36,10],['evren',37,8],['bilim',38,10],['teknoloji',39,8],['felsefe',40,9],['omur',41,10],['cenaze',42,8],['ahiret',43,10],['guncel-fikih',44,10]]){
   await check(engine+' '+file+' casework, references and offline answers',async()=>{
    const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:mobile?'dark':'light'});
    try{
@@ -1025,10 +1029,10 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await sel.waitFor({state:'visible',timeout:8000});
    await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
    const expectCard=async n=>{assert.equal(await tab.locator('.mini-card:visible').count(),1);assert.equal(await tab.locator('.mini-card').nth(n).isVisible(),true);assert.equal(await tab.evaluate(()=>document.activeElement.tagName),'SUMMARY')};
-   for(const n of [19,30,38,48,60,71,81,91,101,109,119,127,136,146,9,0]){
+   for(const n of [19,30,38,48,60,71,81,91,101,109,119,127,136,146,154,164,9,0]){
     await sel.selectOption(String(n));await expectCard(n);
    }
-   for(const [key,index] of [['End',153],['ArrowRight',0],['ArrowLeft',153],['Home',0]]){
+   for(const [key,index] of [['End',173],['ArrowRight',0],['ArrowLeft',173],['Home',0]]){
     await tab.keyboard.press(key);await expectCard(index);
    }
    await sel.selectOption('19');
@@ -1398,6 +1402,105 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
 
 
 
+ await check(engine+' afterlife and decisions paired reading and local scope filters',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/kuran-delil.html#deliller');
+   await tab.locator('#deliller-tools').waitFor({state:'visible',timeout:8000});
+   tab.on('request',r=>traffic.push(r.url()));await ctx.setOffline(true);
+   const catalog=JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8'));
+   const refs=new Map(catalog.sources.map(r=>[r.id,r.url]));
+   const lessons=new Set(catalog.lessons.map(r=>r.url));
+   const verses=await tab.locator('#deliller [data-verse]').evaluateAll(ns=>ns.map(n=>[n.dataset.verse,...Array.from(n.querySelectorAll('a[rel~=noreferrer]'),a=>a.getAttribute('href'))]));
+   assert.equal(new Set(verses.map(row=>row[0])).size,40);
+   for(const [v,...urls] of verses)assert.deepEqual(urls,['q:','tafsir:16:','tafsir:91:'].map(p=>refs.get(({'tafsir:91:23:100':'tafsir:91:23:99','tafsir:16:84:8':'tafsir:16:84:7'})[p+v]||p+v)));
+   const paths=await tab.locator('#deliller .sf-go').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')));
+   assert.equal(paths.length,20);assert(paths.every(p=>lessons.has(p)));
+   await tab.locator('[data-currentpair]').first().locator('summary').first().press('Enter');
+   await tab.locator('.deliller-answer summary').first().press('Enter');
+   for(const [s,n] of [['bakim',3],['hak',7],['gayb',10],['all',20]]){
+    await tab.locator('[data-deliller="'+s+'"]').press('Enter');
+    assert.equal(await tab.locator('#deliller [data-currentpair]:visible').count(),n);
+    assert.equal(await tab.locator('#deliller-tools [aria-pressed=true]').count(),1);
+    assert((await tab.locator('#deliller-hits').textContent()).startsWith(n+' soru'));
+   }
+   assert(await tab.locator('.deliller-answer p').first().isVisible());
+   await tab.evaluate(()=>document.querySelectorAll('#deliller details').forEach(d=>d.open=true));
+   assert.equal(await tab.locator('#deliller .src a:visible').count(),120);
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   assert.deepEqual(traffic,[]);return {width,pairs:20,verses:40,tafsirs:80,requests:0};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' contemporary issues source lookup',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/bilgi-bankasi.html');
+   await tab.locator('#kind option').nth(1).waitFor({state:'attached',timeout:8000});
+   await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
+   const list=JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).sources.filter(x=>x.kind==='Güncel meseleler');
+   assert.equal(list.length,9);
+   await tab.locator('#view').selectOption('sources');
+   await tab.locator('#kind').selectOption({label:'Güncel meseleler'});
+   while(await tab.locator('#more').isVisible())await tab.locator('#more').click();
+   const urls=async()=>tab.locator('#matches h2 a').evaluateAll(ns=>ns.map(a=>a.getAttribute('href')));
+   assert.deepEqual(await urls(),list.map(x=>x.url));
+   for(const key of ['cases:organ','cases:ivf','cases:online','cases:ifta']){
+    await tab.locator('#lookup').fill(key);
+    assert.deepEqual(await urls(),[list.find(x=>x.id===key).url]);
+   }
+   assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&!location.search));
+   assert.deepEqual(traffic,[]);return {width,refs:9,queries:4,requests:0};
+  }finally{await ctx.close()}
+ });
+
+
+
+ await check(engine+' decision workshop keyboard feedback and private reset',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:mobile?'dark':'light'});
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/kuran-delil.html#dayanak');
+   await tab.locator('#dy-controls').waitFor({state:'visible',timeout:8000});
+   await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
+   const lessons=new Set(JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).lessons.map(l=>l.url));
+   for(const i of [0,1,2]){
+    await tab.locator('#dy-stops button').nth(i).press('Enter');
+    assert.equal(await tab.locator('#dayanak .dy-answers button[aria-pressed=true]').count(),0);
+    assert(lessons.has(await tab.locator('#dy-go').getAttribute('href')));
+    for(const j of [0,1]){
+     await tab.locator('#dayanak .dy-answers button').nth(j).press('Space');
+     assert.equal(await tab.locator('#dy-reason').getAttribute('data-fit'),String(j===[1,0,1][i]));
+    }
+   }
+   await tab.locator('#dy-notes summary').press('Enter');
+   await tab.locator('#dy-restart').press('Enter');
+   assert(await tab.evaluate(()=>document.activeElement===document.querySelector('#dy-stops button')&&!document.querySelector('#dy-notes').open&&document.documentElement.scrollWidth<=innerWidth+1&&!localStorage.length&&!sessionStorage.length));
+   assert.deepEqual(traffic,[]);return {width,scenarios:3,choices:6,requests:0};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' all 418 topic links and final chapters from home',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try {
+   const tab=await ctx.newPage();
+   await go(tab,'/');
+   const end=tab.locator('.ig-study a[href="/guncel-fikih-dersleri.html"]').first();
+   await end.press('Enter');
+   await tab.locator('#uzman-fetvasi .ig-trace').waitFor({state:'attached'});
+   await go(tab,'/akademi');
+   assert.equal(await tab.locator('.area ol li').count(),418);
+   assert.equal(await tab.locator('.area ol li:not(:has(a.sublesson))').count(),0);
+   for(const [q,id,frag] of [['berzah','a43','#berzah'],['fetva','a44','#uzman-fetvasi']]){
+    await tab.locator('#search').fill(q);
+    await tab.locator('#'+id+' a.sublesson[href$="'+frag+'"]').press('Enter');
+    await expectFragment(tab,frag);
+    await go(tab,'/akademi');
+   }
+   return {width,topics:418,unlinked:0};
+  }finally{await ctx.close()}
+ });
  await check(engine+' supportive conversations: keyboard, offline, choice reset',async()=>{
   const ctx=await browser.newContext({...contextOptions,colorScheme:mobile?'dark':'light'});
   try{
@@ -1512,13 +1615,17 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     return [network,receipt,height].map((result,i)=>({jsonrpc:'2.0',id:i+1,result})).reverse();
    }
    const cases=[response(),response({...valid,transactionHash:'0x00'}),response({...valid,to:'0x00'}),response({...valid,status:'0x0'}),response(valid,'0x1','0x17e7aa5'),null,response(valid,'0x5'),response(null),response({...valid,blockHash:null}),response().map(r=>({...r,id:1})),{error:{code:-32000,message:'private error'}},response().slice(1),response({...valid,blockNumber:'0x2a'}),response({...valid,blockHash:'0x'+'0'.repeat(64)})];
+   const log={transactionHash:hash,blockHash:valid.blockHash,blockNumber:valid.blockNumber,removed:false};
+   cases.push(response().map(r=>({...r,error:null})),response({...valid,logs:[{...log,removed:true}]}),
+    response({...valid,logs:[{...log,blockHash:'0x'+'9'.repeat(64)}]}),response({...valid,logs:[{...log,transactionHash:'0x00'}]}),
+    response({...valid,logs:[{...log,blockNumber:'0x2a'}]}),response({...valid,logs:{}}));
    const expectRequest=['eth_chainId','eth_getTransactionReceipt','eth_blockNumber'].map((method,i)=>({jsonrpc:'2.0',method,params:i===1?[hash]:[],id:i+1}));
    await tab.route(/^https:\/\/(?:ethereum-rpc\.publicnode\.com|eth\.drpc\.org)\//,async route=>{
     const req=route.request();
     const headers={'access-control-allow-origin':'*','access-control-allow-methods':'POST,OPTIONS','access-control-allow-headers':'content-type','content-type':'application/json'};
     if(req.method()==='OPTIONS')return route.fulfill({status:204,headers,body:''});
     calls.push([req.method(),req.url(),req.headers().referer||'',req.postData()]);
-    const extra=[cases[0],response({...valid,blockHash:'0x'+'d'.repeat(64)}),cases[0]];
+    const extra=[response({...valid,logs:[log]}),response({...valid,blockHash:'0x'+'d'.repeat(64)}),cases[0]];
     const data=calls.length>cases.length?extra[calls.length-cases.length-1]:cases[calls.length-1];
     if(!data)return route.abort();
     return route.fulfill({status:200,headers,body:JSON.stringify(data)});
@@ -1593,13 +1700,13 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await ctx.setOffline(true);
    await tab.evaluate(()=>document.documentElement.style.fontSize='150%');
    await select.selectOption('30');
-   for(const [key,n] of [['PageDown',38],['PageDown',48],['PageUp',38],['PageDown',48],['PageDown',60],['PageDown',71],['PageDown',81],['PageDown',91],['PageDown',101],['PageDown',109],['PageDown',119],['PageDown',127],['PageDown',136],['PageDown',146],['End',153]]){
+   for(const [key,n] of [['PageDown',38],['PageDown',48],['PageUp',38],['PageDown',48],['PageDown',60],['PageDown',71],['PageDown',81],['PageDown',91],['PageDown',101],['PageDown',109],['PageDown',119],['PageDown',127],['PageDown',136],['PageDown',146],['PageDown',154],['PageDown',164],['End',173]]){
     await tab.keyboard.press(key);
     const card=tab.locator('.mini-card').nth(n);
     assert(await card.isVisible());await tab.keyboard.press('Enter');assert(await card.locator('p').isVisible());
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    }
-   assert.equal(await select.inputValue(),'146');return {chapters:16,text:'150%',width:184};
+   assert.equal(await select.inputValue(),'164');return {chapters:18,text:'150%',width:184};
   }finally{await ctx.close()}
  });
  await check(engine+' compact review cards at watch sizes and round layout',async()=>{
@@ -1610,8 +1717,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await go(tab,'/kisa.html');
    await tab.locator('#mini-tools').waitFor({state:'visible',timeout:8000});
    await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
-   const links=new Set(JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).lessons.filter(x=>/^IG-(?:2[789]|3[0-9]|4[012])-T/.test(x.id)).map(x=>x.url));
-   assert.equal(links.size,154);
+   const links=new Set(JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).lessons.filter(x=>/^IG-(?:2[789]|3[0-9]|4[01234])-T/.test(x.id)).map(x=>x.url));
+   assert.equal(links.size,174);
    assert.deepEqual(new Set(await tab.locator('.mini-card a').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')))),links);
    const sizes=[[156,184],[184,224],[192,192],[240,240]];
    const checkFit=async()=>{const result=await tab.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,targets:[...document.querySelectorAll('#mini button,#mini summary,#mini a')].map(n=>n.getBoundingClientRect()).filter(r=>r.height).every(r=>r.height>=44&&r.width>=44)}));assert(result.targets&&result.scroll<=result.viewport+1,JSON.stringify(result))};
@@ -1620,18 +1727,18 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     await tab.locator('#mini-circle').setChecked(w===h);
     await checkFit();
    }
-   for(let i=0;i<154;i++){
+   for(let i=0;i<174;i++){
     assert.equal(await tab.locator('.mini-card:visible').count(),1);
-    assert((await tab.locator('#mini-index').textContent()).startsWith((i+1)+' / 154'));
+    assert((await tab.locator('#mini-index').textContent()).startsWith((i+1)+' / 174'));
     const summary=tab.locator('.mini-card:visible summary');
     await press(summary);assert(await tab.locator('.mini-card:visible p').isVisible());
     await checkFit();await press(tab.locator('#mini-next'));
     assert(await tab.evaluate(()=>document.activeElement.tagName==='SUMMARY'));
    }
-   assert((await tab.locator('#mini-index').textContent()).startsWith('1 / 154'));
-   await press(tab.locator('#mini-back'));assert((await tab.locator('#mini-index').textContent()).startsWith('154 / 154'));
+   assert((await tab.locator('#mini-index').textContent()).startsWith('1 / 174'));
+   await press(tab.locator('#mini-back'));assert((await tab.locator('#mini-index').textContent()).startsWith('174 / 174'));
    assert.deepEqual(traffic,[]);assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&!location.search));
-   return {width,cards:154,sizes,round:true,requests:0};
+   return {width,cards:174,sizes,round:true,requests:0};
   }finally{await ctx.close()}
  });
  await check(engine+' use all language and legal reasoning lessons with scripts disabled',async()=>{
@@ -1659,7 +1766,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
  if(engine==='chromium-desktop'){
-  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer','sahabe','alimler','tarih','aile','genclik','psikoloji','saglik','beslenme','egitim','ekonomi','muamelat','toplum','davet','doga','evren','bilim','teknoloji','felsefe','omur','cenaze']){
+  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer','sahabe','alimler','tarih','aile','genclik','psikoloji','saglik','beslenme','egitim','ekonomi','muamelat','toplum','davet','doga','evren','bilim','teknoloji','felsefe','omur','cenaze','ahiret','guncel-fikih']){
    await check('axe WCAG A/AA '+chapter+'-dersleri',async()=>{
     const ctx=await browser.newContext(contextOptions);
     try{
