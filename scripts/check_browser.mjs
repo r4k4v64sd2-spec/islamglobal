@@ -1029,7 +1029,12 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await sel.waitFor({state:'visible',timeout:8000});
    await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
    const expectCard=async n=>{assert.equal(await tab.locator('.mini-card:visible').count(),1);assert.equal(await tab.locator('.mini-card').nth(n).isVisible(),true);assert.equal(await tab.evaluate(()=>document.activeElement.tagName),'SUMMARY')};
-   for(const n of [19,30,38,48,60,71,81,91,101,109,119,127,136,146,154,164,9,0]){
+   const starts=await sel.locator('option').evaluateAll(ns=>ns.map(n=>Number(n.value)));
+   const targets=await tab.locator('#mini-stack .mini-card a').evaluateAll(ns=>ns.map(n=>n.getAttribute('href').split('#')[0]));
+   const boundaries=targets.flatMap((path,i)=>path!==targets[i-1]?[i]:[]);
+   assert.deepEqual(starts,boundaries);
+   assert.equal(starts.length,18);
+   for(const n of [...starts.slice(2),starts[1],starts[0]]){
     await sel.selectOption(String(n));await expectCard(n);
    }
    for(const [key,index] of [['End',173],['ArrowRight',0],['ArrowLeft',173],['Home',0]]){
@@ -1045,7 +1050,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     const fit=await tab.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,control:document.querySelector('#mini-jump').getBoundingClientRect().height}));
     assert(fit.control>=44&&fit.scroll<=fit.viewport+1,JSON.stringify(fit));
    }
-   assert.deepEqual(traffic,[]);return {width,keys:4,groups:16,text:'150%',requests:0};
+   assert.deepEqual(traffic,[]);return {width,keys:4,groups:starts.length,text:'150%',requests:0};
   }finally{await ctx.close()}
  });
  await check(engine+' certification document allowlist and private search',async()=>{
@@ -1707,6 +1712,27 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    }
    assert.equal(await select.inputValue(),'164');return {chapters:18,text:'150%',width:184};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' compact cards without JavaScript at 184 pixels',async()=>{
+  const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,viewport:{width:184,height:224}});
+  try{
+   const tab=await ctx.newPage();
+   await go(tab,'/kisa.html');
+   await ctx.setOffline(true);
+   const cards=tab.locator('#mini-stack details.mini-card');
+   assert.equal(await cards.count(),174);
+   assert.equal(await cards.locator('summary:visible').count(),174);
+   assert.equal(await tab.locator('#mini-tools:visible,#mini-nav:visible').count(),0);
+   const links=await cards.locator('a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
+   assert.equal(new Set(links).size,174);
+   for(const i of [0,154,164,173]){
+    const card=cards.nth(i);
+    await card.locator('summary').click();
+    assert(await card.locator('p').isVisible()&&await card.locator('a').isVisible());
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   }
+   return {width:184,scriptless:true,questions:links.length,answersOpened:4};
   }finally{await ctx.close()}
  });
  await check(engine+' compact review cards at watch sizes and round layout',async()=>{
