@@ -540,6 +540,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "9a9e89f390cc459f8599bb3ddf16914c07c9ee7edb0d7b53b0b029bc13806086",
           "detail": "Research search now matches group headings and individual topic text; accessible clear button added; browser regression authored. Exact-head flagship CI not yet confirmed. No production approval."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). Reconciled exact-head V30.5 catalogue (site/ders-katalogu.json): 473 unique Turkish draft lessons, 11 foundations, 44 introductions, 418 detailed topics across 44 existing area IDs, 1459 source catalogue entries, 2191 lesson-source links. All 44 area records now link this same CI revision with area-specific counts. Catalogue review and rights_review pending, production_ready false. Preserve all 257 IDs and all historical evidence; no closure or production approval."
         }
       ],
       "issue": "https://github.com/r4k4v64sd2-spec/islamglobal/issues/16"
@@ -1299,6 +1306,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "86b8d5a5b1d0f581d5a0d825344e571f2d189fa67f683562985f7a8dd0783bc8",
           "detail": "Added local text search and clear action for the existing 30 Marifetullah study cards, preserving all content; browser regression authored. Exact-head flagship CI not yet confirmed. No production approval."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-01, 8 detailed topic drafts and 1 introduction; 29 lesson-source links, 29 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1324,6 +1338,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-02 QT-005–008: Bukhari 2856 supports exclusive worship, not detailed oath rules, theological history or political freedom. Bukhari 1 supports intention; distinguishing riya and shirk needs separate direct evidence and qualified review. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-02, 8 detailed topic drafts and 1 introduction; 27 lesson-source links, 22 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1349,6 +1370,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-03 QT-009–012: Muslim 35b concerns branches of faith; does not classify three schools or angels' duties. Tirmidhi 2344 concerns reliance and provision, not the causal theory of free will. Bukhari 6407 concerns remembrance, not unseen-report criticism. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-03, 9 detailed topic drafts and 1 introduction; 35 lesson-source links, 31 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1374,6 +1402,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-04 QT-013–016: Bukhari 2736 establishes the ninety-nine-names report but does not enumerate a list. Bukhari 7378 illustrates divine patience and provision, not the entire beauty/majesty taxonomy. Tirmidhi 3372 establishes supplication as worship, not numerical invocation prescriptions; retain wording and grading distinctions. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-04, 6 detailed topic drafts and 1 introduction; 21 lesson-source links, 12 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1413,6 +1448,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "9a9e89f390cc459f8599bb3ddf16914c07c9ee7edb0d7b53b0b029bc13806086",
           "detail": "Verse-navigation preserves previous valid selection in browser history while editing and rejects malformed surah row sets before initializing; back-navigation regression authored. Exact-head flagship CI not yet confirmed. No production approval."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-05, 9 detailed topic drafts and 1 introduction; 32 lesson-source links, 26 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1438,6 +1480,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-06 QT-021–024: Muslim 2747a concerns repentance, not a methodology for occasions of revelation. Bukhari 2856 concerns monotheism, not Isra'iliyyat, abrogation criteria, or tafsir methodology. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-06, 10 detailed topic drafts and 1 introduction; 37 lesson-source links, 34 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1470,6 +1519,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "86b8d5a5b1d0f581d5a0d825344e571f2d189fa67f683562985f7a8dd0783bc8",
           "detail": "Audio edition restricted to 11 existing documented page options; four injected-option negative regressions authored; no live audio claim. Exact-head flagship CI not yet confirmed. No production approval."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-07, 9 detailed topic drafts and 1 introduction; 40 lesson-source links, 22 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1495,6 +1551,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-08 QT-028–030: Bukhari 1 is a concrete example of edition numbering, not an authority on all collection numbering or commentary method. 2856 does not establish Muwatta/Musnad classification. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-08, 9 detailed topic drafts and 1 introduction; 31 lesson-source links, 27 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1520,6 +1583,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-09 QT-031–033: Bukhari 52 concerns doubtful matters, 6407 concerns remembrance and Muslim 2747a concerns repentance; none directly defines marfu/mawquf/maqtu, fabrication registers, tadlis or mursal acceptance. Preserve null ayah where no direct verse is required. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-09, 9 detailed topic drafts and 1 introduction; 31 lesson-source links, 24 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1545,6 +1615,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-10 QT-034–036: Bukhari 6018 concerns neighbor/guest/speech duties, not the jurisprudential distinction between custom and sunnah or tacit approval. Bukhari 2856 does not teach salawat formulas; direct evidence needed. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-10, 8 detailed topic drafts and 1 introduction; 26 lesson-source links, 18 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1570,6 +1647,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730084765",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-11 QT-037–039: Bukhari 5027 encourages Quran learning but does not establish root morphology or translation-loss analysis. Muslim 2747a is not a hadith terminology source. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-11, 8 detailed topic drafts and 1 introduction; 25 lesson-source links, 17 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1595,6 +1679,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-12 QT-040–042: Bukhari 6018 provides interpersonal ethics, not the five necessities or istihsan/sadd al-dhara'i methodology; 2856 provides tawhid evidence, not fatwa versus scholarly preference. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-12, 10 detailed topic drafts and 1 introduction; 39 lesson-source links, 28 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1620,6 +1711,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-13 QT-043–045: Bukhari 2856 does not establish madhhab-specific preference rules or Ja'fari usul; 6018 supports courteous speech but is not a complete takfir standard. Null ayah is not inherently an error. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-13, 8 detailed topic drafts and 1 introduction; 25 lesson-source links, 22 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1645,6 +1743,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-14 QT-046–048: Bukhari 527 supports timely prayer; it does not specify astronomical algorithms, polar-region estimation, or disability accommodations. Qualified fiqh/astronomy review required. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-14, 14 detailed topic drafts and 1 introduction; 43 lesson-source links, 36 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1670,6 +1775,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-15 QT-049–051: Bukhari 527 concerns prayer and parents, not medical fasting rules, moon sighting or fidya/kaffara. For QT-050 Bukhari 1909 directly addresses lunar sighting and completion of Sha'ban when obscured; modern calculation dispute remains for scholarly review. Candidate: https://sunnah.com/bukhari:1909. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-15, 9 detailed topic drafts and 1 introduction; 34 lesson-source links, 23 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1695,6 +1807,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-16 QT-052–054: Muslim 223 mentions charity as proof, not gold/silver thresholds, shares, debts or jewelry calculation; 6018 does not establish waqf law. Preserve distinct fiqh views and dated pricing. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-16, 9 detailed topic drafts and 1 introduction; 33 lesson-source links, 22 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1720,6 +1839,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-17 QT-055–057: Bukhari 527 does not establish Hajj rites, types or proxy-Hajj conditions. Separate authenticated Hajj sources and qualified review required. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-17, 10 detailed topic drafts and 1 introduction; 40 lesson-source links, 24 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1745,6 +1871,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-18 QT-058–060: Tirmidhi 3372 establishes supplication as worship (Tirmidhi hasan sahih, displayed Darussalam sahih), but not a complete Quran-dua index or ruqya conditions. Muslim 223 describes remembrance, not specific morning/evening counts. For QT-060 Muslim 2200 directly addresses ruqya without shirk; not a complete clinical/ethical protocol. Candidate: https://sunnah.com/muslim:2200. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-18, 10 detailed topic drafts and 1 introduction; 32 lesson-source links, 29 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1770,6 +1903,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-19 QT-061–063: Bukhari 52 discusses lawful/unlawful, doubtful matters and the heart, not diagnostic criteria for OCD; Muslim 2747a concerns repentance, not reassurance-seeking or compulsions. Bukhari 6018 supplies general ethics, not a safeguarding protocol. Clinical and qualified religious review; avoid advice that reinforces compulsive reassurance. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-19, 12 detailed topic drafts and 1 introduction; 40 lesson-source links, 32 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1795,6 +1935,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-20 QT-064–066: Bukhari 6018 supports good speech and neighborly conduct, not a complete digital privacy or corporate transparency standard; Muslim 223 not a direct consumption/waste standard. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-20, 12 detailed topic drafts and 1 introduction; 31 lesson-source links, 27 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1820,6 +1967,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-21 QT-067–069: Bukhari 2856 directly supports the tawhid theme for QT-068, not Isra'iliyyat criticism or archaeology. Distinguish revelation and archaeology. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-21, 9 detailed topic drafts and 1 introduction; 76 lesson-source links, 76 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1845,6 +1999,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730132974",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-22 QT-070–072: Bukhari 2856 is not a historiographical source hierarchy or text of the Medina agreement; 6018 supplies ethical teaching, not a physical description of the Prophet. All three null ayah candidates retained pending relevance review. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-22, 11 detailed topic drafts and 1 introduction; 82 lesson-source links, 77 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1871,6 +2032,13 @@
           "url": "https://sunnah.com/muslim:35b",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-073, QT-074, QT-075: QT-073: Muslim 35b lists branches of faith, not women companions' historical scholarship. QT-074: Bukhari 6018 supplies general speech ethics; Quran 49:6 directly supports verifying reports, not any specific historical account. QT-075: Muslim 2747a concerns repentance, not mursal transmission. References read: https://sunnah.com/muslim:35b https://sunnah.com/bukhari:6018 https://sunnah.com/muslim:2747a https://quran.com/49/6 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-23, 8 detailed topic drafts and 1 introduction; 52 lesson-source links, 48 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1904,6 +2072,13 @@
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/27",
           "commit": "86b8d5a5b1d0f581d5a0d825344e571f2d189fa67f683562985f7a8dd0783bc8",
           "detail": "Added explicit confirmation before clearing the local library reading list; cancellation preservation regression authored. Exact-head flagship CI not yet confirmed. No production approval."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-24, 9 detailed topic drafts and 1 introduction; 24 lesson-source links, 19 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1930,6 +2105,13 @@
           "url": "https://sunnah.com/bukhari:2856",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-079, QT-080, QT-081: QT-079/081: Bukhari 2856 is not historical evidence for madrasas, waqf institutions or Andalusia. QT-080: Bukhari 5027 supports Quran learning, not a dated history of translation/scientific transmission. References read: https://sunnah.com/bukhari:2856 https://sunnah.com/bukhari:5027 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-25, 10 detailed topic drafts and 1 introduction; 45 lesson-source links, 38 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1956,6 +2138,13 @@
           "url": "https://sunnah.com/bukhari:6018",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-082, QT-083, QT-084: QT-082: Bukhari 6018 supports good speech, not a complete family communication protocol. QT-083/084: same report does not establish domestic violence response, marriage contract, mahr or maintenance law. Require qualified legal/religious safeguarding review; do not derive a permission to abuse. References read: https://sunnah.com/bukhari:6018 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-26, 10 detailed topic drafts and 1 introduction; 72 lesson-source links, 63 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -1982,6 +2171,13 @@
           "url": "https://sunnah.com/bukhari:69",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-085, QT-086, QT-087: QT-085: Bukhari 69 supports facilitation and avoidance of alienation, not a full age-specific curriculum. QT-086: Bukhari 6018 is general ethics, not a digital child protection protocol. QT-087: Bukhari 16 addresses love and sweetness of faith, not empirical peer-pressure intervention. References read: https://sunnah.com/bukhari:69 https://sunnah.com/bukhari:6018 https://sunnah.com/bukhari:16 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-27, 9 detailed topic drafts and 1 introduction; 51 lesson-source links, 44 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2008,6 +2204,13 @@
           "url": "https://sunnah.com/bukhari:6369",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-088, QT-089, QT-090: QT-088–090: Bukhari 6369 is a supplication for relief from worry, grief and other hardships; not a clinical definition, diagnostic threshold, or proven psychological treatment. Distinguish spiritual support from clinical evidence; expert review required. References read: https://sunnah.com/bukhari:6369 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-28, 10 detailed topic drafts and 1 introduction; 48 lesson-source links, 40 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2033,6 +2236,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-29 QT-091–093: Bukhari 6464 regular moderate deeds, not sleep physiology; Bukhari 6018 interpersonal conduct, not first aid or medical consent. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-29, 11 detailed topic drafts and 1 introduction; 27 lesson-source links, 25 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2058,6 +2268,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-30 QT-094–096: Muslim 223 purification/worship, not food certification or additives. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-30, 8 detailed topic drafts and 1 introduction; 46 lesson-source links, 39 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2083,6 +2300,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-31 QT-097–099: Bukhari 5027 Quran learning, not empirical spaced repetition; 2856 monotheism, not evidence methodology; 6464 regularity, not a time-management method. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-31, 10 detailed topic drafts and 1 introduction; 54 lesson-source links, 51 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2108,6 +2332,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-32 QT-100–102: Tirmidhi 2344 reliance upon Allah (Tirmidhi hasan sahih, displayed Darussalam hasan), not financial-product classifications; 6018 is not a direct wage-law source. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-32, 12 detailed topic drafts and 1 introduction; 69 lesson-source links, 65 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2133,6 +2364,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-33 QT-103–105: 6018 not inheritance fractions, bequest limits or jurisdictional rules. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-33, 11 detailed topic drafts and 1 introduction; 80 lesson-source links, 63 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2158,6 +2396,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-34 QT-106–108: 6018 general ethics, not specific accessibility or institutional rights standards. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-34, 10 detailed topic drafts and 1 introduction; 81 lesson-source links, 78 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2183,6 +2428,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-35 QT-109–111: 69 supports ease in teaching, not a full conversion curriculum or comprehensive legal ruling; 2856 not comparative religion methodology. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-35, 10 detailed topic drafts and 1 introduction; 72 lesson-source links, 70 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2208,6 +2460,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-36 QT-112–114: 6018 not specific environmental standards; Muslim 1955 landing displays 1955a, directly relevant to humane slaughter but not a comprehensive welfare standard. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-36, 10 detailed topic drafts and 1 introduction; 67 lesson-source links, 59 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2233,6 +2492,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-37 QT-115–117: 7378 Allah's patience and provision, not cosmological models; 2856 not a scientific-miracle proof. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-37, 8 detailed topic drafts and 1 introduction; 55 lesson-source links, 52 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2258,6 +2524,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-38 QT-118–120: 2856 not causal inference or formal logic; 5027 not experimental history. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-38, 10 detailed topic drafts and 1 introduction; 56 lesson-source links, 52 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2283,6 +2556,13 @@
           "type": "verified_review_artifact",
           "url": "https://github.com/r4k4v64sd2-spec/islamglobal/pull/22#issuecomment-7730044351",
           "detail": "Reconciled existing PR editorial review record (not a new source verification): IG-39 QT-121–123: 2856 not direct AI governance; 6018 not data-minimization or cybersecurity specifications. Partial V9.0 gates 1–2; expert, license, translation, technical release and production acceptance pending; no closure."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-39, 8 detailed topic drafts and 1 introduction; 70 lesson-source links, 68 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2309,6 +2589,13 @@
           "url": "https://quran.com/49/6",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-124, QT-125, QT-126: QT-125: Quran 49:6 directly supports verification of reports to prevent unjust harm; not a complete modern misinformation methodology. Remaining verse and hadith context and expert review pending; prior hadith triage unchanged. References read: https://quran.com/49/6 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-40, 9 detailed topic drafts and 1 introduction; 65 lesson-source links, 64 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2335,6 +2622,13 @@
           "url": "https://quran.com/59/18",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-127, QT-128, QT-129: QT-127: Quran 59:18 calls for God-consciousness and consideration of deeds sent ahead; do not convert it into a specific productivity technique. Other two verse contexts remain pending; prior hadith triage unchanged. References read: https://quran.com/59/18 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-41, 10 detailed topic drafts and 1 introduction; 79 lesson-source links, 77 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2361,6 +2655,13 @@
           "url": "https://sunnah.com/bukhari:6369",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-130, QT-131, QT-132: QT-132: Bukhari 6369 supplies spiritual supplication for grief and worry; not clinical bereavement protocol. QT-131 null ayah is not itself invalid; no invented citation. Prior other hadith triage unchanged. References read: https://sunnah.com/bukhari:6369 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-42, 8 detailed topic drafts and 1 introduction; 62 lesson-source links, 55 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2387,6 +2688,13 @@
           "url": "https://quran.com/23/100",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-133, QT-134, QT-135: QT-133/134: Quran 23:100 explicitly mentions a barrier until resurrection; 7:187 reserves knowledge of the Hour to Allah. These references support the topics within their context, not a license for speculative details or dates. Other context and prior hadith flags remain pending. References read: https://quran.com/23/100 https://quran.com/7/187 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-43, 10 detailed topic drafts and 1 introduction; 74 lesson-source links, 72 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     },
@@ -2413,6 +2721,13 @@
           "url": "https://quran.com/2/275",
           "commit": "7cc1e58b6aac89c50ca3d737c0640808dc3a482942885e8944e7f271bf0cbbf1",
           "detail": "V9.0 remaining-area source check (partial gate 1/2), pinned candidates QT-136, QT-137, QT-138, QT-139: QT-139: Quran 2:275 distinguishes permitted trade and prohibited riba; it does not alone settle every contemporary product or certification. Contract-specific fiqh, legal and financial review required; other verse contexts and prior hadith flags remain pending. References read: https://quran.com/2/275 No approval, release or closure; preserve quarantine."
+        },
+        {
+          "date": "2026-12-28",
+          "type": "verified_ci",
+          "url": "https://github.com/r4k4v64sd2-spec/islamglobal/actions/runs/52338685966",
+          "commit": "18cc8e7f116693c96988a8df6e599f5f1f359af441ae968894a7598b6ce2a0a2",
+          "detail": "29 Dec 2026 Manila (28 Dec UTC). V30.5 exact-head source catalogue: IG-44, 10 detailed topic drafts and 1 introduction; 78 lesson-source links, 77 distinct catalogue references. Exact-head flagship CI and browser regression step successful. This establishes draft coverage/technical checks only; independent scholarly review, edition-specific rights, localization and production acceptance are pending. No task closure, no publication."
         }
       ]
     }
