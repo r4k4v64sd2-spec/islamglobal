@@ -1,0 +1,170 @@
+{
+  "project": "neuropediaglobal",
+  "category": "neuroscience_education",
+  "version": 3,
+  "status": "live_educational_preview",
+  "source_branch": "neuropediaglobal-v1",
+  "publication": {
+    "status": "v1.2_build_pending",
+    "url": "https://neuropediaglobal.onrender.com/",
+    "reason": "v1.1 live browser smoke test completed; v1.2 source/policy updates pending deployment. Full accessibility/clinical/authentication review separate."
+  },
+  "tasks": [
+    {
+      "id": "NP-001",
+      "priority": "P0",
+      "title": "Source and clinical claim review",
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "source",
+          "detail": "Official NIH/NIMH/NINDS/MedlinePlus source links, no diagnostic or dosage claims; clinical review pending."
+        }
+      ]
+    },
+    {
+      "id": "NP-002",
+      "priority": "P0",
+      "title": "Security and privacy assessment",
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "detail": "Privacy and editorial policy, no-referrer meta, no personal health collection; formal security audit pending."
+        }
+      ]
+    },
+    {
+      "id": "NP-003",
+      "priority": "P0",
+      "title": "Independent free hosting and preview verification",
+      "status": "done",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "live",
+          "url": "https://neuropediaglobal.onrender.com/",
+          "detail": "Independent Render static preview live; prior exact deployment dep-dc82gdom7kps73ff9b0g and public HTML/CSS/JS verified. Auto-deploy off; medical content review separate."
+        }
+      ]
+    },
+    {
+      "id": "NP-004",
+      "priority": "P0",
+      "title": "Google OIDC and session backend",
+      "status": "blocked",
+      "evidence": [],
+      "blocker": "Provider registration and tested secure backend required."
+    },
+    {
+      "id": "NP-005",
+      "priority": "P0",
+      "title": "Apple web authentication",
+      "status": "blocked",
+      "evidence": [],
+      "blocker": "Provider registration and tested secure backend required."
+    },
+    {
+      "id": "NP-006",
+      "priority": "P1",
+      "title": "Brain atlas and 20 signal entries with per-claim sources",
+      "status": "in_progress",
+      "evidence": []
+    },
+    {
+      "id": "NP-007",
+      "priority": "P1",
+      "title": "22 condition guides and clinician review",
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "content",
+          "detail": "22 bilingual learning guides; 16 topic-specific source links, 6 collection links. No clinician approval claimed."
+        },
+        {
+          "date": "2026-12-02",
+          "detail": "22 topic-specific public health source links; 6 new MedlinePlus pages verified; clinical review pending."
+        }
+      ]
+    },
+    {
+      "id": "NP-008",
+      "priority": "P1",
+      "title": "Learning lab and browser accessibility tests",
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "detail": "v1.1 live browser smoke run 0d12bbe7-6999-46e9-a638-c5d0d9e5ff90 reported 10/10; theme visual state not independently captured; full accessibility, reaction test and mobile remain pending."
+        }
+      ]
+    },
+    {
+      "id": "NP-009",
+      "priority": "P1",
+      "title": "Neuroscience curriculum expansion: anatomy, physiology, cognition, development, clinical, research literacy",
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "curriculum",
+          "detail": "12 distinct bilingual learning prompts; substantive lessons pending."
+        }
+      ]
+    },
+    {
+      "id": "NP-010",
+      "priority": "P1",
+      "title": "Book and research bibliography verification",
+      "status": "open",
+      "evidence": []
+    },
+    {
+      "id": "NP-011",
+      "priority": "P2",
+      "title": "33 language translations with review",
+      "status": "open",
+      "evidence": []
+    },
+    {
+      "id": "NP-012",
+      "priority": "P2",
+      "title": "Privacy-reviewed local-only notes and optional account preferences",
+      "status": "open",
+      "evidence": []
+    },
+    {
+      "id": "NP-013",
+      "priority": "P2",
+      "title": "PWA, responsive design, SEO after review",
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-02",
+          "type": "share",
+          "detail": "Canonical and social metadata; opt-in share links and clipboard. Noindex retained until appropriate review. PWA and SEO indexing pending."
+        },
+        {
+          "date": "2026-12-02",
+          "detail": "v1.1 share buttons observed; clipboard confirmation observed. No external posts."
+        }
+      ]
+    },
+    {
+      "id": "NP-014",
+      "priority": "P2",
+      "title": "Privacy-safe aggregate statistics",
+      "status": "open",
+      "evidence": []
+    },
+    {
+      "id": "NP-015",
+      "priority": "P3",
+      "title": "Android and iOS after web acceptance",
+      "status": "open",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "project": "neuropediaglobal",
+  "target_locale_count": 181,
+  "available_content_locales": ["en", "tr"],
+  "available_content_review": "editorial_draft_not_clinician_reviewed",
+  "public_medical_approval": false,
+  "locale_release_gate": {
+    "verified_translations": "required",
+    "medical_review": "required",
+    "article_source_review": "required",
+    "licensing": "required",
+    "accessibility_and_rtl": "required",
+    "privacy_and_security": "required",
+    "browser_and_device_tests": "required",
+    "rollback_readiness": "required"
+  },
+  "untranslated_locales_publicly_enabled": false,
+  "medical_advice_or_diagnosis_enabled": false,
+  "oauth_enabled": false,
+  "notes": "The number 181 is a project target, not a list of launched languages. Do not generate placeholder translations or imply certification."
+}

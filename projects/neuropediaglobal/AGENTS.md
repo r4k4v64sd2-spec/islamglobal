@@ -1,0 +1,5 @@
+# AGENTS.md — NeuroPediaGlobal
+Read the central portfolio/CODEX-HANDOFF.md and public-benefit-standard.md. This is an independent education project. Maintain existing sites; do not modify existing production deployments for this project. 
+Priorities: source-backed neuroscience education, clinical review before claims, accessibility, privacy, honest status, no medical diagnosis or medication advice. Do not publish health records or store OAuth secrets. Never fabricate login, newsletter subscriptions, brain age, treatment response or cure statistics. No unsupported frequencies or unsupervised trauma processing. 
+Run python3 projects/neuropediaglobal/test_site.py and node --check projects/neuropediaglobal/public/app.js. Browser/keyboard/mobile tests, actual OAuth tests and expert review are separate gates. 
+Task file: projects/neuropediaglobal/work-queue.json. Work in isolated branch; check exact PR head and CI; no unattended merge or deploy. Keep free quotas and no new paid subscriptions.
