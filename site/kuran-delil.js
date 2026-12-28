@@ -90,3 +90,32 @@
  for(const b of controls)b.addEventListener('click',()=>apply(b));
  nav.hidden=false;
 })();
+
+(()=>{
+ 'use strict';
+ const nav=document.getElementById('ufuk-tools');
+ const controls=Array.from(nav.querySelectorAll('[data-ufuk]'));
+ const rows=Array.from(document.querySelectorAll('#ufuk [data-skypair]'));
+ function apply(button){
+  for(const b of controls)b.setAttribute('aria-pressed',String(b===button));
+  const key=button.dataset.ufuk;
+  for(const card of rows)card.hidden=key!=='all'&&card.dataset.skypair!==key;
+  document.getElementById('ufuk-hits').textContent=rows.filter(r=>!r.hidden).length+' soru · '+button.textContent;
+ }
+ for(const b of controls)b.addEventListener('click',()=>apply(b));
+ nav.hidden=false;
+})();
+
+(()=>{
+ const input=document.getElementById('sky-input'),result=document.getElementById('sky-result');
+ if(!input||!result)return;
+ function show(){
+  const k=Number(input.value),sq=k*k;
+  const pct=(100/sq).toLocaleString('tr-TR',{maximumFractionDigits:2});
+  result.textContent=k+' kat uzaklık · 1/'+sq+' ışık · %'+pct;
+  input.setAttribute('aria-valuetext',k+' kat uzaklık');
+  document.querySelectorAll('.sky-orbit i').forEach((v,i)=>v.classList.toggle('chosen',i+1===k));
+ }
+ input.addEventListener('input',show);input.addEventListener('change',show);show();
+ document.getElementById('sky-controls').hidden=false;
+})();

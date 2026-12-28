@@ -27,6 +27,84 @@
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const science=new Map([
+  [
+    "https://science.nasa.gov/universe/overview/",
+    "science:nas1"
+  ],
+  [
+    "https://science.nasa.gov/universe/stars/",
+    "science:nas2"
+  ],
+  [
+    "https://science.nasa.gov/helio-and-you-seasons-on-earth-mars-and-beyond/",
+    "science:nas3"
+  ],
+  [
+    "https://science.nasa.gov/solar-system/planets/",
+    "science:nas4"
+  ],
+  [
+    "https://science.nasa.gov/universe/galaxies/",
+    "science:nas5"
+  ],
+  [
+    "https://science.nasa.gov/svs/the-andromeda-galaxy/",
+    "science:light"
+  ],
+  [
+    "https://science.nasa.gov/solar-system/10-things-einstein-got-right/",
+    "science:rel"
+  ],
+  [
+    "https://plato.stanford.edu/entries/scientific-method/",
+    "science:method"
+  ],
+  [
+    "https://plato.stanford.edu/entries/metaphysics/",
+    "science:met"
+  ],
+  [
+    "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/correlation-and-causation",
+    "science:stats"
+  ],
+  [
+    "https://catalogofbias.org/biases/confirmation-bias/",
+    "science:bias"
+  ],
+  [
+    "https://www.cochrane.org/evidence/what-are-systematic-reviews",
+    "science:evid"
+  ],
+  [
+    "https://plato.stanford.edu/entries/logic-classical/",
+    "science:formal"
+  ],
+  [
+    "https://www.acs.org/content/dam/acsorg/education/k-8/inquiry-in-action/fifth-grade/g5-l4.1-bkgd.pdf#page=1",
+    "science:chem"
+  ],
+  [
+    "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+    "science:math"
+  ],
+  [
+    "https://openstax.org/books/physics/pages/2-key-equations",
+    "science:phys"
+  ],
+  [
+    "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+    "science:biology"
+  ],
+  [
+    "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/v/voyagescalemodelss.pdf#page=15",
+    "science:sciMod"
+  ],
+  [
+    "https://imagine.gsfc.nasa.gov/features/yba/M31_velocity/lightcurve/more.html",
+    "science:lightlaw"
+  ]
+]);
     const fields=new Map([
   [
     "https://rpl.hds.harvard.edu/resource/core-principles",
@@ -457,7 +535,8 @@
       const research=r.kind==='Araştırma ve ekonomi'&&study.has(r.url)&&study.get(r.url)===r.id;
       const law=r.kind==='Hukuk ve haklar'&&laws.has(r.url)&&laws.get(r.url)===r.id;
       const field=r.kind==='Dinler ve doğa'&&fields.has(r.url)&&fields.get(r.url)===r.id;
-      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law&&!field)||!r.label||!r.kind)throw Error();
+      const scientific=r.kind==='Bilim ve yöntem'&&science.has(r.url)&&science.get(r.url)===r.id;
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law&&!field&&!scientific)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);

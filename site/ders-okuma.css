@@ -318,3 +318,37 @@ footer{margin-block:1.7rem 4rem}
 .ig-reader article{scroll-margin-top:6rem}
 .ig-reader article:target{box-shadow:0 0 0 2px var(--mark)}
 @media (max-width:480px){.ig-reader .ig-case{padding:.6rem .75rem}.ig-reader .ig-trace{margin-inline:-.3rem}.ig-reader .ig-trace .src a{width:100%;line-height:1.5}}
+
+#ufuk{margin:2rem auto 1rem;border-top:2px solid var(--green);scroll-margin-top:5rem;overflow-wrap:anywhere}
+#ufuk .sf-tag{color:var(--gold);font-size:.9rem;font-weight:700;margin:1.1rem 0 .15rem}
+#delil #ufuk h2{margin:.35rem 0 .9rem}
+#ufuk-tools [role=group]{display:flex;flex-wrap:wrap;gap:.45rem}
+#ufuk-tools button{display:inline-block;cursor:pointer;min-height:46px;padding:.48rem .8rem;max-width:100%;font:inherit;line-height:1.25;border-radius:1.6rem;color:var(--green);background:var(--paper);border:1px solid var(--green);overflow-wrap:anywhere}
+#ufuk-tools [aria-pressed=true]{color:var(--paper);background:var(--green);font-weight:bold}
+#ufuk-hits{font-size:.94rem;margin:.6rem 0;color:var(--mute)}
+#ufuk summary{min-height:46px;padding:.55rem 0;cursor:pointer;color:var(--green)}
+#ufuk summary span{display:inline-block;color:var(--gold);font-size:.92rem;font-weight:680;margin-right:.35rem}
+#ufuk .sf-go{display:inline-flex;align-items:center;min-height:44px;font-weight:bold}
+#ufuk a:focus-visible,#ufuk button:focus-visible,#ufuk summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(forced-colors:active){#ufuk-tools button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:-4px}}
+#ufuk .ufuk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem;margin:.6rem 0}
+#ufuk .ufuk-grid>div{display:flex;flex-direction:column;padding:.85rem;border:1px solid var(--rule);border-radius:.8rem;background:var(--paper);min-width:0}
+#ufuk .ufuk-grid .src{margin-top:auto}
+#ufuk .src a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:normal}
+#ufuk .ufuk-answer{border-inline-start:3px solid var(--gold);background:var(--paper)}
+#ufuk [hidden]{display:none!important}
+
+
+.sky-lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,13rem);gap:1rem;align-items:center;isolation:isolate;overflow:hidden;position:relative;margin:1.55rem 0;padding:clamp(1rem,4vw,2rem);border-radius:1.45rem;background:radial-gradient(ellipse at 82% 58%,#194751,#0d3039 42%,#081f2b);color:#f5f3e9;overflow-wrap:anywhere}
+.sky-lab h3{font:500 clamp(1.45rem,4vw,2rem)/1.16 Georgia,serif;letter-spacing:-.02em;color:#fff9e8;margin:.5rem 0 1rem}
+.sky-lab p,.sky-lab label{color:#e1eeee;font-size:1rem}.sky-lab p.sky-small{font-size:.9rem;color:#d0e6eb}.sky-lab a,.sky-lab p.sky-kicker{color:#f9d68e;text-decoration-thickness:1px;text-underline-offset:.24em}.sky-lab p.sky-kicker{font-size:.74rem;font-weight:700;letter-spacing:.14em}
+.sky-lab input{display:block;width:100%;min-width:0;max-width:100%;height:44px;accent-color:#eec481}
+.sky-lab :focus-visible{outline:3px solid #fbe2a4;outline-offset:2px}
+.sky-lab output{font:600 1.1rem/1.65 system-ui;color:#ffe4ad;display:block;font-variant-numeric:tabular-nums}
+.sky-orbit{aspect-ratio:1;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#fffce1 0 3%,#ffd99b 4%,#e39a565c 6%,transparent 37%);transform:rotate(-33deg)}
+.sky-orbit i,.sky-orbit b{position:absolute;aspect-ratio:1;border:1px solid #bce8ed54;border-radius:50%;width:18%}
+.sky-orbit i:nth-child(2){width:36%}.sky-orbit i:nth-child(3){width:54%}.sky-orbit i:nth-child(4){width:72%}.sky-orbit i:nth-child(5){width:90%}
+.sky-orbit i.chosen{border:2px solid #f4ca82}.sky-orbit b{width:6%;background:#ddfff9;box-shadow:0 0 12px #79e8d1;left:65%}
+.sky-orbit:has(i:nth-child(1).chosen) b{left:56%}.sky-orbit:has(i:nth-child(3).chosen) b{left:74%}.sky-orbit:has(i:nth-child(4).chosen) b{left:83%}.sky-orbit:has(i:nth-child(5).chosen) b{left:92%}
+@media(max-width:680px){.sky-lab{grid-template-columns:minmax(0,1fr)}.sky-orbit{grid-row:1;width:min(9rem,100%);margin:auto}}
+@media(forced-colors:active){.sky-orbit{display:none}.sky-lab{border:1px solid CanvasText}}

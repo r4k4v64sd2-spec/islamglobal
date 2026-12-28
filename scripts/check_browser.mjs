@@ -893,7 +893,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     choices+=await tab.locator('.ig-option p:visible').count();
     total+=n;await ctx.setOffline(false);
    }
-   assert.equal(choices,20);await go(tab,'/kisa.html');assert.equal(await tab.locator('.mini-card:visible').count(),101);
+   assert.equal(choices,20);await go(tab,'/kisa.html');assert.equal(await tab.locator('.mini-card:visible').count(),119);
    await go(tab,'/kuran-delil.html');assert.equal(await tab.locator('[data-seq]:visible').count(),29);
    assert.deepEqual(outside,[]);
    return {width,total,choices,offsite:0,scriptless:true};
@@ -954,7 +954,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,refs:sourceList.length,privateQueries:3,requests:0};
   }finally{await ctx.close()}
  });
- for(const [file,number,size] of [['saglik',29,11],['beslenme',30,8],['egitim',31,10],['ekonomi',32,12],['muamelat',33,11],['toplum',34,10],['davet',35,10],['doga',36,10]]){
+ for(const [file,number,size] of [['saglik',29,11],['beslenme',30,8],['egitim',31,10],['ekonomi',32,12],['muamelat',33,11],['toplum',34,10],['davet',35,10],['doga',36,10],['evren',37,8],['bilim',38,10]]){
   await check(engine+' '+file+' casework, references and offline answers',async()=>{
    const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:mobile?'dark':'light'});
    try{
@@ -1025,10 +1025,10 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await sel.waitFor({state:'visible',timeout:8000});
    await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
    const expectCard=async n=>{assert.equal(await tab.locator('.mini-card:visible').count(),1);assert.equal(await tab.locator('.mini-card').nth(n).isVisible(),true);assert.equal(await tab.evaluate(()=>document.activeElement.tagName),'SUMMARY')};
-   for(const n of [19,30,38,48,60,71,81,91,9,0]){
+   for(const n of [19,30,38,48,60,71,81,91,101,109,9,0]){
     await sel.selectOption(String(n));await expectCard(n);
    }
-   for(const [key,index] of [['End',100],['ArrowRight',0],['ArrowLeft',100],['Home',0]]){
+   for(const [key,index] of [['End',118],['ArrowRight',0],['ArrowLeft',118],['Home',0]]){
     await tab.keyboard.press(key);await expectCard(index);
    }
    await sel.selectOption('19');
@@ -1041,7 +1041,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     const fit=await tab.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,control:document.querySelector('#mini-jump').getBoundingClientRect().height}));
     assert(fit.control>=44&&fit.scroll<=fit.viewport+1,JSON.stringify(fit));
    }
-   assert.deepEqual(traffic,[]);return {width,keys:4,groups:10,text:'150%',requests:0};
+   assert.deepEqual(traffic,[]);return {width,keys:4,groups:12,text:'150%',requests:0};
   }finally{await ctx.close()}
  });
  await check(engine+' certification document allowlist and private search',async()=>{
@@ -1236,6 +1236,78 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.deepEqual(traffic,[]);return {width,refs:12,queries:4,requests:0};
   }finally{await ctx.close()}
  });
+ await check(engine+' cosmos paired reading and local scope filters',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/kuran-delil.html#ufuk');
+   await tab.locator('#ufuk-tools').waitFor({state:'visible',timeout:8000});
+   tab.on('request',r=>traffic.push(r.url()));await ctx.setOffline(true);
+   const catalog=JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8'));
+   const refs=new Map(catalog.sources.map(r=>[r.id,r.url]));
+   const lessons=new Set(catalog.lessons.map(r=>r.url));
+   const verses=await tab.locator('#ufuk [data-verse]').evaluateAll(ns=>ns.map(n=>[n.dataset.verse,...Array.from(n.querySelectorAll('a[rel~=noreferrer]'),a=>a.getAttribute('href'))]));
+   assert.equal(new Set(verses.map(row=>row[0])).size,16);
+   for(const [v,...urls] of verses)assert.deepEqual(urls,['q:','tafsir:16:','tafsir:91:'].map(p=>refs.get(p+v)));
+   const paths=await tab.locator('#ufuk .sf-go').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')));
+   assert.equal(paths.length,8);assert(paths.every(p=>lessons.has(p)));
+   await tab.locator('[data-skypair]').first().locator('summary').first().press('Enter');
+   await tab.locator('.ufuk-answer summary').first().press('Enter');
+   for(const [s,n] of [['delil',3],['yontem',2],['evren',3],['all',8]]){
+    await tab.locator('[data-ufuk="'+s+'"]').press('Enter');
+    assert.equal(await tab.locator('#ufuk [data-skypair]:visible').count(),n);
+    assert.equal(await tab.locator('#ufuk-tools [aria-pressed=true]').count(),1);
+    assert((await tab.locator('#ufuk-hits').textContent()).startsWith(n+' soru'));
+   }
+   assert(await tab.locator('.ufuk-answer p').first().isVisible());
+   await tab.evaluate(()=>document.querySelectorAll('#ufuk details').forEach(d=>d.open=true));
+   assert.equal(await tab.locator('#ufuk .src a:visible').count(),48);
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   assert.deepEqual(traffic,[]);return {width,pairs:8,verses:16,tafsirs:32,requests:0};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' scientific source lookup',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/bilgi-bankasi.html');
+   await tab.locator('#kind option').nth(1).waitFor({state:'attached',timeout:8000});
+   await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
+   const list=JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).sources.filter(x=>x.kind==='Bilim ve yöntem');
+   assert.equal(list.length,19);
+   await tab.locator('#view').selectOption('sources');
+   await tab.locator('#kind').selectOption({label:'Bilim ve yöntem'});
+   while(await tab.locator('#more').isVisible())await tab.locator('#more').click();
+   const urls=async()=>tab.locator('#matches h2 a').evaluateAll(ns=>ns.map(a=>a.getAttribute('href')));
+   assert.deepEqual(await urls(),list.map(x=>x.url));
+   for(const key of ['science:stats','science:nas1','science:phys','science:lightlaw']){
+    await tab.locator('#lookup').fill(key);
+    assert.deepEqual(await urls(),[list.find(x=>x.id===key).url]);
+   }
+   assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&!location.search));
+   assert.deepEqual(traffic,[]);return {width,refs:19,queries:4,requests:0};
+  }finally{await ctx.close()}
+ });
+
+ await check(engine+' starlight distance accessible lab',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:mobile?'dark':'light'});
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/kuran-delil.html#isik-olcegi');
+   const slider=tab.locator('#sky-input');
+   await slider.waitFor({state:'visible',timeout:6000});await ctx.setOffline(true);
+   tab.on('request',r=>traffic.push(r.url()));
+   for(const [key,k] of [['Home',1],['ArrowRight',2],['ArrowRight',3],['ArrowRight',4],['End',5]]){
+    await slider.press(key);
+    await tab.waitForFunction(k=>document.querySelector('#sky-result').textContent.includes('1/'+(k*k)+' ışık'),k,{timeout:4000});
+    assert.equal(await slider.inputValue(),String(k));
+    assert.equal(await tab.locator('.sky-orbit i.chosen').count(),1);
+    assert(await tab.locator('.sky-orbit i').nth(k-1).evaluate(n=>n.classList.contains('chosen')));
+   }
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1&&!localStorage.length&&!sessionStorage.length));
+   assert.deepEqual(traffic,[]);return {width,states:5,requests:0};
+  }finally{await ctx.close()}
+ });
  await check(engine+' compare publication bytes offline without transfer',async()=>{
   const ctx=await browser.newContext({...contextOptions,colorScheme:mobile?'dark':'light'});
   try{
@@ -1282,13 +1354,20 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   try{
    const tab=await ctx.newPage(),calls=[];
    const hash='0xb36fa0868db8541b441448b4dd427f4c4b2be4001e725c433074d7b00f96ad3b',addr='0x4d1529cdc58640405048061e42ea87bb42045121';
-   const valid={hash,to:{hash:addr},block_number:42,confirmations:15,status:'ok'};
-   const cases=[valid,{...valid,hash:'0x00'},{...valid,to:{hash:'0x00'}},{...valid,status:'error'},{...valid,confirmations:1},null];
-   await tab.route('https://eth.blockscout.com/**',async route=>{
-    const req=route.request();calls.push([req.method(),req.url(),req.headers().referer||'',req.postData()]);
-    const body=cases[calls.length-1];
-    if(!body)return route.abort();
-    return route.fulfill({status:200,headers:{'access-control-allow-origin':'*','content-type':'application/json'},body:JSON.stringify(body)});
+   const valid={transactionHash:hash,to:addr,blockNumber:'0x2a',blockHash:'0x'+'c'.repeat(64),status:'0x1'};
+   function response(receipt=valid,network='0x1',height='0x38'){
+    return [network,receipt,height].map((result,i)=>({jsonrpc:'2.0',id:i+1,result})).reverse();
+   }
+   const cases=[response(),response({...valid,transactionHash:'0x00'}),response({...valid,to:'0x00'}),response({...valid,status:'0x0'}),response(valid,'0x1','0x2a'),null,response(valid,'0x5'),response(null),response({...valid,blockHash:null}),response().map(r=>({...r,id:1}))];
+   const expectRequest=['eth_chainId','eth_getTransactionReceipt','eth_blockNumber'].map((method,i)=>({jsonrpc:'2.0',method,params:i===1?[hash]:[],id:i+1}));
+   await tab.route('https://ethereum-rpc.publicnode.com/**',async route=>{
+    const req=route.request();
+    const headers={'access-control-allow-origin':'*','access-control-allow-methods':'POST,OPTIONS','access-control-allow-headers':'content-type','content-type':'application/json'};
+    if(req.method()==='OPTIONS')return route.fulfill({status:204,headers,body:''});
+    calls.push([req.method(),req.url(),req.headers().referer||'',req.postData()]);
+    const data=cases[calls.length-1];
+    if(!data)return route.abort();
+    return route.fulfill({status:200,headers,body:JSON.stringify(data)});
    });
    await go(tab,'/yayin-kontrol.html');
    await tab.waitForFunction(()=>typeof document.querySelector('#chain').onclick==='function');
@@ -1297,9 +1376,15 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     await tab.locator('#chain').press('Enter');
     await tab.waitForFunction(()=>!document.getElementById('chain').disabled,{},{timeout:6000});
     assert.equal(await tab.locator('#result').getAttribute('data-state'),i===0?'ok':'bad');
-    assert.deepEqual(calls[i],['GET','https://eth.blockscout.com/api/v2/transactions/'+hash,'',null]);
+    assert.deepEqual(calls[i],['POST','https://ethereum-rpc.publicnode.com/','',JSON.stringify(expectRequest)]);
    }
-   return {width,simulated:true,rejected:5,noAutomaticRequest:true};
+   for(const [j,input] of [cases[0],cases[6],'not JSON'].entries()){
+    await tab.locator('#receipt-file').setInputFiles({name:'record-'+j+'.json',mimeType:'application/json',buffer:Buffer.from(typeof input==='string'?input:JSON.stringify(input))});
+    await tab.waitForFunction(t=>document.querySelector('#result').textContent.startsWith(t),['Seçilen yanıt','Ağ, işlem','Geçerli bir JSON'][j],{timeout:6500});
+    assert.equal(await tab.locator('#result').getAttribute('data-state'),j===0?'local':'bad');
+   }
+   assert.equal(calls.length,cases.length);
+   return {width,simulated:true,rejected:9,noAutomaticRequest:true,localChecks:3};
   }finally{await ctx.close()}
  });
  await check(engine+' net estate exercise in both frameworks without external requests',async()=>{
@@ -1333,13 +1418,13 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await ctx.setOffline(true);
    await tab.evaluate(()=>document.documentElement.style.fontSize='150%');
    await select.selectOption('30');
-   for(const [key,n] of [['PageDown',38],['PageDown',48],['PageUp',38],['PageDown',48],['PageDown',60],['PageDown',71],['PageDown',81],['PageDown',91],['End',100]]){
+   for(const [key,n] of [['PageDown',38],['PageDown',48],['PageUp',38],['PageDown',48],['PageDown',60],['PageDown',71],['PageDown',81],['PageDown',91],['PageDown',101],['PageDown',109],['End',118]]){
     await tab.keyboard.press(key);
     const card=tab.locator('.mini-card').nth(n);
     assert(await card.isVisible());await tab.keyboard.press('Enter');assert(await card.locator('p').isVisible());
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    }
-   assert.equal(await select.inputValue(),'91');return {chapters:10,text:'150%',width:184};
+   assert.equal(await select.inputValue(),'109');return {chapters:12,text:'150%',width:184};
   }finally{await ctx.close()}
  });
  await check(engine+' compact review cards at watch sizes and round layout',async()=>{
@@ -1350,8 +1435,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await go(tab,'/kisa.html');
    await tab.locator('#mini-tools').waitFor({state:'visible',timeout:8000});
    await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
-   const links=new Set(JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).lessons.filter(x=>/^IG-(?:2[789]|3[0123456])-T/.test(x.id)).map(x=>x.url));
-   assert.equal(links.size,101);
+   const links=new Set(JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).lessons.filter(x=>/^IG-(?:2[789]|3[012345678])-T/.test(x.id)).map(x=>x.url));
+   assert.equal(links.size,119);
    assert.deepEqual(new Set(await tab.locator('.mini-card a').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')))),links);
    const sizes=[[156,184],[184,224],[192,192],[240,240]];
    const checkFit=async()=>{const result=await tab.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,targets:[...document.querySelectorAll('#mini button,#mini summary,#mini a')].map(n=>n.getBoundingClientRect()).filter(r=>r.height).every(r=>r.height>=44&&r.width>=44)}));assert(result.targets&&result.scroll<=result.viewport+1,JSON.stringify(result))};
@@ -1360,18 +1445,18 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     await tab.locator('#mini-circle').setChecked(w===h);
     await checkFit();
    }
-   for(let i=0;i<101;i++){
+   for(let i=0;i<119;i++){
     assert.equal(await tab.locator('.mini-card:visible').count(),1);
-    assert((await tab.locator('#mini-index').textContent()).startsWith((i+1)+' / 101'));
+    assert((await tab.locator('#mini-index').textContent()).startsWith((i+1)+' / 119'));
     const summary=tab.locator('.mini-card:visible summary');
     await press(summary);assert(await tab.locator('.mini-card:visible p').isVisible());
     await checkFit();await press(tab.locator('#mini-next'));
     assert(await tab.evaluate(()=>document.activeElement.tagName==='SUMMARY'));
    }
-   assert((await tab.locator('#mini-index').textContent()).startsWith('1 / 101'));
-   await press(tab.locator('#mini-back'));assert((await tab.locator('#mini-index').textContent()).startsWith('101 / 101'));
+   assert((await tab.locator('#mini-index').textContent()).startsWith('1 / 119'));
+   await press(tab.locator('#mini-back'));assert((await tab.locator('#mini-index').textContent()).startsWith('119 / 119'));
    assert.deepEqual(traffic,[]);assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&!location.search));
-   return {width,cards:101,sizes,round:true,requests:0};
+   return {width,cards:119,sizes,round:true,requests:0};
   }finally{await ctx.close()}
  });
  await check(engine+' use all language and legal reasoning lessons with scripts disabled',async()=>{
@@ -1399,7 +1484,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
  if(engine==='chromium-desktop'){
-  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer','sahabe','alimler','tarih','aile','genclik','psikoloji','saglik','beslenme','egitim','ekonomi','muamelat','toplum','davet','doga']){
+  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer','sahabe','alimler','tarih','aile','genclik','psikoloji','saglik','beslenme','egitim','ekonomi','muamelat','toplum','davet','doga','evren','bilim']){
    await check('axe WCAG A/AA '+chapter+'-dersleri',async()=>{
     const ctx=await browser.newContext(contextOptions);
     try{
@@ -1991,26 +2076,30 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
  await check('locale keyboard and accessibility',async()=>{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.documentElement.lang==='ar'&&document.querySelector('#locale-picker')?.value==='ar');await page.locator('.skip').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('main').evaluate(n=>document.activeElement===n),true);await page.evaluate(axe.source);const result=await page.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));assert.equal(result.violations.length,0,JSON.stringify(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));return {passes:result.passes.length,incomplete:result.incomplete.length}});
  // An external public example is informational only. This is separate from the pass count.
  if(process.env.GITHUB_ACTIONS==='true'){
+  // Optional preview check only. Never send credentials, store bodies or follow redirects.
+  if(process.env.GITHUB_HEAD_REF==='gw-040-flagship-design-v3'){
+   const address='https://5c2eae3c.islamglobal.pages.dev';
+   const evidence=await Promise.all(['/','/akademi','/ders-katalogu.json','/bilim-dersleri.html'].map(async path=>{
+    try{
+     const r=await fetch(address+path,{redirect:'manual',credentials:'omit',signal:AbortSignal.timeout(8500)});
+     const ok=r.status===401&&/^Basic /i.test(r.headers.get('www-authenticate')||'')&&/no-store/.test(r.headers.get('cache-control')||'')&&/noindex/.test(r.headers.get('x-robots-tag')||'');
+     await r.body?.cancel();
+     return {path,http:r.status,deniedAndUncached:ok};
+    }catch{return {path,unavailable:true}}
+   }));
+   console.log('IG_MENU_OBSERVATION '+JSON.stringify(evidence));
+  }
   const publicContext=await browser.newContext(contextOptions);
   try{
    const publicTab=await publicContext.newPage();
-   publicTab.on('response',r=>{if(r.url().startsWith('https://eth.blockscout.com/'))console.log('IG_PUBLIC_HTTP '+r.status())});
-   publicTab.on('requestfailed',r=>{if(r.url().startsWith('https://eth.blockscout.com/'))console.log('IG_PUBLIC_HTTP '+r.failure()?.errorText)});
+   publicTab.on('response',r=>{if(r.url().startsWith('https://ethereum-rpc.publicnode.com/'))console.log('IG_PUBLIC_HTTP '+r.status())});
+   publicTab.on('requestfailed',r=>{if(r.url().startsWith('https://ethereum-rpc.publicnode.com/'))console.log('IG_PUBLIC_HTTP '+r.failure()?.errorText)});
    await go(publicTab,'/yayin-kontrol.html');await publicTab.waitForFunction(()=>typeof document.querySelector('#chain').onclick==='function');
    await publicTab.locator('#chain').click({timeout:4000});
    await publicTab.waitForFunction(()=>!document.getElementById('chain').disabled,{},{timeout:11000});
    console.log('IG_PUBLIC_ARCHIVE_OBSERVATION '+JSON.stringify({status:await publicTab.locator('#result').getAttribute('data-state'),message:await publicTab.locator('#result').textContent()}));
   }catch{console.log('IG_PUBLIC_ARCHIVE_OBSERVATION unavailable')}
   finally{await publicContext.close()}
-  // Independent public GET. Provider access at the build host is distinct from browser access.
-  try{
-   const tx='0xb36fa0868db8541b441448b4dd427f4c4b2be4001e725c433074d7b00f96ad3b';
-   const addr='0x4d1529cdc58640405048061e42ea87bb42045121';
-   const r=await fetch('https://eth.blockscout.com/api/v2/transactions/'+tx,{redirect:'error',credentials:'omit',signal:AbortSignal.timeout(10000)});
-   const v=r.ok?await r.json():{};
-   const matched=v.hash?.toLowerCase()===tx&&v.to?.hash?.toLowerCase()===addr&&v.status==='ok'&&Number.isSafeInteger(v.block_number)&&v.block_number>0&&Number.isSafeInteger(v.confirmations)&&v.confirmations>=12;
-   console.log('IG_PUBLIC_HOST '+JSON.stringify({http:r.status,matched,...(matched?{block:v.block_number,confirmations:v.confirmations}:{})}));
-  }catch{console.log('IG_PUBLIC_HOST unavailable')}
 
  }
  await check('real QuranEnc audio playback and next ayah',async()=>{await go(page,'/dinle');await page.locator('#edition').selectOption('english_rwwad');await page.locator('#surah').fill('1');await page.locator('#ayah').fill('1');await page.locator('#play').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});const a=await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}));assert(a.src.endsWith('/english_rwwad/001001.mp3'));await page.waitForFunction(()=>Number(document.getElementById('audio-progress-evidence')?.dataset.currentTime)>0.25);await page.locator('#next').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentSrc.endsWith('/001002.mp3')&&a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});return {first:a,next:await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}))}});

@@ -49,22 +49,54 @@
  const button=$('chain');
  const tx='0xb36fa0868db8541b441448b4dd427f4c4b2be4001e725c433074d7b00f96ad3b';
  const address='0x4d1529cdc58640405048061e42ea87bb42045121';
+ // Request only three fixed, read-only mainnet methods. No file information enters the body.
+ const body=JSON.stringify(['eth_chainId','eth_getTransactionReceipt','eth_blockNumber'].map((method,i)=>({
+   jsonrpc:'2.0',method,params:i===1?[tx]:[],id:i+1
+ })));
+ function review(rows) {
+  if(!Array.isArray(rows)||rows.length!==3)return null;
+  const m=new Map();
+  for(const row of rows){
+   if(row?.jsonrpc!=='2.0'||![1,2,3].includes(row.id)||m.has(row.id)||row.error)return null;
+   m.set(row.id,row.result);
+  }
+  const receipt=m.get(2),tip=m.get(3);
+  const block=v=>typeof v==='string'&&/^0x[1-9a-f][0-9a-f]{0,11}$/i.test(v);
+  if(m.get(1)!=='0x1'||receipt?.status!=='0x1'||typeof receipt.transactionHash!=='string'||
+   receipt.transactionHash.toLowerCase()!==tx||typeof receipt.to!=='string'||receipt.to.toLowerCase()!==address||
+   !/^0x[0-9a-f]{64}$/i.test(receipt.blockHash)||!block(receipt.blockNumber)||!block(tip))return null;
+  const height=Number(receipt.blockNumber),confirmations=Number(tip)-height+1;
+  return confirmations>=12?{height,confirmations}:null;
+ }
+ function showRecord(rows,local){
+  const v=review(rows);
+  if(!v)return say('result','Ağ, işlem, sözleşme, sonuç veya onay sayısı doğrulanamadı.','bad');
+  say('result',(local?'Seçilen yanıt örnek işlemle eşleşti. Dosyanın kaynağını ayrıca doğrula.':'PublicNode yanıtı örnek işlemle eşleşti.')+' Blok '+v.height+' · '+v.confirmations+' onay. Bu işlem ISLAMGLOBAL’a ait değildir.',local?'local':'ok');
+ }
+ const input=$('receipt-file');
+ let run=0;
+ input.onchange=async()=>{
+  const f=input.files[0],k=++run;
+  if(!f)return say('result','Yanıt seçilmedi.');
+  if(!f.size||f.size>1048576)return say('result','Yanıt dosyası 1 MiB sınırı içinde olmalı.','bad');
+  try{
+   const data=JSON.parse(await f.text());
+   if(run===k)showRecord(data,true);
+  }catch{if(run===k)say('result','Geçerli bir JSON yanıtı seç.','bad')}
+ };
+ $('receipt-code').textContent=body;
  button.onclick=async()=>{
   if(button.disabled)return;
-  button.disabled=true;
+  const k=++run;
+  button.disabled=true;input.disabled=true;input.value='';
   say('result','Örnek işlem okunuyor…');
   const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),9500);
   try{
-   const r=await fetch('https://eth.blockscout.com/api/v2/transactions/'+tx,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-store',signal:ctrl.signal});
+   const r=await fetch('https://ethereum-rpc.publicnode.com/',{method:'POST',headers:{'Content-Type':'application/json'},body,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-store',signal:ctrl.signal});
    if(!r.ok||!r.headers.get('content-type')?.toLowerCase().includes('application/json'))throw Error();
-   const value=await r.json();
-   const ok=value?.hash?.toLowerCase()===tx&&value?.to?.hash?.toLowerCase()===address&&value.status==='ok'
-      &&Number.isSafeInteger(value.block_number)&&value.block_number>0
-      &&Number.isSafeInteger(value.confirmations)&&value.confirmations>=12;
-   if(!ok)return say('result','İşlem, hedef sözleşme veya onay sayısı doğrulanamadı.','bad');
-   say('result','Blockscout örnek işlemi ve sözleşmeyi eşleştirdi. Blok '+value.block_number+' · '+value.confirmations+' onay. Bu işlem ISLAMGLOBAL’a ait değildir.','ok');
+   const data=await r.json();if(run===k)showRecord(data,false);
   }catch{
-   say('result','Ağ kaydı okunamadı. Dosya karşılaştırması çevrimdışı çalışır. İşlemi yukarıdaki bağlantıdan inceleyebilirsin.','bad');
-  }finally{clearTimeout(timer);button.disabled=false}
+   if(k===run)say('result','Ağ yanıtı alınamadı. Etherscan bağlantısını açabilir veya kayıtlı yanıtı cihazında karşılaştırabilirsin.','bad');
+  }finally{clearTimeout(timer);button.disabled=false;input.disabled=false}
  };
 })();

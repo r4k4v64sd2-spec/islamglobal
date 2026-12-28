@@ -34,6 +34,28 @@ def inventory():
     return data['topics']
 
 
+SCIENCE = {
+    "https://science.nasa.gov/universe/overview/": "science:nas1",
+    "https://science.nasa.gov/universe/stars/": "science:nas2",
+    "https://science.nasa.gov/helio-and-you-seasons-on-earth-mars-and-beyond/": "science:nas3",
+    "https://science.nasa.gov/solar-system/planets/": "science:nas4",
+    "https://science.nasa.gov/universe/galaxies/": "science:nas5",
+    "https://science.nasa.gov/svs/the-andromeda-galaxy/": "science:light",
+    "https://science.nasa.gov/solar-system/10-things-einstein-got-right/": "science:rel",
+    "https://plato.stanford.edu/entries/scientific-method/": "science:method",
+    "https://plato.stanford.edu/entries/metaphysics/": "science:met",
+    "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/correlation-and-causation": "science:stats",
+    "https://catalogofbias.org/biases/confirmation-bias/": "science:bias",
+    "https://www.cochrane.org/evidence/what-are-systematic-reviews": "science:evid",
+    "https://plato.stanford.edu/entries/logic-classical/": "science:formal",
+    "https://www.acs.org/content/dam/acsorg/education/k-8/inquiry-in-action/fifth-grade/g5-l4.1-bkgd.pdf#page=1": "science:chem",
+    "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent": "science:math",
+    "https://openstax.org/books/physics/pages/2-key-equations": "science:phys",
+    "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis": "science:biology",
+    "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/v/voyagescalemodelss.pdf#page=15": "science:sciMod",
+    "https://imagine.gsfc.nasa.gov/features/yba/M31_velocity/lightcurve/more.html": "science:lightlaw"
+}
+
 FIELDS = {
     "https://rpl.hds.harvard.edu/resource/core-principles": "field:harv",
     "https://www.sefaria.org/Deuteronomy.6.4": "field:torah",
@@ -227,7 +249,7 @@ def build(records=None):
         for url, label in re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', body):
             url, label = unescape(url), visible(label)
             parts = urlsplit(url)
-            kind = 'Dinler ve doğa' if url in FIELDS else 'Hukuk ve haklar' if url in LAW else 'Araştırma ve ekonomi' if url in STUDY else 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
+            kind = 'Bilim ve yöntem' if url in SCIENCE else 'Dinler ve doğa' if url in FIELDS else 'Hukuk ve haklar' if url in LAW else 'Araştırma ve ekonomi' if url in STUDY else 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
             key = url
             if parts.netloc == 'quran.com' and '/tafsirs/' in parts.path:
                 kind = 'Tefsir'
@@ -243,6 +265,8 @@ def build(records=None):
                 key = diyanet_tafsir_key(parts)
                 if key in index and sources[index[key]]['url'] != url:
                     raise ValueError('Multiple URL forms for ' + key)
+            elif kind == 'Bilim ve yöntem':
+                key = SCIENCE[url]
             elif kind == 'Dinler ve doğa':
                 key = FIELDS[url]
             elif kind == 'Hukuk ve haklar':
@@ -328,17 +352,17 @@ def build(records=None):
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
                 assert len(visible(re.search(r'<h2>.*?</h2>\s*<p>(.*?)</p>', article)[1])) >= 125
                 assert visible(heading) == unescape(re.search(r'data-question="([^"]+)"', cell)[1])
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38):
                 for marker in ('class="ig-case"', 'class="practice-question"', '<summary>Cevabı göster</summary>'):
                     assert marker in article, (key, marker)
             add(key, title, heading, url, article)
-            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36):
+            if number in (15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38):
                 assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) >= 400
+    assert len(lessons) >= 418
     linked = {item['id'] for item in lessons}
-    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8),(31,10),(32,12),(33,11),(34,10),(35,10),(36,10)]:
+    for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8),(31,10),(32,12),(33,11),(34,10),(35,10),(36,10),(37,8),(38,10)]:
         assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
@@ -358,7 +382,7 @@ def build(records=None):
         assert all('q:'+passage in keys for _, edition, passage in tafsirs), lesson['id']
         if lesson['id'].startswith(('IG-21-T','IG-22-T')):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
-        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T','IG-30-T','IG-31-T','IG-32-T','IG-33-T','IG-34-T','IG-35-T','IG-36-T')) and any(x.startswith('q:') for x in keys):
+        if lesson['id'].startswith(('IG-23-T','IG-25-T','IG-26-T','IG-27-T','IG-28-T','IG-30-T','IG-31-T','IG-32-T','IG-33-T','IG-34-T','IG-35-T','IG-36-T','IG-37-T','IG-38-T')) and any(x.startswith('q:') for x in keys):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
         if lesson['id'].startswith(('IG-22-T','IG-23-T')):
             assert any(key.startswith('hadith:') for key in keys), lesson['id']
@@ -380,7 +404,7 @@ def build(records=None):
             assert {'q:5:3','hadith:muslim:1955a','record:iifa','record:iifa2'} <= keys
         if lesson['id']=='IG-30-T008':
             assert {'record:muis','record:validate'} <= keys
-        if lesson['id'].startswith(('IG-31-T','IG-32-T','IG-33-T','IG-34-T','IG-35-T','IG-36-T')):
+        if lesson['id'].startswith(('IG-31-T','IG-32-T','IG-33-T','IG-34-T','IG-35-T','IG-36-T','IG-37-T','IG-38-T')):
             for key in (k[2:] for k in keys if k.startswith('q:')):
                 assert {'tafsir:16:'+key, 'tafsir:91:'+key} <= keys, lesson['id']
         if lesson['id']=='IG-32-T012':
@@ -397,6 +421,11 @@ def build(records=None):
             assert {'field:church','q:4:171'} <= keys
         if lesson['id']=='IG-36-T010':
             assert {'field:animal','hadith:bukhari:3318','hadith:bukhari:2363'} <= keys
+        if lesson['id'].startswith(('IG-37-T','IG-38-T')):
+            assert any(k.startswith('science:') for k in keys) and any(k.startswith('q:') for k in keys)
+        if lesson['id']=='IG-37-T001':assert {'q:3:190','q:3:191','science:nas1'} <= keys
+        if lesson['id']=='IG-38-T008':assert {'q:12:67','q:12:68','science:stats'} <= keys
+    assert set(SCIENCE.values()) <= set(index)
     assert set(FIELDS.values()) <= set(index)
     assert set(LAW.values()) <= set(index)
     assert set(STUDY.values()) <= set(index)

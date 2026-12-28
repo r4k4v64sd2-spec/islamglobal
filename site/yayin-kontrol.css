@@ -36,3 +36,5 @@ footer{color:var(--muted);font-size:.92rem;text-align:center;padding:1.7rem 0 2r
 :focus-visible{outline:3px solid var(--gold);outline-offset:4px}
 @media(max-width:660px){.ornament{width:56%;right:-18%;opacity:.14;top:35%}.tools{display:block}#reset{width:100%;margin-top:.55rem}.hero,.sheet{border-radius:1rem}.bar,main{width:calc(100% - 1.35rem)}}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0c191a;--paper:#122a2b;--text:#edf4ef;--green:#92e3c4;--muted:#bdd2ca;--gold:#e6bf80;--line:#355153;--soft:#1a3735;--danger:#ffb6a3}}
+
+#receipt-file{max-width:100%;min-width:0}#receipt-code{white-space:pre-wrap;overflow-wrap:anywhere}#result[data-state=local]{border:2px dashed currentColor}
