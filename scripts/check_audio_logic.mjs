@@ -55,7 +55,11 @@ console.log('4 unexpected audio-edition fixtures rejected.');
 {
  const listeners={},network={},nav={onLine:true};
  const node=textContent=>({textContent,setAttribute(key,value){this[key]=value}});
- const audio={...node(''),src:'',paused:true,ended:false,error:null,currentTime:0,readyState:0,
+ for(const filename of fs.readdirSync('site').filter(x=>/^dinle(?:-[\w-]+)?\.html$/.test(x))){
+  const tag=fs.readFileSync('site/'+filename,'utf8').match(/<audio\b[^>]*>/)[0];
+  assert(tag.includes('data-load="manual"')&&!/\ssrc\s*=/.test(tag),filename);
+ }
+ const audio={...node(''),dataset:{},'data-load':'manual',src:'',paused:true,ended:false,error:null,currentTime:0,readyState:0,
   get currentSrc(){return this.src},getAttribute(k){return this[k]},removeAttribute(k){this[k]=''},
   addEventListener(event,fn){(listeners[event]??=[]).push(fn)},
   emit(event){for(const fn of listeners[event]??[])fn()},
@@ -69,15 +73,15 @@ console.log('4 unexpected audio-edition fixtures rejected.');
  new Function('document','window','navigator',js.slice(0,js.indexOf('\n;(()=>')))(localDocument,localWindow,nav);
  const {play,next}=controls, status=controls['audio-msg'];
  assert.equal(status.role,'status');assert.equal(status['aria-atomic'],'true');
- assert.equal(play['aria-controls'],'audio');assert.equal(next.textContent,'Sonraki sûre');
+ assert(!audio.src);assert(audio.dataset.selectedSrc.endsWith('/001007.mp3'));assert.equal(play['aria-controls'],'audio');assert.equal(next.textContent,'Sonraki sûre');
  play.onclick();audio.emit('waiting');assert.match(status.textContent,/yavaşsa/);
  audio.readyState=4;audio.currentTime=1.2;audio.emit('playing');assert.equal(play.textContent,'Duraklat');
  play.onclick();assert(audio.paused);assert.equal(play.textContent,'Devam et');
  play.onclick();assert(!audio.paused);assert.equal(audio.currentTime,1.2);
  audio.readyState=0;nav.onLine=false;network.offline();assert.match(status.textContent,/Çevrimdışı/);
- next.onclick();assert(audio.src.endsWith('/002001.mp3'));assert(audio.paused);
+ next.onclick();assert(!audio.src);assert(audio.dataset.selectedSrc.endsWith('/002001.mp3'));assert(audio.paused);
  nav.onLine=true;network.online();assert(audio.paused);assert.match(status.textContent,/Bağlantı geldi/);
  controls.surah.value=114;controls.surah.onchange();controls.ayah.value=6;controls.ayah.onchange();
- assert(next.disabled);const end=audio.src;next.onclick();assert.equal(audio.src,end);
+ assert(next.disabled);assert(!audio.src);play.onclick();const end=audio.src;assert(end.endsWith('/114006.mp3'));next.onclick();assert.equal(audio.src,end);
  console.log('Turkish controls, slow response, pause/resume, offline boundary and final verse passed with simulated media.');
 }

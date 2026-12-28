@@ -93,6 +93,12 @@ if (records[0]?.lesson) {
 document.getElementById('expand').onclick=()=>all.forEach(d=>{if(!d.hidden)d.open=true});document.getElementById('collapse').onclick=()=>all.forEach(d=>d.open=false)}const a=document.getElementById('audio'),lang=document.getElementById('edition'),sur=document.getElementById('surah'),ay=document.getElementById('ayah'),msg=document.getElementById('audio-msg');if(a){const limits=igSurahLengths();const pad=x=>String(x).padStart(3,'0');const valid=()=>{let s=Number(sur.value),v=Number(ay.value);return Number.isInteger(s)&&s>=1&&s<=114&&Number.isInteger(v)&&v>=1&&v<=limits[s-1]};const allowedEditions=new Set(['english_rwwad','french_rashid','portuguese_nasr','persian_ih','dutch_center','sinhalese_mahir','vietnamese_rwwad','somali_yacob','tagalog_rwwad','azeri_musayev','tamil_omar_brief']);let playRequest=0;let editing=false;
 const toggle=document.getElementById('play'),nextVerse=document.getElementById('next');
 const tr=document.documentElement?.lang==='tr';
+// A preload hint alone cannot prevent early requests in all browsers.
+const manual=a.getAttribute('data-load')==='manual';
+const clearAudio=()=>{
+ a.pause();a.removeAttribute('src');a.load();
+ if(manual){a.hidden=true;delete a.dataset.selectedSrc}
+};
 const originalPlay=toggle.textContent;
 const originalNext=nextVerse.textContent;
 const offlineText='Çevrimdışısınız. Bağlanınca yeniden dinleyebilirsiniz.';
@@ -101,7 +107,7 @@ msg.setAttribute?.('aria-atomic','true');
 for(const btn of [toggle,nextVerse])btn.setAttribute?.('aria-controls','audio');
 const updateControls=()=>{
  if(!tr)return;
- const available=!editing&&valid()&&!!a.getAttribute('src');
+ const available=!editing&&valid()&&(manual?!!a.dataset.selectedSrc:!!a.getAttribute('src'));
  const running=available&&!a.paused&&!a.ended&&!a.error;
  const resume=available&&!a.error&&!a.ended&&a.currentTime>0;
  toggle.textContent=running?'Duraklat':resume?'Devam et':originalPlay;
@@ -109,7 +115,20 @@ const updateControls=()=>{
  nextVerse.textContent=atEnd&&+sur.value<114?'Sonraki sûre':originalNext;
  nextVerse.disabled=!!(atEnd&&+sur.value===114);
 };
-const stopForEdit=()=>{editing=true;++playRequest;updateControls();a.pause();a.removeAttribute('src');a.load();msg.textContent=(msg.dataset?.invalid||'Geçerli sûre ve ayet numarası girin.');};const load=(play=false)=>{editing=false;const request=++playRequest;if(!valid()){a.pause();a.removeAttribute('src');a.load();msg.textContent=(msg.dataset?.invalid||'Geçerli sûre ve ayet numarası girin.');return}const s=+sur.value,v=+ay.value;const edition=lang.value;if(!allowedEditions.has(edition)||!Array.from(lang.options).some(o=>o.value===edition)){a.pause();a.removeAttribute('src');a.load();msg.textContent=(msg.dataset?.invalidEdition||'Geçerli bir meal dili seçin.');return}const source='https://d.quranenc.com/data/audio/'+edition+'/'+pad(s)+pad(v)+'.mp3';document.getElementById('audio-source').href='https://d.quranenc.com/data/audio/'+edition+'/index.html';if(a.getAttribute('src')!==source||a.error){a.pause();a.src=source}
+const stopForEdit=()=>{editing=true;++playRequest;updateControls();clearAudio();msg.textContent=(msg.dataset?.invalid||'Geçerli sûre ve ayet numarası girin.');};const load=(play=false)=>{editing=false;const request=++playRequest;if(!valid()){clearAudio();msg.textContent=(msg.dataset?.invalid||'Geçerli sûre ve ayet numarası girin.');return}const s=+sur.value,v=+ay.value;const edition=lang.value;if(!allowedEditions.has(edition)||!Array.from(lang.options).some(o=>o.value===edition)){clearAudio();msg.textContent=(msg.dataset?.invalidEdition||'Geçerli bir meal dili seçin.');return}const source='https://d.quranenc.com/data/audio/'+edition+'/'+pad(s)+pad(v)+'.mp3';document.getElementById('audio-source').href='https://d.quranenc.com/data/audio/'+edition+'/index.html';
+if(manual){
+ const current=a.getAttribute('src');
+ if(current&&current!==source)clearAudio();
+ a.dataset.selectedSrc=source;
+ a.hidden=!a.getAttribute('src');
+ if(!play||navigator.onLine===false&&(current!==source||a.readyState<2||a.error)){
+  updateControls();
+  msg.textContent=play?(tr?offlineText:msg.dataset?.fail):(msg.dataset?.prefix||'Sesli meal')+' • '+s+':'+v+' • QuranEnc';
+  return;
+ }
+ a.hidden=false;
+}
+if(a.getAttribute('src')!==source||a.error){a.pause();a.src=source}
 updateControls();
 msg.textContent=(msg.dataset?.prefix||'Sesli meal')+' • '+s+':'+v+' • QuranEnc';if(play){
  if(tr&&navigator.onLine===false&&a.readyState<2){msg.textContent=offlineText;return}

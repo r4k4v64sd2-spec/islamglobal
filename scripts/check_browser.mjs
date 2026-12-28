@@ -1763,6 +1763,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    const play=tab.getByRole('button',{name:'Dinle',exact:true}),msg=tab.locator('#audio-msg');
    await tab.waitForFunction(()=>document.getElementById('play').onclick!==null);
    assert.equal(await play.getAttribute('aria-controls'),'audio');
+   assert.equal(await tab.locator('#audio').getAttribute('src'),null);assert.equal(outbound,0,'before user action');
    assert.equal(await msg.getAttribute('role'),'status');
    assert.equal(await msg.getAttribute('aria-live'),'polite');
    assert.equal(await msg.getAttribute('aria-atomic'),'true');
@@ -1776,7 +1777,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await next.press('Space');
    assert.equal(await tab.locator('#surah').inputValue(),'2');
    assert.equal(await tab.locator('#ayah').inputValue(),'1');
-   assert((await tab.locator('#audio').getAttribute('src')).endsWith('/002001.mp3'));
+   assert.equal(await tab.locator('#audio').getAttribute('src'),null);
+   assert((await tab.locator('#audio').getAttribute('data-selected-src')).endsWith('/002001.mp3'));
    assert.equal(outbound,0);
    await ctx.setOffline(false);
    await tab.waitForFunction(()=>navigator.onLine,undefined,{timeout:3500});
@@ -2302,6 +2304,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert.equal(await tab.locator('html').getAttribute('lang'),code);
     assert.equal(await tab.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);
     assert.equal(await tab.locator('#edition').inputValue(),edition);
+    assert.equal(await tab.locator('#audio').getAttribute('src'),null,code+' must wait for Play');
+    assert((await tab.locator('#audio').getAttribute('data-selected-src')).endsWith('/'+edition+'/001001.mp3'));
     assert.equal(await tab.locator('#edition option').count(),11);
     assert.equal(await tab.locator('.ig-language a[lang]').count(),33);
     assert.equal(await tab.locator('meta[name="robots"]').getAttribute('content'),'noindex,follow');
