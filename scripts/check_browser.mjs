@@ -893,7 +893,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     choices+=await tab.locator('.ig-option p:visible').count();
     total+=n;await ctx.setOffline(false);
    }
-   assert.equal(choices,20);await go(tab,'/kisa.html');assert.equal(await tab.locator('.mini-card:visible').count(),81);
+   assert.equal(choices,20);await go(tab,'/kisa.html');assert.equal(await tab.locator('.mini-card:visible').count(),101);
    await go(tab,'/kuran-delil.html');assert.equal(await tab.locator('[data-seq]:visible').count(),29);
    assert.deepEqual(outside,[]);
    return {width,total,choices,offsite:0,scriptless:true};
@@ -954,7 +954,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {width,refs:sourceList.length,privateQueries:3,requests:0};
   }finally{await ctx.close()}
  });
- for(const [file,number,size] of [['saglik',29,11],['beslenme',30,8],['egitim',31,10],['ekonomi',32,12],['muamelat',33,11],['toplum',34,10]]){
+ for(const [file,number,size] of [['saglik',29,11],['beslenme',30,8],['egitim',31,10],['ekonomi',32,12],['muamelat',33,11],['toplum',34,10],['davet',35,10],['doga',36,10]]){
   await check(engine+' '+file+' casework, references and offline answers',async()=>{
    const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,colorScheme:mobile?'dark':'light'});
    try{
@@ -1025,10 +1025,10 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await sel.waitFor({state:'visible',timeout:8000});
    await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
    const expectCard=async n=>{assert.equal(await tab.locator('.mini-card:visible').count(),1);assert.equal(await tab.locator('.mini-card').nth(n).isVisible(),true);assert.equal(await tab.evaluate(()=>document.activeElement.tagName),'SUMMARY')};
-   for(const n of [19,30,38,48,60,71,9,0]){
+   for(const n of [19,30,38,48,60,71,81,91,9,0]){
     await sel.selectOption(String(n));await expectCard(n);
    }
-   for(const [key,index] of [['End',80],['ArrowRight',0],['ArrowLeft',80],['Home',0]]){
+   for(const [key,index] of [['End',100],['ArrowRight',0],['ArrowLeft',100],['Home',0]]){
     await tab.keyboard.press(key);await expectCard(index);
    }
    await sel.selectOption('19');
@@ -1041,7 +1041,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     const fit=await tab.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,control:document.querySelector('#mini-jump').getBoundingClientRect().height}));
     assert(fit.control>=44&&fit.scroll<=fit.viewport+1,JSON.stringify(fit));
    }
-   assert.deepEqual(traffic,[]);return {width,keys:4,groups:8,text:'150%',requests:0};
+   assert.deepEqual(traffic,[]);return {width,keys:4,groups:10,text:'150%',requests:0};
   }finally{await ctx.close()}
  });
  await check(engine+' certification document allowlist and private search',async()=>{
@@ -1184,6 +1184,109 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.deepEqual(traffic,[]);return {width,refs:7,queries:4,requests:0};
   }finally{await ctx.close()}
  });
+ await check(engine+' nature and invitation paired study study and local scope filters',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:'dark'});
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/kuran-delil.html#iz');
+   await tab.locator('#iz-tools').waitFor({state:'visible',timeout:8000});
+   tab.on('request',r=>traffic.push(r.url()));await ctx.setOffline(true);
+   const catalog=JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8'));
+   const refs=new Map(catalog.sources.map(r=>[r.id,r.url]));
+   const lessons=new Set(catalog.lessons.map(r=>r.url));
+   const verses=await tab.locator('#iz [data-verse]').evaluateAll(ns=>ns.map(n=>[n.dataset.verse,...Array.from(n.querySelectorAll('a[rel~=noreferrer]'),a=>a.getAttribute('href'))]));
+   assert.equal(new Set(verses.map(row=>row[0])).size,16);
+   for(const [v,...urls] of verses)assert.deepEqual(urls,['q:','tafsir:16:','tafsir:91:'].map(p=>refs.get(p+v)));
+   const paths=await tab.locator('#iz .sf-go').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')));
+   assert.equal(paths.length,8);assert(paths.every(p=>lessons.has(p)));
+   await tab.locator('[data-readpair]').first().locator('summary').first().press('Enter');
+   await tab.locator('.iz-answer summary').first().press('Enter');
+   for(const [s,n] of [['canli',3],['cevre',2],['davet',3],['all',8]]){
+    await tab.locator('[data-iz="'+s+'"]').press('Enter');
+    assert.equal(await tab.locator('#iz [data-readpair]:visible').count(),n);
+    assert.equal(await tab.locator('#iz-tools [aria-pressed=true]').count(),1);
+    assert((await tab.locator('#iz-hits').textContent()).startsWith(n+' soru'));
+   }
+   assert(await tab.locator('.iz-answer p').first().isVisible());
+   await tab.evaluate(()=>document.querySelectorAll('#iz details').forEach(d=>d.open=true));
+   assert.equal(await tab.locator('#iz .src a:visible').count(),48);
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   assert.deepEqual(traffic,[]);return {width,pairs:8,verses:16,tafsirs:32,requests:0};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' nature and faith source lookup',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage(),traffic=[];
+   await go(tab,'/bilgi-bankasi.html');
+   await tab.locator('#kind option').nth(1).waitFor({state:'attached',timeout:8000});
+   await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
+   const list=JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).sources.filter(x=>x.kind==='Dinler ve doğa');
+   assert.equal(list.length,12);
+   await tab.locator('#view').selectOption('sources');
+   await tab.locator('#kind').selectOption({label:'Dinler ve doğa'});
+   while(await tab.locator('#more').isVisible())await tab.locator('#more').click();
+   const urls=async()=>tab.locator('#matches h2 a').evaluateAll(ns=>ns.map(a=>a.getAttribute('href')));
+   assert.deepEqual(await urls(),list.map(x=>x.url));
+   for(const key of ['field:harv','field:torah','field:church','field:bee']){
+    await tab.locator('#lookup').fill(key);
+    assert.deepEqual(await urls(),[list.find(x=>x.id===key).url]);
+   }
+   assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&!location.search));
+   assert.deepEqual(traffic,[]);return {width,refs:12,queries:4,requests:0};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' compare publication bytes offline without transfer',async()=>{
+  const ctx=await browser.newContext({...contextOptions,colorScheme:mobile?'dark':'light'});
+  try{
+   const tab=await ctx.newPage(),out=[];
+   tab.on('request',req=>{if(new URL(req.url()).origin!==new URL(base).origin)out.push(req.url())});
+   await go(tab,'/yayin-kontrol.html');
+   const input=tab.locator('#disk'),status=tab.locator('#verdict');
+   await tab.waitForFunction(()=>typeof document.querySelector('#disk').onchange==='function');
+   await ctx.setOffline(true);
+   tab.on('request',req=>out.push(req.url()));
+   const expect=async t=>tab.waitForFunction(t=>document.querySelector('#verdict').textContent.startsWith(t),t,{timeout:4500});
+   await input.setInputFiles('site/ders-katalogu.json');await expect('Dosya eşleşti');
+   await tab.locator('#ref').selectOption({index:1});await expect('Henüz');
+   await input.setInputFiles('site/ders-katalogu.json');await expect('Dosya eşleşmedi');
+   await input.setInputFiles('site/ders-metinleri.json');await expect('Dosya eşleşti');
+   for(const [bytes,msg] of [[Buffer.from('changed'),'Dosya eşleşmedi'],[Buffer.alloc(0),'Boş veya']]){
+    await input.setInputFiles({name:'ders-metinleri.json',mimeType:'application/json',buffer:bytes});await expect(msg);
+   }
+   await tab.locator('#reset').press('Enter');await expect('Henüz');
+   assert.equal(await input.inputValue(),'');
+   await tab.evaluate(()=>{document.querySelectorAll('details').forEach(d=>d.open=true)});
+   assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&document.documentElement.scrollWidth<=innerWidth+1));
+   assert.deepEqual(out,[]);
+   return {width,match:2,rejected:3,requests:0};
+  }finally{await ctx.close()}
+ });
+ await check(engine+' public archive opt-in privacy and simulated provider responses',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage(),calls=[];
+   const hash='0xb36fa0868db8541b441448b4dd427f4c4b2be4001e725c433074d7b00f96ad3b',addr='0x4d1529cdc58640405048061e42ea87bb42045121';
+   const valid={hash,to:{hash:addr},block_number:42,confirmations:15,status:'ok'};
+   const cases=[valid,{...valid,hash:'0x00'},{...valid,to:{hash:'0x00'}},{...valid,status:'error'},{...valid,confirmations:1},null];
+   await tab.route('https://eth.blockscout.com/**',async route=>{
+    const req=route.request();calls.push([req.method(),req.url(),req.headers().referer||'',req.postData()]);
+    const body=cases[calls.length-1];
+    if(!body)return route.abort();
+    return route.fulfill({status:200,headers:{'access-control-allow-origin':'*','content-type':'application/json'},body:JSON.stringify(body)});
+   });
+   await go(tab,'/yayin-kontrol.html');
+   await tab.waitForFunction(()=>typeof document.querySelector('#chain').onclick==='function');
+   assert.equal(calls.length,0);
+   for(let i=0;i<cases.length;i++){
+    await tab.locator('#chain').press('Enter');
+    await tab.waitForFunction(()=>!document.getElementById('chain').disabled,{},{timeout:6000});
+    assert.equal(await tab.locator('#result').getAttribute('data-state'),i===0?'ok':'bad');
+    assert.deepEqual(calls[i],['GET','https://eth.blockscout.com/api/v2/transactions/'+hash,'',null]);
+   }
+   return {width,simulated:true,rejected:5,noAutomaticRequest:true};
+  }finally{await ctx.close()}
+ });
  await check(engine+' net estate exercise in both frameworks without external requests',async()=>{
   const ctx=await browser.newContext({...contextOptions,colorScheme:mobile?'dark':'light'});
   try{
@@ -1215,13 +1318,13 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await ctx.setOffline(true);
    await tab.evaluate(()=>document.documentElement.style.fontSize='150%');
    await select.selectOption('30');
-   for(const [key,n] of [['PageDown',38],['PageDown',48],['PageUp',38],['PageDown',48],['PageDown',60],['PageDown',71],['End',80]]){
+   for(const [key,n] of [['PageDown',38],['PageDown',48],['PageUp',38],['PageDown',48],['PageDown',60],['PageDown',71],['PageDown',81],['PageDown',91],['End',100]]){
     await tab.keyboard.press(key);
     const card=tab.locator('.mini-card').nth(n);
     assert(await card.isVisible());await tab.keyboard.press('Enter');assert(await card.locator('p').isVisible());
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    }
-   assert.equal(await select.inputValue(),'71');return {chapters:8,text:'150%',width:184};
+   assert.equal(await select.inputValue(),'91');return {chapters:10,text:'150%',width:184};
   }finally{await ctx.close()}
  });
  await check(engine+' compact review cards at watch sizes and round layout',async()=>{
@@ -1232,8 +1335,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await go(tab,'/kisa.html');
    await tab.locator('#mini-tools').waitFor({state:'visible',timeout:8000});
    await ctx.setOffline(true);tab.on('request',r=>traffic.push(r.url()));
-   const links=new Set(JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).lessons.filter(x=>/^IG-(?:2[789]|3[01234])-T/.test(x.id)).map(x=>x.url));
-   assert.equal(links.size,81);
+   const links=new Set(JSON.parse(fs.readFileSync('site/ders-katalogu.json','utf8')).lessons.filter(x=>/^IG-(?:2[789]|3[0123456])-T/.test(x.id)).map(x=>x.url));
+   assert.equal(links.size,101);
    assert.deepEqual(new Set(await tab.locator('.mini-card a').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')))),links);
    const sizes=[[156,184],[184,224],[192,192],[240,240]];
    const checkFit=async()=>{const result=await tab.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,targets:[...document.querySelectorAll('#mini button,#mini summary,#mini a')].map(n=>n.getBoundingClientRect()).filter(r=>r.height).every(r=>r.height>=44&&r.width>=44)}));assert(result.targets&&result.scroll<=result.viewport+1,JSON.stringify(result))};
@@ -1242,18 +1345,18 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     await tab.locator('#mini-circle').setChecked(w===h);
     await checkFit();
    }
-   for(let i=0;i<81;i++){
+   for(let i=0;i<101;i++){
     assert.equal(await tab.locator('.mini-card:visible').count(),1);
-    assert((await tab.locator('#mini-index').textContent()).startsWith((i+1)+' / 81'));
+    assert((await tab.locator('#mini-index').textContent()).startsWith((i+1)+' / 101'));
     const summary=tab.locator('.mini-card:visible summary');
     await press(summary);assert(await tab.locator('.mini-card:visible p').isVisible());
     await checkFit();await press(tab.locator('#mini-next'));
     assert(await tab.evaluate(()=>document.activeElement.tagName==='SUMMARY'));
    }
-   assert((await tab.locator('#mini-index').textContent()).startsWith('1 / 81'));
-   await press(tab.locator('#mini-back'));assert((await tab.locator('#mini-index').textContent()).startsWith('81 / 81'));
+   assert((await tab.locator('#mini-index').textContent()).startsWith('1 / 101'));
+   await press(tab.locator('#mini-back'));assert((await tab.locator('#mini-index').textContent()).startsWith('101 / 101'));
    assert.deepEqual(traffic,[]);assert(await tab.evaluate(()=>!localStorage.length&&!sessionStorage.length&&!location.search));
-   return {width,cards:81,sizes,round:true,requests:0};
+   return {width,cards:101,sizes,round:true,requests:0};
   }finally{await ctx.close()}
  });
  await check(engine+' use all language and legal reasoning lessons with scripts disabled',async()=>{
@@ -1281,7 +1384,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
  if(engine==='chromium-desktop'){
-  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer','sahabe','alimler','tarih','aile','genclik','psikoloji','saglik','beslenme','egitim','ekonomi','muamelat','toplum']){
+  for(const chapter of ['arapca','fikih-usulu','mezhepler','oruc','zekat','hac','peygamberler','siyer','sahabe','alimler','tarih','aile','genclik','psikoloji','saglik','beslenme','egitim','ekonomi','muamelat','toplum','davet','doga']){
    await check('axe WCAG A/AA '+chapter+'-dersleri',async()=>{
     const ctx=await browser.newContext(contextOptions);
     try{
@@ -1871,6 +1974,18 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
  });
  if(engine==='chromium-desktop'){
  await check('locale keyboard and accessibility',async()=>{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.documentElement.lang==='ar'&&document.querySelector('#locale-picker')?.value==='ar');await page.locator('.skip').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('main').evaluate(n=>document.activeElement===n),true);await page.evaluate(axe.source);const result=await page.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));assert.equal(result.violations.length,0,JSON.stringify(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))));return {passes:result.passes.length,incomplete:result.incomplete.length}});
+ // An external public example is informational only. This is separate from the pass count.
+ if(process.env.GITHUB_ACTIONS==='true'){
+  const publicContext=await browser.newContext(contextOptions);
+  try{
+   const publicTab=await publicContext.newPage();
+   await go(publicTab,'/yayin-kontrol.html');await publicTab.waitForFunction(()=>typeof document.querySelector('#chain').onclick==='function');
+   await publicTab.locator('#chain').click({timeout:4000});
+   await publicTab.waitForFunction(()=>!document.getElementById('chain').disabled,{},{timeout:11000});
+   console.log('IG_PUBLIC_ARCHIVE_OBSERVATION '+JSON.stringify({status:await publicTab.locator('#result').getAttribute('data-state'),message:await publicTab.locator('#result').textContent()}));
+  }catch{console.log('IG_PUBLIC_ARCHIVE_OBSERVATION unavailable')}
+  finally{await publicContext.close()}
+ }
  await check('real QuranEnc audio playback and next ayah',async()=>{await go(page,'/dinle');await page.locator('#edition').selectOption('english_rwwad');await page.locator('#surah').fill('1');await page.locator('#ayah').fill('1');await page.locator('#play').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});const a=await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}));assert(a.src.endsWith('/english_rwwad/001001.mp3'));await page.waitForFunction(()=>Number(document.getElementById('audio-progress-evidence')?.dataset.currentTime)>0.25);await page.locator('#next').click();await page.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentSrc.endsWith('/001002.mp3')&&a.currentTime>0.25&&a.readyState>=2},{},{timeout:35000});return {first:a,next:await page.locator('#audio').evaluate(e=>({seconds:e.currentTime,src:e.currentSrc}))}});
  }
  await context.close();await browser.close();

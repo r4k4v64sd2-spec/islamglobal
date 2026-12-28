@@ -122,7 +122,7 @@ def fill(db):
     db.executemany('INSERT INTO topics VALUES (?,?,?,?)',
                    [(x['id'], x['area_id'], int(x['id'].split('-T')[1]), x['title']) for x in rows])
     add_plan(db)
-    files = {'kisa.html', 'kisa.js', 'kisa.css', 'kuran-delil.html', 'kuran-delil.js', 'tarih-seridi.html', 'tarih-seridi.js', 'kaynak-sinavi.html', 'kaynak-sinavi.js', 'uygulama.html', 'uygulama.js', 'curriculum.json', 'ders-katalogu.json', 'ders-metinleri.json', 'ders-okuma.css',
+    files = {'yayin-kontrol.html','yayin-kontrol.css','yayin-kontrol.js','kisa.html', 'kisa.js', 'kisa.css', 'kuran-delil.html', 'kuran-delil.js', 'tarih-seridi.html', 'tarih-seridi.js', 'kaynak-sinavi.html', 'kaynak-sinavi.js', 'uygulama.html', 'uygulama.js', 'curriculum.json', 'ders-katalogu.json', 'ders-metinleri.json', 'ders-okuma.css',
              'academy.js', 'academy.css', 'bilgi-bankasi.js', 'bilgi-bankasi.html', 'ig-reader.webmanifest', 'ig-book.svg'}
     # A WebKit preview used to request the production manifest without any user action.
     for page in ('index.html', 'akademi.html'):
@@ -221,6 +221,10 @@ def verify(db, book, directory):
     assert db.execute("SELECT count(*) FROM sources WHERE kind='Araştırma ve ekonomi'").fetchone()==(20,)
     assert db.execute("SELECT count(*) FROM archive WHERE path IN ('muamelat-dersleri.html','toplum-dersleri.html')").fetchone()==(2,)
     assert db.execute("SELECT count(*) FROM sources WHERE kind='Hukuk ve haklar'").fetchone()==(7,)
+    assert db.execute("SELECT count(*) FROM archive WHERE path IN ('davet-dersleri.html','doga-dersleri.html')").fetchone()==(2,)
+    assert db.execute("SELECT count(*) FROM sources WHERE kind='Dinler ve doğa'").fetchone()==(12,)
+    for name in ('ders-katalogu.json','ders-metinleri.json'):
+        assert sha256((SITE/name).read_bytes()).hexdigest() in (SITE/'yayin-kontrol.html').read_text(encoding='utf-8')
     for suffix in ('0:1/tafsirs/16','18:22/tafsirs/999','18:22/tafsirs/91?x=1','18:22/tafsirs/16#x','18:22/tafsirs/091'):
         try:
             tafsir_key(urlsplit('https://quran.com/'+suffix))

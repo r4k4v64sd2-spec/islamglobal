@@ -181,3 +181,19 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 .ig-academy #main:has(#search:not(:placeholder-shown)) .ig-study,.ig-academy #main:has(#only-lessons:checked) .ig-study{display:none}
 @media(max-width:840px){.ig-study nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:400px){.ig-study nav{grid-template-columns:minmax(0,1fr);gap:.35rem}.ig-study nav a{padding:.6rem 0}.ig-study nav span{margin-top:.05rem}}
+
+.ig-study{position:relative;isolation:isolate;padding:clamp(1.05rem,3vw,2rem);border-radius:1.45rem;background:linear-gradient(117deg,#092e2b,#124d43);box-shadow:0 1.25rem 2.4rem -1.9rem #052a28aa}
+.ig-study>div{justify-content:flex-start;gap:.6rem 1.3rem}
+.ig-study>div strong{flex:1 1 auto;letter-spacing:-.025em;color:#fff9ee;font:500 clamp(1.5rem,3.1vw,2.15rem)/1.15 Georgia,serif}
+.ig-study>div a{font-size:.95rem;color:#f3dbac;text-decoration:underline;text-underline-offset:.28em}
+.ig-study nav{counter-reset:lesson;gap:.48rem}
+.ig-study nav a{counter-increment:lesson;position:relative;display:grid;grid-template-rows:auto 1fr auto;gap:.26rem;margin:0;padding:.9rem;border-radius:.8rem;background:#ffffff0a;border:1px solid #adc9bd52;text-align:start;min-width:0}
+.ig-study nav a:before{content:counter(lesson,decimal-leading-zero);font:500 .81rem/1.2 ui-monospace,monospace;color:#e6cd99}
+.ig-study nav a:after{content:'↗';position:absolute;right:.95rem;top:.56rem;color:#f5dda8}
+.ig-study nav a span{margin:0;font-size:.89rem;color:#c5e5de}
+.ig-study nav a:is(:hover,:focus-visible){background:#245e51;border-color:#f5dda8}
+@media(max-width:480px){.ig-study>div strong{flex-basis:100%}.ig-study nav{grid-template-columns:1fr}.ig-study nav a{grid-template-columns:1.4rem minmax(0,1fr);grid-template-rows:auto auto;gap:.1rem .45rem;padding:.72rem 1.7rem .72rem .6rem}.ig-study nav a:before{align-self:center}.ig-study nav a span{grid-column:2}.ig-study nav a:after{right:.56rem}}
+.v4-hero .v4-reading{border-radius:1.55rem;box-shadow:0 1.5rem 2.3rem -1.6rem #042d2b70}
+.v4-hero .v4-message h1{letter-spacing:-.034em;text-wrap:balance}
+.v4-content .v4-card{border-radius:1.15rem;box-shadow:0 .7rem 1.75rem -1.35rem #042d2b90}
+@media(forced-colors:active){.ig-study nav a{border:1px solid LinkText}}

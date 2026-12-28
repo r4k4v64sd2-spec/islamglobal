@@ -71,9 +71,10 @@
       "BL",
       "BT",
       "BV",
+      "CL",
+      "CO",
       "CF",
       "CK",
-      "CL",
       "RO",
       "CY",
       "CG",
@@ -576,7 +577,7 @@
       "status": "pending",
       "sources": [],
       "completed_dimensions": [],
-      "next_action": "Check polar programme records on faith accommodations. No resident body inferred. Do not treat a general station page as religious evidence."
+      "next_action": "A multi-denominational chapel in the McMurdo planning document does not establish an Islamic institution. Seek a local primary source."
     },
     {
       "code": "AR",
@@ -606,7 +607,7 @@
       "status": "pending",
       "sources": [],
       "completed_dimensions": [],
-      "next_action": "Seek primary American Samoa local community records. Exclude Samoa and unrelated prayer-time calculators."
+      "next_action": "The Samoa Ombudsman entry is WS only. Require independent American Samoa evidence. Do not copy the WS record."
     },
     {
       "code": "AT",
@@ -1000,6 +1001,50 @@
           "institutional_endorsement": "not_obtained",
           "scholarly_approval": "not_obtained",
           "evidence_note": "Yayınevinin kuruluş bilgisi ve iletişim kanalı. İlgili baskı için dijital kullanım izni tespit edilmedi."
+        },
+        {
+          "name": "BBDA · Edebî eser beyanı",
+          "url": "https://bbda.bf/declarer-les-oeuvres-litteraires/",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Edebî eserlerin beyan süreci belgelendi. Semdé adına belirli bir baskının beyanı veya devredilen haklar bu sayfada kanıtlanmıyor."
+        },
+        {
+          "name": "Institut français du Burkina Faso · Saint-Lary",
+          "url": "https://mediatheques-ifbf.org/index.php?id=78495&lvl=notice_display",
+          "kind": "publication_catalogue",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Yerel kütüphane 78495 kaydında yazar ve başlık doğrulandı. Kütüphane kaydı dijital dağıtım izni sağlamıyor."
+        },
+        {
+          "name": "AfricaBib · Deniel",
+          "url": "https://www.africabib.org/rec.php?DB=i&RID=831909102",
+          "kind": "publication_catalogue",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "831909102 kaydında Deniel, Paris ve 1970 bilgileri bulunuyor. Ortak yayın haklarının halefleri ayrıca belgelenmeli."
+        },
+        {
+          "name": "Institut français du Burkina Faso · Plum’Afrik",
+          "url": "https://mediatheques-ifbf.org/index.php?id=8397&lvl=publisher_see",
+          "kind": "publication_catalogue",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Yayıncı dizini Plum’Afrik yazımını ve Ouagadougou yerini destekliyor. Zina’nın ilgili baskısıyla bağ için telif sayfası hâlâ gerekli."
         }
       ],
       "completed_dimensions": [],
@@ -1107,7 +1152,7 @@
       "status": "pending",
       "sources": [],
       "completed_dimensions": [],
-      "next_action": "Resolve island versus same-name places in France. No directory hit accepted without a local institution."
+      "next_action": "Exclude organisations with similar city names outside Saint-Barthélemy. Await a local community source."
     },
     {
       "code": "BM",
@@ -1405,10 +1450,22 @@
       "code": "CF",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Petevo Camii · Bangui",
+          "url": "https://peacekeeping.un.org/en/news/symbolic-reopening-of-the-petevo-mosque",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "BM Barış Gücü haberinde caminin yeniden açılışına ilişkin kayıt. Bugünkü temsil durumu araştırılmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "CG",
@@ -1477,10 +1534,22 @@
       "code": "CK",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Rarotonga · Yerel cami",
+          "url": "https://www.cookislandsnews.com/internal/national/local/culture/cook-islands-has-its-first-mosque/",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Cook Islands News yerel cami ve topluluk hakkında bilgi veriyor. İdare ve yayın yetkisi ayrıca doğrulanmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "CL",
@@ -1657,10 +1726,22 @@
       "code": "DE",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Zentralrat der Muslime in Deutschland",
+          "url": "https://www.islam.de/2594.php",
+          "kind": "religious_association",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "ZMD'nin kendi tanıtımı. Diğer çatı kuruluşları ayrıca kaydedilmeli."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "DJ",
@@ -1767,10 +1848,22 @@
       "code": "EE",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Eesti Islami Kogudus",
+          "url": "https://www.islam.ee/?p=465",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Islam.ee tarihçe sayfası 1990’dan itibaren topluluğu anıyor. Tescil ve taşıdığı yetkileri resmî kayıttan denetle."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "EG",
@@ -1835,28 +1928,64 @@
       "code": "ET",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ethiopian Islamic Affairs Supreme Council",
+          "url": "https://nbe.gov.et/nbe_news/national-bank-of-ethiopia-hosts-workshop-to-validate-national-interest-free-finance-strategy/",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Etiyopya Merkez Bankasının bir çalıştayda adını verdiği katılımcı kurum. Faaliyet alanını ve güncel muhatabı ayrıca doğrula."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "FI",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Suomen Islamilainen Yhdyskunta",
+          "url": "https://uskonnot.fi/yhteiso/suomen-islamilainen-yhdyskunta/",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Uskonnot Suomessa dizininde 20 Şubat 1987 tescil tarihi belirtiliyor. Güncel kaydı denetle."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "FJ",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Fiji Muslim League",
+          "url": "https://www.fml.com.fj/",
+          "kind": "religious_association",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kuruluş 1926 yılını ve eğitim faaliyetlerini kendi sayfasında belirtiyor. Eserler için ayrıca izin gerekir."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "FK",
@@ -1961,10 +2090,22 @@
       "code": "GE",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Administration of Muslims of All Georgia",
+          "url": "https://www.religion.gov.ge/assets/News%202026/2023-25engl.pdf#page=39",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Din işleri kurumunun 15 Aralık 2023 görüşme kaydı. Tarihî görev bilgisinden bugünkü yetki çıkarılamaz."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "GF",
@@ -1988,19 +2129,43 @@
       "code": "GH",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ghana National Mosque Complex",
+          "url": "https://www.arc.gov.gh/portfolios/ghana-national-mosque-complex/",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Mimarlar sicil kurumundaki Accra Furqan yapısının künyesi. Yapı kaydı işletmeciyi veya yayıncıyı tek başına doğrulamaz."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "GI",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Gibraltar Development Plan · 9.8",
+          "url": "https://www.gibraltar.gov.gi/new/sites/default/files/HMGoG_Documents/Parts_I_%26_II.pdf#page=80",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "İmar planında camilere dair kamusal kayıt. Güncel isimler ve yöneticiler ayrıca incelenecek."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "GL",
@@ -2397,10 +2562,22 @@
       "code": "IS",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Islam.is · Cami ve topluluk dizini",
+          "url": "https://www.islam.is/en/mosques/",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Yerel dernekler ve camileri için ayrı kayıtlar var. Resmî sicil ve tüzel kişilikler karşılaştırılmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "IT",
@@ -2551,10 +2728,22 @@
       "code": "KH",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Alserkal Grand Mosque · Phnom Penh",
+          "url": "https://pressocm.gov.kh/en/archives/31494",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2018 tarihli kamusal iftar haberi. Güncel kurum ve temsil bilgisine ulaşılmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "KI",
@@ -2750,10 +2939,22 @@
       "code": "LK",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Department of Muslim Religious and Cultural Affairs",
+          "url": "https://muslimaffairs.gov.lk/overview/",
+          "kind": "government_religious_affairs",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Sri Lanka resmî kurumunun görev tanımı. Eser bazında künye ve kullanım hakları henüz doğrulanmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "LR",
@@ -3083,10 +3284,22 @@
       "code": "MU",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Islamic Cultural Centre Trust Fund",
+          "url": "https://culture.govmu.org/Pages/Legislations/The%20Islamic%20Cultural%20Centre%20Trust%20Fund%20Act%201989.pdf#page=2",
+          "kind": "government_mandate",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "1989 tarihli kuruluş kanunu. Sonraki değişiklikler ve yürürlükteki yetki ayrıca incelenmeli."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "MV",
@@ -3436,10 +3649,22 @@
       "code": "PE",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Asociación Islámica del Perú",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/4551437/68%20ASOCIACION%20ISLAMICA%20DEL%20PERU%20-CERTIFICADO-RENOVACION.pdf?v=1683904633#page=1",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Dinî teşkilatlar sicilinde 068-2017-JUS/RER numarasıyla yenileme belgesi. Güncel süre ve hak sahipliği araştırılmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "PF",
@@ -4325,10 +4550,22 @@
       "code": "TT",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Anjuman Sunnat ul Jamaat Association",
+          "url": "https://www.nalis.gov.tt/portfolio-item/noor-hassanali/",
+          "kind": "government_library",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "NALIS biyografisinde ASJA ile ilgili tarihî görev bilgisi. Bugünkü yetkiliyi kuruluşun kendi kaydından doğrula."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "TV",
@@ -4343,10 +4580,22 @@
       "code": "TW",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Taipei Grand Mosque",
+          "url": "https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=4",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Dinî kültür haritasının kurum kaydı ve cami tanıtımı. Eğitim ve yayın yetkileri ayrıca incelenecek."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "TZ",
@@ -4534,10 +4783,22 @@
       "code": "WS",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Islamic Centre of Samoa",
+          "url": "https://www.ombudsman.gov.ws/wp-content/uploads/2022/09/2015_State-of-Human-Rights-Report-General_English.pdf#page=92",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2015 Ombudsman raporu ekindeki görüşülen kuruluşlar listesi. Amerikan Samoası kaydıyla karıştırılmamalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "YE",
@@ -4627,11 +4888,12 @@
         "https://ascleiden.nl/content/new-acquisitions-week-02-2019",
         "https://islam.zmo.de/westafrica/page/copyrights_data_reuse",
         "https://www.wipo.int/wipolex/fr/legislation/details/19510",
-        "https://bbda.bf/"
+        "https://bbda.bf/",
+        "https://bbda.bf/declarer-les-oeuvres-litteraires/"
       ],
       "review_date": "2026-12-28",
-      "finding": "Leiden kaydında yazar Semde K. Idrissa, yayıncı Barka Office ve tarih 2015. Yayın yeri bu kayıtta belirsiz. IWAC kataloğunun kullanım koşulları kitaba doğrudan taşınamaz. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı.",
-      "next_action": "İç kapak ve telif sayfasında yazar adını ve baskıyı karşılaştır. Barka Office ile yazarın dijital çoğaltma ve çeviri haklarını ayır. Barka Office baskısının BBDA repertuvarına girip girmediğini eser adı ve hak türüyle sorgula.",
+      "finding": "Leiden kaydında yazar Semde K. Idrissa, yayıncı Barka Office ve tarih 2015. Yayın yeri bu kayıtta belirsiz. IWAC kataloğunun kullanım koşulları kitaba doğrudan taşınamaz. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Edebî eserlerin beyan süreci belgelendi. Semdé adına belirli bir baskının beyanı veya devredilen haklar bu sayfada kanıtlanmıyor.",
+      "next_action": "Semdé eserinin BBDA kaydı, beyan numarası, baskı ve çeviri kapsamı için hak sahibinin belgesini ara.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -4644,11 +4906,12 @@
         "https://www.karthala.com/content/3-conditions-generales-de-ventes",
         "https://islam.zmo.de/westafrica/page/copyrights_data_reuse",
         "https://www.wipo.int/wipolex/fr/legislation/details/19510",
-        "https://www.karthala.com/content/4-a-propos"
+        "https://www.karthala.com/content/4-a-propos",
+        "https://mediatheques-ifbf.org/index.php?id=78495&lvl=notice_display"
       ],
       "review_date": "2026-12-28",
-      "finding": "Karthala satış koşullarının 12. maddesi internet sitesinin unsurlarını ele alıyor. ISBN 9782811118730 için metni dağıtma izni tespit edilmedi. Yayınevinin kuruluş bilgisi ve iletişim kanalı. İlgili baskı için dijital kullanım izni tespit edilmedi.",
-      "next_action": "Yayınevi haklar biriminden baskı, dil, bölge, süre ve çevrimdışı erişim kapsamını doğrula. Karthala için yalnız 9782811118730 numaralı baskının çevrimdışı dağıtım ve çeviri yetkisini belgele.",
+      "finding": "Karthala satış koşullarının 12. maddesi internet sitesinin unsurlarını ele alıyor. ISBN 9782811118730 için metni dağıtma izni tespit edilmedi. Yayınevinin kuruluş bilgisi ve iletişim kanalı. İlgili baskı için dijital kullanım izni tespit edilmedi. Yerel kütüphane 78495 kaydında yazar ve başlık doğrulandı. Kütüphane kaydı dijital dağıtım izni sağlamıyor.",
+      "next_action": "78495 kütüphane kaydıyla ISBN ve telif sayfasını karşılaştır. Karthala yetkisini baskı bazında doğrula.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -4661,11 +4924,12 @@
         "https://www.persee.fr/doc/assr_0003-9659_1971_num_32_1_1875_t1_0224_0000_2",
         "https://www.cnrseditions.fr/mentions-legales/",
         "https://www.wipo.int/wipolex/fr/legislation/details/19510",
-        "https://www.cnrseditions.fr/foreign-rights/"
+        "https://www.cnrseditions.fr/foreign-rights/",
+        "https://www.africabib.org/rec.php?DB=i&RID=831909102"
       ],
       "review_date": "2026-12-28",
-      "finding": "1971 tarihli değerlendirme 1970 baskısında CNRS ve CVRS adlarını birlikte veriyor. CNRS sitesinin şartları bu baskıya dair lisans değildir. Çeviri ve yabancı yayın hakları için başvuru noktası. 1970 tarihli ortak yayının hak sahipliğini göstermez.",
-      "next_action": "Asıl telif sayfasını ve iki yayıncının hak haleflerini doğrula. Çoğaltma ve çeviri yetkisini ayrı kaydet. CNRS yabancı haklar biriminde Deniel eseri ile CVRS ortak baskısını birlikte kontrol et.",
+      "finding": "1971 tarihli değerlendirme 1970 baskısında CNRS ve CVRS adlarını birlikte veriyor. CNRS sitesinin şartları bu baskıya dair lisans değildir. Çeviri ve yabancı yayın hakları için başvuru noktası. 1970 tarihli ortak yayının hak sahipliğini göstermez. 831909102 kaydında Deniel, Paris ve 1970 bilgileri bulunuyor. Ortak yayın haklarının halefleri ayrıca belgelenmeli.",
+      "next_action": "1970 CNRS ve CVRS ortaklığı için yazılı hak devri veya haleflik kaydını edin.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -4677,11 +4941,12 @@
       "evidence_urls": [
         "https://burkina24.com/2023/12/17/allah-est-il-avec-moi-un-roman-de-moumouni-zina-une-tristesse-des-lecons-a-tirer/",
         "https://www.wipo.int/wipolex/fr/legislation/details/19510",
-        "https://bbda.bf/"
+        "https://bbda.bf/",
+        "https://mediatheques-ifbf.org/index.php?id=8397&lvl=publisher_see"
       ],
       "review_date": "2026-12-28",
-      "finding": "Burkina24 aynı haberde Plum’Afrik ve Plum’Afrique biçimlerini kullanıyor. Tanıtım haberi yayın izni sağlamıyor. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı.",
-      "next_action": "Kitabın iç kapağından tam yayıncı unvanı ile baskıyı doğrula. Yazar ve yayınevinin ayrı haklarını araştır. Yayıncı adındaki uyuşmazlığı çözmeden repertuvar eşleştirmesini kesinleştirme.",
+      "finding": "Burkina24 aynı haberde Plum’Afrik ve Plum’Afrique biçimlerini kullanıyor. Tanıtım haberi yayın izni sağlamıyor. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Yayıncı dizini Plum’Afrik yazımını ve Ouagadougou yerini destekliyor. Zina’nın ilgili baskısıyla bağ için telif sayfası hâlâ gerekli.",
+      "next_action": "Dizindeki yayıncı ile eserin iç kapağını karşılaştır. Zina ve yayıncıdan yetki kapsamını doğrula.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false

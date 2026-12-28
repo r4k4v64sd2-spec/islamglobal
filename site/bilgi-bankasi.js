@@ -27,6 +27,56 @@
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const fields=new Map([
+  [
+    "https://rpl.hds.harvard.edu/resource/core-principles",
+    "field:harv"
+  ],
+  [
+    "https://www.sefaria.org/Deuteronomy.6.4",
+    "field:torah"
+  ],
+  [
+    "https://www.vatican.va/archive/ENG0015/__P17.HTM",
+    "field:church"
+  ],
+  [
+    "https://www.dhammatalks.org/suttas/SN/SN56_11.html",
+    "field:sutta"
+  ],
+  [
+    "https://plato.stanford.edu/entries/atheism-agnosticism/",
+    "field:atheist"
+  ],
+  [
+    "https://www.cbd.int/convention/articles/default.shtml?a=cbd-02",
+    "field:bio"
+  ],
+  [
+    "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+    "field:water"
+  ],
+  [
+    "https://www.genome.gov/genetics-glossary/Gene",
+    "field:gene"
+  ],
+  [
+    "https://www.woah.org/en/what-we-do/animal-health-and-welfare/animal-welfare/",
+    "field:animal"
+  ],
+  [
+    "https://www.fao.org/pollination/en/",
+    "field:bee"
+  ],
+  [
+    "https://openknowledge.fao.org/3/i5199e/i5199e.pdf#page=64",
+    "field:soil"
+  ],
+  [
+    "https://science.nasa.gov/climate-change/faq/whats-the-difference-between-weather-and-climate/",
+    "field:climate"
+  ]
+]);
     const laws=new Map([
   [
     "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6098.pdf",
@@ -406,7 +456,8 @@
       const doc=r.kind==='Kurul ve belge'&&records.get(r.url)===r.id&&records.has(r.url);
       const research=r.kind==='Araştırma ve ekonomi'&&study.has(r.url)&&study.get(r.url)===r.id;
       const law=r.kind==='Hukuk ve haklar'&&laws.has(r.url)&&laws.get(r.url)===r.id;
-      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law)||!r.label||!r.kind)throw Error();
+      const field=r.kind==='Dinler ve doğa'&&fields.has(r.url)&&fields.get(r.url)===r.id;
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law&&!field)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);

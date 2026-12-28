@@ -75,3 +75,18 @@
  compare();
  document.getElementById('net-tools').hidden=false;
 })();
+
+(()=>{
+ 'use strict';
+ const nav=document.getElementById('iz-tools');
+ const controls=Array.from(nav.querySelectorAll('[data-iz]'));
+ const rows=Array.from(document.querySelectorAll('#iz [data-readpair]'));
+ function apply(button){
+  for(const b of controls)b.setAttribute('aria-pressed',String(b===button));
+  const key=button.dataset.iz;
+  for(const card of rows)card.hidden=key!=='all'&&card.dataset.readpair!==key;
+  document.getElementById('iz-hits').textContent=rows.filter(r=>!r.hidden).length+' soru · '+button.textContent;
+ }
+ for(const b of controls)b.addEventListener('click',()=>apply(b));
+ nav.hidden=false;
+})();
