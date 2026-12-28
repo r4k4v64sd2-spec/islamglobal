@@ -47,7 +47,7 @@
  };
  reset();
  const button=$('chain');
- const tx='0xb36fa0868db8541b441448b4dd427f4c4b2be4001e725c433074d7b00f96ad3b';
+ const tx='0x7748759095c3b41819492f7797788b5d8d66fd89f936e6e3d9ee4d831d09a50f';
  const address='0x4d1529cdc58640405048061e42ea87bb42045121';
  // Request only three fixed, read-only mainnet methods. No file information enters the body.
  const body=JSON.stringify(['eth_chainId','eth_getTransactionReceipt','eth_blockNumber'].map((method,i)=>({
@@ -70,7 +70,14 @@
  }
  function showRecord(rows,local){
   const v=review(rows);
-  if(!v)return say('result','Ağ, işlem, sözleşme, sonuç veya onay sayısı doğrulanamadı.','bad');
+  if(!v){
+   const fields=Array.isArray(rows)?rows:[rows];
+   let reason='Ağ, işlem, sözleşme, sonuç veya onay sayısı doğrulanamadı.';
+   if(fields.some(row=>row?.error))reason='Sağlayıcı sorguyu reddetti. İşlem doğrulanmadı.';
+   else if(!Array.isArray(rows)||rows.length!==3)reason='Üç sorgunun yanıtı eksik. İşlem doğrulanmadı.';
+   else if(rows.some(row=>row?.id===2&&row.result===null))reason='İşlem makbuzu bulunamadı. Bu kayıtla doğrulama yapılamaz.';
+   return say('result',reason,'bad');
+  }
   say('result',(local?'Seçilen yanıt örnek işlemle eşleşti. Dosyanın kaynağını ayrıca doğrula.':'PublicNode yanıtı örnek işlemle eşleşti.')+' Blok '+v.height+' · '+v.confirmations+' onay. Bu işlem ISLAMGLOBAL’a ait değildir.',local?'local':'ok');
  }
  const input=$('receipt-file');

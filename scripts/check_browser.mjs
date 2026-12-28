@@ -1353,12 +1353,12 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   const ctx=await browser.newContext(contextOptions);
   try{
    const tab=await ctx.newPage(),calls=[];
-   const hash='0xb36fa0868db8541b441448b4dd427f4c4b2be4001e725c433074d7b00f96ad3b',addr='0x4d1529cdc58640405048061e42ea87bb42045121';
+   const hash='0x7748759095c3b41819492f7797788b5d8d66fd89f936e6e3d9ee4d831d09a50f',addr='0x4d1529cdc58640405048061e42ea87bb42045121';
    const valid={transactionHash:hash,to:addr,blockNumber:'0x2a',blockHash:'0x'+'c'.repeat(64),status:'0x1'};
    function response(receipt=valid,network='0x1',height='0x38'){
     return [network,receipt,height].map((result,i)=>({jsonrpc:'2.0',id:i+1,result})).reverse();
    }
-   const cases=[response(),response({...valid,transactionHash:'0x00'}),response({...valid,to:'0x00'}),response({...valid,status:'0x0'}),response(valid,'0x1','0x2a'),null,response(valid,'0x5'),response(null),response({...valid,blockHash:null}),response().map(r=>({...r,id:1}))];
+   const cases=[response(),response({...valid,transactionHash:'0x00'}),response({...valid,to:'0x00'}),response({...valid,status:'0x0'}),response(valid,'0x1','0x2a'),null,response(valid,'0x5'),response(null),response({...valid,blockHash:null}),response().map(r=>({...r,id:1})),{error:{code:-32000,message:'private error'}},response().slice(1)];
    const expectRequest=['eth_chainId','eth_getTransactionReceipt','eth_blockNumber'].map((method,i)=>({jsonrpc:'2.0',method,params:i===1?[hash]:[],id:i+1}));
    await tab.route('https://ethereum-rpc.publicnode.com/**',async route=>{
     const req=route.request();
@@ -1376,6 +1376,11 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     await tab.locator('#chain').press('Enter');
     await tab.waitForFunction(()=>!document.getElementById('chain').disabled,{},{timeout:6000});
     assert.equal(await tab.locator('#result').getAttribute('data-state'),i===0?'ok':'bad');
+    if([7,10,11].includes(i)){
+     const msg=await tab.locator('#result').textContent();
+     assert(msg.startsWith(({7:'İşlem makbuzu',10:'Sağlayıcı sorguyu',11:'Üç sorgunun'})[i]));
+     assert(!msg.includes('private error'));
+    }
     assert.deepEqual(calls[i],['POST','https://ethereum-rpc.publicnode.com/','',JSON.stringify(expectRequest)]);
    }
    for(const [j,input] of [cases[0],cases[6],'not JSON'].entries()){
@@ -1384,7 +1389,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert.equal(await tab.locator('#result').getAttribute('data-state'),j===0?'local':'bad');
    }
    assert.equal(calls.length,cases.length);
-   return {width,simulated:true,rejected:9,noAutomaticRequest:true,localChecks:3};
+   return {width,simulated:true,rejected:cases.length-1,noAutomaticRequest:true,localChecks:3};
   }finally{await ctx.close()}
  });
  await check(engine+' net estate exercise in both frameworks without external requests',async()=>{
