@@ -50,3 +50,34 @@ console.log('4 unexpected audio-edition fixtures rejected.');
  vals.audio.paused=false;events.playing();assert.ok(vals['audio-msg'].textContent.includes('1:2'));
  vals.audio.error={code:4};vals.audio.onerror();assert.ok(vals['audio-msg'].textContent.includes('açılamadı'));
  console.log('Audio edit cancellation and stale media event regressions passed.');
+
+// Exercise the Turkish transport, including live feedback, without a network.
+{
+ const listeners={},network={},nav={onLine:true};
+ const node=textContent=>({textContent,setAttribute(key,value){this[key]=value}});
+ const audio={...node(''),src:'',paused:true,ended:false,error:null,currentTime:0,readyState:0,
+  get currentSrc(){return this.src},getAttribute(k){return this[k]},removeAttribute(k){this[k]=''},
+  addEventListener(event,fn){(listeners[event]??=[]).push(fn)},
+  emit(event){for(const fn of listeners[event]??[])fn()},
+  play(){this.paused=false;this.emit('play');return Promise.resolve()},
+  pause(){this.paused=true;this.emit('pause')},load(){this.currentTime=0;this.emit('emptied')}};
+ const controls={audio,play:node('Dinle'),next:node('Sonraki ayet'),'audio-msg':node(''),'audio-source':{},
+  edition:{value:'english_rwwad',options:[{value:'english_rwwad'}]},
+  surah:{value:'1',max:114},ayah:{value:'7',max:7}};
+ const localDocument={documentElement:{lang:'tr'},getElementById:id=>controls[id]??null,querySelectorAll:()=>[]};
+ const localWindow={addEventListener(name,fn){network[name]=fn}};
+ new Function('document','window','navigator',js.slice(0,js.indexOf('\n;(()=>')))(localDocument,localWindow,nav);
+ const {play,next}=controls, status=controls['audio-msg'];
+ assert.equal(status.role,'status');assert.equal(status['aria-atomic'],'true');
+ assert.equal(play['aria-controls'],'audio');assert.equal(next.textContent,'Sonraki sûre');
+ play.onclick();audio.emit('waiting');assert.match(status.textContent,/yavaşsa/);
+ audio.readyState=4;audio.currentTime=1.2;audio.emit('playing');assert.equal(play.textContent,'Duraklat');
+ play.onclick();assert(audio.paused);assert.equal(play.textContent,'Devam et');
+ play.onclick();assert(!audio.paused);assert.equal(audio.currentTime,1.2);
+ audio.readyState=0;nav.onLine=false;network.offline();assert.match(status.textContent,/Çevrimdışı/);
+ next.onclick();assert(audio.src.endsWith('/002001.mp3'));assert(audio.paused);
+ nav.onLine=true;network.online();assert(audio.paused);assert.match(status.textContent,/Bağlantı geldi/);
+ controls.surah.value=114;controls.surah.onchange();controls.ayah.value=6;controls.ayah.onchange();
+ assert(next.disabled);const end=audio.src;next.onclick();assert.equal(audio.src,end);
+ console.log('Turkish controls, slow response, pause/resume, offline boundary and final verse passed with simulated media.');
+}

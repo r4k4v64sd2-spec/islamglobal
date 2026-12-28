@@ -92,16 +92,16 @@ if (records[0]?.lesson) {
 }
 document.getElementById('expand').onclick=()=>all.forEach(d=>{if(!d.hidden)d.open=true});document.getElementById('collapse').onclick=()=>all.forEach(d=>d.open=false)}const a=document.getElementById('audio'),lang=document.getElementById('edition'),sur=document.getElementById('surah'),ay=document.getElementById('ayah'),msg=document.getElementById('audio-msg');if(a){const limits=igSurahLengths();const pad=x=>String(x).padStart(3,'0');const valid=()=>{let s=Number(sur.value),v=Number(ay.value);return Number.isInteger(s)&&s>=1&&s<=114&&Number.isInteger(v)&&v>=1&&v<=limits[s-1]};const allowedEditions=new Set(['english_rwwad','french_rashid','portuguese_nasr','persian_ih','dutch_center','sinhalese_mahir','vietnamese_rwwad','somali_yacob','tagalog_rwwad','azeri_musayev','tamil_omar_brief']);let playRequest=0;let editing=false;
 const toggle=document.getElementById('play'),nextVerse=document.getElementById('next');
-const tr=document.documentElement.lang==='tr';
+const tr=document.documentElement?.lang==='tr';
 const originalPlay=toggle.textContent;
 const originalNext=nextVerse.textContent;
 const offlineText='Çevrimdışısınız. Bağlanınca yeniden dinleyebilirsiniz.';
-msg.setAttribute('role','status');
-msg.setAttribute('aria-atomic','true');
-for(const btn of [toggle,nextVerse])btn.setAttribute('aria-controls','audio');
+msg.setAttribute?.('role','status');
+msg.setAttribute?.('aria-atomic','true');
+for(const btn of [toggle,nextVerse])btn.setAttribute?.('aria-controls','audio');
 const updateControls=()=>{
  if(!tr)return;
- const available=!editing&&valid()&&a.hasAttribute('src');
+ const available=!editing&&valid()&&!!a.getAttribute('src');
  const running=available&&!a.paused&&!a.ended&&!a.error;
  const resume=available&&!a.error&&!a.ended&&a.currentTime>0;
  toggle.textContent=running?'Duraklat':resume?'Devam et':originalPlay;
