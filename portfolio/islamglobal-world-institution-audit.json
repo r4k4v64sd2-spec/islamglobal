@@ -555,9 +555,32 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Antarctic Treaty Secretariat — Antarctic Treaty",
+          "url": "https://www.ats.aq/e/antarctictreaty.html",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Madde IV egemenlik pozisyonlarını korur; İslami yetki veya yerel kurum kanıtı değildir."
+        },
+        {
+          "name": "Pakistan National Institute of Oceanography — Introduction",
+          "url": "https://niopk.gov.pk/introduction.html",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Vision 2030 Antarktika araştırma istasyonunun yeniden etkinleştirilmesini hedefler. Jinnah istasyonuna dair tarihsel iz güncel mescit/kurum kanıtı değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "A multi-denominational chapel in the McMurdo planning document does not establish an Islamic institution. Seek a local primary source."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "AR",
@@ -584,10 +607,44 @@
       "code": "AS",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "U.S. Census Bureau — American Samoa 2020 Island Areas Census",
+          "url": "https://www.census.gov/data/tables/2020/dec/2020-american-samoa.html",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2020 nüfus sayımı yerel idari/demografik kapsamı gösterir. İslami kurum/temsilci belirlenmedi; veri dini aidiyet kanıtı değildir."
+        },
+        {
+          "name": "American Samoa Bar Association — Revised Constitution",
+          "url": "https://asbar.org/revised-constitution-of-american-samoa/",
+          "kind": "legal_context",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "I/1 din ve ibadet özgürlüğünü düzenler; İslami kurum tescili veya yetkisi değildir."
+        },
+        {
+          "name": "AMJ International — 2012 trustees report filed at UK Companies House",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/04785585/filing-history/MzA4NTIyMzY3NGFkaXF6a2N4/document#page=11",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2012 tarihli kendi faaliyet raporunda Amerikan Samoası'nda cemaat kurulduğu bildiriliyor. Tarihsel öz beyan; güncel faaliyet, yerel tescil, teolojik tasnif ve geniş temsil teyit edilmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "The Samoa Ombudsman entry is WS only. Require independent American Samoa evidence. Do not copy the WS record."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "AT",
@@ -1130,9 +1187,32 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Ministère chargé des Outre-Mer — Saint-Barthélemy",
+          "url": "https://www.outre-mer.gouv.fr/territoires/saint-barthelemy",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Fransız denizaşırı kolektivitesi (2007) ve yerel idare bağlamı. İslami kurum, temsil ve izin belgelenmedi."
+        },
+        {
+          "name": "Saint-Barthélemy Tourism Committee — Discover, religions",
+          "url": "https://www.saintbarth-tourisme.com/discover",
+          "kind": "community_context",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Katolik, Anglikan ve Evanjelik ibadet yerlerini tanıtır; İslami kurum listelenmemiştir. Tam dinî sicil değildir; yokluk sonucu çıkarılmaz."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Exclude organisations with similar city names outside Saint-Barthélemy. Await a local community source."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "BM",
@@ -1297,9 +1377,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Norwegian Polar Institute — Regulations for Bouvetøya Nature Reserve",
+          "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Koruma alanı/erişim kısıtları; Nyrøysa saha istasyonu dışında altyapı ve yerel kurtarma hizmeti yok. Yerel dinî kurum doğrulanmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "BW",
@@ -1989,9 +2081,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "UN Security Council — Western Sahara repertoire",
+          "url": "https://main.un.org/securitycouncil/en/content/repertoire/africa",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Bölgenin statü uyuşmazlığına dair BM bağlamı. Herhangi bir tarafın tüm bölgeyi temsil ettiğini veya İslami makam olduğunu varsayma. Yerel İslami kurum doğrulanmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "ER",
@@ -2103,27 +2207,85 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Falkland Islands Government — Induction and Welcome Guide, Faith",
+          "url": "https://www.jobs.gov.fk/user/themes/lbhf/images/FIG%20Induction-Welcome%20Guides%20v1.1.pdf#page=14",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Çeşitli ibadet grupları listelenir; rehberde Müslüman kurum listelenmemesi birey/grup yokluğu kanıtı değildir."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "FM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Jamaat-e-Ahmadiyya Pohnpei — Al Hakam",
+          "url": "https://www.alhakam.org/jalsa-salana-pohnpei-federated-states-micronesia",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "6 Mart 2026 tarihli topluluk kaynağı 18 Ocak'ta College of Micronesia'da toplantıyı bildirir. Ahmediye kendi tanımıdır; mezhebî tasnif ihtilafı, geniş temsil veya destek çıkarılmaz."
+        },
+        {
+          "name": "FSM Department of Finance — Maritime Investment Project ESMF V2a",
+          "url": "https://dofa.gov.fm/wp-content/uploads/2019/03/Federated-States-of-Micronesia-Maritime-Investment-Project-Environmental-and-Social-Management-Framework-Final-full.pdf#page=156",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "154. sayfa 2015 Kosrae'de Ahmedi Müslümanların kaydını bildirir. Tarihsel rapor, güncel temsil veya geniş yetki kanıtı değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "FO",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Denmark UN core report HRI/CORE/DNK/2018 §283",
+          "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=Bikj9fwC4nCPNunS9TDg%2FejHsbDXtw4hKoB8YDVbwvfmDekbTCHxl0K4E4TO83B%2FEQLQgl2yldo3T5uh7vFNzw%3D%3D",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Danimarka'nın BM'ye sunduğu tarihsel 2011 Faroe sayımında Müslüman aidiyeti bulunur. Güncel kurum/yetki değil."
+        },
+        {
+          "name": "Statistics Faroe Islands — 2011 census religion",
+          "url": "https://hagstova.fo/en/population/census-2011/religion",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Resmî 2011 sayımı din sorusunun isteğe bağlı ve tarihsel olduğunu gösterir; güncel kurum veya sayı iddiası yok."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "FR",
@@ -2192,10 +2354,33 @@
       "code": "GD",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Grenada Islamic Foundation Act (Cap.130C)",
+          "url": "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap130C-GRENADA-ISLAMIC-FOUNDATION-ACT.pdf#page=1",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Parlamento sitesindeki yasanın 3–4. bölümleri kâr amacı gütmeyen vakfı ve eğitim/sosyal görevlerini tanımlar. Yalnız vakfın kapsamı; ulusal tekel veya ISLAMGLOBAL onayı değil."
+        },
+        {
+          "name": "Grenada Islamic Foundation",
+          "url": "https://grenadaislamicfoundation.org/about-us",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Vakıf kendi sitesinde ibadet yerlerini, eğitim ve toplum hizmetlerini açıklıyor. Uzman ve eser izinleri doğrulanmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "GE",
@@ -2307,9 +2492,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Naalakkersuisut — Kultur, Idræt og Kirke",
+          "url": "https://naalakkersuisut.gl/Departementer/Uddannelse_Kultur_Idraet_Kirke/kultur_idraet_og_kirke?sc_lang=da",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Grönland kültür ve kilise idari yapısı; kilise makamı İslami otorite değildir. Yerel İslami kurum belgelenmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "GM",
@@ -2421,9 +2618,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Government of South Georgia & the South Sandwich Islands — About SGSSI",
+          "url": "https://gov.gs/about-sgssi/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kalıcı yerleşik nüfus yok; geçici araştırma/idari personel ve egemenlik uyuşmazlığı bağlamı. İslami kurum teyit edilmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "GT",
@@ -2535,9 +2744,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Australian Antarctic Division — Heard Island and McDonald Islands",
+          "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Dış toprak ve AAD yönetimi; kalıcı insan yerleşimi bulunmadığı belirtiliyor. Bilimsel ziyaret dinî temsil anlamına gelmez."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "HN",
@@ -2743,9 +2964,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "UK Parliament House of Commons Library — International Law and Chagos Archipelago",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10512/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "22 Mayıs 2025 anlaşmasının yürürlük/ratifikasyon durumu raporun kapsamındadır; güncel egemenlik ve diaspora bağlamı yeniden teyit gerektirir. İslami yetki belirlenmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "IQ",
@@ -3004,10 +3237,33 @@
       "code": "KI",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Jamaat-e-Ahmadiyya Kiribati — Al Hakam",
+          "url": "https://www.alhakam.org/5th-jalsa-salana-held-in-kiribati",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "4 Temmuz 2025 topluluk haberi Bonriki, Tarawa'da 24–25 Mayıs toplantısını anlatır. Öz tanım; mezhebî tasnif ve geniş temsil onayı açık."
+        },
+        {
+          "name": "Kiribati National Statistics Office — 2020 PHC Table G-3",
+          "url": "https://nso.gov.ki/wp-content/uploads/sites/10/wpfd/preview_files/Population-and-Housing-Census-Report-2020%28d46e1fcf4c07ce4a69ee07e4134bcef1%29.pdf#page=18",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2020 sayımı Müslüman kategorisi içerir. İstatistiksel bağlam; güncel nüfus veya kurum kimliği değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "KM",
@@ -3034,19 +3290,43 @@
       "code": "KN",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Windsor University School of Medicine Muslim Student Association",
+          "url": "https://www.windsor.edu/student-services/student-organizations/muslim-student-association/",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Üniversitenin kendi öğrenci topluluğu listesi, Frigate Bay'deki dua odasını ve hizmetleri belirtir. Kampüsle sınırlı, güncel düzenleme teyit bekliyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "KP",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "UN OHCHR — Universal Periodic Review compilation A/HRC/WG.6/47/PRK/2, para 54",
+          "url": "https://digitallibrary.un.org/record/4061290/files/A_HRC_WG.6_47_PRK_2-EN.pdf#page=6",
+          "kind": "intergovernmental",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "BM düşünce, vicdan ve din özgürlüğü kısıtları bağlamı kaydeder; yerel Müslüman kurumu ya da erişimi doğrulanmadı. Özel kişileri hedefleyen temas araştırması yapılmamalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "KR",
@@ -3444,9 +3724,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Journal de Monaco — Constitution art.23",
+          "url": "https://journaldemonaco.gouv.mc/Journaux/2002/Journal-7542/Constitution-du-17-decembre-1962-revisee-par-la-loi-n-1.249-du-2-avril-2002",
+          "kind": "legal_context",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "İbadet özgürlüğünün hukuki bağlamı; İslami kurum ya da ulusal temsilci değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "MD",
@@ -3495,9 +3787,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Légifrance — 1905 law, art.43 (2026 consolidated version)",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000508749/2026-01-01",
+          "kind": "legal_context",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Saint-Martin ve Saint-Barthélemy kapsamındaki hukuki çerçeve; yerel İslami ibadet derneği doğrulanmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "MG",
@@ -3524,10 +3828,22 @@
       "code": "MH",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ahmadiyya community — Marshall Islands",
+          "url": "https://www.alislam.org/friday-sermon/2025-10-17.html",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "17 Ekim 2025 topluluk anlatımı geçmiş kayıt, cami ve yerel faaliyetlerden bahseder. Öz bildirim; yasal güncel durum ve daha geniş temsil teyit bekliyor. Mezhebî tasnif ihtilaflıdır."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "MK",
@@ -3638,10 +3954,22 @@
       "code": "MP",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Saipan Muslim Community — CNMI Department of Labor historical listing",
+          "url": "https://marianaslabor.net/jvapub_view.asp?jvaID=91792",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "22 Eylül 2021 resmî iş ilanı Saipan Muslim Community ve dinî hizmet görevlerini gösterir; 13 Ekim 2021'de kapandı. Tarihsel iz, güncel faaliyet ve statü teyit bekliyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "MQ",
@@ -3690,9 +4018,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Montserrat Government — 2018 Census final report",
+          "url": "https://www.gov.ms/wp-content/uploads/2021/04/Census-Report-2018-Final.pdf#page=14",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Tablo 1.6 i/ii Muslim/Islam satırı; tarihsel nüfus ölçümü, güncel tahmin veya kurum değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "MT",
@@ -3930,9 +4270,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Australian Bureau of Statistics — Norfolk Island 2016 Fact Sheet",
+          "url": "https://www.abs.gov.au/websitedbs/d3310114.nsf/home/Census%2BData%2BSeminars/%24File/Norfolk%2BIsland%2BFact%2BSheet.pdf#page=1",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2016 sayımında yalnız önde gelen beş din yanıtı; İslam var/yok çıkarımı yapılamaz; yerel kurum tespit edilmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "NG",
@@ -4066,18 +4418,64 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Nauru Bureau of Statistics — 2021 census analytical report",
+          "url": "https://stats.gov.nr/download/49/2021/359/nauru-2021-population-and-housing-census-analytical-report.pdf#page=63",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2021 tablo 25 daha küçük dinleri toplu gösterir; ayrı Müslüman sayısı veya yerel İslam kurumu doğrulanmadı."
+        },
+        {
+          "name": "Nauru Government — Constitution of Naoero",
+          "url": "https://www.nauru.gov.nr/parliament-of-naoero/constitution-of-naoero.aspx",
+          "kind": "legal_context",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "İnanç ve ibadet özgürlüğünün hukuki bağlamı; yerel kurum yokluğu sonucu çıkmaz."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "NU",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Government of Niue — Our History",
+          "url": "https://www.gov.nu/our-history",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Pazar ibadeti ve kilisenin kültürel bağlamını açıklar; İslami makam değil."
+        },
+        {
+          "name": "Pacific Community — Niue 2006 census report",
+          "url": "https://www.spc.int/DigitalLibrary/Get/zbeyn#page=23",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2006 din bölümünde küçük inançlar toplu sınıflandırılmıştır; güncel nüfus veya İslami kurum çıkarımı yapılmaz."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "NZ",
@@ -4190,9 +4588,43 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Légifrance — Ordonnance 2009-536 art.10",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020612596",
+          "kind": "legal_context",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "PF, PM ve WF'de dinî misyonların idari kurul oluşturmasına ilişkin hukuki çerçeve; Müslüman misyonu tespiti değil."
+        },
+        {
+          "name": "Haut Commissariat — association registration guide",
+          "url": "https://www.polynesie-francaise.pref.gouv.fr/contenu/telechargement/52382/334749/file/HC987_Fiche-info_Gestion-asso-1901_v10-2024.pdf#page=1",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Genel dernek tescili rehberi; yerel İslami kurumun güncel yetkisi veya lisansı belgelenmedi."
+        },
+        {
+          "name": "TNTV — 2014 Centre Islamique de Tahiti reporting",
+          "url": "https://www.tntvnews.pf/polynesie/societe/le-gouvernement-confirme-quil-napporte-aucun-soutien-au-projet-de-mosquee/",
+          "kind": "historical_community_context",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kamu hizmeti yerel yayınında hükümetin 2014 açıklaması, dernek statülerinin sunulduğunu ve ibadet yerinin izin eksikliğiyle kapatıldığını bildiriyor. Güncel kurum/faaliyet iddiası değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "PG",
@@ -4313,18 +4745,53 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Légifrance — Ordonnance 2009-536 art.10",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020612596",
+          "kind": "legal_context",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Dinî misyonların idari kurul kurması için hukuki çerçeve; İslam kurumu tespiti değil."
+        },
+        {
+          "name": "Préfecture Saint-Pierre-et-Miquelon",
+          "url": "https://saint-pierre-et-miquelon.gouv.fr/index.php/Services-de-l-Etat/Les-services-de-l-Etat/La-Prefecture",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Yerel devlet temsilcisinin idari görevi; İslami yetki değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "PN",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Government of the Pitcairn Islands",
+          "url": "https://www.government.pn/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Dört adadan yalnız Pitcairn yerleşik, idari merkez Auckland. Dinî temsil/yetki belirlenmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "PR",
@@ -4394,9 +4861,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Palau Government — 2020 Census Report",
+          "url": "https://www.palaugov.pw/wp-content/uploads/2022/09/2020-Census-of-Population-and-Housing.pdf?quot=#page=124",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Resmî 2020 sayımının çalışma yaşı kapsamlı 108. tablosu dahil din tabloları Müslüman kategorisi içerir; yerel kurum yetkisi değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "PY",
@@ -4580,10 +5059,44 @@
       "code": "SB",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Solomon Islands National Statistics Office — Census 2019",
+          "url": "https://solomons.gov.sb/wp-content/uploads/2023/09/Solomon-Islands-2019-Population-and-Housing-Census_National-Report-Vol-1-2.pdf#page=128",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2019 sayımı 1.100 Müslüman bildirmiştir; güncel sayı veya dinî temsilci/yetki değil."
+        },
+        {
+          "name": "Solomon Islands Ministry of Traditional Governance, Peace and Ecclesiastical Affairs",
+          "url": "https://solomons.gov.sb/ministry-of-traditional-governance-peace-and-ecclesiastical-affairs/",
+          "kind": "government_mandate",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Ecclesiastical Affairs Division dinî kurum ve inanç temelli programları destekler; devlet yönlendirmesi olabilir, İslami ilmî makam değil."
+        },
+        {
+          "name": "Ahmadiyya community — historic Solomon Islands report",
+          "url": "https://www.alislam.org/friday-sermon/2012-11-16.html",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2012 kendi topluluk anlatımı cami ve misyon evi bildirir; tarihsel öz beyan, güncel statü ve daha geniş temsil teyit bekliyor. Mezhebî tasnif ihtilaflı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "SC",
@@ -4713,9 +5226,32 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "St Helena Government Statistics — 2021 Census",
+          "url": "https://www.sainthelena.gov.sh/wp-content/uploads/2021/07/Census-2021-Main-Report-1.pdf#page=27",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2021 St Helena yerleşik hane nüfusunda 16 İslam mensubu kaydı; Ascension/Tristan kapsamı ve dinî temsil belirsiz."
+        },
+        {
+          "name": "UK Constitution Order 2009",
+          "url": "https://www.legislation.gov.uk/uksi/2009/1751?timeline=false",
+          "kind": "legal_context",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "St Helena, Ascension ve Tristan da Cunha'nın ayrı yerel yönetimleri ve din/vicdan özgürlüğü; İslami temsil veya izin değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "SI",
@@ -4743,9 +5279,32 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Governor of Svalbard",
+          "url": "https://prod.sysselmesteren.no/en/the-governor-of-svalbard/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Norveç hükümetinin takımadadaki idari temsilcisi; yerel dinî yetki değil."
+        },
+        {
+          "name": "Norway government — Jan Mayen context",
+          "url": "https://www.regjeringen.no/no/dokumenter/konvensjonen-om-funksjonshemmedes-rettigheter/id3021814/?ch=1",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "11. bölüm Jan Mayen'de sürekli yerleşim olmadığını ve ayrı düzenlendiğini bildirir."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "SK",
@@ -4793,10 +5352,33 @@
       "code": "SM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Council of Europe ECRI — San Marino 5th report",
+          "url": "https://rm.coe.int/fifth-report-on-san-marino/16808b5bd6#page=22",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2018 raporu yerel Müslüman Al-Nur örgütünü belirtir; tarihsel iz."
+        },
+        {
+          "name": "Council of Europe ECRI — San Marino sixth report",
+          "url": "https://rm.coe.int/sixth-ecri-report-on-san-marino-translation-in-italian-/1680b06412#page=23",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "75. paragrafın azınlıkların dernekler halinde örgütlenmesine dair bağlamı var; Al-Nur'un güncel durumu ayrı teyit bekliyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "SN",
@@ -4886,10 +5468,22 @@
       "code": "ST",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Mohammed VI Foundation of African Oulema — São Tomé and Príncipe section",
+          "url": "https://www.fm6oa.org/fr/sao-tome-la-section-de-la-fondation-mohammed-vi-des-oulema-africains-a-sao-tome-et-principe-organise-les-preselections-de-la-7%E1%B5%89-edition-de-son-concours-coranique/",
+          "kind": "religious_education",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Vakfın 23 Nisan 2026 kendi haberi 18 Nisan'da yerel şubenin Kur'an okuma yarışmasını bildirir. Şube kapsamı, ülkenin tek yetkilisi değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "SV",
@@ -4916,10 +5510,22 @@
       "code": "SX",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Sint Maarten Islamic Center",
+          "url": "https://sites.google.com/view/mosquestmaarten/accueil",
+          "kind": "religious_institution",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kendi tanıtım sitesi Cay Hill, Philipsburg adresini verir. Hollanda tarafı SX; MF ile karıştırılmaz. Güncel yasal statü ve faaliyet teyit bekliyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "SY",
@@ -4967,10 +5573,33 @@
       "code": "TC",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "TCI Financial Services Commission NPO registry",
+          "url": "https://www.tcifsc.tc/index.php/list-of-approved-non-profit-organizations",
+          "kind": "government_directory",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Resmî listede TCI Muslim Association Inc., 23 Ağustos 2022 ve 286/2022 kaydı. Kayıt ilmî onay değildir."
+        },
+        {
+          "name": "Turks and Caicos Muslim Association",
+          "url": "https://www.tcimuslims.com/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kendi sitesi Al-Noor Mosque ile yerel hizmetleri tanımlar. Yerel kapsam; eser izni veya ulusal yetki çıkarılmaz."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "TD",
@@ -4998,9 +5627,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "TAAF Préfecture — Collectivités, présentation",
+          "url": "https://taaf.fr/collectivites/presentation/",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Kalıcı nüfus ve seçilmiş yerel meclis yok; dönemsel bilim/teknik personel bulunur. Dinî makam belirlenmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "TG",
@@ -5070,9 +5711,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "New Zealand Ministry of Foreign Affairs and Trade — Tokelau",
+          "url": "https://www.mfat.govt.nz/en/countries-and-regions/australia-and-pacific/tokelau",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Üç atol, kendi siyasi/yargı kurumları ve General Fono; NZ dış sorumlulukları. İdari bağlam, İslami temsil değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "TL",
@@ -5234,10 +5887,22 @@
       "code": "TV",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Ahmadiyya community presence in Tuvalu — Al Hakam",
+          "url": "https://www.alhakam.org/the-worlds-first-tahajjud-of-2025",
+          "kind": "community_reference",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "6 Ocak 2025 topluluk yazısı Tuvalu'da toplantıyı bildirir, ayrıntılı adres Kiribati'ye aittir. Tuvalu yerel adresi veya geniş yetki doğrulanmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Güncel kurum kimliği, yerel faaliyet ve temsil kapsamını birincil belgeyle teyit et. Ehil inceleme, eser/baskı hakları ve bağımsız onay ayrıdır. Ulusal veya bütün Müslümanları kapsayan yetki varsayma."
     },
     {
       "code": "TW",
@@ -5328,9 +5993,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "US Census Bureau — Geography glossary",
+          "url": "https://www.census.gov/programs-surveys/geography/about/glossary.html",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "ABD Uzak Küçük Adaları ayrı coğrafi grup, genelde kalıcı yıl boyu nüfus olmadığından standart sayım ürünlerine dahil edilmez. Dinî temsil belirlenmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "US",
@@ -5432,9 +6109,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Saint Vincent and the Grenadines Statistical Office — Census 2023",
+          "url": "https://stats.gov.vc/wp-content/uploads/2026/05/SVG-2023-Census-Report.pdf#page=54",
+          "kind": "government_data",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "2023 ulusal sayım tablo 2-17 Müslüman aidiyeti kategorisi içerir; yerel Islamic Center'ın güncel kaydı doğrulanmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "VE",
@@ -5546,9 +6235,21 @@
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
       "status": "pending",
-      "sources": [],
+      "sources": [
+        {
+          "name": "Wallis-et-Futuna — Préfecture, présentation générale",
+          "url": "https://www.wallis-et-futuna.gouv.fr/Actualites/Presentation-de-Wallis-et-Futuna/Presentation-generale",
+          "kind": "government",
+          "verification": "source_inspected",
+          "review_date": "2026-12-29",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "1961 statüsüyle Fransız denizaşırı kolektivitesi; yerel idari bağlam, İslami kurum değil."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Bu kaynak yalnız hukuki, coğrafi, tarihsel veya nüfus bağlamıdır. Güncel yerel İslami kurum, temas ve yetki ayrıca doğrulanmadıkça beklemede tut; kurum yokluğu veya temsil yetkisi çıkarma."
     },
     {
       "code": "WS",
@@ -5711,11 +6412,12 @@
         "https://bbda.bf/declarer-les-oeuvres-litteraires/",
         "https://bbda.bf/acteadhesionediteur/",
         "https://bbda.bf/direction-de-la-documentation-generale-et-de-la-repartition/",
-        "https://bbda.bf/contacts/"
+        "https://bbda.bf/contacts/",
+        "https://eservices-mccat.gov.bf/demandes-bnb"
       ],
-      "review_date": "2026-12-28",
-      "finding": "Leiden kaydında yazar Semde K. Idrissa, yayıncı Barka Office ve tarih 2015. Yayın yeri bu kayıtta belirsiz. IWAC kataloğunun kullanım koşulları kitaba doğrudan taşınamaz. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Edebî eserlerin beyan süreci belgelendi. Semdé adına belirli bir baskının beyanı veya devredilen haklar bu sayfada kanıtlanmıyor. IWAC künyesi Semdé’nin Barka Office baskısını 2015 olarak doğruluyor. Kitap kaydından dağıtım lisansı tespit edilemedi. BBDA yayıncı üyeliği metni farklı hakları ayırıyor. Semdé’nin eserinin BBDA temsilinde olduğuna dair kayıt tespit edilmedi. BBDA belgeleme biriminin görevleri arasında repertuvar bilgisi ve edebî eserlerin tanımlanması var. Eserin temsil durumu açık.",
-      "next_action": "BBDA iletişim kanalından Semdé ile Barka Office için 2015 baskısının dijital çoğaltma ve kamuya sunma yetkisini ayrı ayrı sor. Yazılı temsil belgesi aranıyor.",
+      "review_date": "2026-12-29",
+      "finding": "Leiden kaydında yazar Semde K. Idrissa, yayıncı Barka Office ve tarih 2015. Yayın yeri bu kayıtta belirsiz. IWAC kataloğunun kullanım koşulları kitaba doğrudan taşınamaz. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Edebî eserlerin beyan süreci belgelendi. Semdé adına belirli bir baskının beyanı veya devredilen haklar bu sayfada kanıtlanmıyor. IWAC künyesi Semdé’nin Barka Office baskısını 2015 olarak doğruluyor. Kitap kaydından dağıtım lisansı tespit edilemedi. BBDA yayıncı üyeliği metni farklı hakları ayırıyor. Semdé’nin eserinin BBDA temsilinde olduğuna dair kayıt tespit edilmedi. BBDA belgeleme biriminin görevleri arasında repertuvar bilgisi ve edebî eserlerin tanımlanması var. Eserin temsil durumu açık. Millî Kütüphane BNB'nin resmî e-hizmeti ISBN ve yasal depo işlemlerini gösteriyor; bu kitap için ISBN veya baskı telif sayfası doğrulanmadı, başvuru yapılmadı. Künye ve yayıncı teyidi için BNB'nin katalog/bilgi birimine yönlendirme uygundur. 29 Aralık 2026: WIPO Lex 048-2019/AN m.47 uyarınca ücretsiz kullanım izni de yazılı olmalı; m.49'a göre hak, amaç, süre, bölge ve kullanım biçimi ayrı belirtilmeli. Bölge belirtilmezse izin veren ülke ile sınırlı olduğu varsayılır. Dünya çapında ücretsiz okuma, indirme ve adları belirtilmiş çeviri dilleri ayrı sorulmalı; hak sahipliği/temsil kanıtı gerekli.",
+      "next_action": "BNB’den 2015 Barka Office baskısının bibliyografik kaydını ve telif sayfası için yetkili bağlantıyı sor; BBDA ve yayıncıdan baskıya özel yazılı hak/temsil belgesi al. ISBN başvurusu yapma.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -5731,11 +6433,13 @@
         "https://www.karthala.com/content/4-a-propos",
         "https://mediatheques-ifbf.org/index.php?id=78495&lvl=notice_display",
         "https://www.karthala.com/content/2-mentions-legales",
-        "https://www.karthala.com/accueil/3311-7374-reislamisations-au-burkina-faso-9782811118730.html"
+        "https://www.karthala.com/accueil/3311-7374-reislamisations-au-burkina-faso-9782811118730.html",
+        "https://excerpts.numilog.com/books/9782811118730.pdf#page=2",
+        "https://www.karthala.com/catalogue/2023.pdf.pdf#page=79"
       ],
-      "review_date": "2026-12-28",
-      "finding": "Karthala satış koşullarının 12. maddesi internet sitesinin unsurlarını ele alıyor. ISBN 9782811118730 için metni dağıtma izni tespit edilmedi. Yayınevinin kuruluş bilgisi ve iletişim kanalı. İlgili baskı için dijital kullanım izni tespit edilmedi. Yerel kütüphane 78495 kaydında yazar ve başlık doğrulandı. Kütüphane kaydı dijital dağıtım izni sağlamıyor. Karthala kaydındaki 9782811118730 baskısını çevrimiçi satıştan ayrı değerlendir. Karthala yasal bildirim sayfası yayınevine aittir. 9782811118730 numaralı eser için tam metin veya tercüme yetkisini belgelemiyor. Karthala ürün sayfasında eser ve 9782811118730 kodu bulundu. Tanıtım ve satış sayfası dijital dağıtım yetkisini göstermiyor.",
-      "next_action": "Karthala’dan 9782811118730 için e-kitap, okuma, indirme ve çeviri izinlerini ülke ve süre belirtilmiş olarak ayrı belgelet. Site koşulları esere özgü izin sağlamıyor.",
+      "review_date": "2026-12-29",
+      "finding": "Karthala satış koşullarının 12. maddesi internet sitesinin unsurlarını ele alıyor. ISBN 9782811118730 için metni dağıtma izni tespit edilmedi. Yayınevinin kuruluş bilgisi ve iletişim kanalı. İlgili baskı için dijital kullanım izni tespit edilmedi. Yerel kütüphane 78495 kaydında yazar ve başlık doğrulandı. Kütüphane kaydı dijital dağıtım izni sağlamıyor. Karthala kaydındaki 9782811118730 baskısını çevrimiçi satıştan ayrı değerlendir. Karthala yasal bildirim sayfası yayınevine aittir. 9782811118730 numaralı eser için tam metin veya tercüme yetkisini belgelemiyor. Karthala ürün sayfasında eser ve 9782811118730 kodu bulundu. Tanıtım ve satış sayfası dijital dağıtım yetkisini göstermiyor. Yayıncı telif sayfasının kamuya açık önizlemesi © Éditions Karthala 2019 ve ayrı 9782811118747 ISBN kaydını gösterir; ürün sayfasındaki 9782811118730 ile format/baskı ayrı tutulmalı. Karthala'nın dijital satış koşulları e-kitapların kişisel kullanımını sınırlar; yeniden çoğaltma, uyarlama, üçüncü kişiye devretme veya dağıtma genel koşullarla yetkilendirilmez. 29 Aralık 2026: WIPO Lex 048-2019/AN m.47 uyarınca ücretsiz kullanım izni de yazılı olmalı; m.49'a göre hak, amaç, süre, bölge ve kullanım biçimi ayrı belirtilmeli. Bölge belirtilmezse izin veren ülke ile sınırlı olduğu varsayılır. Dünya çapında ücretsiz okuma, indirme ve adları belirtilmiş çeviri dilleri ayrı sorulmalı; hak sahipliği/temsil kanıtı gerekli.",
+      "next_action": "Karthala’dan her iki ISBN için basılı/dijital baskı ve dünya çapında ücretsiz erişim, indirme ve çeviri yetkilerini ayrı yazılı belgelet. Yeni kayıt lisans değildir.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -5752,11 +6456,15 @@
         "https://www.africabib.org/rec.php?DB=i&RID=831909102",
         "https://www.cnrseditions.fr/contact/",
         "https://www.cnrseditions.fr/foreign-rights/book/",
-        "https://bbda.bf/contacts/"
+        "https://bbda.bf/contacts/",
+        "https://catalogue.bnf.fr/ark:/12148/cb11899568q",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278937",
+        "https://www.cnrst.bf/a-propos",
+        "https://www.cnrst.bf/contact"
       ],
-      "review_date": "2026-12-28",
-      "finding": "1971 tarihli değerlendirme 1970 baskısında CNRS ve CVRS adlarını birlikte veriyor. CNRS sitesinin şartları bu baskıya dair lisans değildir. Çeviri ve yabancı yayın hakları için başvuru noktası. 1970 tarihli ortak yayının hak sahipliğini göstermez. 831909102 kaydında Deniel, Paris ve 1970 bilgileri bulunuyor. Ortak yayın haklarının halefleri ayrıca belgelenmeli. IWAC kaydı Deniel için 1970 ve CNRS Éditions bilgisi içeriyor. Katalogda yer alması metni kullanma izni sağlamıyor. CNRS Éditions iletişim sayfasında yabancı dil hakları için başvuru yolu bulunuyor. 1970 ortak baskısının hak zinciri ayrıca gerekli. CNRS Éditions yabancı dil hakları kataloğu incelendi. Bu araştırmada 1970 baskısı için lisans belgesi görülmedi.",
-      "next_action": "1970 ortak baskısı için Burkina Faso’daki hak sahipliği zinciri ve CNRS’nin izin kapsamını iki ayrı belgeyle karşılaştır. BBDA iletişim kanalı, temsil araştırması için kullanılabilir.",
+      "review_date": "2026-12-29",
+      "finding": "1971 tarihli değerlendirme 1970 baskısında CNRS ve CVRS adlarını birlikte veriyor. CNRS sitesinin şartları bu baskıya dair lisans değildir. Çeviri ve yabancı yayın hakları için başvuru noktası. 1970 tarihli ortak yayının hak sahipliğini göstermez. 831909102 kaydında Deniel, Paris ve 1970 bilgileri bulunuyor. Ortak yayın haklarının halefleri ayrıca belgelenmeli. IWAC kaydı Deniel için 1970 ve CNRS Éditions bilgisi içeriyor. Katalogda yer alması metni kullanma izni sağlamıyor. CNRS Éditions iletişim sayfasında yabancı dil hakları için başvuru yolu bulunuyor. 1970 ortak baskısının hak zinciri ayrıca gerekli. CNRS Éditions yabancı dil hakları kataloğu incelendi. Bu araştırmada 1970 baskısı için lisans belgesi görülmedi. BnF otorite kaydı Raymond Deniel'in 19 Ağustos 1996'da vefat ettiğini doğruluyor. Burkina Faso m.39/44 temel koruma hesabı (istisnalar saklı) 2066 sonuna uzanır; 1970 yayın tarihi tek başına kamu malı kanıtı değil. CNRST'nin kurum tarihi, CVRS'den kurumsal dönüşüm için yeni iz; bu baskının fikrî hak zincirini kanıtlamaz. 29 Aralık 2026: WIPO Lex 048-2019/AN m.47 uyarınca ücretsiz kullanım izni de yazılı olmalı; m.49'a göre hak, amaç, süre, bölge ve kullanım biçimi ayrı belirtilmeli. Bölge belirtilmezse izin veren ülke ile sınırlı olduğu varsayılır. Dünya çapında ücretsiz okuma, indirme ve adları belirtilmiş çeviri dilleri ayrı sorulmalı; hak sahipliği/temsil kanıtı gerekli.",
+      "next_action": "CNRS Éditions ve CNRST'nin ilgili hak birimlerinden 1970 ortak baskısının yazılı hak devri/temsil zincirini ayrı doğrula; özgün telif belgesi olmadan yükleme yok.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -5771,11 +6479,12 @@
         "https://bbda.bf/",
         "https://mediatheques-ifbf.org/index.php?id=8397&lvl=publisher_see",
         "https://lefaso.net/?id_article=126605&page=impression",
-        "https://bbda.bf/contacts/"
+        "https://bbda.bf/contacts/",
+        "https://eservices-mccat.gov.bf/demandes-bnb"
       ],
-      "review_date": "2026-12-28",
-      "finding": "Burkina24 aynı haberde Plum’Afrik ve Plum’Afrique biçimlerini kullanıyor. Tanıtım haberi yayın izni sağlamıyor. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Yayıncı dizini Plum’Afrik yazımını ve Ouagadougou yerini destekliyor. Zina’nın ilgili baskısıyla bağ için telif sayfası hâlâ gerekli. Tanıtım haberinde Plum’Afrik binası etkinlik yeri olarak geçiyor. Bu bilgi yayınevinin dijital hak sahibi olduğunu göstermiyor. LeFaso haberinde yayınevi açıkça Éditions Plum’Afrik, uzunluk 133 sayfa olarak aktarılıyor. Bu yeni künye ipucu dijital hak sahibi kanıtı değildir. BBDA üyeliğine bağlı kullanım koşulları mevcut. Bu yazarın üyeliği veya bu kitap için bedelsiz dijital kullanım yetkisi belgelenmedi.",
-      "next_action": "Zina’nın Plum’Afrik baskısına ait telif sayfasını bekle. BBDA’dan temsil kapsamı ve tercüme hak sahibinin kimliğini ayrı teyit et.",
+      "review_date": "2026-12-29",
+      "finding": "Burkina24 aynı haberde Plum’Afrik ve Plum’Afrique biçimlerini kullanıyor. Tanıtım haberi yayın izni sağlamıyor. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Yayıncı dizini Plum’Afrik yazımını ve Ouagadougou yerini destekliyor. Zina’nın ilgili baskısıyla bağ için telif sayfası hâlâ gerekli. Tanıtım haberinde Plum’Afrik binası etkinlik yeri olarak geçiyor. Bu bilgi yayınevinin dijital hak sahibi olduğunu göstermiyor. LeFaso haberinde yayınevi açıkça Éditions Plum’Afrik, uzunluk 133 sayfa olarak aktarılıyor. Bu yeni künye ipucu dijital hak sahibi kanıtı değildir. BBDA üyeliğine bağlı kullanım koşulları mevcut. Bu yazarın üyeliği veya bu kitap için bedelsiz dijital kullanım yetkisi belgelenmedi. BNB'nin resmî e-hizmeti ISBN/yasal depo kurumu için bibliyografik yönlendirme olanağı gösteriyor, esere özel kayıt veya yayın hakkı değil. LeFaso'nun 2023 tanıtımındaki yayınevi iletişim bilgisi tarihsel; güncelliği ve temsil yetkisi teyit edilmedi. 29 Aralık 2026: WIPO Lex 048-2019/AN m.47 uyarınca ücretsiz kullanım izni de yazılı olmalı; m.49'a göre hak, amaç, süre, bölge ve kullanım biçimi ayrı belirtilmeli. Bölge belirtilmezse izin veren ülke ile sınırlı olduğu varsayılır. Dünya çapında ücretsiz okuma, indirme ve adları belirtilmiş çeviri dilleri ayrı sorulmalı; hak sahipliği/temsil kanıtı gerekli.",
+      "next_action": "BNB üzerinden baskı/ISBN/telif sayfası bibliyografik referansını iste; BBDA ve Plum’Afrik’in güncel hak temsilini teyit et. Eser sahibinden veya yetkili temsilden yazılı izin gerekli.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
