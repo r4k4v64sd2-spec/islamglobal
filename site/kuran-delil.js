@@ -158,3 +158,49 @@
  });
  root.querySelector('#trail-interactive').hidden=false;
 })();
+(()=>{
+ 'use strict';
+ const nav=document.getElementById('omur-tools');
+ const controls=Array.from(nav.querySelectorAll('[data-omur]'));
+ const rows=Array.from(document.querySelectorAll('#omur [data-lifepair]'));
+ function apply(button){
+  for(const b of controls)b.setAttribute('aria-pressed',String(b===button));
+  const key=button.dataset.omur;
+  for(const card of rows)card.hidden=key!=='all'&&card.dataset.lifepair!==key;
+  document.getElementById('omur-hits').textContent=rows.filter(r=>!r.hidden).length+' soru · '+button.textContent;
+ }
+ for(const b of controls)b.addEventListener('click',()=>apply(b));
+ nav.hidden=false;
+})();
+
+(()=>{
+ 'use strict';
+ const section=document.getElementById('yakin');
+ if(!section)return;
+ const data=[
+  ['Bugün kimseyle görüşecek hâlim yok.','Zaten yakındayım. Beş dakika uğrarım.','Anlıyorum. Dinlen. İstersen sonra yazışırız.',1,'Ziyaretin kısalığı kişinin izin verdiği anlamına gelmez.','Dinlenme isteğini duydun ve görüşme zamanını ona bıraktın.','/cenaze-dersleri.html#hasta-ziyareti','IG-42-T003','Hasta ziyareti'],
+  ['Eve gelecek kişiyi kendim seçmek istiyorum.','İstersen seçeneklere birlikte bakalım.','Yorulma diye birini çoktan seçtim.',0,'Kararı ona bıraktın. İsterse seçenekleri karşılaştırırken yanında olabilirsin.','Yardım niyetin olsa da seçme hakkını atladın. Önce tercihini sor.','/omur-dersleri.html#bakim-sorumlulugu','IG-41-T007','Bakım sorumluluğu'],
+  ['Bugün konuşmak istemiyorum.','Ne olduğunu şimdi anlatırsan rahatlarsın.','Başın sağ olsun. Dilediğin zaman buradayım.',1,'İyi geleceğini tahmin ediyorsun ama konuşmayı seçmek ona ait.','Anlatma zorunluluğu yüklemeden yanında olduğunu söyledin.','/cenaze-dersleri.html#taziye','IG-42-T006','Taziye']
+ ];
+ const $=q=>section.querySelector(q);
+ const topics=[...section.querySelectorAll('[data-yk]')],choices=[...section.querySelectorAll('[data-reply]')];
+ let current;
+ function open(i){
+  current=data[i];
+  topics.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+  choices.forEach((b,j)=>{b.textContent=current[1+j];b.setAttribute('aria-pressed','false')});
+  $('#yk-voice').textContent='“'+current[0]+'”';
+  $('#yk-note').textContent='İki cevabı da deneyebilirsin.';
+  $('#yk-note').removeAttribute('data-fit');
+  $('#yk-link').href=section.hasAttribute('data-portable')?'#'+current[7]:current[6];
+  $('#yk-link').textContent=current[8]+' →';
+ }
+ topics.forEach((b,i)=>b.addEventListener('click',()=>open(i)));
+ choices.forEach((b,i)=>b.addEventListener('click',()=>{
+  choices.forEach((other,j)=>other.setAttribute('aria-pressed',String(i===j)));
+  $('#yk-note').textContent=current[4+i];
+  $('#yk-note').dataset.fit=String(current[3]===i);
+ }));
+ $('#yk-clear').addEventListener('click',()=>{open(0);$('#yk-all').open=false;topics[0].focus()});
+ open(0);$('#yk-tools').hidden=false;
+})();

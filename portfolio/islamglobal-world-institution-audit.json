@@ -71,7 +71,8 @@
       "BL",
       "BT",
       "BV",
-      "CW"
+      "DM",
+      "TO"
     ]
   },
   "publication_records": [
@@ -1681,10 +1682,22 @@
       "code": "CW",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Curaçao Islamic Center · Omar bin Al-Khattab Mosque",
+          "url": "https://alkhattabmosque.com/contact",
+          "kind": "religious_institution",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Merkezin kendi iletişim sayfası caminin ve merkezin adını birlikte veriyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "CX",
@@ -1825,10 +1838,22 @@
       "code": "DO",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Centro Islámico de Santiago · Mezquita Nur al-Din",
+          "url": "https://www.onapi.gob.do/transparencia/index.php/publicaciones-t/3516-boletines-de-registros-publicados-del-2020-al-2026/3582-pub-2026/3663-septiembre-pub-2026?download=18861%3Apublicacion-30-de-septiembre-2026#page=36",
+          "kind": "government_data",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "ONAPI Eylül 2026 bülteninde ad kaydı. Marka bülteni kurumun faal olduğunu veya dinî yetkisini tek başına göstermiyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "DZ",
@@ -1919,6 +1944,17 @@
           "reuse_rights": "unverified",
           "institutional_endorsement": "not_obtained",
           "scholarly_approval": "not_obtained"
+        },
+        {
+          "name": "El-Ezher · Mecmau’l-buhûsi’l-İslâmiyye",
+          "url": "https://azhar.eg/details-multi-portal/PgrID/3501/PageID/2058/ArtMID/3500/ArticleID/705",
+          "kind": "religious_education",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "El-Ezher’in araştırma kurulu tanıtımı. İlmî yayınlar açısından görev alanı incelenebilecek ayrı bir birim."
         }
       ],
       "completed_dimensions": [],
@@ -2159,10 +2195,22 @@
       "code": "GG",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Guernsey Islamic Charitable Trust",
+          "url": "https://islaminguernsey.com/",
+          "kind": "religious_association",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Yerel vakfın kendi tarihçe sayfası. Güncel sicil ve temsil yetkisi ayrıca incelenmeli."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "GH",
@@ -2330,10 +2378,22 @@
       "code": "GU",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Mayors’ Council of Guam · Ahmadiyya Muslim Community",
+          "url": "https://mcog.guam.gov/sites/default/files/MAY%20Minutes_0.pdf#page=2",
+          "kind": "government_data",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Ada hizmetlerine ilişkin toplantı gündemindeki topluluk adı. Öz tanımdır. Diğer topluluklar ve genel temsil ayrı araştırılmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "GW",
@@ -2523,19 +2583,43 @@
       "code": "IL",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "İçişleri Bakanlığı · Dinî Topluluklar Dairesi",
+          "url": "https://www.gov.il/he/departments/units/religious-groups-department-1",
+          "kind": "government_religious_affairs",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Dairenin İbranice görev sayfası hizmet verdiği topluluklar arasında Müslümanları da sayıyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "IM",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Isle of Man Islamic Association",
+          "url": "https://iaiom.com/contact/",
+          "kind": "religious_association",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Derneğin kendi iletişim sayfasında Douglas’taki iki yer bilgisi bulunuyor. Hangisinin güncel olduğu teyit edilmeli."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "IN",
@@ -2655,10 +2739,22 @@
       "code": "JE",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Jersey Islamic Centre Limited",
+          "url": "https://www.jerseycharities.org/members/582/jersey-islamic-centre-limited",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Jersey hayır kuruluşları dizininde 497 sicil numarasıyla listeleniyor. Yetkiler için resmî sicil ayrıca incelenmeli."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "JM",
@@ -3131,10 +3227,22 @@
       "code": "LV",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Latvijas Islāma Kultūras Centrs",
+          "url": "https://www.lm.gov.lv/lv/media/22680/download?attachment=#page=3",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Letonya Refah Bakanlığı kaynak dizininde Riga’daki merkez kayıtlı. Liste güncel faaliyet kanıtı sayılmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "LY",
@@ -3542,10 +3650,22 @@
       "code": "MX",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Islam en México · Comunidad Musulmana Shi’a de México",
+          "url": "https://www.islamenmexico.org/sobre-nosotros/",
+          "kind": "community_reference",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Merkez kendisini Meksika Şiî topluluğuna ait olarak tanıtıyor. Diğer gelenekler ayrıca taranmalı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "MY",
@@ -3934,10 +4054,22 @@
       "code": "PG",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Islamic Society of Papua New Guinea Inc.",
+          "url": "https://ispng.wordpress.com/contact/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "İletişim sayfası kuruluşun kendi adı ve ülkesini veriyor. RISEAP bölge kaydıyla karşılaştırıldı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "PH",
@@ -4301,10 +4433,22 @@
       "code": "SC",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "National Muslim Council of Seychelles",
+          "url": "https://www.statehouse.gov.sc/news/5358/president-ramkalawan-meets-with-members-of-the-national-muslim-council-of-seychelles",
+          "kind": "government_data",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Cumhurbaşkanlığı 9 Kasım 2021 tarihli kabulde çatı kuruluşun ortaya çıkışını kaydetmiş."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "SD",
@@ -4565,10 +4709,22 @@
       "code": "SS",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "South Sudan Islamic Council",
+          "url": "https://mofaic.gov.ss/deputy-minister-of-foreign-affairs-turkish-ambassador-discuss-bilateral-ties/",
+          "kind": "government_data",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Dışişleri Bakanlığı görüşme haberinde İslam Konseyi genel sekreteri ile topluluk heyeti yer alıyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "ST",
@@ -4754,10 +4910,22 @@
       "code": "TL",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Konsellu Nasionál Izlámiku Timor-Leste · KONISTIL",
+          "url": "https://centrochega.gov.tl/komunidade-islamico-apoia-centro-chega-implementa-rekomedasaun-chega-no-pmas/",
+          "kind": "government_data",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Centro Nacional Chega! 2021 Dili toplantısında konsey başkan yardımcısının katılımını aktarıyor."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "TM",
@@ -5009,10 +5177,22 @@
       "code": "UY",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Centro Egipcio de Cultura Islámica",
+          "url": "https://fotograma2009.montevideo.gub.uy/node/1169.html",
+          "kind": "government_directory",
+          "verification": "indexed_excerpt",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "Montevideo belediyesinin 2009 kültür etkinliği arşivinde geçiyor. Faaliyetin bugün sürdüğüne kanıt sayılmadı."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "UZ",
@@ -5128,10 +5308,22 @@
       "code": "VU",
       "code_type": "iso3166_1_alpha2",
       "oic_member": false,
-      "status": "pending",
-      "sources": [],
+      "status": "initial_reference",
+      "sources": [
+        {
+          "name": "Islamic Society of Vanuatu",
+          "url": "https://riseap.org/index.php/southern-zone/",
+          "kind": "religious_association",
+          "verification": "source_inspected",
+          "review_date": "2026-12-28",
+          "reuse_rights": "unverified",
+          "institutional_endorsement": "not_obtained",
+          "scholarly_approval": "not_obtained",
+          "evidence_note": "RISEAP Güney Bölgesi üye dizini Port Vila kaydını içeriyor. Yetkili muhatap henüz teyit edilmedi."
+        }
+      ],
       "completed_dimensions": [],
-      "next_action": "Identify official authority or legitimate local institutions; verify remit and sources."
+      "next_action": "Confirm identity and current mandate in primary records, compare local alternatives and verify each publication and licence separately."
     },
     {
       "code": "WF",
@@ -5301,11 +5493,12 @@
         "https://www.wipo.int/wipolex/fr/legislation/details/19510",
         "https://bbda.bf/",
         "https://bbda.bf/declarer-les-oeuvres-litteraires/",
-        "https://bbda.bf/acteadhesionediteur/"
+        "https://bbda.bf/acteadhesionediteur/",
+        "https://bbda.bf/direction-de-la-documentation-generale-et-de-la-repartition/"
       ],
       "review_date": "2026-12-28",
-      "finding": "Leiden kaydında yazar Semde K. Idrissa, yayıncı Barka Office ve tarih 2015. Yayın yeri bu kayıtta belirsiz. IWAC kataloğunun kullanım koşulları kitaba doğrudan taşınamaz. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Edebî eserlerin beyan süreci belgelendi. Semdé adına belirli bir baskının beyanı veya devredilen haklar bu sayfada kanıtlanmıyor. IWAC künyesi Semdé’nin Barka Office baskısını 2015 olarak doğruluyor. Kitap kaydından dağıtım lisansı tespit edilemedi. BBDA yayıncı üyeliği metni farklı hakları ayırıyor. Semdé’nin eserinin BBDA temsilinde olduğuna dair kayıt tespit edilmedi.",
-      "next_action": "Barka Office veya yazardan hangi kurumun dijital çoğaltma ve tercüme haklarına sahip olduğunu sor. BBDA yetkisini eser bazında kontrol et.",
+      "finding": "Leiden kaydında yazar Semde K. Idrissa, yayıncı Barka Office ve tarih 2015. Yayın yeri bu kayıtta belirsiz. IWAC kataloğunun kullanım koşulları kitaba doğrudan taşınamaz. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Edebî eserlerin beyan süreci belgelendi. Semdé adına belirli bir baskının beyanı veya devredilen haklar bu sayfada kanıtlanmıyor. IWAC künyesi Semdé’nin Barka Office baskısını 2015 olarak doğruluyor. Kitap kaydından dağıtım lisansı tespit edilemedi. BBDA yayıncı üyeliği metni farklı hakları ayırıyor. Semdé’nin eserinin BBDA temsilinde olduğuna dair kayıt tespit edilmedi. BBDA belgeleme biriminin görevleri arasında repertuvar bilgisi ve edebî eserlerin tanımlanması var. Eserin temsil durumu açık.",
+      "next_action": "Barka Office 2015 künyesini ve yazar adını BBDA repertuvarı ile eşleştir. Dijital çoğaltma, dağıtım ve çeviri ayrı kaydedilsin.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -5320,11 +5513,12 @@
         "https://www.wipo.int/wipolex/fr/legislation/details/19510",
         "https://www.karthala.com/content/4-a-propos",
         "https://mediatheques-ifbf.org/index.php?id=78495&lvl=notice_display",
-        "https://www.karthala.com/content/2-mentions-legales"
+        "https://www.karthala.com/content/2-mentions-legales",
+        "https://www.karthala.com/accueil/3311-7374-reislamisations-au-burkina-faso-9782811118730.html"
       ],
       "review_date": "2026-12-28",
-      "finding": "Karthala satış koşullarının 12. maddesi internet sitesinin unsurlarını ele alıyor. ISBN 9782811118730 için metni dağıtma izni tespit edilmedi. Yayınevinin kuruluş bilgisi ve iletişim kanalı. İlgili baskı için dijital kullanım izni tespit edilmedi. Yerel kütüphane 78495 kaydında yazar ve başlık doğrulandı. Kütüphane kaydı dijital dağıtım izni sağlamıyor. Karthala kaydındaki 9782811118730 baskısını çevrimiçi satıştan ayrı değerlendir. Karthala yasal bildirim sayfası yayınevine aittir. 9782811118730 numaralı eser için tam metin veya tercüme yetkisini belgelemiyor.",
-      "next_action": "Yayınevi ile yazar arasındaki dijital hak kapsamını ve her dil için izni doğrula.",
+      "finding": "Karthala satış koşullarının 12. maddesi internet sitesinin unsurlarını ele alıyor. ISBN 9782811118730 için metni dağıtma izni tespit edilmedi. Yayınevinin kuruluş bilgisi ve iletişim kanalı. İlgili baskı için dijital kullanım izni tespit edilmedi. Yerel kütüphane 78495 kaydında yazar ve başlık doğrulandı. Kütüphane kaydı dijital dağıtım izni sağlamıyor. Karthala kaydındaki 9782811118730 baskısını çevrimiçi satıştan ayrı değerlendir. Karthala yasal bildirim sayfası yayınevine aittir. 9782811118730 numaralı eser için tam metin veya tercüme yetkisini belgelemiyor. Karthala ürün sayfasında eser ve 9782811118730 kodu bulundu. Tanıtım ve satış sayfası dijital dağıtım yetkisini göstermiyor.",
+      "next_action": "Yayımcının hak dosyasında baskı, çeviri dilleri, süre ve coğrafi kapsamı teyit et.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -5339,11 +5533,12 @@
         "https://www.wipo.int/wipolex/fr/legislation/details/19510",
         "https://www.cnrseditions.fr/foreign-rights/",
         "https://www.africabib.org/rec.php?DB=i&RID=831909102",
-        "https://www.cnrseditions.fr/contact/"
+        "https://www.cnrseditions.fr/contact/",
+        "https://www.cnrseditions.fr/foreign-rights/book/"
       ],
       "review_date": "2026-12-28",
-      "finding": "1971 tarihli değerlendirme 1970 baskısında CNRS ve CVRS adlarını birlikte veriyor. CNRS sitesinin şartları bu baskıya dair lisans değildir. Çeviri ve yabancı yayın hakları için başvuru noktası. 1970 tarihli ortak yayının hak sahipliğini göstermez. 831909102 kaydında Deniel, Paris ve 1970 bilgileri bulunuyor. Ortak yayın haklarının halefleri ayrıca belgelenmeli. IWAC kaydı Deniel için 1970 ve CNRS Éditions bilgisi içeriyor. Katalogda yer alması metni kullanma izni sağlamıyor. CNRS Éditions iletişim sayfasında yabancı dil hakları için başvuru yolu bulunuyor. 1970 ortak baskısının hak zinciri ayrıca gerekli.",
-      "next_action": "Bu baskı için CNRS ve CVRS halefinden ayrı ayrı hak sahipliği belgesi ve biçime özgü yetki iste.",
+      "finding": "1971 tarihli değerlendirme 1970 baskısında CNRS ve CVRS adlarını birlikte veriyor. CNRS sitesinin şartları bu baskıya dair lisans değildir. Çeviri ve yabancı yayın hakları için başvuru noktası. 1970 tarihli ortak yayının hak sahipliğini göstermez. 831909102 kaydında Deniel, Paris ve 1970 bilgileri bulunuyor. Ortak yayın haklarının halefleri ayrıca belgelenmeli. IWAC kaydı Deniel için 1970 ve CNRS Éditions bilgisi içeriyor. Katalogda yer alması metni kullanma izni sağlamıyor. CNRS Éditions iletişim sayfasında yabancı dil hakları için başvuru yolu bulunuyor. 1970 ortak baskısının hak zinciri ayrıca gerekli. CNRS Éditions yabancı dil hakları kataloğu incelendi. Bu araştırmada 1970 baskısı için lisans belgesi görülmedi.",
+      "next_action": "CVRS halefi ile CNRS’nin ayrı izin kapsamlarını ve yetkili imza sahiplerini belgeye bağla.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false
@@ -5360,8 +5555,8 @@
         "https://lefaso.net/?id_article=126605&page=impression"
       ],
       "review_date": "2026-12-28",
-      "finding": "Burkina24 aynı haberde Plum’Afrik ve Plum’Afrique biçimlerini kullanıyor. Tanıtım haberi yayın izni sağlamıyor. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Yayıncı dizini Plum’Afrik yazımını ve Ouagadougou yerini destekliyor. Zina’nın ilgili baskısıyla bağ için telif sayfası hâlâ gerekli. Tanıtım haberinde Plum’Afrik binası etkinlik yeri olarak geçiyor. Bu bilgi yayınevinin dijital hak sahibi olduğunu göstermiyor. LeFaso haberinde yayınevi açıkça Éditions Plum’Afrik, uzunluk 133 sayfa olarak aktarılıyor. Bu yeni künye ipucu dijital hak sahibi kanıtı değildir.",
-      "next_action": "Başlık ve telif sayfalarını doğrula. Yazar ile Plum’Afrik arasında dijital çoğaltma ve tercüme yetkisinin durumunu araştır.",
+      "finding": "Burkina24 aynı haberde Plum’Afrik ve Plum’Afrique biçimlerini kullanıyor. Tanıtım haberi yayın izni sağlamıyor. Kurumun yönettiği repertuvar için üyelik ve kullanım koşulları incelendi. Belirli bir kitabın temsili doğrulanmadı. Yayıncı dizini Plum’Afrik yazımını ve Ouagadougou yerini destekliyor. Zina’nın ilgili baskısıyla bağ için telif sayfası hâlâ gerekli. Tanıtım haberinde Plum’Afrik binası etkinlik yeri olarak geçiyor. Bu bilgi yayınevinin dijital hak sahibi olduğunu göstermiyor. LeFaso haberinde yayınevi açıkça Éditions Plum’Afrik, uzunluk 133 sayfa olarak aktarılıyor. Bu yeni künye ipucu dijital hak sahibi kanıtı değildir. BBDA üyeliğine bağlı kullanım koşulları mevcut. Bu yazarın üyeliği veya bu kitap için bedelsiz dijital kullanım yetkisi belgelenmedi.",
+      "next_action": "Önce Plum’Afrik baskısının telif sayfasını ve temsil yetkisini edin. Ücret gerektiren kullanımı başlatma.",
       "redistribution": "unverified",
       "translation": "unverified",
       "full_text_copied": false

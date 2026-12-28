@@ -27,6 +27,40 @@
     if(schema!==2||!Array.isArray(sources)||!Array.isArray(lessons)||!sources.length||!lessons.length)throw Error();
     const domains=new Set(['quran.com','sunnah.com','islamansiklopedisi.org.tr','namaz.diyanet.gov.tr',
       'hacumre.diyanet.gov.tr','www.moh.gov.sa','dijital.diyanet.gov.tr','kuran.diyanet.gov.tr','www.deadseascrolls.org.il','www.codexsinaiticus.org']);
+    const life=new Map([
+  [
+    "https://www.who.int/publications/i/item/9789240045989",
+    "life:newborn"
+  ],
+  [
+    "https://cdn.who.int/media/docs/default-source/mca-documents/child/early-child-development/executive-summary-guideline-improving-early-childhood-development.pdf#page=5",
+    "life:early"
+  ],
+  [
+    "https://www.who.int/initiatives/global-accelerated-action-for-the-health-of-adolescent/aa-ha%21-guidance-2d-edition/chapter-5/section-5-2",
+    "life:young"
+  ],
+  [
+    "https://www.who.int/news-room/questions-and-answers/item/ageing-ageism",
+    "life:ageism"
+  ],
+  [
+    "https://cdn.who.int/media/docs/default-source/mca-documents/ageing/icope-training-programme/module-15/who-icope_m15_caregiver-support_fg.pdf#page=15",
+    "life:care"
+  ],
+  [
+    "https://www.nhs.uk/nhs-services/gps/what-to-ask-your-doctor/",
+    "life:doctor"
+  ],
+  [
+    "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/",
+    "life:grief"
+  ],
+  [
+    "https://www.who.int/tools/your-life-your-health/life-phase/later-adulthood/being-social-in-later-adulthood",
+    "life:social"
+  ]
+]);
     const digital=new Map([
   [
     "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=10",
@@ -607,7 +641,8 @@
       const field=r.kind==='Dinler ve doğa'&&fields.has(r.url)&&fields.get(r.url)===r.id;
       const scientific=r.kind==='Bilim ve yöntem'&&science.has(r.url)&&science.get(r.url)===r.id;
       const isDigital=r.kind==='Dijital dünya ve felsefe'&&digital.has(r.url)&&digital.get(r.url)===r.id;
-      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law&&!field&&!scientific&&!isDigital)||!r.label||!r.kind)throw Error();
+      const isLife=r.kind==='Yaşam ve bakım'&&life.has(r.url)&&life.get(r.url)===r.id;
+      if(url.protocol!=='https:'||url.username||url.password||(!domains.has(url.host)&&!article&&!guide&&!edu&&!doc&&!research&&!law&&!field&&!scientific&&!isDigital&&!isLife)||!r.label||!r.kind)throw Error();
       return {...r,index:i,text:norm((r.concordance||'')+' '+r.id+' '+r.kind+' '+r.label+' '+url.pathname.replace(/^\/(\d+)\//,'$1/')),lessons:[]};
     };
     const refs=sources.map(prepare);

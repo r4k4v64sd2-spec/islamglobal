@@ -66,10 +66,25 @@
    receipt.transactionHash.toLowerCase()!==tx||typeof receipt.to!=='string'||receipt.to.toLowerCase()!==address||
    !/^0x[0-9a-f]{64}$/i.test(receipt.blockHash)||!block(receipt.blockNumber)||!block(tip))return null;
   const height=Number(receipt.blockNumber),confirmations=Number(tip)-height+1;
-  return confirmations>=12?{height,confirmations}:null;
+  if(height!==25066149||confirmations<12||typeof receipt.blockHash!=='string'||/^0x0{64}$/i.test(receipt.blockHash))return null;
+  return {height,confirmations,digest:receipt.blockHash.toLowerCase()};
+ }
+ // Retain only network observations in memory, never file-supplied assertions.
+ const seen=new Map();
+ function compare(name,proof){
+  if(proof)seen.set(name,proof.digest);
+  else seen.delete(name);
+  if(seen.size<2){
+   say('consensus',seen.size?'Tek ağ yanıtı var. İkinci hizmet henüz doğrulanmadı.':'İki sağlayıcı henüz karşılaştırılmadı.');
+   return true;
+  }
+  const same=seen.get('PublicNode')===seen.get('dRPC');
+  say('consensus',same?'İki hizmet aynı blok özetini bildirdi.':'Blok özetleri çelişiyor. Doğrulama askıda.',same?'ok':'bad');
+  return same;
  }
  function showRecord(rows,local,service){
   const v=review(rows);
+  if(!local&&!compare(service,v))return say('result','Kaynaklar uyuşmadı. İşlem doğrulanmadı.','bad');
   if(!v){
    const fields=Array.isArray(rows)?rows:[rows];
    let reason='Ağ, işlem, sözleşme, sonuç veya onay sayısı doğrulanamadı.';
@@ -100,6 +115,7 @@
   if(button.disabled||!['primary','second'].includes(provider.value))return;
   const second=provider.value==='second';
   const endpoint=second?'https://eth.drpc.org/':'https://ethereum-rpc.publicnode.com/';
+  compare(second?'dRPC':'PublicNode',null);
   provider.disabled=true;
   const k=++run;
   button.disabled=true;input.disabled=true;input.value='';
