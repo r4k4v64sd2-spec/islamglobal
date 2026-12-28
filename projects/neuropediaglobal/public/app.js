@@ -3,17 +3,33 @@ const $=id=>document.getElementById(id);
 const regions=[["Frontal lobe","Frontal lob","Planning, voluntary movement and aspects of language.","Planlama, istemli hareket ve dilin bazı işlevleri."],["Parietal lobe","Parietal lob","Integrates body sensation and spatial information.","Beden duyularını ve mekânsal bilgileri bütünleştirir."],["Temporal lobe","Temporal lob","Hearing, language and memory networks.","İşitme, dil ve bellek ağlarında görev alır."],["Occipital lobe","Oksipital lob","Visual processing.","Görsel bilginin işlenmesinde görev alır."],["Cerebellum","Beyincik","Movement coordination, timing and learning.","Hareket koordinasyonu, zamanlama ve öğrenmeye katkı sağlar."],["Brainstem","Beyin sapı","Connects the brain and spinal cord; regulates vital functions.","Beyin ile omuriliği bağlar; yaşamsal işlevlerin düzenlenmesine katılır."],["Hippocampus","Hipokampus","Important for forming new declarative memories.","Yeni bildirimsel anıların oluşumunda önemlidir."],["Amygdala","Amigdala","Participates in emotional learning and salience.","Duygusal öğrenme ve önem atfetmede görev alır."],["Thalamus","Talamus","Relays and regulates information across brain networks.","Beyin ağları arasında bilginin iletilmesi ve düzenlenmesine katılır."]];
 let lang='en';
 const tx=(en,tr)=>lang==='tr'?tr:en;
-function setLanguage(value){lang=value==='tr'?'tr':'en';document.documentElement.lang=lang;$('language').value=lang;document.querySelectorAll('[data-en]').forEach(n=>n.hidden=lang!=='en');document.querySelectorAll('[data-tr]').forEach(n=>n.hidden=lang!=='tr');showRegion(selectedRegion);showQuestion();search();resetReaction();}
+function syncTheme(){const dark=document.documentElement.dataset.theme==='dark';$('theme').setAttribute('aria-label',tx('Dark theme','Koyu tema'));$('theme').setAttribute('aria-pressed',String(dark))}
+function syncLanguageChrome(){
+ const skip=document.querySelector('.skip');if(skip)skip.textContent=tx('Skip to content','İçeriğe geç');
+ const nav=document.querySelector('header nav');if(nav)nav.setAttribute('aria-label',tx('Sections','Bölümler'));
+ $('search').placeholder=tx('Brain / nervous system','Beyin / sinir sistemi');
+ syncTheme();syncMemoryLabels();memoryStatus();
+ $('reaction-status').textContent='';$('share-status').textContent='';
+}
+function setLanguage(value){lang=value==='tr'?'tr':'en';document.documentElement.lang=lang;$('language').value=lang;document.querySelectorAll('[data-en]').forEach(n=>n.hidden=lang!=='en');document.querySelectorAll('[data-tr]').forEach(n=>n.hidden=lang!=='tr');showRegion(selectedRegion);showQuestion();search();resetReaction();syncLanguageChrome();}
 $('language').addEventListener('change',e=>setLanguage(e.target.value));
-$('theme').addEventListener('click',()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'light':'dark'});
+$('theme').addEventListener('click',()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'light':'dark';syncTheme()});
 let selectedRegion=0;function showRegion(i){selectedRegion=i;document.querySelectorAll('.region').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.region)===i)));$('region-output').textContent=regions[i][lang==='tr'?3:2]}
 document.querySelectorAll('.region').forEach(b=>b.addEventListener('click',()=>showRegion(Number(b.dataset.region))));
 function search(){const q=$('search').value.toLocaleLowerCase(lang).trim();let n=0;document.querySelectorAll('.searchable').forEach(c=>{const ok=c.textContent.toLocaleLowerCase(lang).includes(q);c.hidden=!ok;if(ok)n++});$('search-status').textContent=q?tx(n+' matching cards',n+' eşleşen kart'):''}
 $('search').addEventListener('input',search);
 let generation=0,opened=[],moves=0,pairs=0,locked=false;
-function memory(){generation++;opened=[];moves=0;pairs=0;locked=false;const deck=[1,2,3,4,5,6,7,8,1,2,3,4,5,6,7,8];for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}$('memory-grid').replaceChildren();for(const value of deck){const b=document.createElement('button');b.type='button';b.textContent='?';b.setAttribute('aria-label','Card');b.dataset.value=value;b.addEventListener('click',()=>flip(b));$('memory-grid').append(b)}memoryStatus()}
-function memoryStatus(){$('memory-status').textContent=tx('Moves: '+moves+' • Pairs: '+pairs+'/8','Hamle: '+moves+' • Çift: '+pairs+'/8')}
-function flip(b){if(locked||b.disabled||opened.includes(b))return;b.textContent=b.dataset.value;b.dataset.open='true';opened.push(b);if(opened.length!==2)return;moves++;const [a,c]=opened;if(a.dataset.value===c.dataset.value){a.disabled=c.disabled=true;pairs++;opened=[];memoryStatus();return}locked=true;const g=generation;setTimeout(()=>{if(g!==generation)return;for(const x of [a,c]){x.textContent='?';x.dataset.open='false'}opened=[];locked=false},650);memoryStatus()}
+function labelMemoryCard(b){
+ const name=tx('Card ','Kart ')+b.dataset.position;
+ const label=b.disabled?tx('matched ','eşleşti ')+b.dataset.value:b.dataset.open==='true'?tx('revealed ','açıldı ')+b.dataset.value:tx('closed','kapalı');
+ b.setAttribute('aria-label',name+', '+label);
+}
+function syncMemoryLabels(){$('memory-grid').querySelectorAll('button').forEach(labelMemoryCard)}
+function memory(){generation++;opened=[];moves=0;pairs=0;locked=false;const deck=[1,2,3,4,5,6,7,8,1,2,3,4,5,6,7,8];for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}$('memory-grid').replaceChildren();for(const [index,value] of deck.entries()){const b=document.createElement('button');b.type='button';b.textContent='?';b.dataset.value=String(value);b.dataset.position=String(index+1);b.dataset.open='false';labelMemoryCard(b);b.addEventListener('click',()=>flip(b));$('memory-grid').append(b)}memoryStatus()}
+function memoryStatus(){const summary=tx('Moves: '+moves+' • Pairs: '+pairs+'/8','Hamle: '+moves+' • Çift: '+pairs+'/8');$('memory-status').textContent=summary+(pairs===8?tx(' • Game complete!',' • Oyun tamamlandı!'):'')}
+function flip(b){if(locked||b.disabled||opened.includes(b))return;b.textContent=b.dataset.value;b.dataset.open='true';labelMemoryCard(b);opened.push(b);if(opened.length!==2)return;moves++;const [a,c]=opened;
+ if(a.dataset.value===c.dataset.value){const moveFocus=document.activeElement===a||document.activeElement===c;a.disabled=c.disabled=true;labelMemoryCard(a);labelMemoryCard(c);pairs++;opened=[];memoryStatus();if(moveFocus){const next=[...$('memory-grid').querySelectorAll('button')].find(x=>!x.disabled);(next||$('memory-start')).focus()}return}
+ locked=true;const g=generation;setTimeout(()=>{if(g!==generation)return;for(const x of [a,c]){x.textContent='?';x.dataset.open='false';labelMemoryCard(x)}opened=[];locked=false},650);memoryStatus()}
 $('memory-start').addEventListener('click',memory);
 let reactionState='idle',reactionTimeout=0,stamp=0;
 function resetReaction(){clearTimeout(reactionTimeout);reactionState='idle';$('reaction').dataset.state='idle';$('reaction').textContent=tx('Start','Başla')}
