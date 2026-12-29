@@ -133,7 +133,7 @@ for code,route in routes.items():
     assert [a['lang'] for a in parsed.languages if a.get('aria-current')=='page']==[code], code
     assert parsed.main.get('id')=='main' and parsed.main.get('tabindex')=='-1', code
     assert 'href="'+route+'#main"' in body and 'noindex,follow' in body, code
-    rows=re.findall(r'<article class="card" data-filter=""><span class="num">(\d{3}) · (\d+) [^<]+</span><h3(?: lang="tr" dir="ltr")?>([^<]+)</h3><a href="(https://quran\.com/\d+)">[^<]+</a></article>',body)
+    rows=re.findall(r'<article class="card" data-filter=""><span class="num">(\d{3}) · (\d+) [^<]+</span><h2(?: lang="tr" dir="ltr")?>([^<]+)</h2><a href="(https://quran\.com/\d+)">[^<]+</a></article>',body)
     assert [(int(n),int(v),name,url) for n,v,name,url in rows]==[(s['number'],s['verses'],s['name'],s['url']) for s in source], code
     assert len(rows)==114 and sum(int(v) for n,v,name,url in rows)==6236, code
 print('Thirty-three index interface routes: selector, source data, direction, skip target and noindex passed; content review and live checks separate.')
@@ -156,7 +156,19 @@ for page in ('gelistirme.html','istatistik.html','kaynaklar.html','privacy.html'
     assert levels and levels[0] == 1 and levels.count(1) == 1, page
     assert all(b <= a + 1 for a,b in zip(levels, levels[1:])), page
     assert 'content="noindex,follow"' in body, page
-print('Supporting page heading hierarchy: five pages passed; noindex preserved.')
+print('Supporting page heading hierarchy: six pages passed; noindex preserved.')
+
+# One H1, no upward level skipping across the complete static HTML inventory.
+class GlobalHeadingPage(HeadingPage):
+    def handle_starttag(self, tag, attrs):
+        if tag in ('h1','h2','h3','h4','h5','h6'):
+            self.headings.append(int(tag[1]))
+all_heading_pages = sorted(site.rglob('*.html'))
+for p in all_heading_pages:
+    levels = GlobalHeadingPage(p.read_text(encoding='utf-8')).headings
+    assert levels and levels[0] == 1 and levels.count(1) == 1, str(p)
+    assert all(b <= a + 1 for a,b in zip(levels, levels[1:])), str(p)
+print(f'Global static heading hierarchy: {len(all_heading_pages)} HTML pages passed.')
 
 # English academy is an inventory translation, not an approved lesson translation.
 english=(site/'akademi-en.html').read_text(encoding='utf-8')
@@ -240,7 +252,7 @@ assert re.findall(r'data-topic="([^"]+)"',review_html)==real_topics
 mar_html=(site/'marifetullah.html').read_text(encoding='utf-8')
 real_cards=[]
 for i,card in enumerate(re.findall(r'<article class="card">([\s\S]*?)</article>',mar_html),1):
-    real_cards.append({'day':i,'title':re.search(r'<h3>(.*?)</h3>',card).group(1),'reference':re.search(r'<span class="num">(.*?)</span>',card).group(1),'url':re.search(r'href="([^"]+)"',card).group(1),'status':'review_pending'})
+    real_cards.append({'day':i,'title':re.search(r'<h2>(.*?)</h2>',card).group(1),'reference':re.search(r'<span class="num">(.*?)</span>',card).group(1),'url':re.search(r'href="([^"]+)"',card).group(1),'status':'review_pending'})
 assert len(real_cards)==30 and review_data['cards']==real_cards
 assert review_data['days']==[{'day':i,'card_day':i if i<=30 else None,'lesson_id':None,'status':'starter_review_pending' if i<=30 else 'unassigned'} for i in range(1,366)]
 assert list(map(int,re.findall(r'data-day="(\d+)"',review_html)))==list(range(1,366))

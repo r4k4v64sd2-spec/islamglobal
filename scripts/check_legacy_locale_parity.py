@@ -225,7 +225,7 @@ def index_identity_errors(html, locale, routes, source):
         errors.append(route + ': incorrect locale selector')
     if not parser.noindex or parser.main.get('id') != 'main' or parser.main.get('tabindex') != '-1':
         errors.append(route + ': missing review protection or main target')
-    rows = re.findall(r'<article class="card" data-filter=""><span class="num">(\d{3}) · (\d+) [^<]+</span><h3(?: lang="tr" dir="ltr")?>([^<]+)</h3><a href="(https://quran\.com/\d+)">[^<]+</a></article>', html)
+    rows = re.findall(r'<article class="card" data-filter=""><span class="num">(\d{3}) · (\d+) [^<]+</span><h2(?: lang="tr" dir="ltr")?>([^<]+)</h2><a href="(https://quran\.com/\d+)">[^<]+</a></article>', html)
     if (len(rows) != 114 or sum(int(v) for _, v, _, _ in rows) != 6236 or
             [(int(n), int(v), name, url) for n, v, name, url in rows] !=
             [(x['number'], x['verses'], x['name'], x['url']) for x in source]):
