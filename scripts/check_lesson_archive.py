@@ -242,7 +242,9 @@ def verify(db, book, directory):
     assert all(ar in body and tr in body for ar,tr,body in db.execute(
         'SELECT t.arabic,t.turkish,l.body FROM terms t JOIN lessons l ON l.id=t.lesson'))
     assert count('sources') == len(book['sources'])
-    assert count('hadith_alias') == sum(len(x.get('also_numbered',[])) for x in book['sources']) >= 3
+    assert count('hadith_alias') == sum(len(x.get('also_numbered',[])) for x in book['sources']) >= 4
+    assert db.execute("SELECT source FROM hadith_alias WHERE id='hadith:muslim:686'").fetchone()==('hadith:muslim:686a',)
+    assert not db.execute("SELECT id FROM hadith_alias WHERE id='hadith:muslim:686b'").fetchall()
     assert not db.execute('SELECT id FROM hadith_alias INTERSECT SELECT source FROM hadith_index').fetchone()
     assert db.execute("SELECT source FROM hadith_alias WHERE id='hadith:bukhari:4454'").fetchone()==('hadith:bukhari:4452',)
     assert count('reference_review') == 7

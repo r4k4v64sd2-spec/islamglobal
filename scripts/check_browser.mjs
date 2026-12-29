@@ -662,9 +662,14 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    for(const [term,number] of [['Buhârî 2732',2731],['البخاري ٤٤٥٣',4452],['Bukhari 4454',4452]]){
     await input.fill(term);assert.deepEqual(await urls(),['https://sunnah.com/bukhari:'+number],term);
    }
-   await input.fill('Müslim 4454');assert.deepEqual(await urls(),[]);
+   for(const term of ['Müslim 686','Müslim 686a','مسلم ٦٨٦','hadith:muslim:686a']){
+    await input.fill(term);assert.deepEqual(await urls(),['https://sunnah.com/muslim:686a'],term);
+   }
+   for(const term of ['Müslim 4454','Müslim 686b','Buhârî 686']){
+    await input.fill(term);assert.deepEqual(await urls(),[],term);
+   }
    assert.deepEqual(req,[]);assert(!new URL(tab.url()).search);
-   return {width,aliases:3,editions:2,networkDuringTyping:req.length};
+   return {width,aliases:4,editions:2,networkDuringTyping:req.length};
   }finally{await ctx.close()}
  });
  await check(engine+' use all three private practice activities offline with keyboard',async()=>{

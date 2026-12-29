@@ -636,13 +636,15 @@ def build(records=None):
     assert len(report_links) == len(report_ids) == 8 and report_ids <= set(index)
     assert len({key.split(':')[1] for key in report_ids}) == 7
     # A combined record is a single citation, retrievable by every number on its page.
-    assert set(COMBINED) <= set(index)
+    # Muslim 686 opens the full 686a report. Keep the legacy lookup, never merge 686b.
+    lookups = {**COMBINED, 'hadith:muslim:686a': ['686']}
+    assert set(lookups) <= set(index)
     aliases = set()
     for source in sources:
-        if source['id'] in COMBINED:
-            source['also_numbered'] = COMBINED[source['id']]
+        if source['id'] in lookups:
+            source['also_numbered'] = lookups[source['id']]
             for number in source['also_numbered']:
-                alias = 'hadith:bukhari:'+number
+                alias = source['id'].rsplit(':', 1)[0] + ':' + number
                 assert alias not in index and alias not in aliases
                 aliases.add(alias)
         if source['id'] in report_ids:
