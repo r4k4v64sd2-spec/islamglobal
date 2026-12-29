@@ -71,3 +71,60 @@ assert.ok(html.includes("<main id=\"main\" tabindex=\"-1\">"));
 assert.ok(html.includes("<div id=\"matrix\" class=\"scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Ortak modül matrisi, kaydırılabilir tablo\"></div>"));
 assert.ok(html.includes("summary:focus-visible,textarea:focus-visible,.scroll:focus-visible{"));
 assert.ok(html.includes("<span id=\"matrix-page\" role=\"status\"></span>"));
+
+
+// Qwen-derived filtered CSV: spreadsheet formula injection, escaping, and exact task metadata.
+const rev=html.match(/const revision="([0-9a-f]{40,64})"/)[1];
+function parseCsv(csv){
+ assert.ok(csv.startsWith("\uFEFF"));
+ const rows=[];let row=[],cell="",quoted=false;
+ for(let i=1;i<csv.length;i++){
+  const c=csv[i];
+  if(quoted){if(c==='"'&&csv[i+1]==='"'){cell+='"';i++;}else if(c==='"')quoted=false;else cell+=c;}
+  else if(c==='"')quoted=true;
+  else if(c===','){row.push(cell);cell="";}
+  else if(c==='\r'&&csv[i+1]==='\n'){row.push(cell);rows.push(row);row=[];cell="";i++;}
+  else throw Error("Unexpected unquoted CSV character");
+ }
+ assert.equal(quoted,false);assert.equal(row.length,0);return rows;
+}
+const allCsv=parseCsv(context.taskReviewCSV(m.tasks,rev));
+assert.equal(allCsv.length,258);
+assert.equal(allCsv[0].length,11);
+assert.equal(new Set(allCsv.slice(1).map(r=>r[1])).size,257);
+for(const r of allCsv.slice(1)){const t=m.byId.get(r[1]);assert.ok(t);assert.equal(r[0],rev);assert.equal(r[4],t.status);assert.equal(r[9],String(Array.isArray(t.evidence)?t.evidence.length:0));}
+const filtered=m.tasks.filter(t=>t.group==="islam_areas"&&t.priority==="P1");
+const filteredCsv=parseCsv(context.taskReviewCSV(filtered,rev));
+assert.equal(filteredCsv.length,filtered.length+1);
+assert.deepEqual(new Set(filteredCsv.slice(1).map(r=>r[1])),new Set(filtered.map(t=>t.id)));
+assert.equal(parseCsv(context.taskReviewCSV([],rev)).length,1);
+for(const attack of ["=1+1","+SUM(1)","-2+3","@SUM(1)","  =HYPERLINK(\"x\")","\t=1","\r\n=1","\uFEFF=1","\u200B=1","\u2060@x","\uFF1D1","\u0000=1"]){
+ const row={id:"fixture",title:attack,blocker:'İstanbul, "alıntı";\r\nİkinci satır',status:"review",checkpoints:[{status:"verified"}]};
+ const out=parseCsv(context.taskReviewCSV([row],rev));
+ assert.equal(out[1][2],"'"+attack);
+ assert.equal(out[1][10],row.blocker);
+ assert.equal(out[1][7],"1");
+}
+assert.ok(html.includes('id="export-csv" type="button"'));
+assert.ok(html.includes('taskReviewCSV(rows,revision),"text/csv;charset=utf-8"'));
+assert.ok(html.includes('const rows=matching();downloadText('));
+assert.ok(!allCsv[0].includes("local_review_submissions"));
+console.log("Qwen CSV: all 257 real snapshot IDs, filtered/empty rows, 12 formula-injection cases, Unicode, quote and newline round-trips passed");
+
+// Exercise the actual click-handler with an isolated DOM adapter, not just the helper.
+const clickSource=html.split('\n').find(l=>l.includes('$("export-csv").onclick='));
+assert.ok(clickSource);
+const button={},note={},calls=[];const filteredFixture=filtered.slice(0,2);
+vm.runInNewContext(clickSource,{
+ $:id=>id==="export-csv"?button:note,
+ matching:()=>filteredFixture,
+ downloadText:(name,data,type)=>calls.push({name,data,type}),
+ taskReviewCSV:context.taskReviewCSV,revision:rev,
+});
+button.onclick();
+assert.equal(calls.length,1);
+assert.equal(calls[0].name,"globalwep-filtered-review-tasks.csv");
+assert.equal(calls[0].type,"text/csv;charset=utf-8");
+assert.equal(parseCsv(calls[0].data).length,filteredFixture.length+1);
+assert.ok(note.textContent.includes(filteredFixture.length+" görev"));
+console.log("Actual CSV click-handler, filtered download and status feedback passed (DOM adapter)");
