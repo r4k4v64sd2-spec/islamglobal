@@ -14,6 +14,7 @@ import shutil
 from recover_archived import PREVIEW_ORIGIN, recovery_items, LIMIT, inspect_guide, static_preview_candidate
 from check_legacy_locale_parity import problems, LOCALES, review_description_html, REVIEW_LINK_LABELS, review_link_direction, index_routes
 from release_dependencies import audit
+from release_security import audit_tree, audit_markup
 
 def read_record(root, record, expected):
     if record.get("file") != expected:
@@ -128,6 +129,8 @@ def main():
     artifact = args.artifact.resolve()
     if out.exists() or out.is_relative_to(source) or source.is_relative_to(out) or out.is_relative_to(artifact) or artifact.is_relative_to(out):
         raise SystemExit("Output must be a new isolated directory")
+    # Validate before copytree so links and sensitive files cannot be dereferenced.
+    audit_tree(source)
     locales = json.loads(LOCALES.read_text(encoding="utf-8"))["locales"]
     names = ["kuran.json"] + [route.lstrip("/") + ".html" for route in index_routes(locales).values()]
     protected = protected_index_hashes(source, names)
@@ -146,12 +149,15 @@ def main():
         directory.write_text(add_review_guide_links(directory.read_text(encoding="utf-8"), codes), encoding="utf-8")
     verify_protected_indexes(source, protected)
     verify_protected_indexes(out, protected)
+    safe_files = audit_tree(out)
+    safe_pages, inline_hashes = audit_markup(out, safe_files, (out / '_headers').read_text(encoding='utf-8'))
     dependencies = audit(out)
     media = audit_media_markup(out)
     report = {"replayed_files": len(files), "guide_files": sum(n.startswith("lang/") for n in files),
               "parity_errors": errors, "dependencies": dependencies,
               "protected_quran_index_sha256": protected,
               "media_markup": media,
+              "static_security": {"files": len(safe_files), "html_pages": safe_pages, "approved_inline_hashes": inline_hashes, "scope": "local static guard only"},
               "publication_blockers": ["qualified_content_review_required", "license_review_required", "production_acceptance_required"],
               "integrity_scope": "Byte preservation only; no Quran text authenticity, license, or expert approval certified",
               "review_required": True, "production_ready": False}

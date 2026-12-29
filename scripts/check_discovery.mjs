@@ -35,6 +35,8 @@ assert.ok(!originals.includes('href="/#curriculum"'));
 console.log('Legacy curriculum information route and nine referrers verified; no claim of restoring the old curriculum.');
 
 // Static rule scoping, not a test of actual Cloudflare edge behavior.
+const pinnedCsp=h.match(/^  Content-Security-Policy: (.+)$/m)?.[1];
+assert.match(pinnedCsp,/^frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'sha256-[A-Za-z0-9+/]{43}='$/);
 function validateHeaderPolicy(source){
  const blocks=new Map();let route=null;
  for(const raw of source.split(/\r?\n/)){
@@ -45,7 +47,7 @@ function validateHeaderPolicy(source){
   if(!removal&&!assignment)throw Error('Invalid header line: '+line);
   blocks.get(route).push({name:(removal||assignment)[1].toLowerCase(),value:removal?null:assignment[2].trim()});
  }
- const expected={'x-content-type-options':'nosniff','x-frame-options':'SAMEORIGIN','content-security-policy':"frame-ancestors 'self'; base-uri 'self'",'x-permitted-cross-domain-policies':'none','referrer-policy':'strict-origin-when-cross-origin','x-robots-tag':'noindex, follow'};
+ const expected={'x-content-type-options':'nosniff','x-frame-options':'SAMEORIGIN','content-security-policy':pinnedCsp,'x-permitted-cross-domain-policies':'none','referrer-policy':'no-referrer','x-robots-tag':'noindex, follow'};
  const global=blocks.get('/*');if(!global)throw Error('Missing global rule');
  for(const [name,value] of Object.entries(expected)){
   const matches=global.filter(x=>x.name===name);
@@ -68,7 +70,7 @@ const badPolicies = [
  h.replace('  X-Content-Type-Options: nosniff','  X-Content-Type-Options: nosniff\n  x-content-type-options: nosniff'),
  h.replace('  ! X-Robots-Tag\n',''),
  h+'\n/*\n  X-Frame-Options: SAMEORIGIN\n',
- h.replace('  Referrer-Policy: strict-origin-when-cross-origin','  Referrer-Policy: unsafe-url')
+ h.replace('  Referrer-Policy: no-referrer','  Referrer-Policy: unsafe-url')
 ];
 for(const bad of badPolicies)assert.throws(()=>validateHeaderPolicy(bad));
 console.log('Static global header scope and discovery exception; 8 negative regressions passed. Edge enforcement NOT tested.');

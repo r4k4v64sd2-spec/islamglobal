@@ -4,6 +4,9 @@ import {chromium,webkit} from 'playwright';
 const html=fs.readFileSync('site/progress.html','utf8');
 const s=JSON.parse(html.match(/<script type="application\/json" id="snapshot">([\s\S]*?)<\/script>/)[1]);
 const root='https://raw.githubusercontent.com/r4k4v64sd2-spec/islamglobal/';
+const csp=fs.readFileSync('site/_headers','utf8').match(/^  Content-Security-Policy: (.+)$/m)[1];
+const injected=html.replace('</body>','<script>window.igUnapprovedScriptRan=true;</script></body>');
+assert.notEqual(injected,html);
 for(const engine of [chromium,webkit]){
  const b=await engine.launch({headless:true});
  try{
@@ -15,10 +18,11 @@ for(const engine of [chromium,webkit]){
   for(const [path,key] of [['main/portfolio/work-queue.json','queue'],['gw-040-flagship-design-v3/portfolio/islamglobal-2027-features.json','features'],['gw-040-flagship-design-v3/portfolio/islamglobal-expansion-30.json','expansion']]){
    await p.route(root+path,r=>r.fulfill({status:fail?503:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify(fixture[key])}));
   }
-  await p.route('https://preview.invalid/__progress-test',r=>r.fulfill({status:200,contentType:'text/html',body:html}));
+  await p.route('https://preview.invalid/__progress-test',r=>r.fulfill({status:200,contentType:'text/html',headers:{'Content-Security-Policy':csp},body:injected}));
   await p.goto('https://preview.invalid/__progress-test');
   // Loading must stop at the embedded snapshot, even when the provider is available.
   assert.match(await p.locator('#source').textContent(),/^Gömülü kayıt/);
+  assert.equal(await p.evaluate(()=>window.igUnapprovedScriptRan),undefined);
   assert.equal(await p.locator('#hourly').isChecked(),false);
   assert.deepEqual(requests,[]);
   await p.locator('#refresh').press('Enter');
