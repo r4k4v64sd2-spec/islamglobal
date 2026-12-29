@@ -30,6 +30,17 @@ for(const engine of [chromium,webkit]){
   const display=n=>'%'+Math.round(n/257*1000)/10;
   const result=p.locator('#overview .tile').first().locator('b');
   assert.equal(await result.innerText(),display(baseline));
+  target.status='ready';
+  await p.locator('#refresh').click();await p.waitForFunction(()=>document.querySelector('#source').textContent.startsWith('GitHub main'));
+  await p.locator('#search').fill(target.id);await p.locator('#filter').selectOption('ready');
+  assert.equal(await p.locator('#tasks details').count(),1);
+  assert.match(await p.locator('#tasks summary').innerText(),/Hazır/);
+  const priorCheckpoints=target.checkpoints;
+  target.checkpoints=[null];
+  await p.locator('#refresh').click();await p.waitForFunction(()=>document.querySelector('#source').textContent.startsWith('Güncelleme başarısız'));
+  assert.equal(await p.locator('#tasks details').count(),1);
+  assert.match(await p.locator('#tasks summary').innerText(),/Hazır/);
+  if(priorCheckpoints===undefined)delete target.checkpoints;else target.checkpoints=priorCheckpoints;
   target.status='done';
   await p.locator('#refresh').click();await p.waitForFunction(()=>document.querySelector('#source').textContent.startsWith('GitHub main'));
   assert.equal(await result.innerText(),display(baseline+1));
@@ -46,4 +57,4 @@ for(const engine of [chromium,webkit]){
   assert.deepEqual(errors,[]);
  }finally{await b.close()}
 }
-console.log('Progress dashboard Chromium/WebKit: offline start, opt-in mocked refresh, task completion, filter, invalid identity and network failure retention, mobile overflow');
+console.log('Progress dashboard Chromium/WebKit: offline start, opt-in mocked refresh, ready and done task states, filter, malformed checkpoint and invalid identity and network failure retention, mobile overflow');
