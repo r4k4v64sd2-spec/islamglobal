@@ -38,6 +38,12 @@ for(const value of ['../unknown','english_rwwad/../../other','evil','english_rww
  vals.edition.options.push({value});vals.edition.value=value;vals.surah.value='1';vals.ayah.value='1';vals.edition.onchange();assert.equal(src,'');
 }
 console.log('4 unexpected audio-edition fixtures rejected.');
+for(const edition of ['chinese_suliman','assamese_rafeeq']){
+ vals.edition.options.push({value:edition});vals.edition.value=edition;vals.surah.value='114';vals.ayah.value='6';vals.edition.onchange();
+ assert.ok(src.endsWith('/'+edition+'/114006.mp3'));
+}
+console.log('Two new QuranEnc documented editions accepted; original 11 preserved.');
+
 
  // Editing a verse cancels the current source before blur, including pending promises.
  vals.edition.value='english_rwwad';vals.surah.value='1';vals.ayah.value='1';vals.edition.onchange();
