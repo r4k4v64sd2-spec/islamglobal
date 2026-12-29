@@ -9,7 +9,15 @@ assert {x['iso6393'] for x in d['targets']}==set(targets)
 assert d['matched_translation_identities']==sum(bool(x['editions']) for x in d['targets'])
 assert d['matched_editions']==sum(len(x['editions']) for x in d['targets'])
 assert d['publisher_catalog_editions']==d['matched_editions']+len(d['unmatched_publisher_editions'])
-assert d['target_with_publisher_option']==d['matched_translation_identities']+d['arabic_publisher_portal']
+assert d['target_with_publisher_option']==d['matched_translation_identities']+d['arabic_publisher_portal']+d['supplemental_target_identities']
+sup=[e for t in d['targets'] for e in t['supplemental_editions']]
+assert len(sup)==d['supplemental_editions']==2
+assert d['supplemental_target_identities']==sum(bool(t['supplemental_editions']) for t in d['targets'])
+assert all(not t['editions'] for t in d['targets'] if t['supplemental_editions'])
+assert all(e['file_head_status']==200 and e['full_text_review']=='pending' for e in sup)
+head=json.loads((root/'portfolio/islamglobal-quran-download-head-evidence.json').read_text())['results']
+assert len(head)==len({e['key'] for e in head})==d['matched_editions']
+assert all(e['status']==200 and int(e['content_length'])>0 for e in head)
 assert d['target_missing']+d['target_with_publisher_option']==181
 assert d['local_approved_downloads']==d['local_files']==0 and d['independent_review']=='pending'
 assert [x['iso6393'] for x in d['targets'] if x['arabic_portal']]==['ara']
@@ -26,8 +34,9 @@ class P(HTMLParser):
   if t=='a': self.links.add(a['href'])
   if t in ('script','link'):assert (a.get('src') or a.get('href')).startswith('/')
 p=P();p.feed((root/'site/quran-download.html').read_text())
-assert p.cards=={x['iso6393']:str(bool(x['editions'] or x['arabic_portal'])).lower() for x in d['targets']}
+assert p.cards=={x['iso6393']:str(bool(x['editions'] or x['supplemental_editions'] or x['arabic_portal'])).lower() for x in d['targets']}
 assert urls <= p.links
+assert all(e['pdf'] in p.links and e['catalog'] in p.links for e in sup)
 assert all(not u.startswith('https://quranenc.com/downloads/') or u in urls for u in p.links)
 for f in ('index.html','kuran.html','offline-library.html'): assert 'href="/quran-download.html"' in (root/'site'/f).read_text()
 print(f'Quran download directory: {len(p.cards)} unique language identities, {len(urls)} publisher-listed format URLs, {d["target_missing"]} pending, no local approval claim.')

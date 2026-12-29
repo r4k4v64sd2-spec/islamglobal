@@ -1,0 +1,32 @@
+{
+  "checkedManila": "2026-12-30",
+  "scope": "catalogue and HEAD only; not full byte, completeness, scholarly or redistribution verification",
+  "editions": [
+    {
+      "iso6393": "kaz",
+      "title": "Translation of the Meaning of the Holy Quran in Kazakh",
+      "publisher": "King Fahd Complex (IslamHouse katalog atfı)",
+      "catalog": "https://islamhouse.com/en/books/639/",
+      "pdf": "https://d1.islamhouse.com/data/kk/ih_books/single/kk_translation_of_the_Meaning_of_the_Holy_Quran_in_Kazakh.pdf",
+      "catalog_attachment_date": "2019-05-02",
+      "file_head_status": 200,
+      "file_head_content_type": "application/pdf",
+      "file_head_bytes": 21085195,
+      "rights": "link_only; redistribution unverified",
+      "full_text_review": "pending"
+    },
+    {
+      "iso6393": "kor",
+      "title": "Translation of the Meaning of the Holy Quran in Korean",
+      "publisher": "King Fahd Complex (IslamHouse katalog atfı)",
+      "catalog": "https://islamhouse.com/en/books/495/",
+      "pdf": "https://d1.islamhouse.com/data/ko/ih_books/single/ko_translation_of_the_Meanings_of_the_noble_quran_in_the_korean_Language.pdf",
+      "catalog_attachment_date": "2019-05-02",
+      "file_head_status": 200,
+      "file_head_content_type": "application/pdf",
+      "file_head_bytes": 37204578,
+      "rights": "link_only; redistribution unverified",
+      "full_text_review": "pending"
+    }
+  ]
+}
