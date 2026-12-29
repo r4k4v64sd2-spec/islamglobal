@@ -172,6 +172,8 @@ jobs:
       - run: node scripts/check_qibla.mjs
       - run: node scripts/check_prayer.mjs
       - run: node scripts/check_offline_library.mjs
+      - run: python3 scripts/check_quran_download_center.py
+      - run: node --check site/quran-download.js
       - run: node scripts/check_tanzil_structure.mjs
       - run: node --check review/tanzil/verify.mjs
       - run: node --check site/daily-spiritual.js
@@ -199,6 +201,7 @@ jobs:
           node scripts/check_browser.mjs
           node scripts/check_qibla_browser.mjs
           node scripts/check_offline_library_browser.mjs
+          node scripts/check_quran_download_browser.mjs
           node scripts/check_daily_spiritual_browser.mjs
           node scripts/check_task_console_browser.mjs
           node scripts/check_progress_browser.mjs
