@@ -353,6 +353,9 @@ function igHeadphones(original,restart){
  wet.addEventListener('emptied',()=>{if(wanted&&wet.isConnected&&!wet.getAttribute('src'))mode('pending',pending)});
  if(!Audio){button.disabled=true;unavailable()}else mode('original',normal);
  window.addEventListener('pagehide',e=>{if(!e.persisted)release()});
+ for(const media of [original,wet])media.addEventListener('play',()=>{
+  if(media.isConnected&&!media.paused&&media!==(wanted?wet:original)&&media.getAttribute('src'))restart(false);
+ });
  return {wet,choose,fallback};
 }
 

@@ -1864,9 +1864,16 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     for(let i=44;i<wav.length;i+=14262)wav.writeInt16LE(900,i);
     await tab.route('https://d.quranenc.com/**',route=>{
      requests.push(route.request().url());
-     return route.fulfill({status:200,contentType:'audio/wav',headers:blocked?{}:{'Access-Control-Allow-Origin':'*'},body:wav});
+     return route.fulfill({status:200,contentType:'audio/wav',headers:{'access-control-allow-origin':blocked?'https://different-origin.invalid':'*'},body:wav});
     });
+    // Playwright adds an allow header when Origin is present but ACAO is missing.
+    // The blocked fixture must explicitly allow an unrelated origin.
     await go(tab,'/dinle');
+    await tab.evaluate(()=>{
+     window.nativePlayer=document.getElementById('audio');
+     window.wetErrors=0;
+     window.nativePlayer.igAlternate.addEventListener('error',()=>window.wetErrors++);
+    });
     await tab.locator('#ig-space').click();
     assert.equal(requests.length,0);
     await tab.locator('#play').click();
@@ -1878,13 +1885,25 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     if(!blocked){
      assert.equal(await audio.getAttribute('crossorigin'),'anonymous');
      await tab.locator('#ig-bearing').press('End');
+     await tab.locator('#play').click();
+     await tab.waitForFunction(()=>document.getElementById('audio').paused);
      await tab.locator('#ig-space').click();
+     await tab.evaluate(()=>{document.getElementById('audio').play().catch(()=>{})});
      await tab.waitForFunction(()=>{const a=document.getElementById('audio');return a.crossOrigin===null&&!a.paused&&a.currentTime>.12},undefined,{timeout:6000});
     }
     assert.equal(await audio.getAttribute('crossorigin'),null);
     assert.equal(await tab.locator('#ig-space').getAttribute('aria-pressed'),'false');
-    assert(requests.length>=2&&requests.length<6,JSON.stringify(requests));
-    return {blocked,requests:requests.length,fixture:'PCM',nativeRestored:true};
+    // Cached PCM can be reused. Check which element advanced, without requiring a refetch.
+    const point=await tab.evaluate(()=>window.nativePlayer.currentTime);
+    await tab.waitForFunction(t=>{
+     const n=window.nativePlayer,w=n.igAlternate;
+     return n===document.getElementById('audio')&&n.readyState>=2&&n.currentTime>t+.12&&
+      !n.paused&&!n.error&&w.paused&&!w.isConnected&&!w.hasAttribute('src');
+    },point,{timeout:5000});
+    const rejected=await tab.evaluate(()=>window.wetErrors);
+    assert.equal(rejected,blocked?1:0);
+    assert(requests.length>=1&&requests.length<6&&requests.every(u=>u.endsWith('/english_rwwad/001001.mp3')),JSON.stringify(requests));
+    return {blocked,requests:requests.length,fixture:'PCM',nativeRestored:true,wetErrors:rejected};
    }finally{await ctx.close()}
   });
   await check('QuranEnc live spatial availability or audible transport fallback',async()=>{
