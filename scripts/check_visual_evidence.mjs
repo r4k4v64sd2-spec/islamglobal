@@ -28,6 +28,7 @@ try{
      if(key==='home')assert.equal(layout.heading.replace(/\s+/g,' '),'İslam’ı kaynağından öğren.');
      if(key==='catalog'){
       assert.equal(await page.locator('.world-method').evaluate(n=>n.open),false);
+      assert.equal(await page.locator('.world-goal-details').evaluate(n=>n.open),false);
       const jump=page.locator('.world-search-jump');const bounds=await jump.boundingBox();assert(bounds&&bounds.y+bounds.height<=height,JSON.stringify(bounds));
       await jump.click();assert.equal(await page.locator('#world-query').evaluate(n=>document.activeElement===n),true);
       const controls=await page.locator('.world-filters input,.world-filters select,.world-filters button').evaluateAll(nodes=>nodes.map(n=>({height:n.getBoundingClientRect().height,width:n.getBoundingClientRect().width})));

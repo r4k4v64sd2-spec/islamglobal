@@ -20,3 +20,10 @@
 .world-catalog .world-nav-draft summary:focus-visible,.world-catalog .world-results:focus{outline-color:#216344}
 .world-catalog .world-hero :focus-visible{outline-color:#fff}
 @media(forced-colors:active),print{.world-catalog .world-hero,.world-catalog .world-language{background-image:none;box-shadow:none}}
+
+/* Supplemental target disclosure is separate from the dark hero methodology. */
+.world-catalog .world-goal-details{margin-block:1rem;padding:.75rem 1rem;background:#fff;color:#193e2d;border:1px solid #c9ded0;border-radius:.85rem;overflow-wrap:anywhere}
+.world-catalog .world-goal-details summary{color:#154831;font-weight:700;cursor:pointer;min-height:44px;padding-block:.55rem}
+.world-catalog .world-goal-details summary:focus-visible{outline:2px solid #216344;outline-offset:3px}
+.world-catalog .world-goal-details ol{padding-inline-start:1.5rem;margin-block:.5rem}
+@media(forced-colors:active){.world-catalog .world-goal-details{border:1px solid CanvasText}}
