@@ -30,3 +30,54 @@ validReading.next.click();assert.equal(validReading.scrolls,1);
 validReading.days[1].checked=true;validReading.days[1].onchange();
 assert.equal(validReading.raw,'[1,2]');assert.equal(validReading.writes,1);
 console.log('Reading storage rejects malformed arrays and preserves valid progress; next-day action fails closed.');
+
+// Run the actual dashboard with no network implementation. Exercise explicit
+// refresh, opt-in/out and navigation with the embedded, validated snapshot.
+{
+ const nodes=new Map(), intervals=new Set(), requested=[];
+ const make=()=>({
+  value:'', style:{}, checked:false, append(){}, setAttribute(){},
+  replaceChildren(...children){this.children=children},
+  addEventListener(event,fn){this[event]=fn}
+ });
+ function element(id){
+  if(!nodes.has(id))nodes.set(id,make());
+  return nodes.get(id);
+ }
+ element('snapshot').textContent=JSON.stringify(s);
+ const win=make();
+ const machine={
+  window:win,document:{getElementById:element,createElement:make},console,
+  setInterval(fn,ms){assert.equal(ms,3600000);intervals.add(fn);return fn},
+  clearInterval(fn){intervals.delete(fn)},AbortSignal,
+  fetch:async(url,options)=>{requested.push({url,options});return {ok:false,status:503}}
+ };
+ vm.runInNewContext(js,machine);
+ win.pageshow();
+ element('search').value='private-lookup';element('search').input();
+ assert.equal(requested.length,0);
+ assert.equal(intervals.size,0);
+ const previous=element('overview').children;
+ await element('refresh').click();
+ assert.equal(requested.length,3);
+ assert.equal(intervals.size,0);
+ assert.equal(element('overview').children,previous);
+ assert.match(element('source').textContent,/Güncelleme başarısız/);
+ const hourly=element('hourly');
+ hourly.checked=true;hourly.change();hourly.change();
+ assert.equal(intervals.size,1);
+ assert.equal(requested.length,3);
+ await [...intervals][0]();
+ assert.equal(requested.length,6);
+ for(const {url,options} of requested){
+  assert.equal(new URL(url).hostname,'raw.githubusercontent.com');
+  assert(!url.includes('private-lookup'));
+  assert.equal(options.referrerPolicy,'no-referrer');
+  assert.equal(options.credentials,'omit');
+  assert.equal(options.redirect,'error');
+ }
+ hourly.checked=false;hourly.change();assert.equal(intervals.size,0);
+ hourly.checked=true;hourly.change();win.pagehide();
+ assert.equal(intervals.size,0);assert.equal(hourly.checked,false);
+ console.log('Dashboard: no automatic traffic, explicit refresh, timer opt-out and navigation cleanup passed.');
+}

@@ -24,6 +24,57 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   if(engine==='chromium-desktop')await check('axe WCAG A/AA '+path,async()=>{await page.evaluate(axe.source);const result=await page.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));const violations=result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target).slice(0,5)}));assert.equal(violations.length,0,JSON.stringify(violations));return {passes:result.passes.length,incomplete:result.incomplete.length}});
  }
 
+ await check(engine+' progress dashboard stays offline until a refresh choice',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try {
+   const tab=await ctx.newPage(),requests=[],errors=[];
+   tab.on('pageerror',e=>errors.push(e.message));
+   await tab.addInitScript(()=>{
+    const start=window.setInterval,stop=window.clearInterval;
+    window.setInterval=(fn,ms,...args)=>{
+     if(ms!==3600000)return start(fn,ms,...args);
+     window.hourCallback=fn;
+     return -77;
+    };
+    window.clearInterval=id=>{
+     if(id===-77)window.hourCallback=null;
+     else stop(id);
+    };
+   });
+   await ctx.route('**/*',route=>{
+    const r=route.request(),url=new URL(r.url());
+    if(url.origin===new URL(base).origin)return route.continue();
+    requests.push([url.hostname,r.headers().referer||'',r.headers().cookie||'']);
+    return route.fulfill({status:503,headers:{'access-control-allow-origin':'*'},body:'test'});
+   });
+   await go(tab,'/progress');
+   await tab.waitForLoadState('load');
+   const periodic=tab.locator('#hourly'),button=tab.locator('#refresh');
+   const snapshot=await tab.locator('#overview').innerText();
+   assert(snapshot.length>0);
+   assert.equal(await periodic.isChecked(),false);
+   assert.equal(await tab.evaluate(()=>Boolean(window.hourCallback)),false);
+   await tab.locator('#search').fill('private-lookup');
+   assert.deepEqual(requests,[]);
+   await button.press('Enter');
+   await tab.waitForFunction(()=>document.getElementById('source').textContent.includes('Güncelleme başarısız'));
+   assert.equal(await tab.locator('#overview').innerText(),snapshot);
+   assert.equal(await tab.evaluate(()=>Boolean(window.hourCallback)),false);
+   await periodic.press('Space');
+   assert(await periodic.isChecked());
+   assert.equal(await tab.evaluate(()=>typeof window.hourCallback),'function');
+   await tab.evaluate(()=>window.hourCallback());
+   await periodic.press('Space');
+   assert.equal(await tab.evaluate(()=>Boolean(window.hourCallback)),false);
+   await periodic.press('Space');
+   await tab.evaluate(()=>window.dispatchEvent(new Event('pagehide')));
+   assert.equal(await periodic.isChecked(),false);
+   assert.equal(await tab.evaluate(()=>Boolean(window.hourCallback)),false);
+   assert.deepEqual(requests,Array(6).fill(['raw.githubusercontent.com','','']));
+   assert.deepEqual(errors,[]);
+   return {width,initialAndSearchRequests:0,manual:3,simulatedHourlyTick:3,realGitHubRequests:0};
+  } finally {await ctx.close()}
+ });
  await check(engine+' English preview uses local assets and handles optional installation',async()=>{
   const ctx=await browser.newContext({...contextOptions,timezoneId:'UTC'});
   const external=[],errors=[];
