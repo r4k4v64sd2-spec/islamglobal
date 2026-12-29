@@ -9,13 +9,22 @@ for(const engine of [chromium,webkit]){
  try{
   const p=await b.newPage({viewport:{width:390,height:844}}),errors=[];
   p.on('pageerror',e=>errors.push(e.message));
+  const requests=[];
+  p.on('request',r=>{if(r.url().startsWith(root))requests.push(r.url())});
   let fixture=structuredClone(s),fail=false;
   for(const [path,key] of [['main/portfolio/work-queue.json','queue'],['gw-040-flagship-design-v3/portfolio/islamglobal-2027-features.json','features'],['gw-040-flagship-design-v3/portfolio/islamglobal-expansion-30.json','expansion']]){
    await p.route(root+path,r=>r.fulfill({status:fail?503:200,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify(fixture[key])}));
   }
-  await p.route('http://127.0.0.1:8000/__progress-test',r=>r.fulfill({status:200,contentType:'text/html',body:html}));
-  await p.goto('http://127.0.0.1:8000/__progress-test');
+  await p.route('https://preview.invalid/__progress-test',r=>r.fulfill({status:200,contentType:'text/html',body:html}));
+  await p.goto('https://preview.invalid/__progress-test');
+  // Loading must stop at the embedded snapshot, even when the provider is available.
+  assert.match(await p.locator('#source').textContent(),/^Gömülü kayıt/);
+  assert.equal(await p.locator('#hourly').isChecked(),false);
+  assert.deepEqual(requests,[]);
+  await p.locator('#refresh').press('Enter');
   await p.waitForFunction(()=>document.querySelector('#source').textContent.startsWith('GitHub main'));
+  assert.equal(requests.length,3);
+  assert.equal(new Set(requests).size,3);
   const baseline=fixture.queue.epics.concat(fixture.queue.islam_areas,fixture.queue.vaulta_modules,fixture.queue.crypto_profiles).filter(t=>t.status==='done').length;
   const target=fixture.queue.islam_areas.find(t=>t.status!=='done');assert.ok(target);
   const display=n=>'%'+Math.round(n/257*1000)/10;
@@ -37,4 +46,4 @@ for(const engine of [chromium,webkit]){
   assert.deepEqual(errors,[]);
  }finally{await b.close()}
 }
-console.log('Progress dashboard Chromium/WebKit: mocked refresh, task completion, filter, invalid identity and network failure retention, mobile overflow');
+console.log('Progress dashboard Chromium/WebKit: offline start, opt-in mocked refresh, task completion, filter, invalid identity and network failure retention, mobile overflow');
