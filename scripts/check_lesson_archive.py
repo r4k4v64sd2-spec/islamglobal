@@ -2,7 +2,6 @@
 from argparse import ArgumentParser
 from contextlib import closing
 from hashlib import sha256
-from html import unescape
 from pathlib import Path
 import re
 import json
@@ -10,7 +9,7 @@ import sqlite3
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
 from build_lesson_catalog import (SITE, PORT, build, doc, inventory, diyanet_tafsir_key,
-                                  TAFSIR_EDITIONS, tafsir_key)
+                                  TAFSIR_EDITIONS, tafsir_key, lesson_links, check_locator, surah_index)
 
 SCHEMA = """
 PRAGMA user_version=2;
@@ -186,9 +185,9 @@ def fill(db):
             db.execute('INSERT INTO terms VALUES (?,?,?)', (key,item['term']['ar'],item['term']['tr']))
         db.execute('INSERT INTO search VALUES (?,?,?,?)', (key, item['title'], item['question'], texts[key]))
         db.executemany('INSERT INTO citations VALUES (?,?,?)', [(key,x,n) for n,x in enumerate(sources,1)])
-        links = re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', raw[key])
+        links = lesson_links(raw[key])
         db.executemany('INSERT INTO original_links VALUES (?,?,?,?)',
-                       [(key,n,unescape(label),unescape(url)) for n,(url,label) in enumerate(links,1)])
+                       [(key,n,label,url) for n,(url,label) in enumerate(links,1)])
     for name in sorted(files):
         data = (SITE / name).read_bytes()
         db.execute('INSERT INTO archive VALUES (?,?,?)', (name,sha256(data).hexdigest(),data))
@@ -294,7 +293,77 @@ def verify(db, book, directory):
           'outline only:',db.execute("SELECT COUNT(*) FROM curriculum_status WHERE material='outline'").fetchone()[0])
 
 
+def check_citations():
+    chapters = surah_index()
+    valid = [
+        ('q:112', 'Kur’ân 112'),
+        ('q:2:183-185', 'Kur’ân 2:183–185'),
+        ('q:2:286', 'Bakara 2/286'),
+        ('tafsir:16:1:5', 'el-Müyesser · Fâtiha 1/5'),
+        ('tafsir:91:40:78', 'Sa‘dî · Mü’min 40/78'),
+        ('diyanet:kuran-yolu:40:78', 'Diyanet Kur’an Yolu · Mü’min 40/78'),
+        ('hadith:muslim:8a', 'Sahîh-i Müslim 8a — Cibrîl hadisi'),
+        ('hadith:bukhari:4452', 'Buhârî 4452–4454'),
+        ('hadith:malik:1/1', 'Muvatta’ · Namaz vakitleri 1/1'),
+    ]
+    for key, label in valid:
+        check_locator(key, label, chapters)
+    invalid = [
+        ('q:112', 'Kur’ân 113'),
+        ('q:115', 'Kur’ân 115'),
+        ('q:1:7', 'Bakara 1/7'),
+        ('q:1:8', 'Fâtiha 1/8'),
+        ('q:2:0', 'Bakara 2/0'),
+        ('q:2:01', 'Bakara 2/01'),
+        ('q:2:183-185', 'Bakara 2/183'),
+        ('q:2:183-185', 'Bakara 2/183–186'),
+        ('q:2:185-183', 'Bakara 2/185-183'),
+        ('q:2:285-287', 'Bakara 2/285-287'),
+        ('tafsir:16:1:5', 'Sa‘dî · Fâtiha 1/5'),
+        ('tafsir:91:1:5', 'Sa‘dî · Fâtiha 1/6'),
+        ('tafsir:16:1:5', 'Fâtiha 1/5'),
+        ('diyanet:kuran-yolu:40:78', 'Diyanet Kur’an Yolu · Mü’min 40/77'),
+        ('diyanet:kuran-yolu:40:86', 'Diyanet Kur’an Yolu · Mü’min 40/86'),
+        ('hadith:ibnmajah:224', 'İbn Mâce 225'),
+        ('hadith:muslim:8a', 'Müslim 8'),
+        ('hadith:muslim:8a', 'Müslim 8b'),
+        ('hadith:bukhari:8', 'Müslim 8'),
+        ('hadith:bukhari:8', 'Buhârî 8–9'),
+        ('hadith:bukhari:4452', 'Buhârî 4452–4453'),
+        ('hadith:malik:1/1', 'Muvatta’ · Namaz vakitleri 1/2'),
+    ]
+    for key, label in invalid:
+        try:
+            check_locator(key, label, chapters)
+        except ValueError:
+            continue
+        raise AssertionError(f'Accepted {key} as {label}')
+    repeated = """<a href="#topics">Nav</a><a href='https://sunnah.com/ibnmajah:224'>İbn Mâce 224</a>
+        <a data-x="t" href="https://sunnah.com/ibnmajah:224">İbn Mâce <b>225</b></a>
+        <a href="https://example.org/?a=1&amp;b=2">A &amp; B</a>"""
+    assert lesson_links(repeated) == [
+        ('https://sunnah.com/ibnmajah:224', 'İbn Mâce 224'),
+        ('https://sunnah.com/ibnmajah:224', 'İbn Mâce 225'),
+        ('https://example.org/?a=1&b=2', 'A & B'),
+    ]
+    bad_html = [
+        '<a href="http://quran.com/1">X</a>', '<a href="//quran.com/1">X</a>',
+        '<a href="https://quran.com/1" href="https://quran.com/2">X</a>',
+        '<a href="https://quran.com/1"></a>', '<a href="https://quran.com/1">X',
+        '<a href="https://quran.com/1"><a href="#x">X</a></a>',
+    ]
+    for fragment in bad_html:
+        try:
+            lesson_links(fragment)
+        except ValueError:
+            continue
+        raise AssertionError('Invalid source anchor accepted: ' + fragment)
+    print(f'Citation tests: {len(valid)} valid pairs, {len(invalid)} mismatches, '
+          f'{len(bad_html)} invalid anchors, 1 repeated-link fixture')
+
+
 def main():
+    check_citations()
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--export',type=Path)
     target = parser.parse_args().export

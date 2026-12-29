@@ -1,6 +1,7 @@
 """Build a local, reversible source/lesson index. Run --check after editing lesson HTML."""
 from collections import Counter
 from html import unescape
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
@@ -279,9 +280,129 @@ def diyanet_tafsir_key(parts):
     return 'diyanet:kuran-yolu:' + ':'.join(pair)
 
 
+# A displayed locator must match its own destination before deduplication.
+# Alternative spellings are editorial data, not a general fuzzy match.
+SURAH_NAMES = {
+    14: {'İbrâhim'}, 25: {'Furkān'}, 40: {'Mü’min', 'Gâfir'}, 46: {'Ahkāf'},
+    62: {'Cuma'}, 63: {'Münâfikūn'}, 76: {'İnsan'}, 84: {'İnşikāk'}, 88: {'Gāşiye'},
+}
+COMMENTARY_NAMES = {
+    '16': {'Tefsîrü’l-müyesser', 'el-Müyesser'}, '91': {'Sa‘dî'},
+    'diyanet': {'Diyanet Kur’an Yolu'},
+}
+COLLECTION_NAMES = {
+    'bukhari': 'Buhârî', 'muslim': 'Müslim', 'abudawud': 'Ebû Dâvûd',
+    'tirmidhi': 'Tirmizî', 'ibnmajah': 'İbn Mâce', 'nasai': 'Nesâî',
+    'ahmad': 'Ahmed b. Hanbel', 'malik': 'Muvatta’ · Namaz vakitleri',
+}
+COMBINED = {'hadith:bukhari:2731': ['2732'], 'hadith:bukhari:4452': ['4453', '4454']}
+
+
+class LessonLinks(HTMLParser):
+    """Keep source order and decode entities exactly once, including inside href."""
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.href = None
+        self.label = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag != 'a':
+            return
+        values = [v for k, v in attrs if k == 'href']
+        if self.href is not None or len(values) != 1 or not values[0]:
+            raise ValueError('Ambiguous lesson anchor')
+        self.href, self.label = values[0], []
+        if self.href.startswith(('#', '/')) and not self.href.startswith(('//', '/\\')):
+            return
+        if not self.href.startswith('https://') or any(c.isspace() for c in self.href):
+            raise ValueError('Unexpected lesson link: ' + self.href)
+
+    def handle_data(self, text):
+        if self.href is not None:
+            self.label.append(text)
+
+    def handle_endtag(self, tag):
+        if tag != 'a':
+            return
+        if self.href is None:
+            raise ValueError('Unexpected end of anchor')
+        if self.href.startswith('https://'):
+            label = ' '.join(''.join(self.label).split())
+            if not label:
+                raise ValueError('Missing source label: ' + self.href)
+            self.links.append((self.href, label))
+        self.href = None
+
+
+def lesson_links(body):
+    parser = LessonLinks()
+    parser.feed(body)
+    parser.close()
+    if parser.href is not None:
+        raise ValueError('Unclosed lesson anchor')
+    return parser.links
+
+
+def surah_index():
+    rows = doc(SITE / 'kuran.json')
+    if ([r['number'] for r in rows] != list(range(1, 115))
+            or sum(r['verses'] for r in rows) != 6236
+            or not all(type(r['verses']) is int and r['verses'] > 0 for r in rows)):
+        raise ValueError('Invalid chapter index')
+    return {r['number']: r for r in rows}
+
+
+def check_locator(key, label, chapters):
+    """Cross-check a Turkish citation. Does not judge meaning, grading or rights."""
+    if key.startswith('hadith:'):
+        _, collection, number = key.split(':')
+        titles = {COLLECTION_NAMES[collection]}
+        if collection in ('muslim', 'bukhari'):
+            titles.add('Sahîh-i ' + COLLECTION_NAMES[collection])
+        numbers = {number}
+        if key in COMBINED:
+            numbers.update(number + dash + COMBINED[key][-1] for dash in ('–', '-'))
+        locator = re.sub(r' (?:—|·) [^\d]+$', '', label)
+        if not any(locator == name + ' ' + n for name in titles for n in numbers):
+            raise ValueError('Hadith citation mismatch')
+        return
+
+    edition = None
+    if key.startswith('tafsir:'):
+        _, edition, passage = key.split(':', 2)
+    elif key.startswith('diyanet:kuran-yolu:'):
+        edition, passage = 'diyanet', key.split(':', 2)[2]
+    elif key.startswith('q:'):
+        passage = key[2:]
+    else:
+        return
+    if edition:
+        title, sep, label = label.partition(' · ')
+        if not sep or title not in COMMENTARY_NAMES[edition]:
+            raise ValueError('Commentary edition mismatch')
+    chapter, _, verses = passage.partition(':')
+    if not re.fullmatch(r'[1-9][0-9]{0,2}', chapter) or int(chapter) not in chapters:
+        raise ValueError('Invalid chapter')
+    number = int(chapter)
+    names = {chapters[number]['name']} | SURAH_NAMES.get(number, set())
+    if not edition:
+        names.add('Kur’ân')
+    name, _, printed = label.rpartition(' ')
+    if name not in names or printed.replace('/', ':').replace('–', '-') != passage:
+        raise ValueError('Chapter name or verse citation mismatch')
+    if verses:
+        if not re.fullmatch(r'[1-9][0-9]{0,2}(?:-[1-9][0-9]{0,2})?', verses):
+            raise ValueError('Invalid verse notation')
+        first, _, last = verses.partition('-')
+        if (last and int(first) >= int(last)) or int(last or first) > chapters[number]['verses']:
+            raise ValueError('Verse outside chapter or reversed interval')
+
+
 def build(records=None):
     """Optionally expose exact lesson fragments for the private, restorable archive."""
     topics = inventory()
+    surahs = surah_index()
     areas = doc(SITE / 'curriculum.json')['areas']
     academy = read(SITE / 'akademi.html')
     foundations = read(SITE / 'iman-islam.html')
@@ -289,8 +410,7 @@ def build(records=None):
     def add(code, title, question, path, body):
         assert '<summary>Cevabı göster</summary>' in body, code
         refs = []
-        for url, label in re.findall(r'<a [^>]*href="(https://[^"]+)"[^>]*>([^<]+)</a>', body):
-            url, label = unescape(url), visible(label)
+        for url, label in lesson_links(body):
             parts = urlsplit(url)
             kind = 'Güncel meseleler' if url in CASES else 'Yaşam ve bakım' if url in LIFE else 'Dijital dünya ve felsefe' if url in DIGITAL else 'Bilim ve yöntem' if url in SCIENCE else 'Dinler ve doğa' if url in FIELDS else 'Hukuk ve haklar' if url in LAW else 'Araştırma ve ekonomi' if url in STUDY else 'Kurul ve belge' if url in DOCUMENTS else 'Eğitim ve sağlık' if url in LEARNING else 'Resmî rehber' if url in GUIDES else KINDS[parts.netloc]
             key = url
@@ -299,7 +419,8 @@ def build(records=None):
                 key = tafsir_key(parts)
             elif parts.netloc == 'quran.com':
                 match = re.fullmatch(r'/(\d+)(?:[/:](\d+(?:-\d+)?))?', parts.path)
-                assert match, url
+                if not match or parts.fragment or parts.query not in ('', 'translations=77'):
+                    raise ValueError(f'{code}: unexpected Quran URL {url}')
                 key = 'q:' + ':'.join(filter(None, match.groups()))
             elif parts.netloc == 'sunnah.com':
                 assert not parts.query and not parts.fragment, url
@@ -345,6 +466,10 @@ def build(records=None):
                 }[parts.netloc]
                 if key in index:
                     assert sources[index[key]]['url'] == url, 'Assign a distinct locator'
+            try:
+                check_locator(key, label, surahs)
+            except ValueError as exc:
+                raise ValueError(f'{code}: {label!r} -> {url}: {exc}') from exc
             if key not in index:
                 index[key] = len(sources)
                 sources.append(dict(id=key, kind=kind, label=label, url=url))
@@ -511,12 +636,11 @@ def build(records=None):
     assert len(report_links) == len(report_ids) == 8 and report_ids <= set(index)
     assert len({key.split(':')[1] for key in report_ids}) == 7
     # A combined record is a single citation, retrievable by every number on its page.
-    combined = {'hadith:bukhari:2731': ['2732'], 'hadith:bukhari:4452': ['4453','4454']}
-    assert set(combined) <= set(index)
+    assert set(COMBINED) <= set(index)
     aliases = set()
     for source in sources:
-        if source['id'] in combined:
-            source['also_numbered'] = combined[source['id']]
+        if source['id'] in COMBINED:
+            source['also_numbered'] = COMBINED[source['id']]
             for number in source['also_numbered']:
                 alias = 'hadith:bukhari:'+number
                 assert alias not in index and alias not in aliases
