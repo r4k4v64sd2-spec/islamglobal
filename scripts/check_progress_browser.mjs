@@ -107,6 +107,47 @@ for(const engine of [chromium,webkit]){
   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   assert.deepEqual(evidenceRequests,['https://preview.invalid/__evidence-test']);
   assert.deepEqual(errors,[]);
+  // New review registry: preserve all canonical country codes and distinguish
+  // provider coverage, source observations and independently completed research.
+  const world=fs.readFileSync('review/world-app-benchmark.html','utf8');
+  const wd=JSON.parse(world.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1]);
+  const canonical=JSON.parse(fs.readFileSync('portfolio/islamglobal-world-institution-audit.json','utf8'));
+  assert.deepEqual(wd.rows.map(r=>r.code).sort(),canonical.rows.map(r=>r.code).sort());
+  assert.equal(new Set(wd.rows.map(r=>r.code)).size,250);
+  assert.ok(wd.rows.every(r=>!r.favorite_certified&&!r.country_review_complete));
+  assert.equal(wd.rows.filter(r=>r.provider_directory_match).length,250);
+  assert.equal(wd.summary.market_observations,wd.rows.reduce((sum,r)=>sum+r.market_observations.length,0));
+  assert.equal(wd.summary.rank_signal_countries,wd.rows.filter(r=>r.market_state==='rank_observed').length);
+  assert.equal(wd.summary.market_signal_countries,wd.rows.filter(r=>r.market_observations.length>0).length);
+  assert.equal(wd.summary.only_provider_scope_countries,wd.rows.filter(r=>r.market_state==='provider_scope_only').length);
+  assert.ok(wd.rows.flatMap(r=>r.market_observations).filter(e=>e.rank!=null).every(e=>Number.isInteger(e.rank)&&e.rank>0&&e.category&&e.date&&e.platform));
+  assert.ok(wd.tasks.every(t=>!t.completion&&t.parents.length));
+  assert.ok(wd.library.every(t=>t.rights==='item_review_pending'));
+  const worldRequests=[];
+  p.on('request',r=>{if(!r.url().startsWith('blob:'))worldRequests.push(r.url())});
+  await p.route('https://preview.invalid/__world-benchmark',r=>r.fulfill({status:200,contentType:'text/html',body:world}));
+  await p.goto('https://preview.invalid/__world-benchmark');
+  assert.equal(await p.locator('#countries details').count(),20);
+  assert.equal(await p.locator('#result').innerText(),'250 / 250 ülke/bölge');
+  for(let i=0;i<12;i++)await p.locator('#next').click();
+  assert.equal(await p.locator('#countries details').count(),10);
+  assert.equal(await p.locator('#next').isDisabled(),true);
+  await p.locator('#search').fill('Filipinler');
+  assert.match(await p.locator('#countries summary').first().innerText(),/PH/);
+  await p.locator('#countries summary').first().click();
+  assert.match(await p.locator('#countries details').first().innerText(),/Muslim Pro/);
+  await p.locator('#search').fill('');
+  await p.locator('#filter').selectOption('rank');
+  assert.equal(await p.locator('#result').innerText(),wd.summary.rank_signal_countries+' / 250 ülke/bölge');
+  await p.locator('#filter').selectOption('scope');
+  assert.equal(await p.locator('#result').innerText(),wd.summary.only_provider_scope_countries+' / 250 ülke/bölge');
+  const [worldDownload]=await Promise.all([p.waitForEvent('download'),p.locator('#export').click()]);
+  assert.deepEqual(JSON.parse(fs.readFileSync(await worldDownload.path(),'utf8')),wd);
+  assert.equal(await p.locator('#tasks article').count(),wd.tasks.length);
+  assert.equal(await p.locator('#library article').count(),wd.library.length);
+  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  assert.deepEqual(worldRequests,['https://preview.invalid/__world-benchmark']);
+  assert.deepEqual(errors,[]);
  }finally{await b.close()}
 }
-console.log('Progress dashboard Chromium/WebKit: offline start, opt-in mocked refresh, ready and done task states, filter, malformed checkpoint and invalid identity and network failure retention, mobile overflow; review intake exact catalog/body hashes, SHA-256 evidence, import, forged approval rejection and zero external requests');
+console.log('Progress dashboard Chromium/WebKit: offline start, opt-in mocked refresh, ready and done task states, filter, malformed checkpoint and invalid identity and network failure retention, mobile overflow; review intake exact catalog/body hashes, SHA-256 evidence, import, forged approval rejection and zero external requests; 250-market canonical IDs, evidence states, pagination, filters, JSON export and mobile layout');
