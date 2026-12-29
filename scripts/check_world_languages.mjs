@@ -80,3 +80,25 @@ assert.ok(targets.every(r=>!matchesGuide(r,drafts,'unknown')));
 assert.ok(catalogPage.includes('id="world-missing"'));
 assert.ok(catalogPage.includes('<option value="missing">'));
 console.log('Guide/draft/missing filters form an exact partition of 181 targets.');
+
+const goalData=JSON.parse(fs.readFileSync('site/locales/language-goal-extension.json','utf8'));
+const goalValidator=runInNewContext(browserSource.split('// GOAL-VALIDATOR-BEGIN')[1].split('// GOAL-VALIDATOR-END')[0]+'\nvalidateLanguageGoalExtension');
+const goal=goalValidator(targets,goalData);
+assert.equal(goal.total,181);assert.equal(goal.base,167);assert.equal(goal.extra,14);
+const catalogIds=new Set(d.rows.map(r=>r.iso6393));
+for(const r of goal.rows){
+ const source=iso.rows.find(s=>s[0]===r.iso6393);
+ assert.ok(source&&!catalogIds.has(r.iso6393));
+ assert.equal(source[1],r.name);assert.equal(source[2],'living');assert.equal(source[3],'individual');
+ assert.equal(r.proposedTag,source[4]||source[0]);
+}
+assert.equal(goalData.isoUpstreamBlob,iso.upstreamBlob);
+for(const mutate of [
+ x=>x.rows.pop(),x=>x.rows[0].iso6393=x.rows[1].iso6393,x=>x.rows[0].iso6393='eng',
+ x=>x.rows[0].name='Changed',x=>x.rows[0].proposedTag='en',x=>x.rows[0].routeStatus='published',
+ x=>x.rows[0].contentStatus='verified',x=>x.rows[0].rightsStatus='approved',x=>x.rows[0].reviewStatus='approved',
+ x=>x.rows[0].uiStatus='verified',x=>x.targetDistinctIsoLanguageIds=195,x=>x.baseIsoIds=181
+]){const copy=JSON.parse(JSON.stringify(goalData));mutate(copy);assert.throws(()=>goalValidator(targets,copy));}
+for(const id of ['world-goal-status','world-goal-total','world-goal-base','world-goal-extra','world-goal-list'])assert.ok(catalogPage.includes('id="'+id+'"'));
+assert.ok(catalogPage.includes('href="/locales/language-goal-extension.json"'));
+console.log('181 distinct ISO planning IDs; 14 additional pinned living individual records, all unstarted/unpublished; 12 negative cases rejected.');

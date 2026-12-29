@@ -87,6 +87,13 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.waitForFunction(()=>!document.getElementById('world-query').disabled);
    assert.equal(await tab.locator('#world-total').textContent(),'181');
    assert.equal(await tab.locator('#world-distinct').textContent(),'167');
+   await tab.waitForFunction(()=>document.getElementById('world-goal-total').textContent==='181');
+   assert.equal(await tab.locator('#world-goal-base').textContent(),'167');
+   assert.equal(await tab.locator('#world-goal-extra').textContent(),'14');
+   assert.equal(await tab.locator('#world-goal-list li').count(),14);
+   assert.equal(await tab.locator('#world-goal-list a').count(),0);
+   await tab.locator('section[aria-labelledby=world-goal-heading] details summary').click();
+   assert.equal(await tab.locator('#world-goal-list li').first().isVisible(),true);
    assert.equal(await tab.locator('#world-guides').textContent(),'33');
    await tab.locator('#world-guide').selectOption('available');
    assert.equal(await tab.locator('#world-results li').count(),33);
@@ -145,7 +152,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('#world-next').click();
    assert.match(await tab.locator('#world-status').textContent(),/2 \/ 4/);
    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-   return {targets:181,distinctIds:167,guides:33,viewport:width};
+   return {cldrLocaleEntries:181,cldrDistinctIds:167,plannedDistinctIds:181,supplementalIds:14,guides:33,viewport:width};
   }finally{await ctx.close()}
  });
 
@@ -162,7 +169,14 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert.equal(await tab.locator('#world-results li a').count(),0);
     await tab.unroute('**/locales/current-languages.json');
    }
-   return {invalidCatalogs:4};
+   await tab.route('**/locales/language-goal-extension.json',route=>route.fulfill({json:{rows:[]}}));
+   await go(tab,'/world-languages');
+   await tab.waitForFunction(()=>document.getElementById('world-goal-status').textContent.includes('could not be verified'));
+   assert.equal(await tab.locator('#world-goal-total').textContent(),'—');
+   assert.equal(await tab.locator('#world-goal-list li').count(),0);
+   await tab.waitForFunction(()=>!document.getElementById('world-query').disabled);
+   assert.equal(await tab.locator('#world-total').textContent(),'181');
+   return {invalidCatalogs:4,invalidGoalExpansion:1};
   }finally{await ctx.close()}
  });
 

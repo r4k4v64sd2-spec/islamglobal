@@ -86,8 +86,8 @@ assert 'https://quran.com/20/114' in c.links
 assert 'id="home-dua"' not in home
 stats_page=(site/'istatistik.html').read_text(encoding='utf-8')
 assert 'Veri henüz doğrulanmadı.' in stats_page and 'Bilinmeyen değerler sıfır değildir.' in stats_page
-assert '181 hedef kayıt' in stats_page and '167 farklı ISO 639-3 dil kimliği' in stats_page
-assert '33 mevcut dil girişi' in stats_page and 'href="/world-languages"' in stats_page
+assert '181 hedef dil kimliği' in stats_page and '167 mevcut CLDR ISO kimliği ve 14 ek planlanan kimlik' in stats_page
+assert 'Mevcut dil girişleri' in stats_page and 'href="/world-languages"' in stats_page
 assert 'noindex,follow' in stats_page
 assert all(route in h.links for route in ['/kuran','/dinle','/akademi','/marifetullah','/library','/365-okuma','/kaynaklar','/discover'])
 assert (site/'home-v4.css').is_file()

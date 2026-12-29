@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "islamglobal",
-  "decision_date": "2026-12-15",
+  "decision_date": "2026-12-29",
   "language_target": 181,
   "baseline_locale_codes": [
     "tr",
@@ -40,10 +40,10 @@
   ],
   "baseline_locale_count": 33,
   "scope": "IslamGlobal only; shared portfolio registry unchanged",
-  "inventory_status": "catalog_structure_validated_review_only",
+  "inventory_status": "supplemental_target_scope_defined_review_only",
   "verified_complete_language_count": null,
   "verified_published_language_count": null,
-  "counting_policy": "181 target locale/script entries; distinct ISO language identities are counted separately. Existing BCP 47 locales preserved; fallback is not translation.",
+  "counting_policy": "181 distinct ISO 639-3 target identities; script/region variants never add to the language goal. Preserve existing BCP 47 access. Fallback is not translation; target selection is not completion.",
   "required_evidence": [
     "bcp47_locale",
     "language_identity",
@@ -64,5 +64,14 @@
     "validated_commit": "5842cb1a98b5db5a9b8b04bece1df7c22bd3e183ec6ecbdc0c6a919c738a9357",
     "ci_run": 49608289263,
     "scope": "Canonical catalogue structure and browser checks only; full translation, qualified review and production not established."
+  },
+  "supplemental_planning_inventory": {
+    "catalog_path": "site/locales/language-goal-extension.json",
+    "base_catalog_iso_ids": 167,
+    "supplemental_iso_ids": 14,
+    "combined_target_iso_ids": 181,
+    "verified_complete_language_count": null,
+    "verified_published_language_count": null,
+    "scope": "Planning inventory only; not deployment or reviewed translations."
   }
 }

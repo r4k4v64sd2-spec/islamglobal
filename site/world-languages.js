@@ -28,6 +28,36 @@ function validateTargetCatalog(d){
  });
 }
 // CATALOG-VALIDATOR-END
+// GOAL-VALIDATOR-BEGIN
+const expectedSupplementalIdentity={"ilo":["Iloko","ilo"],"hil":["Hiligaynon","hil"],"war":["Waray (Philippines)","war"],"pam":["Pampanga","pam"],"mdh":["Maguindanaon","mdh"],"mrw":["Maranao","mrw"],"tsg":["Tausug","tsg"],"div":["Dhivehi","dv"],"ace":["Achinese","ace"],"min":["Minangkabau","min"],"mad":["Madurese","mad"],"lin":["Lingala","ln"],"hat":["Haitian","ht"],"nya":["Nyanja","ny"]};
+function validateLanguageGoalExtension(targets,data){
+ const baseIds=new Set(targets.map(r=>r.iso6393));
+ if(!data||data.schema_version!==1||data.targetDistinctIsoLanguageIds!==181||data.baseIsoIds!==167||baseIds.size!==167||!Array.isArray(data.rows)||data.rows.length!==14)throw Error('invalid language goal');
+ const seen=new Set(baseIds);
+ for(const r of data.rows){
+  if(!r||typeof r.iso6393!=='string'||!Object.hasOwn(expectedSupplementalIdentity,r.iso6393)||seen.has(r.iso6393))throw Error('invalid supplemental identity');
+  const expected=expectedSupplementalIdentity[r.iso6393];
+  if(r.name!==expected[0]||r.proposedTag!==expected[1]||Intl.getCanonicalLocales(r.proposedTag)[0]!==r.proposedTag||r.uiStatus!=='not_started'||r.contentStatus!=='not_started'||r.reviewStatus!=='pending'||r.rightsStatus!=='unverified'||r.routeStatus!=='not_published')throw Error('invalid supplemental status or metadata');
+  seen.add(r.iso6393);
+ }
+ if(seen.size!==181)throw Error('distinct language goal mismatch');
+ return {total:seen.size,base:baseIds.size,extra:data.rows.length,rows:data.rows};
+}
+// GOAL-VALIDATOR-END
+function showLanguageGoal(targets){
+ const status=$('world-goal-status'),list=$('world-goal-list');
+ if(!status||!list)return;
+ fetch('/locales/language-goal-extension.json').then(r=>{if(!r.ok)throw Error('goal unavailable');return r.json()}).then(data=>{
+  const goal=validateLanguageGoalExtension(targets,data);
+  $('world-goal-total').textContent=String(goal.total);
+  $('world-goal-base').textContent=String(goal.base);
+  $('world-goal-extra').textContent=String(goal.extra);
+  list.replaceChildren();
+  for(const r of goal.rows){const li=node('li',r.name+' · ISO '+r.iso6393+' · '+r.proposedTag+' · Taslak bekliyor / Draft pending');list.append(li);}
+  status.textContent='181 hedef dil kimliği planlandı; çeviri ve yayın henüz doğrulanmadı. / 181 target language IDs planned; translation and publication not verified.';
+ }).catch(()=>{status.textContent='Dil hedefi doğrulanamadı. / Language goal could not be verified.';});
+}
+
 // NAV-DRAFTS-BEGIN
 const navigationDrafts={
   "az": [
@@ -931,6 +961,7 @@ function matchesGuideFilter(row,drafts,filter){
 const route=tag=>tag==='tr'?'/':tag==='en'?'/en':'/locale?lang='+encodeURIComponent(tag);
 fetch('/locales/current-languages.json').then(r=>{if(!r.ok)throw Error('catalog unavailable');return r.json()}).then(d=>{
  const targets=validateTargetCatalog(d);
+ showLanguageGoal(targets);
  validateNavigationDrafts(navigationDrafts,targets);
  const rows=targets.map(row=>{const native=display(row.tag,row.tag),turkish=display(row.tag,'tr');return {row,native,turkish,key:norm([row.tag,row.name,row.iso6393,native,turkish].join(' '))};});
  $('world-total').textContent=String(rows.length);
