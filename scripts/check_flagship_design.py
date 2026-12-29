@@ -401,3 +401,36 @@ import subprocess
 import sys
 subprocess.run([sys.executable, str(site.parent/'scripts'/'build_lesson_catalog.py'), '--check'], check=True)
 subprocess.run([sys.executable, str(site.parent/'scripts'/'check_lesson_archive.py')], check=True)
+
+# The same HTML runs on review and production hosts. A preview must not
+# execute production JS or fetch its icons, even with an empty cache.
+from urllib.parse import urlsplit
+
+class ResourceCheck(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.path = path
+        self.feed(path.read_text(encoding='utf-8'))
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == 'link' and a.get('rel') == 'canonical':
+            return
+        for key in (('href',) if tag == 'link' else ('src', 'poster')):
+            value = a.get(key)
+            if not value:
+                continue
+            value = value.strip().replace('\\', '/')
+            if value.startswith('data:image/') and tag == 'img':
+                continue
+            url = urlsplit(value)
+            assert not (url.scheme or url.netloc or value.startswith('//')), (self.path, value)
+            base = site if value.startswith('/') else self.path.parent
+            target = (base / url.path.lstrip('/')).resolve()
+            assert site in target.parents and target.is_file(), (self.path, value)
+
+pages = list(site.rglob('*.html'))
+for path in pages:
+    ResourceCheck(path)
+print(f'Checked local src, poster and link resources on {len(pages)} HTML pages.')

@@ -24,6 +24,48 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   if(engine==='chromium-desktop')await check('axe WCAG A/AA '+path,async()=>{await page.evaluate(axe.source);const result=await page.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));const violations=result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target).slice(0,5)}));assert.equal(violations.length,0,JSON.stringify(violations));return {passes:result.passes.length,incomplete:result.incomplete.length}});
  }
 
+ await check(engine+' English preview uses local assets and handles optional installation',async()=>{
+  const ctx=await browser.newContext({...contextOptions,timezoneId:'UTC'});
+  const external=[],errors=[];
+  try{
+   await ctx.route('**/*',route=>{
+    const url=new URL(route.request().url());
+    if(url.origin===new URL(base).origin)return route.continue();
+    external.push(url.origin);
+    return route.abort();
+   });
+   const tab=await ctx.newPage();
+   tab.on('pageerror',err=>errors.push(err.message));
+   await tab.clock.setFixedTime(new Date('2026-12-31T12:00:00Z'));
+   await go(tab,'/en');
+   await tab.waitForLoadState('load');
+   const today=tab.locator('#friday-reminder strong:visible');
+   assert.deepEqual(await today.allTextContents(),['Friday prayer is tomorrow.']);
+   assert(await tab.locator('.brand-art').evaluate(img=>img.complete && img.naturalWidth>0));
+   assert.equal(await tab.locator('link[rel=manifest]').getAttribute('href'),'/ig-reader.webmanifest');
+   for(const [date,expected] of [['2027-01-01',['Friday prayer is today.']],['2027-01-02',[]]]){
+    await tab.clock.setFixedTime(new Date(date+'T12:00:00Z'));
+    await tab.evaluate(()=>window.dispatchEvent(new Event('pageshow')));
+    assert.deepEqual(await today.allTextContents(),expected);
+   }
+   const button=tab.locator('#install-button');
+   assert.equal(await button.count(),1);
+   assert(await button.isHidden());
+   await tab.evaluate(()=>{
+    window.testOffers=0;
+    const offer=new Event('beforeinstallprompt',{cancelable:true});
+    offer.prompt=async()=>{window.testOffers++};
+    window.dispatchEvent(offer);
+   });
+   assert(await button.isVisible());
+   await button.press('Enter');
+   assert(await button.isHidden());
+   assert.equal(await tab.evaluate(()=>window.testOffers),1);
+   assert.deepEqual(errors,[]);
+   assert.deepEqual(external,[]);
+   return {width,offsite:external.length,calendar:'Thu/Fri/Sat UTC',installation:'synthetic offer, keyboard'};
+  }finally{await ctx.close()}
+ });
  await check(engine+' diamond home computed contrast and reduced motion',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{
