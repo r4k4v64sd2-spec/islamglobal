@@ -32,7 +32,26 @@ export function inspectNumberedText(text) {
   const lines = text.split(/\r?\n/);
   let surah = 1, ayah = 1, verses = 0, phase = 'before';
   const notice = [];
+  // The publisher's numbered export encloses its final copyright block with
+  // two # + 68 '=' rules. Do not treat arbitrary # lines as comments.
+  const rule = '#' + '='.repeat(68);
+  const heading = '# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK';
+  let opening = -1, closed = false;
   for (const [idx, line] of lines.entries()) {
+    if (line === rule) {
+      if (verses !== 6236 || closed) throw Error('unexpected copyright separator');
+      if (opening === -1) {
+        if (notice.length !== 1 || notice[0] !== heading || lines[idx - 1] !== heading) {
+          throw Error('unexpected copyright heading');
+        }
+        opening = idx;
+      } else {
+        if (idx <= opening + 1) throw Error('empty copyright block');
+        closed = true;
+      }
+      continue;
+    }
+    if (closed && line !== '') throw Error('data after copyright block');
     if (line === '' || /^#(?:[ \t]|$)/.test(line)) {
       if (phase === 'verses') phase = 'after';
       if (line.startsWith('#')) notice.push(line);
@@ -50,6 +69,7 @@ export function inspectNumberedText(text) {
     if (ayah > SURAH_COUNTS[surah-1]) { surah++; ayah = 1; }
   }
   if (verses !== 6236 || surah !== 115) throw Error('incomplete verse sequence');
+  if ((opening !== -1 || notice.includes(heading)) && !closed) throw Error('unclosed copyright block');
   inspectNotice(notice);
   return {surahs:114, verses, format:'numbered_txt', version:'1.1', script:'Uthmani',
           structure:'pass', authenticity:'not_established', scholarly_review:'pending'};

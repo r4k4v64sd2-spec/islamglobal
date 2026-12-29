@@ -689,7 +689,7 @@
     for(const item of refs){
       for(const number of item.also_numbered||[]){
         const prefix=item.id.match(/^(hadith:[a-z]+:)\d+[a-z]?$/);
-        if(!prefix||!/^\d+$/.test(number))throw Error();
+        if(!prefix||typeof number!=='string'||!/^[1-9][0-9]*[a-z]?$/.test(number))throw Error();
         const alias=prefix[1]+number;
         if(ids.has(alias)||aliases.has(alias))throw Error();
         aliases.set(alias,item.id);

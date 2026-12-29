@@ -242,7 +242,10 @@ def verify(db, book, directory):
     assert all(ar in body and tr in body for ar,tr,body in db.execute(
         'SELECT t.arabic,t.turkish,l.body FROM terms t JOIN lessons l ON l.id=t.lesson'))
     assert count('sources') == len(book['sources'])
-    assert count('hadith_alias') == sum(len(x.get('also_numbered',[])) for x in book['sources']) >= 4
+    assert count('hadith_alias') == sum(len(x.get('also_numbered',[])) for x in book['sources']) >= 7
+    for work, number, main_number in [('bukhari','3568','3567'), ('bukhari','5642','5641'), ('muslim','963b','963a')]:
+        row = db.execute('SELECT source FROM hadith_alias WHERE id=?', (f'hadith:{work}:{number}',)).fetchone()
+        assert row == (f'hadith:{work}:{main_number}',)
     assert db.execute("SELECT source FROM hadith_alias WHERE id='hadith:muslim:686'").fetchone()==('hadith:muslim:686a',)
     assert not db.execute("SELECT id FROM hadith_alias WHERE id='hadith:muslim:686b'").fetchall()
     assert not db.execute('SELECT id FROM hadith_alias INTERSECT SELECT source FROM hadith_index').fetchone()
@@ -306,6 +309,9 @@ def check_citations():
         ('diyanet:kuran-yolu:40:78', 'Diyanet Kur’an Yolu · Mü’min 40/78'),
         ('hadith:muslim:8a', 'Sahîh-i Müslim 8a — Cibrîl hadisi'),
         ('hadith:bukhari:4452', 'Buhârî 4452–4454'),
+        ('hadith:bukhari:3567', 'Buhârî 3567–3568'),
+        ('hadith:bukhari:5641', 'Buhârî 5641–5642'),
+        ('hadith:muslim:963a', 'Müslim 963a–963b'),
         ('hadith:malik:1/1', 'Muvatta’ · Namaz vakitleri 1/1'),
     ]
     for key, label in valid:
@@ -329,6 +335,9 @@ def check_citations():
         ('hadith:ibnmajah:224', 'İbn Mâce 225'),
         ('hadith:muslim:8a', 'Müslim 8'),
         ('hadith:muslim:8a', 'Müslim 8b'),
+        ('hadith:muslim:963a', 'Müslim 963a–963c'),
+        ('hadith:bukhari:3567', 'Buhârî 3567–3569'),
+        ('hadith:bukhari:5641', 'Buhârî 5641–5643'),
         ('hadith:bukhari:8', 'Müslim 8'),
         ('hadith:bukhari:8', 'Buhârî 8–9'),
         ('hadith:bukhari:4452', 'Buhârî 4452–4453'),

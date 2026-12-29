@@ -295,7 +295,15 @@ COLLECTION_NAMES = {
     'tirmidhi': 'Tirmizî', 'ibnmajah': 'İbn Mâce', 'nasai': 'Nesâî',
     'ahmad': 'Ahmed b. Hanbel', 'malik': 'Muvatta’ · Namaz vakitleri',
 }
-COMBINED = {'hadith:bukhari:2731': ['2732'], 'hadith:bukhari:4452': ['4453', '4454']}
+# Each entry names one linked report, using the reference line on its page.
+# Book / report locators in the linked edition are included for cross-checking.
+COMBINED = {
+    'hadith:bukhari:2731': ['2732'],
+    'hadith:bukhari:3567': ['3568'],  # Book 61, Hadith 77
+    'hadith:bukhari:4452': ['4453', '4454'],
+    'hadith:bukhari:5641': ['5642'],  # Book 75, Hadith 2
+    'hadith:muslim:963a': ['963b'],  # Book 11, Hadith 109
+}
 
 
 class LessonLinks(HTMLParser):
@@ -644,6 +652,8 @@ def build(records=None):
         if source['id'] in lookups:
             source['also_numbered'] = lookups[source['id']]
             for number in source['also_numbered']:
+                if not re.fullmatch(r'[1-9][0-9]*[a-z]?', number):
+                    raise ValueError('Invalid additional hadith number')
                 alias = source['id'].rsplit(':', 1)[0] + ':' + number
                 assert alias not in index and alias not in aliases
                 aliases.add(alias)

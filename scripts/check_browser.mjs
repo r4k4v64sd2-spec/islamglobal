@@ -659,17 +659,20 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert.deepEqual((await urls()).sort(),['https://quran.com/'+muyassar+'/tafsirs/16','https://quran.com/'+saadi+'/tafsirs/91'].sort());
    }
    await kind.selectOption({label:'Hadis'});
-   for(const [term,number] of [['Buhârî 2732',2731],['البخاري ٤٤٥٣',4452],['Bukhari 4454',4452]]){
+   for(const [term,number] of [['Buhârî 2732',2731],['البخاري ٤٤٥٣',4452],['Bukhari 4454',4452],['Buhârî 3568',3567],['البخاري ٥٦٤٢',5641]]){
     await input.fill(term);assert.deepEqual(await urls(),['https://sunnah.com/bukhari:'+number],term);
    }
    for(const term of ['Müslim 686','Müslim 686a','مسلم ٦٨٦','hadith:muslim:686a']){
     await input.fill(term);assert.deepEqual(await urls(),['https://sunnah.com/muslim:686a'],term);
    }
-   for(const term of ['Müslim 4454','Müslim 686b','Buhârî 686']){
+   for(const term of ['Müslim 963a','Müslim 963b','مسلم ٩٦٣b','hadith:muslim:963b']){
+    await input.fill(term);assert.deepEqual(await urls(),['https://sunnah.com/muslim:963a'],term);
+   }
+   for(const term of ['Müslim 4454','Müslim 686b','Buhârî 686','Müslim 963c','Buhârî 963b','Müslim 3568']){
     await input.fill(term);assert.deepEqual(await urls(),[],term);
    }
    assert.deepEqual(req,[]);assert(!new URL(tab.url()).search);
-   return {width,aliases:4,editions:2,networkDuringTyping:req.length};
+   return {width,aliases:7,editions:2,networkDuringTyping:req.length};
   }finally{await ctx.close()}
  });
  await check(engine+' use all three private practice activities offline with keyboard',async()=>{

@@ -43,6 +43,28 @@ const alternate = fixture.replace('https://tanzil.net','Please check updates at:
 assert.equal(inspectNumberedText(alternate).structure,'pass');
 console.log('Tanzil: 19 additional malformed inputs rejected, one alternate notice/mark fixture accepted.');
 
+// Publisher-style delimiters tested only around the synthetic fixture.
+const bar = '#' + '='.repeat(68);
+const header = '# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK';
+const wrapped = alternate.trimEnd().replace('# Tanzil Quran Text',
+  '\n\n' + header + '\n' + bar + '\n#\n# Tanzil Quran Text') + '\n#\n' + bar + '\n';
+for (const text of [wrapped, wrapped.replaceAll('\n','\r\n')]) {
+  assert.equal(inspectNumberedText(text).verses, 6236);
+}
+const malformed = [
+  bar + '\n' + wrapped, wrapped + bar, wrapped + '# footer\n',
+  wrapped.replace(header, '# other'), wrapped.replace(bar, bar.slice(0, -1)),
+  wrapped.replace(bar, bar + 'x'), wrapped.replace(bar + '\n', ''),
+  wrapped.slice(0, -bar.length - 1), wrapped.replaceAll(bar + '\n',''),
+  wrapped.replace('1|2|', bar + '\n1|2|'), wrapped.replace('Version 1.1', 'Version 1.0').replace('version 1.1', 'version 1.0'),
+  wrapped.replace('Creative Commons Attribution 3.0', 'unknown'),
+];
+for (const wrong of malformed) {
+  assert.notEqual(wrong, wrapped);
+  assert.throws(() => inspectNumberedText(wrong));
+}
+console.log('Tanzil: 2 framed fixtures passed and 12 malformed inputs rejected.');
+
 import {mkdtempSync,writeFileSync,readFileSync,linkSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
