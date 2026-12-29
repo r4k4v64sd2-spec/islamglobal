@@ -208,3 +208,29 @@ main:focus{outline:none}a:focus-visible,button:focus-visible,summary:focus-visib
 .ig-program nav{display:block;position:static;padding:0;color:inherit;background:none}
 .ig-program nav a{display:inline-block;max-width:100%;padding-block:.7rem;text-underline-offset:.24em;color:inherit;text-decoration:underline}
 .ig-program :focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+.ig-field{--sea:#75f4d2;--night:#081f1d;background:radial-gradient(ellipse at 0% 50%,#124841,transparent 72%),var(--night);color:#f5fffc;padding:1.05rem 1.2rem;border:1px solid #32665c;border-radius:1.2rem;margin:1.2rem 0 .9rem;overflow-wrap:anywhere;max-width:100%;box-sizing:border-box}
+.ig-field *{box-sizing:border-box;min-width:0}
+.ig-field .ig-audio-wrap{display:flex;gap:1.35rem;align-items:center;flex-wrap:wrap}
+.ig-field .ig-compass{position:relative;width:84px;height:84px;flex:none;border:1px solid #69bca8;border-radius:50%;background:repeating-conic-gradient(#55ab98 0 1deg,transparent 1deg 30deg);box-shadow:0 0 0 5px #388f792a}
+.ig-field .ig-compass::before,.ig-field .ig-listener,.ig-field .ig-needle{position:absolute;border-radius:50%;display:block}
+.ig-field .ig-compass::before{content:"";inset:6px;background:#0b2d2a;border:1px solid #336a62}
+.ig-field .ig-listener{inset:28%;border:2px solid #adcdca;border-bottom-color:transparent}
+.ig-field .ig-listener::before,.ig-field .ig-listener::after{content:"";position:absolute;background:#e8fffa;height:49%;width:20%;top:47%;border-radius:4px}
+.ig-field .ig-listener::before{left:-2px}.ig-field .ig-listener::after{right:-2px}
+.ig-field .ig-needle{inset:3px}.ig-field .ig-needle::before{display:block;content:"";height:10px;width:10px;border-radius:50%;margin:-4px auto;background:#d2e2de}
+.ig-field[data-state=spatial] .ig-needle::before,.ig-field[data-state=pending] .ig-needle::before{background:var(--sea);box-shadow:0 0 10px #48edc8}
+.ig-field .ig-modes{flex:1 1 9rem}.ig-field #ig-space-status{font:500 .87rem/1.45 system-ui;color:#c0e3db;margin-top:.55rem}
+.ig-field button{border:1px solid var(--sea);color:var(--sea);font:650 1rem/1.32 system-ui;cursor:pointer;background:#0b2a26;min-height:46px;max-width:100%;padding:.7rem 1rem;white-space:normal;overflow-wrap:anywhere;border-radius:.8rem}
+.ig-field #ig-space[aria-pressed=true]{color:#082f29;background:var(--sea)}
+.ig-field #ig-space::before{display:inline-block;content:"";width:.65em;height:.65em;border:2px solid currentColor;border-radius:50%;margin-inline-end:.52em}
+.ig-field #ig-space[aria-pressed=true]::before{background:currentColor}
+.ig-field .ig-angle-title{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.ig-field .ig-angle-title label,.ig-field .ig-angle-title b{margin:0;color:#edfffc;font:600 1rem/1.5 system-ui}
+.ig-field #ig-angles{margin-top:1rem;padding-top:1rem;border-top:1px solid #42736b}
+.ig-field #ig-bearing{border:0;border-radius:0;box-shadow:none;background:transparent;appearance:auto;accent-color:var(--sea);width:100%;min-height:46px;padding:0;margin:.25rem 0;cursor:pointer}
+.ig-field #ig-center{padding:.5rem .95rem;font-size:.9rem;min-height:44px}
+.ig-field :is(button,input):focus-visible{outline:3px solid #ffdc85;outline-offset:3px}
+@media(max-width:440px){.ig-field{padding:1rem}.ig-field .ig-audio-wrap{gap:1rem;justify-content:center;text-align:center}.ig-field .ig-modes{flex-basis:100%}.ig-field #ig-space{width:100%}.ig-field .ig-compass{width:68px;height:68px}}
+@media(max-width:255px){.ig-field{padding:.6rem}.ig-field .ig-compass{height:48px;width:48px}.ig-field #ig-space{padding:.5rem .25rem}}
+@media(forced-colors:active){.ig-field #ig-space[aria-pressed=true]{outline:2px solid SelectedItem}.ig-field .ig-needle::before{background:CanvasText}}

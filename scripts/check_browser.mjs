@@ -1804,6 +1804,103 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    return {boundary:'1:7 → 2:1',outbound,autoResume:false,screenReader:'NOT RUN'};
   }finally{await ctx.close()}
  });
+ await check(engine+' headphone direction without playback or user tracking',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try{
+   const tab=await ctx.newPage(),requests=[];
+   await tab.route('https://d.quranenc.com/**',r=>{requests.push(r.request().url());return r.abort()});
+   await go(tab,'/dinle');
+   const button=tab.locator('#ig-space'),slider=tab.locator('#ig-bearing');
+   assert.equal(await button.getAttribute('aria-pressed'),'false');
+   assert(!(await slider.isVisible()));
+   await button.press('Enter');
+   assert.equal(await button.getAttribute('aria-pressed'),'true');
+   await slider.press('Home');assert.equal(await slider.inputValue(),'-180');
+   await slider.press('End');assert.equal(await slider.inputValue(),'180');
+   await slider.press('ArrowLeft');assert.equal(await slider.inputValue(),'175');
+   await tab.locator('#ig-center').press('Space');assert.equal(await slider.inputValue(),'0');
+   assert(await slider.evaluate(n=>n===document.activeElement));
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await ctx.setOffline(true);await tab.waitForFunction(()=>navigator.onLine===false,undefined,{timeout:4000});
+   await tab.locator('#play').press('Enter');
+   assert.equal(await tab.locator('#audio').getAttribute('src'),null);
+   assert.deepEqual(requests,[]);
+   await button.press('Space');assert(!(await slider.isVisible()));
+   return {requests:0,range:[-180,180],centered:true,initial:'original'};
+  }finally{await ctx.close()}
+ });
+ if(engine==='chromium-desktop'){
+  await check('HRTF stereo rendering of non-musical test impulses and mirrored positions',async()=>{
+   const ctx=await browser.newContext(contextOptions);
+   try{
+    const tab=await ctx.newPage();await go(tab,'/dinle');
+    const out=await tab.evaluate(async()=>{
+     const samples=[];
+     for(const angle of [-90,90]){
+      const c=new OfflineAudioContext(2,44100,44100),b=c.createBuffer(1,44100,44100);
+      for(let j=3500;j<40800;j+=4457)b.getChannelData(0)[j]=.25;
+      const source=c.createBufferSource(),p=c.createPanner();
+      source.buffer=b;p.panningModel='HRTF';p.rolloffFactor=0;
+      igPoint(p,angle,0,false);source.connect(p);p.connect(c.destination);source.start();
+      const audio=await c.startRendering();
+      samples.push([0,1].map(k=>audio.getChannelData(k).reduce((sum,v)=>sum+v*v,0)));
+     }
+     return samples;
+    });
+    assert(out.flat().every(v=>Number.isFinite(v)&&v>0),JSON.stringify(out));
+    assert(out[0][0]>out[0][1]&&out[1][1]>out[1][0],JSON.stringify(out));
+    return {samples:out,render:'OfflineAudioContext',physical:'NOT RUN'};
+   }finally{await ctx.close()}
+  });
+  for(const blocked of [false,true])await check('headphones '+(blocked?'CORS rejection returns to a clean native element':'explicit CORS playback and return to original sound'),async()=>{
+   const ctx=await browser.newContext(contextOptions);
+   try{
+    const tab=await ctx.newPage(),requests=[];
+    // Deterministic six-second PCM fixture. No remote audio or speech in this test.
+    const rate=24000,len=rate*6*2,wav=Buffer.alloc(44+len);
+    wav.write('RIFF');wav.writeUInt32LE(len+36,4);wav.write('WAVEfmt ',8);wav.writeUInt32LE(16,16);
+    wav.writeUInt16LE(1,20);wav.writeUInt16LE(1,22);wav.writeUInt32LE(rate,24);wav.writeUInt32LE(rate*2,28);
+    wav.writeUInt16LE(2,32);wav.writeUInt16LE(16,34);wav.write('data',36);wav.writeUInt32LE(len,40);
+    for(let i=44;i<wav.length;i+=14262)wav.writeInt16LE(900,i);
+    await tab.route('https://d.quranenc.com/**',route=>{
+     requests.push(route.request().url());
+     return route.fulfill({status:200,contentType:'audio/wav',headers:blocked?{}:{'Access-Control-Allow-Origin':'*'},body:wav});
+    });
+    await go(tab,'/dinle');
+    await tab.locator('#ig-space').click();
+    assert.equal(requests.length,0);
+    await tab.locator('#play').click();
+    await tab.waitForFunction(state=>{
+     const a=document.getElementById('audio');
+     return a.currentTime>.12&&!a.paused&&document.querySelector('.ig-field')?.dataset.state===state;
+    },blocked?'fallback':'spatial',{timeout:10000});
+    const audio=tab.locator('#audio');assert.equal(await audio.count(),1);
+    if(!blocked){
+     assert.equal(await audio.getAttribute('crossorigin'),'anonymous');
+     await tab.locator('#ig-bearing').press('End');
+     await tab.locator('#ig-space').click();
+     await tab.waitForFunction(()=>{const a=document.getElementById('audio');return a.crossOrigin===null&&!a.paused&&a.currentTime>.12},undefined,{timeout:6000});
+    }
+    assert.equal(await audio.getAttribute('crossorigin'),null);
+    assert.equal(await tab.locator('#ig-space').getAttribute('aria-pressed'),'false');
+    assert(requests.length>=2&&requests.length<6,JSON.stringify(requests));
+    return {blocked,requests:requests.length,fixture:'PCM',nativeRestored:true};
+   }finally{await ctx.close()}
+  });
+  await check('QuranEnc live spatial availability or audible transport fallback',async()=>{
+   const ctx=await browser.newContext(contextOptions);
+   try{
+    const tab=await ctx.newPage();
+    await go(tab,'/dinle');await tab.locator('#ig-space').click();
+    await tab.locator('#play').click();
+    await tab.waitForFunction(()=>{const a=document.getElementById('audio');return a.currentTime>.23&&a.readyState>=2&&['spatial','fallback'].includes(document.querySelector('.ig-field').dataset.state)},undefined,{timeout:35000});
+    const state=await tab.evaluate(()=>{const a=document.getElementById('audio');return {mode:document.querySelector('.ig-field').dataset.state,src:a.currentSrc,cors:a.crossOrigin,seconds:a.currentTime,humanListening:'NOT RUN'}});
+    assert.equal(state.cors,state.mode==='spatial'?'anonymous':null);
+    assert(state.src.endsWith('/english_rwwad/001001.mp3'));
+    return state;
+   }finally{await ctx.close()}
+  });
+ }
  await check(engine+' compact cards without JavaScript at 184 pixels',async()=>{
   const ctx=await browser.newContext({...contextOptions,javaScriptEnabled:false,viewport:{width:184,height:224}});
   try{
@@ -2319,6 +2416,13 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert.equal(await tab.locator('html').evaluate(n=>getComputedStyle(n).direction),dir);
     assert.equal(await tab.locator('#edition').inputValue(),edition);
     assert.equal(await tab.locator('#audio').getAttribute('src'),null,code+' must wait for Play');
+    assert.equal(await tab.locator('#ig-space').getAttribute('aria-pressed'),'false');
+    assert((await tab.locator('#ig-space').textContent()).trim().length>0);
+    await tab.locator('#ig-space').click();
+    assert.equal(await tab.locator('#ig-bearing').inputValue(),'0');
+    assert.equal(await tab.locator('#audio').getAttribute('src'),null);
+    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),code+' headphone layout');
+    await tab.locator('#ig-space').click();
     assert((await tab.locator('#audio').getAttribute('data-selected-src')).endsWith('/'+edition+'/001001.mp3'));
     assert.equal(await tab.locator('#edition option').count(),11);
     assert.equal(await tab.locator('.ig-language a[lang]').count(),33);
