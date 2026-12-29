@@ -1,10 +1,19 @@
 User-agent: *
 Allow: /
 
-# Search and user-directed access are permitted. Training permission is separate.
+# Search and user-directed retrieval remain permitted under the existing access policy.
+# These explicit groups document search/retrieval, not training permission or an indexing guarantee.
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# Existing training policy remains unchanged.
 User-agent: GPTBot
 Disallow: /
 

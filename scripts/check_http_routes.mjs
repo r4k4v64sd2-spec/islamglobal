@@ -20,6 +20,8 @@ function verifyDownload(path,bytes) {
 
 const canonical = 'https://islamglobal.pages.dev/discover';
 const routes = {
+  '/robots.txt': ['text/plain', /^User-agent: \*/m, /User-agent: GPTBot\r?\nDisallow: \//, /User-agent: OAI-SearchBot\r?\nAllow: \//],
+  '/discovery.json': ['application/json', /"canonicalDiscoveryUrl"\s*:/, /"plannedDistinctIso6393Identities"\s*:/],
   '/curriculum-legacy': ['text/html', /id="legacy-curriculum-status"/, /href="\/akademi"/, /id="english" lang="en"/],
   '/sitemap.xml': ['application/xml', /^\s*(?:<\?xml[^>]*\?>\s*)?<urlset\b/i, /<loc>https:\/\/islamglobal\.pages\.dev\/discover<\/loc>/],
   '/llms.txt': ['text/plain', /^\s*# IslamGlobal\b/, /not completed verified lessons/],
@@ -45,6 +47,16 @@ function validate(path, status, type, body) {
   }
   if(Object.hasOwn(downloadable,path)) {
     assert.ok(!/<(?:script|img|iframe|link)\b|url\s*\(/i.test(body),path+': unexpected resource in standalone guide');
+  }
+  if(path==='/discovery.json') {
+    const {schemaVersion,project,scope,indexingPolicy}=JSON.parse(body);
+    assert.equal(schemaVersion,1,path+': schema version');
+    assert.equal(project.canonicalDiscoveryUrl,canonical,path+': canonical discovery');
+    assert.equal(scope.plannedDistinctIso6393Identities,181,path+': target count');
+    for (const key of ['topicHeadingsAreCompletedLessons','fullLessonsVerified','fullTranslationsVerified','independentScholarlyReviewComplete']) assert.equal(scope[key],false,path+': false-claim guard '+key);
+    assert.equal(indexingPolicy.productionEligibleUrl,canonical,path+': indexing scope');
+    assert.equal(indexingPolicy.otherRoutesAndPreviews,'noindex',path+': preview indexing scope');
+    assert.equal(indexingPolicy.searchAccessIsNotTrainingPermission,true,path+': training distinction');
   }
   if(path==='/locales/current-languages.json') {
     const {rows}=JSON.parse(body);
@@ -90,6 +102,8 @@ async function probe(base,verifyBytes=false) {
 }
 const themeFixture=Array.from({length:expectedThemeCount},(_,i)=>'<section data-daily-index="'+i+'"></section>').join('');
 const samples = {
+  '/robots.txt': ['text/plain', 'User-agent: *\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nDisallow: /\n'],
+  '/discovery.json': ['application/json', JSON.stringify({"schemaVersion":1,"project":{"canonicalDiscoveryUrl":"https://islamglobal.pages.dev/discover"},"scope":{"plannedDistinctIso6393Identities":181,"topicHeadingsAreCompletedLessons":false,"fullLessonsVerified":false,"fullTranslationsVerified":false,"independentScholarlyReviewComplete":false},"indexingPolicy":{"productionEligibleUrl":"https://islamglobal.pages.dev/discover","otherRoutesAndPreviews":"noindex","searchAccessIsNotTrainingPermission":true}})],
   '/curriculum-legacy': ['text/html', '<p id="legacy-curriculum-status"></p><a href="/akademi"></a><section id="english" lang="en"></section>'],
   '/sitemap.xml': ['application/xml', '<urlset><url><loc>' + canonical + '</loc></url></urlset>'],
   '/llms.txt': ['text/plain', '# IslamGlobal\nnot completed verified lessons'],
@@ -117,6 +131,8 @@ async function selftest() {
   validateSecurity('/world-languages',new Headers(goodHeaders));
   for(const key of Object.keys(goodHeaders)){const bad={...goodHeaders};delete bad[key];assert.throws(()=>validateSecurity('/world-languages',new Headers(bad)));}
   assert.throws(()=>validateSecurity('/world-languages',new Headers({...goodHeaders,'content-security-policy':"frame-ancestors 'self'; frame-ancestors *; base-uri 'self'"})));
+  const discovery=JSON.parse(samples['/discovery.json'][1]);
+  for(const mutate of [x=>x.scope.fullTranslationsVerified=true,x=>x.scope.plannedDistinctIso6393Identities=167,x=>x.indexingPolicy.otherRoutesAndPreviews='index',x=>x.indexingPolicy.searchAccessIsNotTrainingPermission=false]){const copy=structuredClone(discovery);mutate(copy);assert.throws(()=>validate('/discovery.json',200,'application/json',JSON.stringify(copy)));}
   const catalog=JSON.parse(samples['/locales/current-languages.json'][1]);
   for(const mutate of [x=>x.rows.pop(),x=>x.rows[0].tag=x.rows[1].tag,x=>x.rows[0].translationStatus='verified']){const copy=structuredClone(catalog);mutate(copy);assert.throws(()=>validate('/locales/current-languages.json',200,'application/json',JSON.stringify(copy)));}
   console.log('Security header and catalogue negative regressions passed (synthetic fixtures).');

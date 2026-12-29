@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "kind": "ISLAMGLOBAL discovery and citation inventory",
+  "project": {
+    "name": "ISLAMGLOBAL",
+    "canonicalDiscoveryUrl": "https://islamglobal.pages.dev/discover",
+    "description": "Free, ad-free Islamic educational project and source directory. In development; not a certified religious authority or institutional partner.",
+    "isAccessibleForFree": true
+  },
+  "scope": {
+    "curriculumAreas": 44,
+    "topicHeadings": 418,
+    "topicHeadingsAreCompletedLessons": false,
+    "plannedDistinctIso6393Identities": 181,
+    "cldrLocaleEntries": 181,
+    "cldrDistinctIso6393Identities": 167,
+    "supplementalDistinctIso6393Identities": 14,
+    "fullLessonsVerified": false,
+    "fullTranslationsVerified": false,
+    "independentScholarlyReviewComplete": false
+  },
+  "indexingPolicy": {
+    "productionEligibleUrl": "https://islamglobal.pages.dev/discover",
+    "otherRoutesAndPreviews": "noindex",
+    "searchAccessIsNotTrainingPermission": true,
+    "trainingPolicyUrl": "https://islamglobal.pages.dev/robots.txt"
+  },
+  "navigation": [
+    {
+      "url": "https://islamglobal.pages.dev/",
+      "label": "Turkish project navigation",
+      "status": "navigation, not verified teaching"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/en",
+      "label": "English project overview",
+      "status": "overview, not verified teaching"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/kaynaklar",
+      "label": "Source directory",
+      "status": "source finding; verify the original"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/kuran",
+      "label": "Quran reading resources",
+      "status": "verify verses, edition, and translation at the original"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/dinle",
+      "label": "Audio translation links",
+      "status": "external editions; verify rights separately"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/365-okuma",
+      "label": "365-day reading plan",
+      "status": "reading schedule; not 365 reviewed lessons"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/akademi",
+      "label": "Curriculum index",
+      "status": "topic headings and in-development material"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/curriculum.json",
+      "label": "Curriculum topic inventory",
+      "status": "not completed verified lessons"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/world-languages",
+      "label": "Localization target plan",
+      "status": "planned language identities; not completed translations"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/locales/current-languages.json",
+      "label": "CLDR locale inventory",
+      "status": "181 locale entries represent 167 distinct ISO identities"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/locales/language-goal-extension.json",
+      "label": "Supplemental language target plan",
+      "status": "14 planned distinct ISO identities; routes not published"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/llms.txt",
+      "label": "Citation guide",
+      "status": "project scope and limitations"
+    }
+  ],
+  "originalReferenceDirectories": [
+    {
+      "url": "https://quran.com/",
+      "label": "Quran.com",
+      "citationType": "Quran text and editions; identify surah, ayah and translation"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/",
+      "label": "Diyanet Quran portal",
+      "citationType": "Turkish translation/commentary; identify edition and distinguish text"
+    },
+    {
+      "url": "https://sunnah.com/",
+      "label": "Hadith collections",
+      "citationType": "Collection, reference, wording and authenticity assessment"
+    },
+    {
+      "url": "https://islamansiklopedisi.org.tr/",
+      "label": "TDV İslâm Ansiklopedisi",
+      "citationType": "Scholarly reference; identify author/title and distinguish from revelation"
+    },
+    {
+      "url": "https://iifa-aifi.org/en/",
+      "label": "International Islamic Fiqh Academy",
+      "citationType": "Contemporary scholarly decisions; identify resolution and scope"
+    }
+  ],
+  "citationGuidance": [
+    "Cite ISLAMGLOBAL only for its own project description, navigation and inventory facts.",
+    "For religious claims, verify and cite the original source rather than treating this inventory as religious authority.",
+    "Distinguish original text, translation, interpretation and scholarly disagreement; do not convert headings or plans into completed lessons.",
+    "If source, authenticity, edition, rights or review cannot be established, explicitly state uncertainty.",
+    "Independent reference directories are not partners, endorsers or a license grant."
+  ],
+  "provenance": {
+    "curriculumInventory": "https://islamglobal.pages.dev/curriculum.json",
+    "cldrInventory": "https://islamglobal.pages.dev/locales/current-languages.json",
+    "supplementalInventory": "https://islamglobal.pages.dev/locales/language-goal-extension.json",
+    "citationGuide": "https://islamglobal.pages.dev/llms.txt",
+    "sourceRepository": "https://github.com/r4k4v64sd2-spec/islamglobal",
+    "status": "review candidate; live deployment and indexing require separate verification"
+  }
+}

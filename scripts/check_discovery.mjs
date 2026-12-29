@@ -72,3 +72,93 @@ const badPolicies = [
 ];
 for(const bad of badPolicies)assert.throws(()=>validateHeaderPolicy(bad));
 console.log('Static global header scope and discovery exception; 8 negative regressions passed. Edge enforcement NOT tested.');
+
+const manifest=r('discovery.json');
+const curriculum=JSON.parse(r('curriculum.json'));
+const cldr=JSON.parse(r('locales/current-languages.json'));
+const extension=JSON.parse(r('locales/language-goal-extension.json'));
+const isoBase=new Set(cldr.rows.map(row=>row.iso6393));
+const isoSupplement=new Set(extension.rows.map(row=>row.iso6393));
+const distinctIso=new Set([...isoBase,...isoSupplement]);
+assert.equal(cldr.rows.length,181);
+assert.equal(isoBase.size,167);
+assert.equal(isoSupplement.size,14);
+assert.equal(distinctIso.size,181);
+assert.ok([...isoSupplement].every(id=>!isoBase.has(id)));
+function validateDiscoveryInventory(value){
+ assert.equal(value.schemaVersion,1);
+ assert.equal(value.kind,'ISLAMGLOBAL discovery and citation inventory');
+ assert.equal(value.project.name,'ISLAMGLOBAL');
+ assert.equal(value.project.canonicalDiscoveryUrl,base+'/discover');
+ assert.equal(value.project.isAccessibleForFree,true);
+ assert.deepEqual(Object.keys(value.scope).sort(),['cldrDistinctIso6393Identities','cldrLocaleEntries','curriculumAreas','fullLessonsVerified','fullTranslationsVerified','independentScholarlyReviewComplete','plannedDistinctIso6393Identities','supplementalDistinctIso6393Identities','topicHeadings','topicHeadingsAreCompletedLessons'].sort());
+ assert.equal(value.scope.curriculumAreas,curriculum.areas.length);
+ assert.equal(value.scope.topicHeadings,curriculum.areas.flatMap(area=>area.topics).length);
+ assert.equal(value.scope.plannedDistinctIso6393Identities,distinctIso.size);
+ assert.equal(value.scope.cldrLocaleEntries,cldr.rows.length);
+ assert.equal(value.scope.cldrDistinctIso6393Identities,isoBase.size);
+ assert.equal(value.scope.supplementalDistinctIso6393Identities,isoSupplement.size);
+ for(const key of ['topicHeadingsAreCompletedLessons','fullLessonsVerified','fullTranslationsVerified','independentScholarlyReviewComplete'])assert.equal(value.scope[key],false,key);
+ assert.equal(value.indexingPolicy.productionEligibleUrl,base+'/discover');
+ assert.equal(value.indexingPolicy.otherRoutesAndPreviews,'noindex');
+ assert.equal(value.indexingPolicy.searchAccessIsNotTrainingPermission,true);
+ assert.equal(value.indexingPolicy.trainingPolicyUrl,base+'/robots.txt');
+ assert.equal(new Set(value.navigation.map(item=>item.url)).size,value.navigation.length);
+ assert.ok(value.navigation.every(item=>new URL(item.url).origin===base&&typeof item.status==='string'&&item.status.length>0));
+ assert.equal(value.originalReferenceDirectories.length,5);
+ for(const item of value.originalReferenceDirectories){
+  assert.equal(new URL(item.url).protocol,'https:');
+  assert.ok(page.includes('href="'+item.url+'"'));
+  assert.ok(guide.includes('('+item.url+')'));
+  assert.ok(typeof item.citationType==='string'&&item.citationType.length>0);
+ }
+ assert.ok(value.citationGuidance.some(line=>line.includes('original source')));
+ assert.ok(value.citationGuidance.some(line=>line.includes('state uncertainty')));
+ assert.ok(value.citationGuidance.some(line=>line.includes('not partners')));
+ assert.match(value.provenance.status,/review candidate/);
+}
+const parsedInventory=JSON.parse(manifest);
+validateDiscoveryInventory(parsedInventory);
+for(const mutate of [
+ d=>d.scope.plannedDistinctIso6393Identities=167,
+ d=>d.scope.cldrDistinctIso6393Identities=181,
+ d=>d.scope.supplementalDistinctIso6393Identities=0,
+ d=>d.scope.fullTranslationsVerified=true,
+ d=>d.scope.topicHeadingsAreCompletedLessons=true,
+ d=>d.scope.independentScholarlyReviewComplete=true,
+ d=>d.indexingPolicy.productionEligibleUrl=base+'/akademi',
+ d=>d.indexingPolicy.otherRoutesAndPreviews='index',
+ d=>d.indexingPolicy.searchAccessIsNotTrainingPermission=false,
+ d=>d.navigation[0].url='https://example.com/',
+ d=>d.originalReferenceDirectories[0].url='https://example.com/',
+]){
+ const copy=structuredClone(parsedInventory);mutate(copy);assert.throws(()=>validateDiscoveryInventory(copy));
+}
+assert.ok(page.includes('181 distinct ISO 639-3 language identities'));
+assert.ok(guide.includes('181 distinct ISO 639-3 language identities'));
+assert.ok(page.includes('href="/discovery.json"'));
+assert.ok(page.includes('href="/llms.txt"'));
+assert.ok(guide.includes(base+'/discovery.json'));
+assert.ok(!page.includes('33 navigation languages'));
+const ld=JSON.parse(page.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+assert.equal(ld['@context'],'https://schema.org');
+assert.equal(ld['@type'],'WebPage');
+assert.equal(ld.url,base+'/discover');
+assert.equal(ld['@id'],base+'/discover#page');
+assert.equal(ld.inLanguage,'en');
+assert.equal(ld.isAccessibleForFree,true);
+assert.equal(ld.isPartOf['@type'],'WebSite');
+assert.equal(ld.isPartOf.url,base+'/');
+assert.ok(!page.includes('<script src='));
+assert.ok(!ld.sameAs&&!ld.aggregateRating&&!ld.author&&!ld.publisher&&!ld.isPartOf.sameAs);
+const groups=robots.split(/\r?\n\s*\r?\n/).map(block=>block.split(/\r?\n/).filter(line=>!line.startsWith('#')));
+function directives(name){
+ const matching=groups.filter(group=>group.includes('User-agent: '+name));
+ assert.equal(matching.length,1,name+' group count');
+ return matching[0].filter(line=>/^(?:Allow|Disallow):/.test(line));
+}
+assert.deepEqual(directives('*'),['Allow: /']);
+assert.deepEqual(directives('GPTBot'),['Disallow: /']);
+for(const name of ['OAI-SearchBot','ChatGPT-User','Claude-SearchBot','Claude-User','PerplexityBot','Perplexity-User'])assert.deepEqual(directives(name),['Allow: /'],name);
+assert.equal([...robots.matchAll(/^User-agent:\s*(.*)$/gm)].length,8,'no unexpected explicit crawler group');
+console.log('Discovery inventory: canonical WebPage JSON-LD, 181 distinct planned identities, 11 false-claim negative regressions, explicit search/retrieval groups and unchanged wildcard/GPTBot policy passed.');
