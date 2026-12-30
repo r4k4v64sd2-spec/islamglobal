@@ -1,0 +1,68 @@
+name: macOS and Windows native preparation review
+on:
+  pull_request:
+    paths:
+      - 'review/devices/desktop-native-preparation/**'
+      - '.github/workflows/desktop-native-preparation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  desktop:
+    if: github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: macos
+            runner: macos-15
+          - platform: windows
+            runner: windows-2025
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 12
+    defaults:
+      run:
+        shell: bash
+        working-directory: review/devices/desktop-native-preparation
+    steps:
+      - name: Checkout exact public source revision
+        working-directory: .
+        env:
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -eu
+          case "$SOURCE_SHA" in
+            (*[!0-9a-f]*|'') exit 1 ;;
+          esac
+          case "${#SOURCE_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin https://github.com/r4k4v64sd2-spec/islamglobal.git
+          git -c protocol.version=2 fetch --no-tags --depth=1 origin "$SOURCE_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+      - name: Static acceptance
+        run: python selftest.py
+      - name: Build macOS and verify executable locale self-test
+        if: matrix.platform == 'macos'
+        run: |
+          xcodebuild -version
+          bash -n macos/build.sh
+          bash macos/build.sh
+      - name: Build Windows and verify executable locale self-test
+        if: matrix.platform == 'windows'
+        shell: pwsh
+        run: ./windows/build.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: islamglobal-${{ matrix.platform }}-native-preparation-review-only
+          path: |
+            review/devices/desktop-native-preparation/${{ matrix.platform }}/build/*review.zip
+            review/devices/desktop-native-preparation/${{ matrix.platform }}/build/SHA256SUMS
+            review/devices/desktop-native-preparation/${{ matrix.platform }}/build/runtime-selftest.txt
+            review/devices/desktop-native-preparation/${{ matrix.platform }}/build/macho-platform.txt
+          if-no-files-found: error
+          retention-days: 3

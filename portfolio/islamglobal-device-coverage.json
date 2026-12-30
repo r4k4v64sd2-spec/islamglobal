@@ -210,7 +210,7 @@
     "ios_ipados": {
       "source": "review/devices/ios-native-preparation/",
       "workflow": ".github/workflows/ios-native-preparation.yml",
-      "status": "simulator_compile_verified_smoke_pending",
+      "status": "simulator_compile_and_two_launch_smoke_verified",
       "physical": "not_tested",
       "store": "not_submitted",
       "scope": "Free standard public runner simulator only; no store or physical certification",
@@ -223,7 +223,31 @@
         "minos": "16.0",
         "sdk": "18.5",
         "signer": "ad hoc simulator only"
+      },
+      "launch_evidence": {
+        "revision": "8e986a84ad8840eb9d32f36c6f9c3d263f63c9176ba1d4c2efdfab76b3c308b4",
+        "workflow_run": 52664342537,
+        "artifact_id": 18205311174,
+        "launch_evidence_id": 18203729529,
+        "physical": "not_tested",
+        "store": "not_submitted"
       }
+    },
+    "macos": {
+      "source": "review/devices/desktop-native-preparation/macos/",
+      "workflow": ".github/workflows/desktop-native-preparation.yml",
+      "status": "source_static_checks_passed_build_pending",
+      "physical": "not_tested",
+      "store": "not_submitted",
+      "scope": "Native preparation only; standard public hosted runner; no store or production certification"
+    },
+    "windows": {
+      "source": "review/devices/desktop-native-preparation/windows/",
+      "workflow": ".github/workflows/desktop-native-preparation.yml",
+      "status": "source_static_checks_passed_build_pending",
+      "physical": "not_tested",
+      "store": "not_submitted",
+      "scope": "Native preparation only; standard public hosted runner; no store or production certification"
     }
   }
 }

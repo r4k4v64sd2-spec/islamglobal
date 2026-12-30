@@ -21,7 +21,7 @@ Kamusal hazırlık ekranı production 93dc9006-e0e9-4270-89e1-45dacc30677e; tam 
 | D1 Ders tahkiki | ILM, MAR | 473 taslak, 1459 kaynak, 2191 ilişki; ayet/hadis/eser referans doğruluğu ve bağımsız ilmî onay | Açık / dış bağımlılık |
 | D2 Hadis kalitesi | ILM, KUR | Eser/baskı/numara/metin/sıhhat, şerh ve görüş farklılığı; bağımsız uzman kaydı | Açık / dış bağımlılık |
 | D3 Günlük öğrenme | MAR | 365 günün özgün kaynaklı eğitim içeriği, delilsiz özel fazilet iddiası yok | Açık |
-| D4 Kitap ve tarih arşivi | HAZ, ILM | 71 kayıt ve 7 yeni yazma adayı için gerçek edisyon, link, yazılı izin/PD gerekçesi ve tam metin izinli dağıtım; yeni kaynaklar aynı şema | Açık / dış bağımlılık |
+| D4 Kitap ve tarih arşivi | HAZ, ILM | 71 kayıt ve 12 yeni tarihî eser adayı için gerçek edisyon, link, yazılı izin/PD gerekçesi ve tam metin izinli dağıtım; yeni kaynaklar aynı şema | Açık / dış bağımlılık |
 | D5 Küresel destek | ILM, VER, DEN | Cevap ve onay ayrımı, muhatap kapsamı, bölge kaynakları, 250 ülke/bölge uygulama karşılaştırmasındaki eksikler | Açık |
 | E1 Namaz vakitleri | APP, KUR, ILM | IANA TZ, DST, yüksek enlem, Hanefî ikindi, ülke yöntemi ve resmî örnek karşılaştırması; Diyanet ve MUIS 24-örnek fark benchmarkı, resmî yöntem eşleşmesi yok | Açık |
 | E2 Kıble | APP, KUR | Gerçek kuzey, koordinat/sapma, hata ve izinler; gerçek fiziksel cihaz doğrulaması | Açık |

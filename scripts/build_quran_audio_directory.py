@@ -55,7 +55,7 @@ portals=portal_editions
 assert len({e['iso6393'] for e in portals})==len(portals)
 for e in portals:
  k=e['iso6393'];u=urlsplit(e['url'])
- allowed_exact={'https://play.google.com/store/apps/details?id=com.ibrahimadewole.audioquranyoruba','https://etilawa.com/en/translations/amharic/','https://tvislam.mw/tv-shows/quran-translation','https://dumrt.ru/netcat_files/561/749/Umma_2021_02___.pdf#page=2'}
+ allowed_exact={'https://play.google.com/store/apps/details?id=com.ibrahimadewole.audioquranyoruba','https://etilawa.com/en/translations/amharic/','https://tvislam.mw/tv-shows/quran-translation','https://azan.fm/tapsyrular/korn-tfsire/'}
  assert k in rows and u.scheme=='https' and not u.username and not u.password and ((u.netloc in ('leskoranen.no','alquran-wolof.org','qudusquran.com') and not u.query and not u.fragment) or e['url'] in allowed_exact)
  assert e['audio_rights'].startswith('source_link_only;')
  if e['coverage']=='publisher_listed_complete':

@@ -93,6 +93,33 @@
       "bibliography": "https://jurnal.arraniry.ac.id/index.php/almuashirah/article/download/10453/10453-28246-1-PB.pdf",
       "rights": "source_link_only; redistribution unverified",
       "review": "pending"
+    },
+    {
+      "iso6393": "sun",
+      "kind": "official_app_only",
+      "title": "Sundanese Quran translation",
+      "catalogue": "https://kemenag.go.id/nasional/fitur-terjemah-bahasa-daerah-hadir-di-laman-utama-qur-an-kemenag-pQtaO",
+      "scope": "Official Ministry Kemenag regional translation app; no matching standalone complete PDF verified.",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "jav",
+      "kind": "official_app_dialect_only",
+      "title": "Javanese Banyumasan regional Quran translation",
+      "catalogue": "https://kemenag.go.id/en/nasional/kini-tersedia-enam-terjemahan-bahasa-daerah-di-aplikasi-qur-an-kemenag-ini-cara-unduhnya-EbLaZ",
+      "scope": "Official regional Banyumasan edition; not generic Javanese parity, no matching standalone full PDF verified.",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "min",
+      "kind": "edition_bibliographic_discovery",
+      "title": "Minangkabau Quran translation, Kemenag 2015",
+      "catalogue": "https://opac.uinssc.ac.id/perpuspusat/index.php?id=26886&keywords=&p=show_detail",
+      "scope": "University catalogue 811 pages, thesis reports complete 30 juz; publisher standalone full PDF not verified.",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
     }
   ]
 }
