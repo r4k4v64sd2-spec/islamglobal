@@ -43,6 +43,13 @@ jobs:
           /tmp/ig-mcp-venv/bin/python -m pip install --disable-pip-version-check -r requirements.txt
           /tmp/ig-mcp-venv/bin/python build_catalog.py --check
           /tmp/ig-mcp-venv/bin/python test_plugin.py
+      - name: Build and exercise remote Worker candidate with SDK
+        working-directory: review/plugins/islamglobal-mcp/remote
+        run: |
+          /tmp/ig-mcp-venv/bin/python build_records.py
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run build
+          npm test
       - name: Package local review only
         run: |
           mkdir -p review-package

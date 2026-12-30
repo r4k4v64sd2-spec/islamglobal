@@ -1,0 +1,15 @@
+{
+  "name": "islamglobal-remote-status-review",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild worker.mjs --bundle --format=esm --platform=browser --target=es2022 --outfile=worker.bundle.mjs --minify",
+    "test": "node test_remote.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "esbuild": "0.27.3",
+    "zod": "3.25.76"
+  }
+}
