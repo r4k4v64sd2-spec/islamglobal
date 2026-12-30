@@ -9,10 +9,10 @@
     "target_iso_identities": 181,
     "download_source_or_arabic_portal": 86,
     "download_source_not_recorded": 95,
-    "publisher_listed_complete_meal_audio": 31,
-    "full_meal_audio_index_not_recorded": 150,
-    "audio_source_or_lead_recorded": 40,
-    "audio_source_or_lead_not_recorded": 141
+    "publisher_listed_complete_meal_audio": 32,
+    "full_meal_audio_index_not_recorded": 149,
+    "audio_source_or_lead_recorded": 44,
+    "audio_source_or_lead_not_recorded": 137
   },
   "rows": [
     {
@@ -56,7 +56,7 @@
       "language_name": "Amharic",
       "download_publisher_source_status": "publisher_source_option",
       "full_audio_publisher_index_status": "not_recorded",
-      "audio_discovery_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
       "full_translation_status": "not_established_by_this_ledger",
       "independent_review_status": "not_established_by_this_ledger"
     },
@@ -1018,7 +1018,7 @@
       "iso6393": "nor",
       "language_name": "Norwegian",
       "download_publisher_source_status": "not_recorded",
-      "full_audio_publisher_index_status": "not_recorded",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
       "audio_discovery_status": "source_or_lead_recorded",
       "full_translation_status": "not_established_by_this_ledger",
       "independent_review_status": "not_established_by_this_ledger"
@@ -1046,7 +1046,7 @@
       "language_name": "Nyanja",
       "download_publisher_source_status": "publisher_source_option",
       "full_audio_publisher_index_status": "not_recorded",
-      "audio_discovery_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
       "full_translation_status": "not_established_by_this_ledger",
       "independent_review_status": "not_established_by_this_ledger"
     },
@@ -1397,7 +1397,7 @@
       "language_name": "Tatar",
       "download_publisher_source_status": "not_recorded",
       "full_audio_publisher_index_status": "not_recorded",
-      "audio_discovery_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
       "full_translation_status": "not_established_by_this_ledger",
       "independent_review_status": "not_established_by_this_ledger"
     },
@@ -1595,7 +1595,7 @@
       "language_name": "Yoruba",
       "download_publisher_source_status": "publisher_source_option",
       "full_audio_publisher_index_status": "not_recorded",
-      "audio_discovery_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
       "full_translation_status": "not_established_by_this_ledger",
       "independent_review_status": "not_established_by_this_ledger"
     },

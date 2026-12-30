@@ -16,8 +16,11 @@ assert sum(s['provider']=='MP3Quran' for s in sources)==22
 sup=[s for s in sources if s['provider']=='EDC Quran Translations']
 assert len(sup)==8 and all(s['index_evidence']['surahs']==list(range(1,115)) and s['audio_rights'].startswith('source_link_only;') for s in sup)
 assert next(s for s in sup if s['edition']=='edc-swa')['kind']=='tafsir_audio'
-portals=[s for s in sources if s['edition'] in ('nor-koranstiftelsen','wol-app-explanations','tir-project')]
-assert len(portals)==3 and all(s['coverage'] in ('publisher_portal','discovery_only') for s in portals)
+portal_config=json.loads((root/'portfolio/islamglobal-quran-audio-portals.json').read_text())['editions']
+portals=[s for s in sources if s['edition'] in {e['edition'] for e in portal_config}]
+assert len(portals)==len(portal_config) and all(s['coverage'] in ('publisher_portal','discovery_only','publisher_listed_complete') for s in portals)
+nor=next(s for s in portals if s['edition']=='nor-koranstiftelsen');assert nor['coverage']=='publisher_listed_complete' and nor['index_evidence']['surahs']==list(range(1,115)) and nor['index_evidence']['chapter_enclosure_count']==114 and nor['index_evidence']['audio_bytes_verified'] is False
+assert all(s['coverage']!='publisher_listed_complete' for s in portals if s['edition']!='nor-koranstiftelsen')
 assert all(s['audio_rights'].startswith('source_link_only;') for s in portals)
 
 assert all(s['kind']!='meal_audio' for s in sources if s['edition']=='ky-mukhtasar')

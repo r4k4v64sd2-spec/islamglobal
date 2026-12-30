@@ -1,0 +1,64 @@
+name: iOS iPadOS native preparation simulator review
+on:
+  pull_request:
+    paths:
+      - 'review/devices/ios-native-preparation/**'
+      - '.github/workflows/ios-native-preparation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simulator-build:
+    if: github.event.repository.private == false
+    runs-on: macos-15
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: review/devices/ios-native-preparation
+    steps:
+      - name: Checkout exact public source revision
+        working-directory: .
+        env:
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -eu
+          case "$SOURCE_SHA" in
+            (*[!0-9a-f]*|'') exit 1 ;;
+          esac
+          case "${#SOURCE_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin https://github.com/r4k4v64sd2-spec/islamglobal.git
+          git -c protocol.version=2 fetch --no-tags --depth=1 origin "$SOURCE_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+      - name: Existing runner tools and static acceptance
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphonesimulator --show-sdk-version
+          python3 selftest.py
+          bash -n build-simulator.sh
+          bash -n smoke-simulator.sh
+      - name: Compile and verify simulator-only app
+        run: bash build-simulator.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: islamglobal-ios-ipados-simulator-review-only
+          path: |
+            review/devices/ios-native-preparation/build/islamglobal-ios-simulator-review.zip
+            review/devices/ios-native-preparation/build/SHA256SUMS
+            review/devices/ios-native-preparation/build/macho-platform.txt
+          if-no-files-found: error
+          retention-days: 3
+      - name: Existing iPhone and iPad simulator smoke
+        run: bash smoke-simulator.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: islamglobal-ios-ipados-simulator-launch-evidence
+          path: review/devices/ios-native-preparation/build/*-launch.txt
+          if-no-files-found: warn
+          retention-days: 3

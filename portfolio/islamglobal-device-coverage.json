@@ -194,10 +194,26 @@
     "android": {
       "source": "review/devices/android-native-preparation/",
       "workflow": ".github/workflows/android-native-preparation.yml",
-      "status": "source_static_checks_passed_build_pending",
+      "status": "debug_artifact_verified_physical_pending",
       "physical": "not_tested",
       "store": "not_submitted",
-      "scope": "Offline preparation content only, debug APK only if CI builds, no normal release"
+      "scope": "Offline preparation content only, debug APK only if CI builds, no normal release",
+      "evidence": {
+        "revision": "9b112ccda59a4abfd21681e2a2251b17d9332d1a309fbf03b709ea6d31ca791b",
+        "workflow_run": 52661942145,
+        "artifact_id": 18202983242,
+        "apk_sha256": "4a1dcbb5858af941a4c734cb21ec40e883b2ff4d37032b3498ea856f0062fc8e",
+        "packaged_permissions": 0,
+        "signer": "debug only"
+      }
+    },
+    "ios_ipados": {
+      "source": "review/devices/ios-native-preparation/",
+      "workflow": ".github/workflows/ios-native-preparation.yml",
+      "status": "source_static_checks_passed_simulator_build_pending",
+      "physical": "not_tested",
+      "store": "not_submitted",
+      "scope": "Free standard public runner simulator only; no store or physical certification"
     }
   }
 }

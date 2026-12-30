@@ -7,7 +7,7 @@ Kamusal hazırlık ekranı production 93dc9006-e0e9-4270-89e1-45dacc30677e; tam 
 
 | Açık kabul alanı | Mevcut bağ | Gerçek teslim koşulu | Durum |
 |---|---|---|---|
-| A1 Tam aday paketinin güvenli önizlemesi | YAY-04,06,07 | Aynı revizyonun dağıtımı, manifest/hash, yetkili erişim, HTTP ve ekran kanıtı | Açık |
+| A1 Tam aday paketinin güvenli önizlemesi | YAY-04,06,07 | Aynı adayın 9b112ccd revizyonunda 5/5 CI, 244/244 doğrulanmış dosyası özel sahip inceleme ortamına yüklendi; anonim istek 401, erişim sahibi dışında kapalı; yetkili ekran denetimi ve sonraki revizyon farkları açık | Kısmi |
 | A2 Geri dönüş | YAY-01,11,12 | Tam yedek envanteri, test edilen geri yükleme, önbellek geçişi ve okuma verisi korunması; 4b408f69 aday paketi SHA-256 ve 239 dosya çevrimdışı geri yükleme provası geçti, canlı rollback yapılmadı | Kısmi |
 | A3 İnsan onayı | YAY-08,09 | Gerçek bağımsız uzman/inceleme, haklar ve yayım onayları aynı revizyona bağlı | Dış bağımlılık |
 | B1 181 ISO dil kimliği | DIL-01–10 | 181 ayrı dilde bütün içerik ve işlev; varyantlar ve fallback sayılmaz | Açık |
@@ -16,7 +16,7 @@ Kamusal hazırlık ekranı production 93dc9006-e0e9-4270-89e1-45dacc30677e; tam 
 | B4 Arama ve kaynak eşitliği | DIL, HAZ, VER | Başlık, gövde, kaynak açıklamaları, sözlük, arama, 365 günlük eğitim ve tüm araçlar aynı kapsam | Açık |
 | C1 Kur’an indir | KUR, DIL, HAZ | 181 dilin gerçek yayıncı edisyonu; 86 kaynak seçeneği / 95 eksik (28 yeni PDF seçenekleri HEAD/GET 200; bağımsız onay yok). Dosya, edisyon, lisans, kaynak, bütünlük ve inceleme ayrı | Açık |
 | C2 Özgün Arapça mushaf | KUR, ILM | Tanzil özgün dosya/hash, 114 sûre/6236 ayet, bağımsız karşılaştırma ve uzman incelemesi | Kısmi |
-| C3 Sesli mealler | KUR, DIL | 31 dil yayıncı tarafından tam kapsamlı meal kaynağı olarak listelenmiş; diğer 150 bu ölçütte doğrulanmamış; toplam 40 kaynak/araştırma adayı. Özgün tilavet ayrı; insan dinleme ve izin ayrı | Açık |
+| C3 Sesli mealler | KUR, DIL | 32 dil yayıncı tarafından tam kapsamlı meal kaynağı olarak listelenmiş; diğer 149 bu ölçütte doğrulanmamış; toplam 44 kaynak/araştırma adayı. Özgün tilavet ayrı; insan dinleme ve izin ayrı | Açık |
 | C4 İndirme ve oynatma deneyimi | KUR, APP, TAS | Doğru dosya tipi, güvenli bağlantı, offline/erişilebilir seçenekler, cihaz üstünde dinleme | Açık |
 | D1 Ders tahkiki | ILM, MAR | 473 taslak, 1459 kaynak, 2191 ilişki; ayet/hadis/eser referans doğruluğu ve bağımsız ilmî onay | Açık / dış bağımlılık |
 | D2 Hadis kalitesi | ILM, KUR | Eser/baskı/numara/metin/sıhhat, şerh ve görüş farklılığı; bağımsız uzman kaydı | Açık / dış bağımlılık |
@@ -25,7 +25,7 @@ Kamusal hazırlık ekranı production 93dc9006-e0e9-4270-89e1-45dacc30677e; tam 
 | D5 Küresel destek | ILM, VER, DEN | Cevap ve onay ayrımı, muhatap kapsamı, bölge kaynakları, 250 ülke/bölge uygulama karşılaştırmasındaki eksikler | Açık |
 | E1 Namaz vakitleri | APP, KUR, ILM | IANA TZ, DST, yüksek enlem, Hanefî ikindi, ülke yöntemi ve resmî örnek karşılaştırması; Diyanet ve MUIS 24-örnek fark benchmarkı, resmî yöntem eşleşmesi yok | Açık |
 | E2 Kıble | APP, KUR | Gerçek kuzey, koordinat/sapma, hata ve izinler; gerçek fiziksel cihaz doğrulaması | Açık |
-| E3 Web/PWA | APP, TAS | iPhone/iPad/Android/desktop ve offline/yeniden bağlanma; Android native hazırlık kaynak adayı, derleme ve gerçek cihaz bekliyor; gerçek ekran okuyucu ve klavye | Açık |
+| E3 Web/PWA | APP, TAS | iPhone/iPad/Android/desktop ve offline/yeniden bağlanma; Android debug APK derlendi ve imzalandı, gerçek cihaz bekliyor; iOS/iPadOS simulator kaynak ve CI adayı; gerçek ekran okuyucu ve klavye | Açık |
 | E4 Akıllı saat | APP, TAS | watchOS, Wear OS, HarmonyOS; gerçek cihaz ve gerektiğinde native mağaza incelemesi | Açık / dış bağımlılık |
 | E5 Akıllı TV | APP, TAS | Android TV/Google TV, tvOS, Tizen/webOS; yön tuşu, 720p/1080p/4K, okunabilirlik, gerçek donanım | Açık / dış bağımlılık |
 | E6 Kişisel veri | APP, VER | Zorunlu olmayan giriş, OAuth/RLS, veri export/silme, izin, takip yok, cihazlar arası güvenlik | Açık |
