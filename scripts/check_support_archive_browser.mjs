@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import {chromium,webkit} from 'playwright';
 import {readFileSync} from 'node:fs';
 const read=name=>JSON.parse(readFileSync(new URL('../portfolio/'+name,import.meta.url),'utf8'));
-const archiveCount=read('islamglobal-offline-library-audit.json').catalogue.length+read('islamglobal-historical-manuscripts.json').records.length;
+const historicalCount=read('islamglobal-historical-manuscripts.json').records.length;
+const archiveCount=read('islamglobal-offline-library-audit.json').catalogue.length+historicalCount, externalCount=5+historicalCount;
 const gapCount=read('islamglobal-quran-download-catalog.json').target_identities;
 for(const engine of [chromium,webkit]){
  const browser=await engine.launch();
@@ -27,6 +28,17 @@ for(const engine of [chromium,webkit]){
    assert.equal(json.status(),200);assert.equal((await json.json()).rows.length,gapCount);
    await page.goto('http://127.0.0.1:8000/tarihi-eserler.html');
    assert.equal(await page.locator('.language').count(),archiveCount);
+   assert.equal(await page.locator('.language[data-ready="true"]').count(),0);
+   await page.locator('#qdc-status').selectOption('external_archive');
+   assert.equal(await page.locator('.language:visible').count(),externalCount);
+   await page.locator('#qdc-status').selectOption('bibliographic');
+   assert.equal(await page.locator('.language:visible').count(),archiveCount-externalCount);
+   for(const filter of ['local_approved','review_approved']) {
+    await page.locator('#qdc-status').selectOption(filter);
+    assert.equal(await page.locator('.language:visible').count(),0);
+    assert.ok(await page.locator('#qdc-empty').isVisible());
+   }
+   await page.locator('#qdc-reset').click();
    await page.locator('#qdc-search').fill('2018371612');
    // Search by visible work title rather than archive IDs.
    await page.locator('#qdc-search').fill('Beyzâvî');

@@ -5,7 +5,7 @@ from pathlib import Path, PurePosixPath
 SCHEMA = 'ISLAMGLOBAL-release-merkle-sha256-v1'
 REV = re.compile(r'(?:[0-9a-f]{40}|[0-9a-f]{64})\Z')
 HEX = re.compile(r'[0-9a-f]{64}\Z')
-SCOPES = {'holding-preparation', 'assembled-review'}
+SCOPES = {'holding-preparation', 'assembled-review', 'work-archive-evidence'}
 def check(ok, msg):
     if not ok: raise ValueError(msg)
 def canonical(obj):

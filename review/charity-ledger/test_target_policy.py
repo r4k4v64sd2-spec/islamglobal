@@ -23,3 +23,13 @@ class TestTargetPolicy(unittest.TestCase):
         for k,value in [('destination','PH'),('accept_donations',True),('execute_payments',True),('allow_personal_accounts',True),('allow_political_or_armed_group_funding',True),('needs_without_discrimination',False),('recipient_model','unverified_individual'),('required_gates',[]),('actual_payments',1),('partnerships_confirmed',1),('actual_donations',1)]:
             bad=deepcopy(p);bad[k]=value
             with self.subTest(k=k),self.assertRaises(AssertionError):verify(bad)
+
+    def test_research_is_not_payment_authority(self):
+        q=json.loads(POLICY.with_name('palestine-organization-research.json').read_text())
+        self.assertIs(q['actual_payment'],False)
+        self.assertEqual(len(q['candidates']),2)
+        for c in q['candidates']:
+            self.assertIsNone(c['current_unfunded_urgent_need'])
+            for field in ('delivery_access_verified','institutional_recipient_verified_for_project','payment_eligible'):
+                self.assertIs(c[field],False)
+            self.assertEqual(c['contact_status'],'not_contacted')

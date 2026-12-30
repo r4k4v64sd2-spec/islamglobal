@@ -54,3 +54,9 @@ Mevcut proje, canonical halka açık hazırlık URL’si ve resmî kaynak deposu
 - D4: 83 mevcut eser/kaynak künyesi, sıfır yerel onaylı kitap. 8 yeni kurumsal portal ve 1 Princeton/NYU PDF (28 sayfa, SHA ve render doğrulandı) ayrı. Dosya yayıncıdan erişilir; yerel dosya/izin/ilmî kabul varsayılmaz.
 - D1/B4: 44 dal, 418 konu, 473 benzersiz taslak, 2.191 geçerli kaynak ilişkisi; 50 kaynaklı alt konu önerisi mevcut üst derslere bağlı. 2.000 alt başlık hedefi açık. Yeni ders ve onay sayısı üretilmedi.
 - F1/B1: eski 33 dil hedefi ifadesi düzeltildi; 181 ISO kimliği tek hedef, 33 mevcut rehber girişi farklı ölçüm.
+
+## 13:15 ek doğruluk denetimi
+- D4: 83 kaynak kartına yanlış teknik hazır bayrağı atanmıştı; yeni durumlar 66 künye/harici okuma/portal, 17 harici tarihî kayıt, 0 yerel onaylı, 0 bağımsız onaylı yerel eser. 11 arama/süzgeç vakası ve iki sıfırlama kontrolü; Kur’an merkezlerinin ikili filtreleri korunur.
+- F5: OCHA 30 Kasım proje tablosunda iki Gazze kuruluşunun mevcut beslenme ve WASH finansmanı doğrulandı; yeni karşılanmamış acil ihtiyaç, teslimat erişimi ve yasal alıcı doğrulanmadı. Hiçbir ödeme veya yeni iletişim yok. Önceki Mindanao dört gönderimden biri NCMF BPE adresinde kalıcı teslim hatası; eski hedefe tekrar gönderilmez.
+
+- F3: Önceki kamusal hazırlık OTS kanıtı Bitcoin 982258 blok başlığına yükseldi; iki ayrı sağlayıcı üzerinden hash, Merkle, PoW eşleşti; 7 onay gözlendi. Yerel tam düğüm yok. Yeni 5 katalog + 1 gerçek kaynak PDF Merkle kanıtı dört ücretsiz takvim tarafından kabul edildi; zincir onayı ayrıca beklenir. Eser içeriği, kişisel veri, telif onayı veya patent zincirde değildir.

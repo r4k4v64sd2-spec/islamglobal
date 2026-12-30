@@ -23,3 +23,15 @@ Check exact files with scripts/release_provenance.py, then use official
 OpenTimestamps tools (https://opentimestamps.org/) to inspect and upgrade the
 proof. Confirm the Bitcoin block with independent chain verification before
 claiming a confirmed anchor. Never replace the original commitment JSON.
+
+## 13:17 Manila upgrade (separate evidence, original preserved)
+The upgraded receipt contains Bitcoin block header attestation 982258. The
+official OpenTimestamps Python library verified its proof against the header,
+with file digest bound to the original unchanged commitment JSON; the
+Blockstream and mempool.space public endpoints independently returned the same
+header and by-height block hash. Header proof of work was checked, and both
+reported seven confirmations. No local full Bitcoin node was available;
+canonical-chain status relies on the two public endpoints at the observed time.
+See bitcoin-header-verification.json and the separate upgraded OTS file.
+This is a timestamp for the previous public holding snapshot only, not the full
+archive, a patent, or any content/rights approval. Keep the initial OTS file.

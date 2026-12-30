@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "bytes": 10800,
+      "path": "catalogues/islamglobal-historical-manuscripts.json",
+      "sha256": "e5fc8427fdc73ae2157013df9b9247a5096bedb4c28e2ef5dc4f44397e374fed"
+    },
+    {
+      "bytes": 25082,
+      "path": "catalogues/islamglobal-offline-library-audit.json",
+      "sha256": "16386bcebcf690eccd599f55b4d9ce7b360970c4dad67ebdf9b74cfb1bd3955d"
+    },
+    {
+      "bytes": 44254,
+      "path": "catalogues/islamglobal-quran-audio-directory.json",
+      "sha256": "d0d508191346f8b6b8395bd4035770ae68fe4744b87d8417276d62d811910009"
+    },
+    {
+      "bytes": 83037,
+      "path": "catalogues/islamglobal-quran-download-catalog.json",
+      "sha256": "ddd33f986522fc72190c3817eafe20c793725800d81c8153c1f0198f54419c76"
+    },
+    {
+      "bytes": 5509,
+      "path": "catalogues/islamglobal-reference-portals.json",
+      "sha256": "81e106cdd1e2e4b29b91cdb4d5511427ae4bb20a64758d7392e8c54360cda170"
+    },
+    {
+      "bytes": 1903573,
+      "path": "publisher-files/princeton-aco002839.pdf",
+      "sha256": "4d50caa81d6a8dcb0f93359a32c81ff4b8625a67689a4dfa9981a89e3c24d181"
+    }
+  ],
+  "receipt": {
+    "anchor_status": "NOT_ANCHORED",
+    "commitment": {
+      "file_count": 6,
+      "manifest_sha256": "7f61bfe7daffbdb0e039a43e4ab4bd2e9ef3a500a784fc1a10e7b765a1e6525b",
+      "merkle_root": "f4f0fcf9c0da4aeb6f254158555182a249b5a934dc38158b20f2dd989cb10aa1",
+      "revision": "4076e25d482df48bb3b6a6584fdd4cc9ae4b5917afa313bf5318f573ccc00fad",
+      "schema": "ISLAMGLOBAL-release-merkle-sha256-v1",
+      "scope": "work-archive-evidence"
+    },
+    "commitment_sha256": "f7f1ad320033e3e0851e45189e3ad846bbb129db3f240183b8bc99f457d67915"
+  }
+}

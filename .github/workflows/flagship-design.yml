@@ -113,6 +113,7 @@ on:
       - 'site/alt-konu-inceleme.html'
       - 'portfolio/islamglobal-reference-portals.json'
       - 'portfolio/islamglobal-subtopic-gap-review.json'
+      - 'scripts/check_archive_filter.mjs'
       - 'scripts/build_reference_portals.py'
       - 'scripts/build_subtopic_review.py'
       - 'site/alimler.html'
@@ -208,6 +209,7 @@ jobs:
       - run: python3 scripts/check_quran_download_center.py
       - run: python3 scripts/check_quran_audio_directory.py
       - run: node --check site/quran-download.js
+      - run: node scripts/check_archive_filter.mjs
       - run: node scripts/check_tanzil_structure.mjs
       - run: node --check review/tanzil/verify.mjs
       - run: node --check site/daily-spiritual.js
