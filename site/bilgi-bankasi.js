@@ -429,52 +429,12 @@
 ]);
     const learning=new Map([
   [
-    "https://www.nhlbi.nih.gov/health/heart",
-    "education:hx"
-  ],
-  [
-    "https://www.nhlbi.nih.gov/health/heart/blood-flow",
-    "education:flow"
-  ],
-  [
-    "https://www.nhlbi.nih.gov/health/lungs",
-    "education:lung"
-  ],
-  [
-    "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
-    "education:resp"
-  ],
-  [
     "https://www.cdc.gov/sleep/about/index.html",
     "education:sleep"
   ],
   [
     "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
     "education:sleep2"
-  ],
-  [
-    "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
-    "education:activity"
-  ],
-  [
-    "https://www.cdc.gov/physical-activity-basics/adding-adults/index.html",
-    "education:move"
-  ],
-  [
-    "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work",
-    "education:immune"
-  ],
-  [
-    "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination",
-    "education:vac"
-  ],
-  [
-    "https://www.who.int/europe/publications/i/item/9789289054782",
-    "education:screen"
-  ],
-  [
-    "https://www.cdc.gov/chronic-disease/prevention/index.html",
-    "education:prevention"
   ],
   [
     "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps",
@@ -584,10 +544,6 @@
   [
     "https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know",
     "education:teen"
-  ],
-  [
-    "https://www.nichd.nih.gov/health/topics/neuro/conditioninfo/parts",
-    "education:nerves"
   ],
   [
     "https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf#page=2",

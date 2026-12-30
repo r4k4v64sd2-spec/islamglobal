@@ -365,7 +365,7 @@ const records=all.map(area=>({
   area,
   lesson:norm([...area.querySelectorAll('.ig-lesson h4,.ig-lesson p,.citation a')].map(n=>n.textContent).join(' ')),
   heading:norm(area.querySelector('summary .name')?.firstChild?.textContent||''),
-  topics:[...area.querySelectorAll('ol li')].map(el=>{
+  topics:[...area.querySelectorAll('ol li:not([data-scope-withheld])')].map(el=>{
     const entry=el.querySelector('a.sublesson');
     return {el,ready:!!entry,value:norm(el.textContent+' '+(entry?.dataset.question||'')+' '+(entry?.dataset.term||''))};
   })
@@ -616,7 +616,7 @@ load()}})();
     const title=area.querySelector('summary .name').firstChild.textContent.trim();
     return {area,title,terms:terms(title)};
   });
-  const topics=[...document.querySelectorAll('.area ol li')].map(item=>{
+  const topics=[...document.querySelectorAll('.area ol li:not([data-scope-withheld])')].map(item=>{
     const title=item.textContent.trim(),area=item.closest('.area');
     return {title,area,terms:terms(title.replace(/^\d+\.\d+ · /,''))};
   });

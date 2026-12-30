@@ -495,3 +495,6 @@ footer{margin-block:1.7rem 4rem}
 .ig-reader article .ig-review summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 .ig-reader article .ig-review p{line-height:1.7;font-size:1rem;color:inherit}
 .ig-reader article .ig-review p+p{padding-top:.9rem;border-top:1px dotted currentColor}
+
+/* Withdrawn legacy routes remain navigable without showing out-of-scope content. */
+.ig-reader .scope-withheld:not(:target){display:none!important}

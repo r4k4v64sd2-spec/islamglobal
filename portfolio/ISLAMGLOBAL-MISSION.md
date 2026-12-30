@@ -39,3 +39,25 @@ Her mevcut saatlik otomasyon çalışmasında IslamGlobal ana sayfa, akademi, Ku
 
 ## 30 Aralık 2026 — Ana sayfa tasarım kararı
 Ana giriş ekranlarında ücret/reklam/kaynak odaklılık ifadeleri tanıtım sloganı olarak gösterilmez. Ücretsiz, reklamsız, kaynaklı ve takipsiz çalışma ilkeleri değişmez; yayın/mahremiyet/destek belgeleri bunları açıkça korur. Ana sayfaların paleti İslami zümrüt yeşili, mat beyaz ve zarif pastel pembe; kaynak ve okunabilirlik öncelikli, animasyon ve gereksiz görsel yük yok. Sonraki arayüz revizyonlarında aynı yaklaşımı koru; bütün onay ve güvenlik kapıları aynen geçerlidir.
+
+## 30 Aralık 2026 — Bağlayıcı içerik kapsamı (kesin kural)
+ISLAMGLOBAL'a İslâm ilmine, Kur'an ve sünnete, ibadete, İslâm tarihi ve
+medeniyetine, ahlâka, hayatın doğrudan ilgili fıkhî meselelerine veya bunlar
+için gerçekten gerekli yardımcı eğitim ve güvenli erişime hizmet etmeyen
+harici bilgi hiçbir zaman eklenmez. Bir bilginin doğru olması tek başına
+ISLAMGLOBAL için gerekli olduğunu göstermez. Yardımcı sağlık, bilim, teknoloji,
+dil veya hukuk verisi yalnız somut İslâmî öğrenme/ibadet/koruma/sorgulama
+ihtiyacını karşılayan ölçüde bulunur; dinî delil, fetva veya kişisel tıbbi
+öneri değildir. Gereksiz ayrıntı, bağımsız genel ders, kişisel/yerel örnek,
+ilgisiz ticari proje, reklam, tekrar ve kaynağı belirsiz iddia kapsam dışıdır.
+Ülkeler ve 181 dil eşit ele alınır; ülkeye ait kurum ve hukuk bağlamı genel
+öğretimden ayrılır. Önemli güvenlik, çocuk koruma, vesvese ve doğru uzman
+yönlendirmesi gibi gerekli koruyucu bağlam muhafaza edilir.
+
+Her içerik kaydının amacı, hangi İslâmî ihtiyaca hizmet ettiği, kaynağın türü,
+kapsam kararı, bağımsız inceleme/telif durumu ve revizyon özeti ayrı olmalıdır.
+İçerik yeni veya değişmişse editoryal kapsam kaydı yeniden değerlendirilmeden
+CI geçmez. Hızlı otomatik hash güncellemesi kabul incelemesi değildir.
+Kapsam dışı olanlar kamu adayından ve arama/indirmeden çıkarılır; yalnız
+geçmiş kimlik ve kanıt arşivde kalır. İçerik sayısı artırmak için gereksiz
+başlık oluşturma. İlmî doğruluk ve lisans kapıları her zaman ayrıca zorunludur.

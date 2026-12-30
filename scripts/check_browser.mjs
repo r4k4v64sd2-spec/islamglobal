@@ -1220,7 +1220,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await tab.locator('#only-lessons').check();
    const queries=[];
    tab.on('request',r=>queries.push(r.url()));
-   for(const [term,slug] of [['alveol','fizyoloji'],['AED','ilk-yardim'],['emülgatör','katkilar'],['MUIS','belge']]){
+   await tab.locator('#search').fill('alveol');assert.equal(await tab.locator('.sublesson[href$="#fizyoloji"]').isVisible(),false);
+   for(const [term,slug] of [['AED','ilk-yardim'],['emülgatör','katkilar'],['MUIS','belge']]){
     await tab.locator('#search').fill(term);assert(await tab.locator('.sublesson[href$="#'+slug+'"]').isVisible(),term);
    }
    assert.deepEqual(queries,[]);assert(!new URL(tab.url()).search);

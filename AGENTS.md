@@ -12,3 +12,23 @@ Flagship education, central portfolio, translation, user benefit. Read portfolio
 
 ## IslamGlobal flagship — binding mission
 Read portfolio/ISLAMGLOBAL-MISSION.md before any IslamGlobal change. It defines the permanent goal of one accessible source-backed Islamic knowledge center, source hierarchy, user-submitted information intake, curriculum mapping and review, ongoing audit, and priority. Keep queue evidence and no unreviewed production publication; preserve other projects. This is a mission, not a claim of completeness.
+
+## ISLAMGLOBAL — binding relevance gate (owner decision, 30 December 2026)
+Never publish or add unrelated external information to ISLAMGLOBAL. The only
+admissible material directly serves Islamic sources, worship, Islamic history
+and scholarship, ethics, or a clearly necessary supporting learning, safety,
+accessibility or source-verification function. General medicine, school
+science, technology, commercial projects, local personal examples and
+country-specific details unrelated to that purpose do not qualify merely
+because they are factual or useful elsewhere. Supporting information remains
+limited and distinctly labelled; no religious authority is inferred. All
+countries/languages receive equal treatment; national institutions remain in
+the separate global directory. Before every change read the editorial
+constitution in portfolio/ISLAMGLOBAL-MISSION.md, the scope register and any
+withdrawal record. Run scripts/check_editorial_scope.py; never regenerate
+the scope register as a substitute for individual relevance review. Changes
+must include a concrete rationale, exact body/source/asset digest and
+independent approval status. Out-of-scope information must disappear from
+public candidate pages/search/downloads; stable history/evidence remain
+review-only. Never reintroduce a withdrawn item without new explicit scope
+acceptance and scholarly/rights checks. No new unrelated public project links.

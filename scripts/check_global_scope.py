@@ -23,7 +23,7 @@ def main():
     assert (ROOT/'review/globalwep-progress-legacy.html').is_file()
     assert 'GLOBALWEP · İlerleme' in (ROOT/'review/globalwep-progress-legacy.html').read_text()
     d=json.loads((ROOT/'site/ders-katalogu.json').read_text());b=json.loads((ROOT/'site/ders-metinleri.json').read_text())
-    assert len(d['lessons'])==len(b)==473 and d['review']=='pending'
+    assert len(d['lessons'])==len(b)==473-len(json.loads((ROOT/'review/islamglobal-editorial-withdrawals.json').read_text())['records']) and d['review']=='pending'
     assert all(x['refs'] and all(type(i)==int and 0<=i<len(d['sources']) for i in x['refs']) for x in d['lessons'])
     assert 'Filipinler' not in b['IG-26-T009'] and 'Filipinler' not in b['IG-26-T010']
     assert all('guide:ph-help'!=x['id'] for x in d['sources'])

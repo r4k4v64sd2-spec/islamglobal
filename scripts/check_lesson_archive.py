@@ -9,7 +9,7 @@ import sqlite3
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
 from build_lesson_catalog import (SITE, PORT, build, doc, inventory, diyanet_tafsir_key,
-                                  TAFSIR_EDITIONS, tafsir_key, lesson_links, check_locator, surah_index)
+                                  TAFSIR_EDITIONS, tafsir_key, lesson_links, check_locator, surah_index, scope_withdrawn)
 
 SCHEMA = """
 PRAGMA user_version=2;
@@ -17,6 +17,7 @@ PRAGMA foreign_keys=ON;
 CREATE TABLE areas(id INTEGER PRIMARY KEY, title TEXT NOT NULL, subject_group TEXT NOT NULL);
 CREATE TABLE topics(id TEXT PRIMARY KEY, area INTEGER REFERENCES areas NOT NULL, ordinal INTEGER NOT NULL,
                     title TEXT NOT NULL, UNIQUE(area,ordinal));
+CREATE TABLE scope_withdrawn(id TEXT PRIMARY KEY REFERENCES topics);
 CREATE TABLE lessons(id TEXT PRIMARY KEY, topic TEXT UNIQUE REFERENCES topics, area INTEGER REFERENCES areas,
                      title TEXT NOT NULL, question TEXT NOT NULL, url TEXT NOT NULL UNIQUE,
                      language TEXT NOT NULL, body TEXT NOT NULL, revision TEXT NOT NULL);
@@ -44,8 +45,8 @@ CREATE TABLE review_events(id INTEGER PRIMARY KEY, lesson TEXT REFERENCES lesson
 CREATE TABLE archive(path TEXT PRIMARY KEY, digest TEXT NOT NULL, data BLOB NOT NULL);
 CREATE VIEW curriculum_status AS
   SELECT t.id,t.area,t.ordinal,t.title,l.url,
-         CASE WHEN l.id IS NULL THEN 'outline' ELSE 'draft' END AS material
-  FROM topics t LEFT JOIN lessons l ON l.topic=t.id;
+         CASE WHEN w.id IS NOT NULL THEN 'scope_withdrawn' WHEN l.id IS NULL THEN 'outline' ELSE 'draft' END AS material
+  FROM topics t LEFT JOIN lessons l ON l.topic=t.id LEFT JOIN scope_withdrawn w ON w.id=t.id;
 CREATE VIEW source_impact AS
   SELECT s.id AS source,s.label,l.id AS lesson,l.title,l.revision,l.url
   FROM citations c JOIN sources s ON c.source=s.id JOIN lessons l ON c.lesson=l.id;
@@ -120,6 +121,7 @@ def fill(db):
     rows = inventory()
     db.executemany('INSERT INTO topics VALUES (?,?,?,?)',
                    [(x['id'], x['area_id'], int(x['id'].split('-T')[1]), x['title']) for x in rows])
+    db.executemany("INSERT INTO scope_withdrawn VALUES (?)", [(i,) for i in scope_withdrawn()])
     add_plan(db)
     files = {'yayin-kontrol.html','yayin-kontrol.css','yayin-kontrol.js','kisa.html', 'kisa.js', 'kisa.css', 'kuran-delil.html', 'kuran-delil.js', 'tarih-seridi.html', 'tarih-seridi.js', 'kaynak-sinavi.html', 'kaynak-sinavi.js', 'uygulama.html', 'uygulama.js', 'curriculum.json', 'ders-katalogu.json', 'ders-metinleri.json', 'ders-okuma.css',
              'academy.js', 'academy.css', 'bilgi-bankasi.js', 'bilgi-bankasi.html', 'ig-reader.webmanifest', 'ig-book.svg'}
@@ -205,7 +207,7 @@ def verify(db, book, directory):
     assert count('feature_center') >= 105
     assert count('languages') == count('missing_translation_evidence') >= 181
     assert db.execute("SELECT SUM(planned) FROM coverage").fetchone()[0] == count('topics')
-    assert db.execute("SELECT SUM(drafted) FROM coverage").fetchone()[0] + count('next_topics') == count('topics')
+    assert db.execute("SELECT SUM(drafted) FROM coverage").fetchone()[0] + count('next_topics') + count('scope_withdrawn') == count('topics')
     assert count('terms') == count('glossary') == sum('term' in x for x in book['lessons']) >= 26
     assert count('tafsir_index') == sum(s['kind']=='Tefsir' for s in book['sources']) >= 43
     assert db.execute("SELECT count(*) FROM tafsir_index WHERE verse='q:18:22' AND edition IN ('ar-muyassar','ar-saadi')").fetchone()==(2,)

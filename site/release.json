@@ -11,9 +11,11 @@
   "quran_reading_plan_days": 365,
   "marifetullah_study_tasks": 30,
   "marifetullah_lesson_target": 365,
-  "external_audio_editions": 11,
+  "external_audio_editions": 13,
   "video_policy": "Hayalhanem official channel only",
   "stats": "Existing Cloudflare Web Analytics integration; actual numbers not verified",
   "prior_release": "https://e5c1ecdf.islamglobal.pages.dev",
-  "music_policy": "Elfabex Sounds YouTube external optional link only; no hosting, autoplay, medical or scholarly endorsement"
+  "music_policy": "Elfabex Sounds YouTube external optional link only; no hosting, autoplay, medical or scholarly endorsement",
+  "active_topic_drafts": 412,
+  "scope_withdrawn_topics": 6
 }

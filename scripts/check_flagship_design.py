@@ -33,7 +33,7 @@ assert len(re.findall(r'class="ig-entry"',home))==23
 assert home.count('href="/daily-spiritual.html"') == 1
 data=json.loads((site/'curriculum.json').read_text(encoding='utf-8'))
 assert len(re.findall(r'<details class="area" id="a\d+">',academy))==len(data['areas'])
-assert len(re.findall(r'<li>\d+\.\d+ · .*?</li>',academy))==sum(len(x['topics']) for x in data['areas'])
+assert len(re.findall(r'<li(?: data-scope-withheld="true" hidden)?>\d+\.\d+ · .*?</li>',academy))==sum(len(x['topics']) for x in data['areas'])
 assert len(re.findall(r'id="ig-group-\d+"',academy))==8
 assert 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ' in home
 assert 'noindex,follow' in home and 'noindex,follow' in academy
@@ -183,8 +183,8 @@ english=(site/'akademi-en.html').read_text(encoding='utf-8')
 assert 'lang="en" dir="ltr"' in english and 'noindex,follow' in english
 assert 'not completed lessons or scholarly approval' in english
 assert re.findall(r'<details class="area" id="(a\d+)">',english)==re.findall(r'<details class="area" id="(a\d+)">',academy)
-assert re.findall(r'<li>(\d+\.\d+) · ',english)==re.findall(r'<li>(\d+\.\d+) · ',academy)
-assert len(re.findall(r'<li>\d+\.\d+ · ',english))==418
+assert re.findall(r'<li(?: data-scope-withheld="true" hidden)?>(\d+\.\d+) · ',english)==re.findall(r'<li(?: data-scope-withheld="true" hidden)?>(\d+\.\d+) · ',academy)
+assert len(re.findall(r'<li(?: data-scope-withheld="true" hidden)?>\d+\.\d+ · ',english))==418
 assert len(re.findall(r'<a lang="[^"]+"',english))==33
 assert len(Page(english).ids)==len(set(Page(english).ids))
 assert '33.6 · Inheritance' in english and '28.6 · Distinguishing waswas and OCD' in english

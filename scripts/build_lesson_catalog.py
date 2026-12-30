@@ -16,6 +16,12 @@ doc = lambda path: json.loads(read(path))
 visible = lambda s: ' '.join(unescape(re.sub(r'<[^>]+>', ' ', s)).split())
 
 
+def scope_withdrawn():
+    data = doc(ROOT / 'review/islamglobal-editorial-withdrawals.json')
+    result={r['id']:r for r in data['records']}
+    assert len(result)==len(data['records']) and all(r['action']=='excluded_from_public_lessons' for r in result.values())
+    return result
+
 def inventory():
     def ids(file, key, minimum):
         items = doc(PORT / f'islamglobal-{file}.json')[key]
@@ -156,18 +162,8 @@ DOCUMENTS = {
 }
 
 LEARNING = {
-    "https://www.nhlbi.nih.gov/health/heart": "education:hx",
-    "https://www.nhlbi.nih.gov/health/heart/blood-flow": "education:flow",
-    "https://www.nhlbi.nih.gov/health/lungs": "education:lung",
-    "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits": "education:resp",
     "https://www.cdc.gov/sleep/about/index.html": "education:sleep",
     "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits": "education:sleep2",
-    "https://www.who.int/news-room/fact-sheets/detail/physical-activity": "education:activity",
-    "https://www.cdc.gov/physical-activity-basics/adding-adults/index.html": "education:move",
-    "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work": "education:immune",
-    "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination": "education:vac",
-    "https://www.who.int/europe/publications/i/item/9789289054782": "education:screen",
-    "https://www.cdc.gov/chronic-disease/prevention/index.html": "education:prevention",
     "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps": "education:aid",
     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines": "education:ems",
     "https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases": "education:chronic",
@@ -196,7 +192,6 @@ LEARNING = {
     "https://learning.nspcc.org.uk/research-resources/2019/let-children-know-you-re-listening": "education:listen",
     "https://www.nhs.uk/conditions/early-or-delayed-puberty/": "education:puberty",
     "https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know": "education:teen",
-    "https://www.nichd.nih.gov/health/topics/neuro/conditioninfo/parts": "education:nerves",
     "https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf#page=2": "education:focus",
     "https://ies.ed.gov/ncee/WWC/PracticeGuide/1/Published": "education:memory",
     "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health": "education:care",
@@ -507,7 +502,7 @@ def build(records=None):
         intro = body.split('<ol', 1)[0]
         add(f'IG-{number:02d}', area['title'], re.search(r'<h4>(.*?)</h4>', intro)[1],
             '/akademi#a'+num, intro)
-        rows = re.findall(r'<li>(\d+)\.(\d+) · (.*?)</li>', body)
+        rows = re.findall(r'<li(?: data-scope-withheld="true" hidden)?>(\d+)\.(\d+) · (.*?)</li>', body)
         assert len(rows) == len(area['topics'])
         for i, (n, m, cell) in enumerate(rows, 1):
             key = f'IG-{number:02d}-T{i:03d}'
@@ -527,6 +522,10 @@ def build(records=None):
                 assert set(re.findall(r'href="#([^"]+)"', page)) <= set(anchors)
                 chapters[filename] = dict(re.findall(r'<article id="([^"]+)"[^>]*>(.*?)</article>', page, re.S))
             article = chapters[filename].pop(slug)
+            if key in scope_withdrawn():
+                assert "Kapsam incelemesi" in article and "class=\"ig-cited\"" not in article and "https://" not in article
+                assert scope_withdrawn()[key]["public_route"] == url
+                continue
             heading = re.search(r'<h2>(.*?)</h2>', article)[1]
             if number != 14:
                 assert f'<span>{n}.{m}</span>' in article and 'Şimdi sen dene' in article
@@ -540,10 +539,10 @@ def build(records=None):
                 assert len(lessons[-1]['refs']) >= 2, key
     assert not any(chapters.values()), 'A chapter contains an unlinked article'
     assert order == [(r['id'], r['area_id'], r['title']) for r in topics]
-    assert len(lessons) == 473
+    assert len(lessons) == 473 - len(scope_withdrawn())
     linked = {item['id'] for item in lessons}
     for n, size in [(7,9),(8,9),(9,9),(10,8),(11,8),(12,10),(13,8),(15,9),(16,9),(17,10),(21,9),(22,11),(23,8),(24,9),(25,10),(26,10),(27,9),(28,10),(29,11),(30,8),(31,10),(32,12),(33,11),(34,10),(35,10),(36,10),(37,8),(38,10),(39,8),(40,9),(41,10),(42,8),(43,10),(44,10)]:
-        assert {f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} <= linked
+        assert ({f'IG-{n:02d}-T{i:03d}' for i in range(1,size+1)} - set(scope_withdrawn())) <= linked
     assert len(sources) == len({s['id'] for s in sources}) >= 354
     terms = [l for l in lessons if 'term' in l]
     assert len(terms) >= 26 and len(terms) == len({l['term']['ar'] for l in terms})

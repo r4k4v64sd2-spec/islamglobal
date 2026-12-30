@@ -15,6 +15,11 @@ on:
       - 'scripts/build_public_project_status.py'
       - 'scripts/build_global_institution_directory.py'
       - 'scripts/check_global_scope.py'
+      - 'scripts/check_editorial_scope.py'
+      - 'portfolio/islamglobal-editorial-scope.json'
+      - 'review/islamglobal-editorial-withdrawals.json'
+      - 'portfolio/ISLAMGLOBAL-MISSION.md'
+      - 'site/**'
       - 'site/dunya-kurumlari.html'
       - 'portfolio/islamglobal-country-area-labels.json'
       - 'review/globalwep-progress-legacy.html'
@@ -193,6 +198,7 @@ jobs:
       - run: python3 scripts/build_public_project_status.py --check
       - run: python3 scripts/build_global_institution_directory.py --check
       - run: python3 scripts/check_global_scope.py
+      - run: python3 scripts/check_editorial_scope.py
       - run: node scripts/check_progress.mjs
       - run: node scripts/check_discovery.mjs
       - run: node --check site/world-languages.js
