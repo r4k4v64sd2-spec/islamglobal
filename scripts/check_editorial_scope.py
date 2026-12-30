@@ -50,6 +50,15 @@ def main():
         text=(ROOT/'site'/page).read_text()
         m=re.search(r'<article id="'+re.escape(slug)+r'"[^>]*>(.*?)</article>',text,re.S)
         assert m and 'Kapsam incelemesi' in m[1] and 'https://' not in m[1] and 'ig-trace' not in m[1]
+    # Derived compact cards must not reproduce withdrawn lesson bodies.
+    watch=(ROOT/'site/kisa.html').read_text()
+    watch_links=re.findall(r'<details class="mini-card">.*?<a href="([^"]+)"',watch,re.S)
+    retained=[l['url'] for l in cat['lessons'] if re.fullmatch(r'IG-(?:2[789]|3[0-9]|4[01234])-T\d+',l['id'])]
+    assert len(watch_links)==len(set(watch_links))==168
+    assert watch_links==retained
+    assert not set(watch_links)&{r['public_route'] for r in withdrawn}
+    academy=(ROOT/'site/akademi.html').read_text()
+    assert not re.search(r'data-term="[^"]*(?:ŞÖNİM|\b112\b|\b911\b|\b183\b)[^"]*"',academy)
     assets=asset_inventory()
     n,m=validate(reg,cat,body,assets,ids)
     # Fail on unreviewed new asset, replacement, changed lesson, approval claim.
