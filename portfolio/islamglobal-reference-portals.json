@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "observed": "2026-12-30",
+  "scope": "Kurumsal portal seçenekleri, yerel dosya veya ilmî onay değildir.",
+  "records": [
+    {
+      "id": "nyu-aco",
+      "title": "Arabic Collections Online — NYU Libraries",
+      "category": "Açık tarihî kitap koleksiyonu",
+      "catalogue": "https://aco.dlib.nyu.edu/",
+      "access_source": "https://web2.dlib.nyu.edu/about",
+      "note": "Kamu malı olarak seçilmiş Arapça ciltler; farklı PDF çözünürlükleri. Nüsha ve ülke hakları ayrı denetlenir.",
+      "kind": "publisher_fulltext_options",
+      "local_file": null,
+      "redistribution": "not_verified",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "brill-iio",
+      "title": "Index Islamicus — Brill",
+      "category": "Akademik bibliyografya",
+      "catalogue": "https://bibliographies.brill.com/iio/",
+      "access_source": "https://bibliographies.brill.com/IIO/trial/",
+      "note": "İslâm araştırmaları bibliyografyası; bazı erişimler abonelik gerektirir, tam metin değildir.",
+      "kind": "bibliography",
+      "local_file": null,
+      "redistribution": "not_verified",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "brill-babo",
+      "title": "Bibliography of Arabic Books Online — Brill",
+      "category": "Kitap bibliyografyası",
+      "catalogue": "https://bibliographies.brill.com/BABO/",
+      "access_source": "https://bibliographies.brill.com/BABO/",
+      "note": "1960 öncesi Arapça kitap künyeleri; erişim ve yeniden kullanım ayrıdır.",
+      "kind": "bibliography",
+      "local_file": null,
+      "redistribution": "not_verified",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "brill-ei",
+      "title": "Encyclopaedia of Islam — Brill",
+      "category": "İslâm ansiklopedisi",
+      "catalogue": "https://www2.brill.com/AandAC_Online_Resources",
+      "access_source": "https://brill.com/fileasset/downloads_products/35116_eio_userguide.pdf",
+      "note": "Birinci, ikinci ve üçüncü edisyonların kapsamı ayrı; tam metin erişimi abonelik gerektirebilir.",
+      "kind": "encyclopedia",
+      "local_file": null,
+      "redistribution": "not_verified",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "iranica",
+      "title": "Encyclopaedia Iranica",
+      "category": "Hakemli araştırma ansiklopedisi",
+      "catalogue": "https://www.iranicaonline.org/",
+      "access_source": "https://www.iranicaonline.org/about/faq/",
+      "note": "Iran ve çevresinin dini, tarihi, dilleri ve kültürü; açık okunabilir maddeler, toplu yeniden yayın izni doğrulanmadı.",
+      "kind": "encyclopedia",
+      "local_file": null,
+      "redistribution": "not_verified",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "nyup-lal",
+      "title": "Library of Arabic Literature — NYU Press",
+      "category": "Arapça klasik edisyonlar",
+      "catalogue": "https://www.libraryofarabicliterature.org/about-the-series/",
+      "access_source": "https://www.libraryofarabicliterature.org/about-the-series/",
+      "note": "Yayıncının ücretsiz Arapça PDF seçenekleri; modern tahkik ve İngilizce çeviri hakları ayrıca incelenir.",
+      "kind": "publisher_fulltext_options",
+      "local_file": null,
+      "redistribution": "not_verified",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "hmml",
+      "title": "HMML Reading Room",
+      "category": "Yazma eser araştırma arşivi",
+      "catalogue": "https://hmml.org/",
+      "access_source": "https://hmml.org/about/faq/",
+      "note": "Katalog araştırması; görseller için hesap gerekebilir. Asıl koleksiyon sahiplerinin yayın hakları saklıdır.",
+      "kind": "manuscript_catalogue",
+      "local_file": null,
+      "redistribution": "not_verified",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "brill-qso",
+      "title": "Qur’anic Studies Online — Brill",
+      "category": "Kur’an araştırma başvuru koleksiyonu",
+      "catalogue": "https://www.brill.com/qso",
+      "access_source": "https://brill.com/fileasset/downloads_static/list_highlights-updated.pdf#page=50",
+      "note": "Ansiklopedi, sözlük ve araştırma koleksiyonları; kapsam, erişim ve haklar eser bazında.",
+      "kind": "encyclopedia",
+      "local_file": null,
+      "redistribution": "not_verified",
+      "scholarly_review": "pending"
+    }
+  ],
+  "verified_publisher_file": {
+    "id": "princeton-aco002839",
+    "title": "el-Muktedâ fî bâbi’l-ibtidâ",
+    "author": "Ahmed Nazif Naimzâde",
+    "edition": "İstanbul, 1318 H / 1900–1901, Ârif Efendi Matbaası",
+    "category": "Arapça gramer / yardımcı ilim",
+    "catalogue": "https://aco.dlib.nyu.edu/book/princeton_aco002839/1",
+    "publisher_pdf": "https://mc.dlib.nyu.edu/files/books/princeton_aco002839/princeton_aco002839_lo.pdf",
+    "rights_source": "https://web2.dlib.nyu.edu/about",
+    "credit": "Princeton University Library via NYU Arabic Collections Online",
+    "publisher_pdf_pages": 28,
+    "publisher_pdf_bytes": 1903573,
+    "publisher_pdf_sha256": "4d50caa81d6a8dcb0f93359a32c81ff4b8625a67689a4dfa9981a89e3c24d181",
+    "status": "publisher_bytes_verified_private_review_only",
+    "review_note": "PDF açıldı, 28/28 sayfa render edildi. Koleksiyon kamu malı olarak seçilmiş; nüsha hakkı ve ilmî inceleme ayrıca bekliyor. Kaynak PDF bağlantısı, siteye yüklenmiş dosya değildir.",
+    "local_file": null,
+    "scholarly_review": "pending"
+  }
+}

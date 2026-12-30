@@ -1,0 +1,597 @@
+{
+  "schema": 1,
+  "observed": "2026-12-30",
+  "scope": "Kaynaklı alt başlık araştırması; mevcut 473 ders sayısı değişmez; henüz ders metni, yayımlanmış içerik veya ilmî onay değildir.",
+  "sources": {
+    "tdv-quran": {
+      "title": "TDV İslâm Ansiklopedisi: Ulûmü’l-Kur’ân",
+      "url": "https://islamansiklopedisi.org.tr/ulumul-kuran"
+    },
+    "diyanet": {
+      "title": "Diyanet Kur’an Kursları İslâmî İlimler Temel Öğretim Programı (2021)",
+      "url": "https://egitimhizmetleri.diyanet.gov.tr/Documents/Kur%27an%20Kurslar%C4%B1%20%C4%B0slami%20%C4%B0limler%20Temel%20%C3%96%C4%9Fretim%20Program%C4%B1%202021.Pdf"
+    },
+    "tdv-kaide": {
+      "title": "TDV: Kaide",
+      "url": "https://islamansiklopedisi.org.tr/kaide"
+    },
+    "tdv-istishab": {
+      "title": "TDV: İstishâb",
+      "url": "https://islamansiklopedisi.org.tr/istishab"
+    },
+    "tdv-rehin": {
+      "title": "TDV: Rehin",
+      "url": "https://islamansiklopedisi.org.tr/rehin"
+    },
+    "tdv-rada": {
+      "title": "TDV: Radâ‘",
+      "url": "https://islamansiklopedisi.org.tr/rada"
+    },
+    "tdv-vesayet": {
+      "title": "TDV: Vesâyet",
+      "url": "https://islamansiklopedisi.org.tr/vesayet"
+    },
+    "iifa-life": {
+      "title": "IIFA: Life-Support Equipment, karar 17 (5/3)",
+      "url": "https://iifa-aifi.org/en/32257.html"
+    },
+    "iifa-med": {
+      "title": "IIFA: Medical Treatments, karar 67 (5/7)",
+      "url": "https://iifa-aifi.org/en/32451.html"
+    }
+  },
+  "records": [
+    {
+      "id": "SUB-0001",
+      "parent": "IG-06-T007",
+      "title": "Vücûh ve nezâir",
+      "refs": [
+        "tdv-quran"
+      ],
+      "acceptance": "Kur’an ilimlerinin ayrı konusu; kaynaklar ve terminoloji uzman incelemesinden geçecek.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0002",
+      "parent": "IG-06-T007",
+      "title": "Garîbü’l-Kur’ân",
+      "refs": [
+        "tdv-quran"
+      ],
+      "acceptance": "Kur’an ilimlerinin ayrı konusu; kaynaklar ve terminoloji uzman incelemesinden geçecek.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0003",
+      "parent": "IG-06-T007",
+      "title": "Münâsebâtü’l-âyât ve’s-süver",
+      "refs": [
+        "tdv-quran"
+      ],
+      "acceptance": "Kur’an ilimlerinin ayrı konusu; kaynaklar ve terminoloji uzman incelemesinden geçecek.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0004",
+      "parent": "IG-06-T007",
+      "title": "Mübhemâtü’l-Kur’ân",
+      "refs": [
+        "tdv-quran"
+      ],
+      "acceptance": "Kur’an ilimlerinin ayrı konusu; kaynaklar ve terminoloji uzman incelemesinden geçecek.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0005",
+      "parent": "IG-06-T007",
+      "title": "İ‘câzü’l-Kur’ân",
+      "refs": [
+        "tdv-quran"
+      ],
+      "acceptance": "Kur’an ilimlerinin ayrı konusu; kaynaklar ve terminoloji uzman incelemesinden geçecek.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0006",
+      "parent": "IG-06-T007",
+      "title": "Emsâlü’l-Kur’ân",
+      "refs": [
+        "tdv-quran"
+      ],
+      "acceptance": "Kur’an ilimlerinin ayrı konusu; kaynaklar ve terminoloji uzman incelemesinden geçecek.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0007",
+      "parent": "IG-06-T007",
+      "title": "Aksâmü’l-Kur’ân",
+      "refs": [
+        "tdv-quran"
+      ],
+      "acceptance": "Kur’an ilimlerinin ayrı konusu; kaynaklar ve terminoloji uzman incelemesinden geçecek.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0008",
+      "parent": "IG-06-T007",
+      "title": "İ‘râbü’l-Kur’ân",
+      "refs": [
+        "tdv-quran"
+      ],
+      "acceptance": "Kur’an ilimlerinin ayrı konusu; kaynaklar ve terminoloji uzman incelemesinden geçecek.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0009",
+      "parent": "IG-06-T002",
+      "title": "Resmü’l-mushaf",
+      "refs": [
+        "tdv-quran"
+      ],
+      "acceptance": "Mushaf yazım tarihi ve yazı geleneği; herhangi bir metin değişikliği önerilmez.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0010",
+      "parent": "IG-07-T005",
+      "title": "İklâb",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Tecvid uygulamasında ayrı konu; ehil öğretmenle uygulama.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0011",
+      "parent": "IG-07-T002",
+      "title": "Kalkale",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Kur’an okuyuşu uygulama denetimi; bağımsız kıraat/tecvid uzmanı.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0012",
+      "parent": "IG-07-T002",
+      "title": "Râ harfinin okunuş kuralları",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Kur’an okuyuşu uygulama denetimi; bağımsız kıraat/tecvid uzmanı.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0013",
+      "parent": "IG-07-T002",
+      "title": "Lâm harfinin okunuş kuralları",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Kur’an okuyuşu uygulama denetimi; bağımsız kıraat/tecvid uzmanı.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0014",
+      "parent": "IG-07-T007",
+      "title": "Revm",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Vakıf uygulamaları; sesli örnekler izin ve uzman incelemesi bekler.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0015",
+      "parent": "IG-07-T007",
+      "title": "İşmâm",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Vakıf uygulamaları; sesli örnekler izin ve uzman incelemesi bekler.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0016",
+      "parent": "IG-12-T006",
+      "title": "Fıkhî küllî kaideler",
+      "refs": [
+        "tdv-kaide"
+      ],
+      "acceptance": "Genel kaideler, istisnalar ve görüş farkları.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0017",
+      "parent": "IG-12-T007",
+      "title": "İstishâb",
+      "refs": [
+        "tdv-istishab"
+      ],
+      "acceptance": "Usul yaklaşımı, delil ve ekoller.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0018",
+      "parent": "IG-14-T002",
+      "title": "Hayız",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "İbadet ve temizlik eğitiminde ayrı kapsam; tıbbi değerlendirme ve kişisel fetva ayrı.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0019",
+      "parent": "IG-14-T002",
+      "title": "Nifas",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "İbadet ve temizlik eğitiminde ayrı kapsam; tıbbi değerlendirme ve kişisel fetva ayrı.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0020",
+      "parent": "IG-14-T002",
+      "title": "İstihâza",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "İbadet ve temizlik eğitiminde ayrı kapsam; tıbbi değerlendirme ve kişisel fetva ayrı.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0021",
+      "parent": "IG-33-T001",
+      "title": "Rehin ve teminat",
+      "refs": [
+        "tdv-rehin"
+      ],
+      "acceptance": "Tarihî fıkhî kavram ile geçerli ülke hukuku ayrılır.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0022",
+      "parent": "IG-26-T002",
+      "title": "Süt hısımlığı (radâ‘)",
+      "refs": [
+        "tdv-rada"
+      ],
+      "acceptance": "Fıkhî görüş ayrımı; kişisel fetva olarak kullanılamaz.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0023",
+      "parent": "IG-26-T008",
+      "title": "Vesâyet",
+      "refs": [
+        "tdv-vesayet"
+      ],
+      "acceptance": "Vesâyet ile velayet ve yerel hukuk ayrımı.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0024",
+      "parent": "IG-44-T003",
+      "title": "Yaşam desteği ve beyin ölümü araştırması",
+      "refs": [
+        "iifa-life",
+        "iifa-med"
+      ],
+      "acceptance": "İlmî ve klinik uzman incelemesi; kişiye özel tedavi ya da fetva önerisi değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0025",
+      "parent": "IG-44-T003",
+      "title": "Yaşam sonu bakım ve tedavi kararları",
+      "refs": [
+        "iifa-life",
+        "iifa-med"
+      ],
+      "acceptance": "İlmî ve klinik uzman incelemesi; kişiye özel tedavi ya da fetva önerisi değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0026",
+      "parent": "IG-11-T002",
+      "title": "Mâzi, muzâri ve emir çekimleri",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Sarf için aşamalı öğrenme hedefi ve uygulama.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0027",
+      "parent": "IG-11-T002",
+      "title": "Mücerred ve mezîd fiil kalıpları",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Sarf için aşamalı öğrenme hedefi ve uygulama.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0028",
+      "parent": "IG-11-T002",
+      "title": "Lâzım ve müteaddî fiil",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Sarf için aşamalı öğrenme hedefi ve uygulama.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0029",
+      "parent": "IG-11-T002",
+      "title": "Mastar ve türemiş isimler",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Sarf için aşamalı öğrenme hedefi ve uygulama.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0030",
+      "parent": "IG-11-T003",
+      "title": "Mu‘reb ve mebnî",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Nahiv için aşamalı öğrenme hedefi ve örnekler.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0031",
+      "parent": "IG-11-T003",
+      "title": "İ‘rab uygulaması",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Nahiv için aşamalı öğrenme hedefi ve örnekler.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0032",
+      "parent": "IG-11-T003",
+      "title": "İsim cümlesi",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Nahiv için aşamalı öğrenme hedefi ve örnekler.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0033",
+      "parent": "IG-11-T003",
+      "title": "İsim tamlaması",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Nahiv için aşamalı öğrenme hedefi ve örnekler.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0034",
+      "parent": "IG-11-T003",
+      "title": "Edatlar",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Nahiv için aşamalı öğrenme hedefi ve örnekler.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0035",
+      "parent": "IG-11-T004",
+      "title": "Meânî",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Belâgatın ayrı öğrenim alanları; dil uzmanı incelemesi.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0036",
+      "parent": "IG-11-T004",
+      "title": "Beyân",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Belâgatın ayrı öğrenim alanları; dil uzmanı incelemesi.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0037",
+      "parent": "IG-11-T004",
+      "title": "Bedî‘",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Belâgatın ayrı öğrenim alanları; dil uzmanı incelemesi.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0038",
+      "parent": "IG-14-T005",
+      "title": "Ezan",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0039",
+      "parent": "IG-14-T005",
+      "title": "Kamet",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0040",
+      "parent": "IG-14-T012",
+      "title": "Tilâvet secdesi",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0041",
+      "parent": "IG-14-T012",
+      "title": "Şükür secdesi",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0042",
+      "parent": "IG-14-T006",
+      "title": "Küsûf ve husûf namazları",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0043",
+      "parent": "IG-17-T010",
+      "title": "Hacda Müzdelife ve Mina aşamaları",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0044",
+      "parent": "IG-17-T010",
+      "title": "Cemerât ve taşlama",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0045",
+      "parent": "IG-17-T001",
+      "title": "Tahallül",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0046",
+      "parent": "IG-17-T002",
+      "title": "İfâda ve vedâ tavafları",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0047",
+      "parent": "IG-12-T001",
+      "title": "Mükellefin fiilleri",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0048",
+      "parent": "IG-12-T001",
+      "title": "Mücmel ve mübeyyen",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0049",
+      "parent": "IG-12-T001",
+      "title": "Mutlak ve mukayyed",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    },
+    {
+      "id": "SUB-0050",
+      "parent": "IG-12-T001",
+      "title": "Emir ve nehiy",
+      "refs": [
+        "diyanet"
+      ],
+      "acceptance": "Uygulama kapsamı, görüş farkları ve ehil uzman denetimi; kişisel hüküm değildir.",
+      "status": "proposed_review_pending",
+      "content_file": null
+    }
+  ]
+}

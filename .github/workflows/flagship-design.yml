@@ -109,6 +109,12 @@ on:
       - 'scripts/test_release_restore.py'
       - 'site/language-gaps.*'
       - 'site/library.html'
+      - 'site/ansiklopedi-kaynaklari.html'
+      - 'site/alt-konu-inceleme.html'
+      - 'portfolio/islamglobal-reference-portals.json'
+      - 'portfolio/islamglobal-subtopic-gap-review.json'
+      - 'scripts/build_reference_portals.py'
+      - 'scripts/build_subtopic_review.py'
       - 'site/alimler.html'
       - 'site/originals.html'
       - 'site/ilim-irfan.html'
@@ -195,6 +201,8 @@ jobs:
       - run: node scripts/check_holding_cache_scope.mjs
       - run: python3 scripts/check_media_kit.py
       - run: python3 -m unittest discover -s scripts -p test_release_provenance.py
+      - run: python3 scripts/build_reference_portals.py --check
+      - run: python3 scripts/build_subtopic_review.py --check
       - run: python3 scripts/build_historical_archive.py
       - run: git diff --exit-code -- site/tarihi-eserler.html
       - run: python3 scripts/check_quran_download_center.py

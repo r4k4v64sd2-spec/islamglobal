@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "decision": "2026-12-30T13:11:52+08:00",
+  "destination": "PS",
+  "scope": "Palestinian civilian humanitarian needs in Gaza and the West Bank, including East Jerusalem",
+  "status": "planning_only",
+  "accept_donations": false,
+  "execute_payments": false,
+  "allow_personal_accounts": false,
+  "allow_political_or_armed_group_funding": false,
+  "needs_without_discrimination": true,
+  "prior_mindanao_outreach": "historical_only_no_new_local_funding",
+  "prior_ledger": "synthetic_PHP_demo_not_live",
+  "priorities": [
+    "food",
+    "water_sanitation",
+    "health",
+    "shelter",
+    "clothing",
+    "child_protection",
+    "education"
+  ],
+  "required_gates": [
+    "operator_solicitation_permit",
+    "cross_border_legal_review",
+    "recipient_identity_and_humanitarian_eligibility",
+    "sanctions_and_compliance_review",
+    "licensed_payment_provider",
+    "restricted_fund_accounting",
+    "independent_dual_human_approval",
+    "bank_reconciliation",
+    "privacy_review",
+    "owner_release_approval",
+    "documented_urgent_needs_and_delivery_plan"
+  ],
+  "institutional_research": [
+    {
+      "name": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/OPT_HNRP_2027.pdf"
+    },
+    {
+      "name": "UNICEF",
+      "url": "https://www.unicef.org/appeals/state-of-palestine"
+    },
+    {
+      "name": "OCHA oPt Humanitarian Fund",
+      "url": "https://www.ochaopt.org/page/opt-humanitarian-fund/monthly-update"
+    }
+  ],
+  "partnerships_confirmed": 0,
+  "actual_donations": 0,
+  "actual_payments": 0,
+  "recipient_model": "verified_humanitarian_charities_with_documented_urgent_needs"
+}
