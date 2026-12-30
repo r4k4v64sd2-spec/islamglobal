@@ -40,3 +40,11 @@ A → B → C → D → E → F; bağımsız araştırma ve teknik testler paral
 
 ## Proje kimliği ve fikrî mülkiyet
 Mevcut proje, canonical halka açık hazırlık URL’si ve resmî kaynak deposuyla tanımlanır; benzer isimli bağımsız uygulamalara bağlılık, marka/patent tescili veya münhasır dinî bilgi sahipliği iddiası yoktur. İsim çakışması kontrolü açık; izin verilmedikçe ücretli tescil veya dış iletişim yapılmaz. İnsan katkısı, özgün yazılım hakları, üçüncü taraf lisansları ayrı belgelenir. Kullanıcı resmî danışma e-postasını istemediğinden gönderilmez.
+
+## Son kullanıcı yolu ve unutulmaması gereken ayrıntılar (12:59 Manila)
+- F3: Tam aday ve hazırlık ekranının tüm statik HTML bağlantıları, sayfa içi kimlikleri ve dosya indirme hedefleri CI'da denetlenir. 2 yanlış destek bağlantısı düzeltildi. Gerçek harici kaynak/erişim ve JS tarafından üretilen bağlantılar ayrı; yayıncı bağlantısı HTTP 200 olsa da eser/izin onayı değildir.
+- F1/D5: Eski sabit Ramazan açılış ifadesi kaldırıldı; yalnızca gerçek kabul ve sahip onayı sonrası yayın. Bireysel, kurumsal ve gönüllü yazılım/çeviri katkıları aynı ilkelerle kabul incelemesine girebilir. Bağış, kişisel mesaj veya hesap bilgisi toplama henüz açık değildir.
+- F3 (hata bildirimi/olay yönetimi): dil/eser/ayet numarası/revizyonla hata bildirme, ilmî ve güvenlik bildiriminin ayrı özel kanalları, yanlış metnin derhal geri çekilmesi, düzeltilen sürümün aynı dil ve cihazlarda doğrulanması, erişilebilir düzeltme geçmişi. Kanallar ve gerçek operasyon prova edilmeden tamam sayılmaz.
+- F3 (felaket ve bağımlılık): geri dönüş noktası, bağımsız ikinci yedek, kontrollü süre içinde restore, DNS/TLS sona erme uyarısı, imzalı kaynak/paket envanteri ve bağımlılık lisansları. F3 güvenli yayın kanıtına bağlanır, 257 ana iş yeniden açılmaz.
+- B3/E3/E4/E5: klavye ve ekran okuyucuda odak, dil yönü, yüzde 200/400 yakınlaştırma, düşük bağlantı/kapalı JS/izin reddi, baskı, depolama dolu, eski cihaz, büyük metin, TV uzaktan kumanda, yerel saat değişimi ve renk körlüğü senaryoları. Gerçek cihaz bulgusu ayrı kaydedilir.
+-  dcf74b98 exact CI: 7/8 workflow başarılı; Windows işi başarılı, macOS işi iptal edildi (kod hatası kanıtı yok), bu revizyonun macOS kabulü açık. Önceki başarılı macOS kanıtı korunur ancak yeni head'e taşınmaz.

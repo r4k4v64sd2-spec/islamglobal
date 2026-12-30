@@ -66,6 +66,7 @@ on:
       - 'site/dinle.html'
       - 'scripts/check_content.py'
       - 'scripts/check_flagship_design.py'
+      - 'scripts/check_all_navigation.py'
       - 'scripts/check_requirement_crosswalk.py'
       - 'scripts/check_topic_locale_index.py'
       - 'portfolio/islamglobal-topic-locale-index.json'
@@ -166,6 +167,7 @@ jobs:
       - run: python3 scripts/release_security.py --root site --headers site/_headers
       - run: python3 scripts/check_content.py
       - run: python3 scripts/check_flagship_design.py
+      - run: python3 scripts/check_all_navigation.py
       - run: python3 scripts/check_requirement_crosswalk.py
       - run: python3 scripts/check_topic_locale_index.py
       - run: python3 scripts/check_equal_language_coverage.py

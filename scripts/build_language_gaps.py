@@ -74,6 +74,9 @@ def main():
     for root in (ROOT/'site',ROOT/'deploy/holding-20261230'):
         for name,value in files.items():
             p=root/name
+            # The full candidate has a dedicated support page; the public holding has an in-page section.
+            if root == ROOT/'site' and name == 'language-gaps.html':
+                value=value.replace(b'href="/#destek"',b'href="/destek.html#main"')
             if args.check:assert p.read_bytes()==value,str(p)
             else:p.write_bytes(value)
     print('181 ISO targets; deterministic CSV/JSON/HTML/CSS; 5 invalid-input regressions; no content or source URLs.')

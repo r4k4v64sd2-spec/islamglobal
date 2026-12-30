@@ -356,6 +356,11 @@ for card in re.findall(r'<article .*?</article>',practice,re.S):
 print("14 individual Taharet ve namaz topics, practice steps, source links and self-checks passed.")
 
 assert 'Ramazan’ın ilk günü açılış' not in home
+# The owner's later decision supersedes the old fixed launch date.
+assert 'Kesin yayın tarihi henüz ilan edilmedi.' in contact
+assert 'Ramazan’ın ilk gününe kadar' not in contact
+assert 'Bireyler, gönüllü yazılımcılar' in contact
+assert 'yalnızca ülkelerin yetkili İslam' not in contact
 assert '/akademi#a5' in h.links and '/iman-islam.html#sehadet' in h.links
 print('55 distinct draft lessons and their source links are present. Independent review is still pending.')
 
