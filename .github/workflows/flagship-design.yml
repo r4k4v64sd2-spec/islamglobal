@@ -170,6 +170,7 @@ jobs:
       - run: node scripts/check_world_institution_audit.mjs
       - run: python3 scripts/generate_pwa_review_icons.py
       - run: node scripts/check_pwa_review.mjs
+      - run: python3 scripts/check_device_coverage.py
       - run: node scripts/check_qibla.mjs
       - run: node scripts/check_prayer.mjs
       - run: node scripts/check_offline_library.mjs
@@ -209,6 +210,7 @@ jobs:
           node scripts/check_task_console_browser.mjs
           node scripts/check_progress_browser.mjs
           node scripts/check_pwa_review_browser.mjs
+          node scripts/check_device_review_browser.mjs
           node scripts/check_read_jump.mjs
       - name: Upload viewport screenshots and computed layout evidence
         if: always()
