@@ -24,7 +24,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   if(engine==='chromium-desktop')await check('axe WCAG A/AA '+path,async()=>{await page.evaluate(axe.source);const result=await page.evaluate(async()=>await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));const violations=result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target).slice(0,5)}));assert.equal(violations.length,0,JSON.stringify(violations));return {passes:result.passes.length,incomplete:result.incomplete.length}});
  }
 
- await check(engine+' progress dashboard stays offline until a refresh choice',async()=>{
+ await check(engine+' public ISLAMGLOBAL scope status stays offline',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try {
    const tab=await ctx.newPage(),requests=[],errors=[];
@@ -49,30 +49,17 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    });
    await go(tab,'/progress');
    await tab.waitForLoadState('load');
-   const periodic=tab.locator('#hourly'),button=tab.locator('#refresh');
-   const snapshot=await tab.locator('#overview').innerText();
-   assert(snapshot.length>0);
-   assert.equal(await periodic.isChecked(),false);
+   assert.match(await tab.locator('h1').innerText(),/ISLAMGLOBAL kapsamı ve açık işler/);
+   const body=await tab.locator('main').innerText();
+   assert(!/Vaulta|GLOBALWEP|Kripto|raw\.githubusercontent\.com/i.test(body));
+   assert.equal(await tab.locator('#hourly,#refresh,#snapshot,#overview').count(),0);
    assert.equal(await tab.evaluate(()=>Boolean(window.hourCallback)),false);
-   await tab.locator('#search').fill('private-lookup');
    assert.deepEqual(requests,[]);
-   await button.press('Enter');
-   await tab.waitForFunction(()=>document.getElementById('source').textContent.includes('Güncelleme başarısız'));
-   assert.equal(await tab.locator('#overview').innerText(),snapshot);
-   assert.equal(await tab.evaluate(()=>Boolean(window.hourCallback)),false);
-   await periodic.press('Space');
-   assert(await periodic.isChecked());
-   assert.equal(await tab.evaluate(()=>typeof window.hourCallback),'function');
-   await tab.evaluate(()=>window.hourCallback());
-   await periodic.press('Space');
-   assert.equal(await tab.evaluate(()=>Boolean(window.hourCallback)),false);
-   await periodic.press('Space');
-   await tab.evaluate(()=>window.dispatchEvent(new Event('pagehide')));
-   assert.equal(await periodic.isChecked(),false);
-   assert.equal(await tab.evaluate(()=>Boolean(window.hourCallback)),false);
-   assert.deepEqual(requests,Array(6).fill(['raw.githubusercontent.com','','']));
+   await tab.getByRole('link',{name:'Eksikler ve katkı yolları'}).press('Enter');
+   await tab.waitForURL('**/destek.html');
+   assert.deepEqual(requests,[]);
    assert.deepEqual(errors,[]);
-   return {width,initialAndSearchRequests:0,manual:3,simulatedHourlyTick:3,realGitHubRequests:0};
+   return {width,publicIslamGlobalScope:true,externalRequests:0,legacyPrivateTestsSeparate:true};
   } finally {await ctx.close()}
  });
  await check(engine+' English preview uses local assets and handles optional installation',async()=>{

@@ -36,7 +36,7 @@ console.log('Legacy curriculum information route and nine referrers verified; no
 
 // Static rule scoping, not a test of actual Cloudflare edge behavior.
 const pinnedCsp=h.match(/^  Content-Security-Policy: (.+)$/m)?.[1];
-assert.match(pinnedCsp,/^default-src 'none'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'sha256-[A-Za-z0-9+/]{43}='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https:\/\/raw\.githubusercontent\.com https:\/\/eth\.drpc\.org https:\/\/ethereum-rpc\.publicnode\.com; media-src 'self' https:\/\/d\.quranenc\.com; worker-src 'self'; manifest-src 'self'; frame-src 'none'$/);
+assert.match(pinnedCsp,/^default-src 'none'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https:\/\/eth\.drpc\.org https:\/\/ethereum-rpc\.publicnode\.com; media-src 'self' https:\/\/d\.quranenc\.com; worker-src 'self'; manifest-src 'self'; frame-src 'none'$/);
 function validateHeaderPolicy(source){
  const blocks=new Map();let route=null;
  for(const raw of source.split(/\r?\n/)){
@@ -63,6 +63,8 @@ function validateHeaderPolicy(source){
 }
 validateHeaderPolicy(h);
 const badPolicies = [
+ h.replace("script-src 'self';","script-src 'self' 'unsafe-inline';"),
+ h.replace("connect-src 'self'","connect-src 'self' https://raw.githubusercontent.com"),
  h.replace('  X-Frame-Options: SAMEORIGIN\n','')+'\n  X-Frame-Options: SAMEORIGIN\n',
  h+'\n/other\n  x-frame-options: DENY\n',
  h+'\n/other\n  ! content-security-policy\n',
@@ -75,7 +77,7 @@ const badPolicies = [
  h+'\n/other\n  Cross-Origin-Resource-Policy: cross-origin\n'
 ];
 for(const bad of badPolicies)assert.throws(()=>validateHeaderPolicy(bad));
-console.log('Static global header scope and discovery exception; 10 negative regressions passed. Edge enforcement NOT tested.');
+console.log('Static global header scope and discovery exception; 12 negative regressions passed. Edge enforcement NOT tested.');
 
 const manifest=r('discovery.json');
 const curriculum=JSON.parse(r('curriculum.json'));
