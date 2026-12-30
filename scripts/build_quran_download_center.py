@@ -34,6 +34,8 @@ def safe_supplement(e):
         return p.path.startswith('/wp-content/uploads/') and c.netloc==p.netloc and c.path=='/koran-pl-arab-2021/'
     if p.netloc=='koran.sk':
         return p.path.startswith('/wp-content/uploads/') and c.netloc==p.netloc and c.path=='/'
+    if p.netloc in ('cpsglobal.org','www.cpsglobal.org'):
+        return p.path.startswith('/sites/default/files/') and c.netloc in ('cpsglobal.org','www.cpsglobal.org') and (c.path=='/quran-list-view' or c.path in ('/content/czech','/content/danish','/content/hebrew'))
     return False
 def build(raw):
     out={k:[] for k in targets};unmatched=[]

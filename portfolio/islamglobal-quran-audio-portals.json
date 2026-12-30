@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-30",
+  "scope": "Provider portal and discovery leads only; no counted complete audio index",
+  "editions": [
+    {
+      "iso6393": "nor",
+      "provider": "Koranstiftelsen / ICC Oversettelseskomité",
+      "edition": "nor-koranstiftelsen",
+      "title": "Koranen på norsk — publisher audiobook portal",
+      "kind": "meal_audio",
+      "coverage": "publisher_portal",
+      "url": "https://leskoranen.no/hor-koranen/",
+      "declared_surahs": 114,
+      "edition_source": "https://leskoranen.no/om-oversettelsen/",
+      "note": "Publisher declares 114 chapters; human narration; third-party podcast track index and recording rights not independently verified.",
+      "audio_rights": "source_link_only; copyright reserved"
+    },
+    {
+      "iso6393": "wol",
+      "provider": "Al Quran Wolof",
+      "edition": "wol-app-explanations",
+      "title": "Wolof application audio explanations",
+      "kind": "tafsir_audio",
+      "coverage": "discovery_only",
+      "url": "https://alquran-wolof.org/",
+      "note": "Application lists Arabic/text translations and almost 200 audio explanations; not an independently verified full spoken meal index.",
+      "audio_rights": "source_link_only; rights unverified"
+    },
+    {
+      "iso6393": "tir",
+      "provider": "Qudus Quran",
+      "edition": "tir-project",
+      "title": "Tigrinya translation project announcement",
+      "kind": "meal_audio",
+      "coverage": "discovery_only",
+      "url": "https://qudusquran.com/updates",
+      "note": "Publisher project reports text/audio; accessible complete 114-track delivery not verified.",
+      "audio_rights": "source_link_only; rights reserved"
+    }
+  ]
+}

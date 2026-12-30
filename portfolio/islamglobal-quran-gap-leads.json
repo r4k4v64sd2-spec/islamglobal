@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-30",
+  "scope": "Partial, archival and discovery-only records excluded from full download count; never mirror unlicensed sources.",
+  "records": [
+    {
+      "iso6393": "tir",
+      "kind": "partial_tafsir_pdf",
+      "title": "Tigrinya — Explanation of the Last Tenth of the Quran",
+      "catalogue": "https://islamhouse.com/en/books/818554/",
+      "file": "https://d1.islamhouse.com/data/ti/ih_books/single/ti_Explanation_of_the_Last_Tenth_of_the_Quran.pdf",
+      "head_status": 200,
+      "file_bytes": 16157271,
+      "scope": "last three juz commentary and jurisprudence; not full Quran translation",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "wol",
+      "kind": "historical_manuscript_reference",
+      "title": "Serigne Mouhammadou Deme — Wolof Ajami translation and commentary",
+      "catalogue": "https://eap.bl.uk/archive-file/EAP334-6-5",
+      "archive_catalogue": "https://searcharchives.bl.uk/catalog/040-002500990",
+      "scope": "1933 translation/commentary, copied 1961 by Serigne Mor Mbaye Cisse; 681 manuscript pages, 684 viewer images; full Quran coverage unverified",
+      "rights": "research-only access; link and metadata only; no redistribution",
+      "review": "pending"
+    },
+    {
+      "iso6393": "ibo",
+      "kind": "bibliographic_discovery",
+      "title": "Nso Koran — Muhammad Murtala Chukwuemeka",
+      "catalogue": "https://www.radionigeriakaduna.gov.ng/2022/07/01/muslims-get-first-igbo-translated-version-of-holy-quran/",
+      "scope": "2022 translation reported; primary publisher PDF not found",
+      "rights": "unverified; no file",
+      "review": "pending"
+    }
+  ]
+}

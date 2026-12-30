@@ -166,5 +166,28 @@
       "no automatic media or external requests"
     ],
     "native_or_physical_claim": false
+  },
+  "holding_web_views": {
+    "compact": {
+      "path": "/app/compact.html",
+      "target_viewports": [
+        "160x160",
+        "192x192",
+        "240x240"
+      ],
+      "state": "web_candidate",
+      "physical": "not_tested"
+    },
+    "tv": {
+      "path": "/app/tv.html",
+      "target_viewports": [
+        "1280x720",
+        "1920x1080",
+        "3840x2160"
+      ],
+      "state": "web_candidate",
+      "physical": "not_tested"
+    },
+    "scope": "Public preparation only; no native install/store certification. D-pad, device-specific layout, same verified source counts, no autoplay."
   }
 }

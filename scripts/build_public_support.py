@@ -33,7 +33,7 @@ def app_outputs(s,css):
     if link not in html:html=html.replace('<a class="btn secondary" href="#kurulum">Uygulama ve indirme</a>','<a class="btn secondary" href="#kurulum">Uygulama ve indirme</a>'+link)
     app_css=css+'\nbutton.btn{font:inherit;border:0;cursor:pointer}button[hidden]{display:none!important}\n'
     payload=[html.encode(),app_css.encode()]
-    for name in ('install.js','manifest.webmanifest','icon-192.png','icon-512.png'):
+    for name in ('install.js','manifest.webmanifest','icon-192.png','icon-512.png','compact.html','tv.html','device-view.css','device-nav.js'):
         payload.append((app/name).read_bytes())
     version=hashlib.sha256(b'\0'.join(payload)).hexdigest()[:16]
     sw,count=re.subn(r"const CACHE='ig-holding-app-[^']+';",f"const CACHE='ig-holding-app-{version}';",(app/'sw.js').read_text(encoding='utf-8'))
@@ -41,9 +41,20 @@ def app_outputs(s,css):
     offline=s.replace('href="/ig-holding.svg"','href="./ig-holding.svg"').replace('href="/holding.css"','href="./holding.css"').replace('href="/" aria-label="ISLAMGLOBAL ana sayfa"','href="./index.html" aria-label="ISLAMGLOBAL ana sayfa"').replace('<a class="btn secondary" href="/app/">Uygulama ve indirme</a>','')
     with zipfile.ZipFile(app/'islamglobal-hazirlik.zip') as old_zip:
         readme=old_zip.read('README.txt')
+    portable_links='<a class="btn secondary" href="./compact.html">Saat / küçük ekran</a><a class="btn secondary" href="./tv.html">TV görünümü</a>'
+    offline=offline.replace('<a class="btn secondary" href="#gelistirici">GitHub ile katkı</a>','<a class="btn secondary" href="#gelistirici">GitHub ile katkı</a>'+portable_links)
+    portable=[]
+    for mode in ('compact','tv'):
+        device=(app/(mode+'.html')).read_text(encoding='utf-8')
+        device=device.replace('href="/app/icon-192.png"','href="./ig-holding.svg"').replace('type="image/png"','type="image/svg+xml"').replace('href="/app/device-view.css"','href="./device-view.css"').replace('<script src="/app/device-nav.js" defer></script>','')
+        device=device.replace('href="/app/#kurulum"','href="./index.html"').replace('href="/app/#destek"','href="./index.html#destek"').replace('href="/app/#gelistirici"','href="./index.html#gelistirici"').replace('href="/"','href="./index.html"')
+        device=device.replace('Kumanda yön tuşlarıyla gezinebilirsiniz.','Tarayıcının yerel gezinme kontrollerini kullanabilirsiniz.')
+        portable.append((mode+'.html',device.encode()))
+    if b'compact.html' not in readme:
+        readme+=('\nKüçük ekran için compact.html, TV için tv.html dosyalarını açabilirsiniz. Çevrimdışı pakette komut dosyası yoktur; yerel tarayıcı gezinmesi kullanılır. Native uygulama değildir.\n').encode()
     archive=io.BytesIO()
     with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
-        for name,raw in [('index.html',offline.encode()),('holding.css',css.encode()),('ig-holding.svg',(H.parent/'ig-holding.svg').read_bytes()),('README.txt',readme)]:
+        for name,raw in [('index.html',offline.encode()),('holding.css',css.encode()),('ig-holding.svg',(H.parent/'ig-holding.svg').read_bytes()),('README.txt',readme),('device-view.css',(app/'device-view.css').read_bytes()),*portable]:
             info=zipfile.ZipInfo(name,date_time=(2026,12,30,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o644<<16
             z.writestr(info,raw,compresslevel=9)
     return {app/'index.html':html.encode(),app/'holding.css':app_css.encode(),app/'sw.js':sw.encode(),app/'islamglobal-hazirlik.zip':archive.getvalue()}
@@ -61,6 +72,11 @@ def main():
         s,count=re.subn(r'<time datetime="[^"]+">[^<]+</time>',f'<time datetime="{stamp.isoformat()}">{human}</time>',s)
         if count!=1:raise ValueError('Timestamp not unique')
     page=render(s);css=(H.parent/'holding.css').read_text(encoding='utf-8')
+    from build_holding_devices import render as render_device
+    for mode in ('compact','tv'):
+        target=H.parent/'app'/(mode+'.html'); device=render_device(mode)
+        if args.check:assert target.read_text(encoding='utf-8')==device,'Stale device snapshot'
+        else:target.write_text(device,encoding='utf-8')
     app_files=app_outputs(s,css)
     if args.check:
         assert all(path.read_bytes()==data for path,data in app_files.items()),'Holding app or ZIP snapshot is stale'

@@ -10,7 +10,7 @@ if sys.argv[1]=='--update-existing':
  old=read(ROOT/'portfolio/islamglobal-quran-audio-directory.json')
  assert {r['iso6393'] for r in old['rows']}=={r['iso6393'] for r in targets}
  rows={r['iso6393']:r for r in old['rows']}
- for r in rows.values():r['sources']=[e for e in r['sources'] if e['provider']!='EDC Quran Translations']
+ for r in rows.values():r['sources']=[e for e in r['sources'] if e['provider'] not in ('EDC Quran Translations','Koranstiftelsen / ICC Oversettelseskomité','Al Quran Wolof','Qudus Quran')]
  manifests=old['audio_manifest_sources']
 else:
  qenc={'eng':('english_rwwad','Rwwad Center'),'fra':('french_rashid','Rashid Ma’ash'),'por':('portuguese_nasr','Hemli Nasr'),'fas':('persian_ih','Rwwad Center'),'nld':('dutch_center','Rwwad Center'),'sin':('sinhalese_mahir','Rwwad Center'),'vie':('vietnamese_rwwad','Rwwad Center'),'som':('somali_yacob','Abdullah Hasan Yaqoub'),'fil':('tagalog_rwwad','Rwwad Center — Filipino (Tagalog)'),'aze':('azeri_musayev','Ali Khan Musayev'),'tam':('tamil_omar_brief','Omar Brief'),'zho':('chinese_suliman','Muhammad Suleiman'),'asm':('assamese_rafeeq','Rafiqul Islam Habibur-Rahman')}
@@ -49,6 +49,13 @@ for e in supplements:
  assert e['kind']==('tafsir_audio' if k=='swa' else 'meal_audio')
  assert e['coverage']=='publisher_listed_complete' and e['audio_rights'].startswith('source_link_only;')
  rows[k]['sources'].append({x:v for x,v in e.items() if x!='iso6393'})
+portals=read(ROOT/'portfolio/islamglobal-quran-audio-portals.json')['editions']
+assert len({e['iso6393'] for e in portals})==len(portals)
+for e in portals:
+ k=e['iso6393'];u=urlsplit(e['url'])
+ assert k in rows and u.scheme=='https' and u.netloc in ('leskoranen.no','alquran-wolof.org','qudusquran.com') and not u.query and not u.fragment
+ assert e['coverage'] in ('publisher_portal','discovery_only') and e['audio_rights'].startswith('source_link_only;')
+ rows[k]['sources'].append({x:v for x,v in e.items() if x!='iso6393'})
 def full(r):return any(s['kind']=='meal_audio' and s['coverage']=='publisher_listed_complete' for s in r['sources'])
 full_n=sum(full(r) for r in rows.values());has_n=sum(bool(r['sources']) for r in rows.values())
 data={'date':'2026-12-30','target_languages':181,'publisher_listed_full_meal_languages':full_n,'target_with_any_source_or_lead':has_n,'no_source_or_lead':181-has_n,'arabic_portal_languages':1,'independently_approved_audio_languages':0,'quranenc_complete_listed_editions':13,'audio_manifest_sources':manifests,'mp3quran_catalog_source':'https://api.mp3quran.net/v4/spoken-translations?all=true&locale=en','rows':list(rows.values()),'scope':'Provider metadata, selected connection samples and EDC index entry verification only; no human listening, local audio distribution, or independent approval.'}
@@ -62,7 +69,8 @@ for r in sorted(rows.values(),key=lambda x:(not full(x),not x['sources'],x['name
   extra=f' · {s["listed_ayahs"]} ayet dosyası listeli' if 'listed_ayahs' in s else f' · {s["listed_surahs"]} sûre listeli' if 'listed_surahs' in s else ''
   link=f'<a class="file" href="{esc(s["url"])}" rel="noopener noreferrer">Yayıncı {"veri kaydı" if s["provider"]=="MP3Quran" else "sayfası"}</a>'
   if s.get('sample_url'):link+=f' <a class="file" href="{esc(s["sample_url"])}" rel="noopener noreferrer">Örnek sesi aç</a>'
-  body.append(f'<div class="edition"><p><strong>{esc(s["provider"])} · {esc(s["title"])}</strong></p><p class="small">{esc(label)} · {esc(cv)}{esc(extra)}. Bağımsız dinleme ve yeniden dağıtım onayı ayrı.</p><div class="files">{link}</div></div>')
+  note=esc(s.get('note',''))
+  body.append(f'<div class="edition"><p><strong>{esc(s["provider"])} · {esc(s["title"])}</strong></p><p class="small">{esc(label)} · {esc(cv)}{esc(extra)}. {note} Bağımsız dinleme ve yeniden dağıtım onayı ayrı.</p><div class="files">{link}</div></div>')
  if not body:body=['<p>Bu hedef dil için kaynak henüz doğrulanmadı. Başka dildeki ses bu dilin yerine sayılmaz.</p>']
  search=r['name']+' '+r['iso6393']+' '+' '.join(r['tags'])+(' Türkçe Turkish' if r['iso6393']=='tur' else '')
  cards.append(f'<details class="language" data-ready="{str(bool(r["sources"])).lower()}" data-iso="{esc(r["iso6393"])}" data-search="{esc(search)}"><summary><span><strong lang="en">{esc(r["name"])}</strong><small>{esc(r["iso6393"])} · {esc(", ".join(r["tags"]))}</small></span><span class="badge">{"Tam liste var" if full(r) else "Kaynak / aday" if r["sources"] else "Kaynak bekleniyor"}</span></summary><div class="body">{"".join(body)}</div></details>')
