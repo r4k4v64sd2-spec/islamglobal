@@ -223,6 +223,62 @@
       "file_head_bytes": 235210495,
       "rights": "link_only; redistribution unverified",
       "full_text_review": "pending"
+    },
+    {
+      "iso6393": "tsn",
+      "title": "Qur’an e e Boitshepo — Maulana Moerane Mohammad Feisal Moerane",
+      "publisher": "IDM Publications",
+      "catalog": "https://www.idmsa.org/publications/Setswana",
+      "pdf": "https://idmsa.org/downloads/setswana11.pdf",
+      "catalog_attachment_date": "2023-11",
+      "edition_note": "November 2023 first print; proofreader Sheikh Abdulqadir Mandla Nkosi; publisher ISBN conflicts with Xhosa; edition review pending",
+      "file_head_status": 200,
+      "file_head_content_type": "application/pdf",
+      "file_head_bytes": 2552532,
+      "rights": "link_only; redistribution unverified",
+      "full_text_review": "pending"
+    },
+    {
+      "iso6393": "ell",
+      "title": "Greek — Το Ιερό Κοράνιο και μετάφραση των Εννοιών Του",
+      "publisher": "King Fahd Complex via IslamHouse",
+      "catalog": "https://islamhouse.com/en/books/609/",
+      "pdf": "https://d1.islamhouse.com/data/el/ih_books/single/el_To_iepo_Kopanio.pdf",
+      "catalog_attachment_date": "2019-05-02",
+      "edition_note": "2019-05-02 publisher attachment; edition review pending",
+      "file_head_status": 200,
+      "file_head_content_type": "application/pdf",
+      "file_head_bytes": 31313017,
+      "rights": "link_only; redistribution unverified",
+      "full_text_review": "pending"
+    },
+    {
+      "iso6393": "pol",
+      "title": "Koran — Polish-Arabic, Musa Czachorowski",
+      "publisher": "Muzułmański Związek Religijny w RP",
+      "catalog": "https://bibliotekamuzulmanska.pl/koran-pl-arab-2021/",
+      "pdf": "https://bibliotekamuzulmanska.pl/wp-content/uploads/2022/01/koran-pl-arab-2021-a.pdf",
+      "catalog_attachment_date": "2021",
+      "edition_note": "2021, ISBN 978-83-65802-36-1; large file; redistribution unverified",
+      "file_head_status": 200,
+      "file_head_content_type": "application/pdf",
+      "file_head_bytes": 302425234,
+      "rights": "link_only; redistribution unverified",
+      "full_text_review": "pending"
+    },
+    {
+      "iso6393": "slk",
+      "title": "KORÁN: Preklad do slovenského jazyka",
+      "publisher": "Abdulwahab Al-Sbenaty / LEVANT consulting",
+      "catalog": "https://koran.sk/",
+      "pdf": "https://koran.sk/wp-content/uploads/2018/09/Koran-preklad-do-slovenskeho-jazyka-2015-1.pdf",
+      "catalog_attachment_date": "2015",
+      "edition_note": "Third edition 2015, 505 pages, ISBN 978-80-969967-7-3; personal reader sharing allowed, website republication needs permission",
+      "file_head_status": 200,
+      "file_head_content_type": "application/pdf",
+      "file_head_bytes": 3997766,
+      "rights": "link_only; redistribution unverified",
+      "full_text_review": "pending"
     }
   ]
 }

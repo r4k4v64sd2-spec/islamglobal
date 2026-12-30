@@ -13,6 +13,10 @@ assert len(d['audio_manifest_sources'])==2 and all(x['expected_coordinates_exact
 sources=[s for r in d['rows'] for s in r['sources']]
 assert sum(s['provider']=='QuranEnc' for s in sources)==13
 assert sum(s['provider']=='MP3Quran' for s in sources)==22
+sup=[s for s in sources if s['provider']=='EDC Quran Translations']
+assert len(sup)==8 and all(s['index_evidence']['surahs']==list(range(1,115)) and s['audio_rights'].startswith('source_link_only;') for s in sup)
+assert next(s for s in sup if s['edition']=='edc-swa')['kind']=='tafsir_audio'
+
 assert all(s['kind']!='meal_audio' for s in sources if s['edition']=='ky-mukhtasar')
 assert all(s['coverage']!='publisher_listed_complete' for s in sources if s['edition'] in ('el-abdullah-basfar','hu-ali-hudhaifi','pt-ali-hudhaifi'))
 class P(HTMLParser):

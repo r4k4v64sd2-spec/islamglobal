@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import {chromium,webkit} from 'playwright';
+for(const engine of [chromium,webkit]){
+ const browser=await engine.launch();
+ try{
+  for(const width of [390,1280]){
+   const c=await browser.newContext({viewport:{width,height:844},serviceWorkers:'block'});
+   const external=[],errors=[];
+   await c.route(/^https?:\/\//,r=>{if(new URL(r.request().url()).hostname!=='127.0.0.1'){external.push(r.request().url());return r.abort();}return r.continue();});
+   const page=await c.newPage();page.on('pageerror',e=>errors.push(e.message));
+   await page.goto('http://127.0.0.1:8000/destek.html');
+   assert.equal(await page.locator('#destek .work-grid article').count(),8);
+   assert.ok(await page.getByRole('heading',{name:'Büyük desteğe ihtiyacımız var. ✍'}).isVisible());
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await page.goto('http://127.0.0.1:8000/tarihi-eserler.html');
+   assert.equal(await page.locator('.language').count(),74);
+   await page.locator('#qdc-search').fill('2018371612');
+   // Search by visible work title rather than archive IDs.
+   await page.locator('#qdc-search').fill('Beyzâvî');
+   assert.equal(await page.locator('.language:visible').count(),1);
+   await page.locator('.language:visible summary').click();
+   assert.equal(await page.locator('.language:visible a[href*="loc.gov/item/2018371612"]').count(),1);
+   assert.equal(await page.locator('#qdc-count').textContent(),'1 / 74 kayıt');
+   await page.locator('#qdc-reset').click();
+   assert.equal(await page.locator('.language:visible').count(),74);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   assert.deepEqual(errors,[]);assert.deepEqual(external,[]);await c.close();
+  }
+  console.log(engine.name(),'public support and historic archive, desktop/mobile, search and no external automatic requests passed');
+ }finally{await browser.close()}
+}

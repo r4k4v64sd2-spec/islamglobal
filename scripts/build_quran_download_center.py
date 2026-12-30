@@ -30,6 +30,10 @@ def safe_supplement(e):
         return p.path.startswith('/downloads/') and c.netloc in ('idmsa.org','www.idmsa.org') and c.path.startswith('/publications/')
     if p.netloc=='www.grandmufti.bg':
         return p.path.startswith('/images/news/') and c.geturl()==p.geturl()
+    if p.netloc=='bibliotekamuzulmanska.pl':
+        return p.path.startswith('/wp-content/uploads/') and c.netloc==p.netloc and c.path=='/koran-pl-arab-2021/'
+    if p.netloc=='koran.sk':
+        return p.path.startswith('/wp-content/uploads/') and c.netloc==p.netloc and c.path=='/'
     return False
 def build(raw):
     out={k:[] for k in targets};unmatched=[]

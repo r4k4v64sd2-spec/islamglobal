@@ -29,6 +29,7 @@ def inventory():
     for x in read('site/marifetullah.json'):add('reflection',x['day'],x)
     library=read('portfolio/islamglobal-offline-library-audit.json')
     for x in library['catalogue']:add('library_metadata',digest(x['source_url'])[:24],x)
+    for x in read('portfolio/islamglobal-historical-manuscripts.json')['records']:add('historical_manuscript_metadata',x['id'],x,'catalogue_only_independent_review_pending')
     for x in read('portfolio/islamglobal-2027-features.json')['features']:add('functional_acceptance',x['id'],x,'planned_acceptance_not_implementation')
     # Enumerate every HTML source route; group existing localized siblings without
     # treating the number of UI route variants as the number of languages.
