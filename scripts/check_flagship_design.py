@@ -70,6 +70,14 @@ print('Persistent mobile navigation and topic filtering structural checks passed
 # Homepage v4 keeps functional search, essential routes and the separate stylesheet.
 assert 'class="ig-home ig-v4"' in home
 assert 'href="/home-v4.css"' in home
+
+primary_nav=re.search(r'<nav class="wrap v4-navigation"[^>]*>(.*?)</nav>',home)
+assert primary_nav and re.findall(r'href="([^"]+)"',primary_nav.group(1))==['/','/kuran','/akademi','/library','/kaynaklar','/videolar','/muzik.html','/istatistik','/iletisim']
+primary_css=(site/'home-v4.css').read_text(encoding='utf-8')
+assert '.ig-v4 .v4-navigation{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))' in primary_css
+assert '.ig-v4 .v4-navigation{grid-template-columns:repeat(3,minmax(0,1fr))' in primary_css
+assert '<a href="/muzik.html">Music (TR)</a>' in (site/'en.html').read_text(encoding='utf-8')
+
 assert len(re.findall(r'class="v4-card"',home))==6
 assert 'id="theme"' in h.ids or 'theme' in h.ids
 assert 'tabindex="-1"' in home

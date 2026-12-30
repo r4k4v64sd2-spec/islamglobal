@@ -210,10 +210,20 @@
     "ios_ipados": {
       "source": "review/devices/ios-native-preparation/",
       "workflow": ".github/workflows/ios-native-preparation.yml",
-      "status": "source_static_checks_passed_simulator_build_pending",
+      "status": "simulator_compile_verified_smoke_pending",
       "physical": "not_tested",
       "store": "not_submitted",
-      "scope": "Free standard public runner simulator only; no store or physical certification"
+      "scope": "Free standard public runner simulator only; no store or physical certification",
+      "evidence": {
+        "revision": "d39e48941f42accd92909e555db4a18218dbba83f45cb759dd0bf3314e17e778",
+        "run": 52663532876,
+        "artifact": 18203838101,
+        "inner_sha256": "82b1adfba48548f0d9cee322ad2c5e6d38e0cfc26b79b16d2774dd5523c3e8cd",
+        "platform": "IOSSIMULATOR",
+        "minos": "16.0",
+        "sdk": "18.5",
+        "signer": "ad hoc simulator only"
+      }
     }
   }
 }

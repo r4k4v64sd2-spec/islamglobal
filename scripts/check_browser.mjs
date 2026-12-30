@@ -172,6 +172,29 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+ await check(engine+' home primary navigation exposes all destinations without swiping',async()=>{
+  const ctx=await browser.newContext(contextOptions);
+  try {
+   const tab=await ctx.newPage();
+   await go(tab,'/');
+   const links=tab.locator('.v4-navigation a');
+   const result=await links.evaluateAll(nodes=>({width:innerWidth,scroll:document.documentElement.scrollWidth,navScroll:nodes[0].parentElement.scrollWidth,navClient:nodes[0].parentElement.clientWidth,items:nodes.map(n=>{const r=n.getBoundingClientRect();return {path:n.getAttribute('href'),left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,height:r.height}})}));
+   assert.deepEqual(result.items.map(x=>x.path),['/','/kuran','/akademi','/library','/kaynaklar','/videolar','/muzik.html','/istatistik','/iletisim']);
+   assert(result.scroll<=result.width+1 && result.navScroll<=result.navClient+1,JSON.stringify(result));
+   assert(result.items.every(x=>x.left>=0&&x.right<=result.width+1&&x.top>=0&&x.bottom<=height&&x.height>=44&&(!mobile||x.width>=44)),JSON.stringify(result));
+   await links.first().focus();
+   for(let i=0;i<result.items.length;i++){
+    // Safari may skip links in normal Tab navigation depending on keyboard settings.
+    if(engine==='webkit-mobile') await links.nth(i).focus();
+    assert(await links.nth(i).evaluate(n=>document.activeElement===n),'navigation focus '+i);
+    if(i<result.items.length-1&&engine!=='webkit-mobile') await tab.keyboard.press('Tab');
+   }
+   await go(tab,'/en');
+   assert.equal(await tab.locator('.directory-nav a[href="/muzik.html"]').count(),1);
+   return {navigationLinks:result.items.length,viewport:width,navScroll:result.navScroll,navClient:result.navClient};
+  }finally{await ctx.close()}
+ });
+
  await check(engine+' world catalog search, guide filter and layout',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try{
