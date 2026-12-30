@@ -8,13 +8,13 @@ Kamusal hazırlık ekranı production 93dc9006-e0e9-4270-89e1-45dacc30677e; tam 
 | Açık kabul alanı | Mevcut bağ | Gerçek teslim koşulu | Durum |
 |---|---|---|---|
 | A1 Tam aday paketinin güvenli önizlemesi | YAY-04,06,07 | Aynı revizyonun dağıtımı, manifest/hash, yetkili erişim, HTTP ve ekran kanıtı | Açık |
-| A2 Geri dönüş | YAY-01,11,12 | Tam yedek envanteri, test edilen geri yükleme, önbellek geçişi ve okuma verisi korunması | Kısmi |
+| A2 Geri dönüş | YAY-01,11,12 | Tam yedek envanteri, test edilen geri yükleme, önbellek geçişi ve okuma verisi korunması; 4b408f69 aday paketi SHA-256 ve 239 dosya çevrimdışı geri yükleme provası geçti, canlı rollback yapılmadı | Kısmi |
 | A3 İnsan onayı | YAY-08,09 | Gerçek bağımsız uzman/inceleme, haklar ve yayım onayları aynı revizyona bağlı | Dış bağımlılık |
 | B1 181 ISO dil kimliği | DIL-01–10 | 181 ayrı dilde bütün içerik ve işlev; varyantlar ve fallback sayılmaz | Açık |
 | B2 Anlam eşdeğerliği | DIL, ILM | Ehil ilmî ve ana dil uzmanı onayı, kaynak revizyonu, yeniden kullanım hakkı | Dış bağımlılık |
 | B3 Erişilebilir çeviri | DIL, TAS, APP | RTL, metin yakınlaştırma, font, klavye, ekran okuyucu, gerçek etkileşim, hata ve offline durumları | Açık |
 | B4 Arama ve kaynak eşitliği | DIL, HAZ, VER | Başlık, gövde, kaynak açıklamaları, sözlük, arama, 365 günlük eğitim ve tüm araçlar aynı kapsam | Açık |
-| C1 Kur’an indir | KUR, DIL, HAZ | 181 dilin gerçek yayıncı edisyonu; 83 kaynak seçeneği / 98 eksik (25 yeni PDF HEAD 200; bağımsız onay yok). Dosya, edisyon, lisans, kaynak, bütünlük ve inceleme ayrı | Açık |
+| C1 Kur’an indir | KUR, DIL, HAZ | 181 dilin gerçek yayıncı edisyonu; 84 kaynak seçeneği / 97 eksik (26 yeni PDF HEAD 200; bağımsız onay yok). Dosya, edisyon, lisans, kaynak, bütünlük ve inceleme ayrı | Açık |
 | C2 Özgün Arapça mushaf | KUR, ILM | Tanzil özgün dosya/hash, 114 sûre/6236 ayet, bağımsız karşılaştırma ve uzman incelemesi | Kısmi |
 | C3 Sesli mealler | KUR, DIL | 31 dil yayıncı tarafından tam kapsamlı meal kaynağı olarak listelenmiş; diğer 150 bu ölçütte doğrulanmamış; toplam 40 kaynak/araştırma adayı. Özgün tilavet ayrı; insan dinleme ve izin ayrı | Açık |
 | C4 İndirme ve oynatma deneyimi | KUR, APP, TAS | Doğru dosya tipi, güvenli bağlantı, offline/erişilebilir seçenekler, cihaz üstünde dinleme | Açık |

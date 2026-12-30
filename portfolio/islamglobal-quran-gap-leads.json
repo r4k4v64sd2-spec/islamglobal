@@ -32,6 +32,54 @@
       "scope": "2022 translation reported; primary publisher PDF not found",
       "rights": "unverified; no file",
       "review": "pending"
+    },
+    {
+      "iso6393": "wol",
+      "kind": "complete_tafsir_split_pdf",
+      "title": "Serigne Cheikhouna Lo Ngabou — Wolofal tafsir",
+      "catalogue": "https://fsilngabou.com/tafsir-coran-wolof/",
+      "publisher": "Fondation Serigne Ibrahima Lô Ngabou",
+      "scope": "Publisher describes complete Al-Fatiha to An-Nas commentary; not a pure verse-by-verse translation; excluded from full meal count",
+      "files": [
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_premiere_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 89674018
+        },
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_deuxieme_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 90375660
+        },
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_troisieme_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 92381793
+        },
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_quatrieme_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 89117502
+        },
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_cinquieme_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 30538422
+        },
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_sixieme_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 93782181
+        }
+      ],
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
     }
   ]
 }
