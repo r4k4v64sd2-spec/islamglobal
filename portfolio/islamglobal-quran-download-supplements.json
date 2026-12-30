@@ -391,6 +391,35 @@
       "file_head_bytes": 18514904,
       "rights": "link_only; redistribution unverified",
       "full_text_review": "pending"
+    },
+    {
+      "iso6393": "kas",
+      "title": "Translation of the Meaning of the Holy Quran in Kashmiri",
+      "publisher": "King Fahd Complex via IslamHouse",
+      "catalog": "https://islamhouse.com/ar/books/489/",
+      "pdf": "https://d1.islamhouse.com/data/ks/ih_books/single/ks_translation_of_the_Meaning_of_the_Holy_Quran_in_Kashmiri.pdf",
+      "catalog_attachment_date": "2019-05-02",
+      "edition_note": "Publisher identifies King Fahd Complex edition; scanned PDF, independent full text review pending",
+      "file_head_status": 200,
+      "file_head_content_type": "application/pdf",
+      "file_head_bytes": 44099925,
+      "rights": "link_only; redistribution unverified",
+      "full_text_review": "pending"
+    },
+    {
+      "iso6393": "mon",
+      "title": "Kur’an-ı Kerim Moğolca Meali",
+      "publisher": "Diyanet İşleri Başkanlığı",
+      "catalog": "https://dijital.diyanet.gov.tr/Kitaplik/kuran-kitapligi/kuran-i-kerim-mogolca-meali?id=4167",
+      "pdf": "https://dijital.diyanet.gov.tr/File/Download?id=4167&path=4167_1.pdf",
+      "catalog_attachment_date": null,
+      "edition_note": "Official Diyanet catalogue; HEAD 405, GET 200 full PDF 574 pages and 4558890 bytes; full text review pending",
+      "file_head_status": 405,
+      "file_get_status": 200,
+      "file_get_content_type": "application/pdf",
+      "file_get_bytes": 4558890,
+      "rights": "link_only; redistribution unverified",
+      "full_text_review": "pending"
     }
   ]
 }

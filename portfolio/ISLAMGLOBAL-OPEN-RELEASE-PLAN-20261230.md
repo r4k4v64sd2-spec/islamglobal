@@ -14,18 +14,18 @@ Kamusal hazırlık ekranı production 93dc9006-e0e9-4270-89e1-45dacc30677e; tam 
 | B2 Anlam eşdeğerliği | DIL, ILM | Ehil ilmî ve ana dil uzmanı onayı, kaynak revizyonu, yeniden kullanım hakkı | Dış bağımlılık |
 | B3 Erişilebilir çeviri | DIL, TAS, APP | RTL, metin yakınlaştırma, font, klavye, ekran okuyucu, gerçek etkileşim, hata ve offline durumları | Açık |
 | B4 Arama ve kaynak eşitliği | DIL, HAZ, VER | Başlık, gövde, kaynak açıklamaları, sözlük, arama, 365 günlük eğitim ve tüm araçlar aynı kapsam | Açık |
-| C1 Kur’an indir | KUR, DIL, HAZ | 181 dilin gerçek yayıncı edisyonu; 84 kaynak seçeneği / 97 eksik (26 yeni PDF HEAD 200; bağımsız onay yok). Dosya, edisyon, lisans, kaynak, bütünlük ve inceleme ayrı | Açık |
+| C1 Kur’an indir | KUR, DIL, HAZ | 181 dilin gerçek yayıncı edisyonu; 86 kaynak seçeneği / 95 eksik (28 yeni PDF seçenekleri HEAD/GET 200; bağımsız onay yok). Dosya, edisyon, lisans, kaynak, bütünlük ve inceleme ayrı | Açık |
 | C2 Özgün Arapça mushaf | KUR, ILM | Tanzil özgün dosya/hash, 114 sûre/6236 ayet, bağımsız karşılaştırma ve uzman incelemesi | Kısmi |
 | C3 Sesli mealler | KUR, DIL | 31 dil yayıncı tarafından tam kapsamlı meal kaynağı olarak listelenmiş; diğer 150 bu ölçütte doğrulanmamış; toplam 40 kaynak/araştırma adayı. Özgün tilavet ayrı; insan dinleme ve izin ayrı | Açık |
 | C4 İndirme ve oynatma deneyimi | KUR, APP, TAS | Doğru dosya tipi, güvenli bağlantı, offline/erişilebilir seçenekler, cihaz üstünde dinleme | Açık |
 | D1 Ders tahkiki | ILM, MAR | 473 taslak, 1459 kaynak, 2191 ilişki; ayet/hadis/eser referans doğruluğu ve bağımsız ilmî onay | Açık / dış bağımlılık |
 | D2 Hadis kalitesi | ILM, KUR | Eser/baskı/numara/metin/sıhhat, şerh ve görüş farklılığı; bağımsız uzman kaydı | Açık / dış bağımlılık |
 | D3 Günlük öğrenme | MAR | 365 günün özgün kaynaklı eğitim içeriği, delilsiz özel fazilet iddiası yok | Açık |
-| D4 Kitap ve tarih arşivi | HAZ, ILM | 71 kayıt ve 3 yeni yazma adayı için gerçek edisyon, link, yazılı izin/PD gerekçesi ve tam metin izinli dağıtım; yeni kaynaklar aynı şema | Açık / dış bağımlılık |
+| D4 Kitap ve tarih arşivi | HAZ, ILM | 71 kayıt ve 7 yeni yazma adayı için gerçek edisyon, link, yazılı izin/PD gerekçesi ve tam metin izinli dağıtım; yeni kaynaklar aynı şema | Açık / dış bağımlılık |
 | D5 Küresel destek | ILM, VER, DEN | Cevap ve onay ayrımı, muhatap kapsamı, bölge kaynakları, 250 ülke/bölge uygulama karşılaştırmasındaki eksikler | Açık |
-| E1 Namaz vakitleri | APP, KUR, ILM | IANA TZ, DST, yüksek enlem, Hanefî ikindi, ülke yöntemi ve resmî örnek karşılaştırması | Açık |
+| E1 Namaz vakitleri | APP, KUR, ILM | IANA TZ, DST, yüksek enlem, Hanefî ikindi, ülke yöntemi ve resmî örnek karşılaştırması; Diyanet ve MUIS 24-örnek fark benchmarkı, resmî yöntem eşleşmesi yok | Açık |
 | E2 Kıble | APP, KUR | Gerçek kuzey, koordinat/sapma, hata ve izinler; gerçek fiziksel cihaz doğrulaması | Açık |
-| E3 Web/PWA | APP, TAS | iPhone/iPad/Android/desktop ve offline/yeniden bağlanma; gerçek ekran okuyucu ve klavye | Açık |
+| E3 Web/PWA | APP, TAS | iPhone/iPad/Android/desktop ve offline/yeniden bağlanma; Android native hazırlık kaynak adayı, derleme ve gerçek cihaz bekliyor; gerçek ekran okuyucu ve klavye | Açık |
 | E4 Akıllı saat | APP, TAS | watchOS, Wear OS, HarmonyOS; gerçek cihaz ve gerektiğinde native mağaza incelemesi | Açık / dış bağımlılık |
 | E5 Akıllı TV | APP, TAS | Android TV/Google TV, tvOS, Tizen/webOS; yön tuşu, 720p/1080p/4K, okunabilirlik, gerçek donanım | Açık / dış bağımlılık |
 | E6 Kişisel veri | APP, VER | Zorunlu olmayan giriş, OAuth/RLS, veri export/silme, izin, takip yok, cihazlar arası güvenlik | Açık |

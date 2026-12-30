@@ -1,0 +1,5 @@
+# ISLAMGLOBAL native Android preparation shell (review only)
+
+Source revision d7d8be9e14530a2e39763c430682949e51dfe8548d9acc06e96e06d376054760. Native Android Activity; no WebView, analytics, account, external services, network permissions or internet requests. TR/EN/AR holding-page text only. System locale fallback: English for other languages. 181 language figure is project goal only, not an app translation count. No religious material or unpublished resources.
+
+Requires Android SDK platform 35, build-tools 35.0.0 and JDK 17 (javac, jar, keytool), and zip. No Gradle or remote dependencies; build offline using installed SDK. Run `./build-debug.sh`; it produces a local debug-signed preparation APK in build/ only after local signature verification. The disposable debug key is not suitable for release. Store listing, release signing, actual install, Android TalkBack, rotation, device display, TV/wearable and OS-specific compatibility still require physical tests. This is not an installed app or Play Store submission. Do not distribute as production.

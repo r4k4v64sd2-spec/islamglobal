@@ -101,6 +101,12 @@ on:
       - 'scripts/check_qibla*.mjs'
       - 'review/prayer/**'
       - 'scripts/check_prayer.mjs'
+      - 'review/prayer/authority-benchmark.json'
+      - 'review/prayer/check-authority-benchmark.mjs'
+      - 'scripts/build_language_gaps.py'
+      - 'scripts/verify_release_restore.py'
+      - 'scripts/test_release_restore.py'
+      - 'site/language-gaps.*'
       - 'site/library.html'
       - 'site/alimler.html'
       - 'site/originals.html'
@@ -173,7 +179,10 @@ jobs:
       - run: python3 scripts/check_device_coverage.py
       - run: node scripts/check_qibla.mjs
       - run: node scripts/check_prayer.mjs
+      - run: node review/prayer/check-authority-benchmark.mjs
+      - run: python3 -m unittest discover -s scripts -p test_release_restore.py
       - run: node scripts/check_offline_library.mjs
+      - run: python3 scripts/build_language_gaps.py --check
       - run: python3 scripts/build_public_support.py --check
       - run: python3 scripts/build_historical_archive.py
       - run: git diff --exit-code -- site/tarihi-eserler.html

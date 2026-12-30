@@ -1,0 +1,1648 @@
+{
+  "schema_version": 1,
+  "catalog_dates": {
+    "download": "2026-12-30",
+    "audio": "2026-12-30"
+  },
+  "scope": "Publisher/source discovery evidence only. No completeness, verified translation, scholarly approval, permission or publication certification. Not recorded is not a worldwide absence. Arabic original recitation is not a translated meal.",
+  "counts": {
+    "target_iso_identities": 181,
+    "download_source_or_arabic_portal": 86,
+    "download_source_not_recorded": 95,
+    "publisher_listed_complete_meal_audio": 31,
+    "full_meal_audio_index_not_recorded": 150,
+    "audio_source_or_lead_recorded": 40,
+    "audio_source_or_lead_not_recorded": 141
+  },
+  "rows": [
+    {
+      "iso6393": "ace",
+      "language_name": "Achinese",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ady",
+      "language_name": "Adyghe",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "afr",
+      "language_name": "Afrikaans",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "aka",
+      "language_name": "Akan",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "amh",
+      "language_name": "Amharic",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ara",
+      "language_name": "Arabic",
+      "download_publisher_source_status": "arabic_original_portal_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "asm",
+      "language_name": "Assamese",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ast",
+      "language_name": "Asturian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "aze",
+      "language_name": "Azerbaijani",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "bak",
+      "language_name": "Bashkir",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "bal",
+      "language_name": "Baluchi (Latin)",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "bel",
+      "language_name": "Belarusian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ben",
+      "language_name": "Bangla",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "bgc",
+      "language_name": "Haryanvi",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "bho",
+      "language_name": "Bhojpuri",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "blo",
+      "language_name": "Anii",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "bos",
+      "language_name": "Bosnian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "bre",
+      "language_name": "Breton",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "brx",
+      "language_name": "Bodo",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "bua",
+      "language_name": "Buriat",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "bul",
+      "language_name": "Bulgarian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "cat",
+      "language_name": "Catalan",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ceb",
+      "language_name": "Cebuano",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ces",
+      "language_name": "Czech",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "chr",
+      "language_name": "Cherokee",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "chv",
+      "language_name": "Chuvash",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ckb",
+      "language_name": "Central Kurdish",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "csw",
+      "language_name": "Swampy Cree",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "cym",
+      "language_name": "Welsh",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "dan",
+      "language_name": "Danish",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "deu",
+      "language_name": "German",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "div",
+      "language_name": "Dhivehi",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "doi",
+      "language_name": "Dogri",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "dsb",
+      "language_name": "Lower Sorbian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ell",
+      "language_name": "Greek",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "eng",
+      "language_name": "English",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "est",
+      "language_name": "Estonian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "eus",
+      "language_name": "Basque",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ewe",
+      "language_name": "Ewe",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "fao",
+      "language_name": "Faroese",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "fas",
+      "language_name": "Persian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "fil",
+      "language_name": "Filipino",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "fin",
+      "language_name": "Finnish",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "fra",
+      "language_name": "French",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "fry",
+      "language_name": "Western Frisian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ful",
+      "language_name": "Fula (Adlam)",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "gaa",
+      "language_name": "Ga",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "gla",
+      "language_name": "Scottish Gaelic",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "gle",
+      "language_name": "Irish",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "glg",
+      "language_name": "Galician",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "guj",
+      "language_name": "Gujarati",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "hat",
+      "language_name": "Haitian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "hau",
+      "language_name": "Hausa",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "heb",
+      "language_name": "Hebrew",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "hil",
+      "language_name": "Hiligaynon",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "hin",
+      "language_name": "Hindi",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "hrv",
+      "language_name": "Croatian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "hsb",
+      "language_name": "Upper Sorbian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "hun",
+      "language_name": "Hungarian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "hye",
+      "language_name": "Armenian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ibo",
+      "language_name": "Igbo",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "iii",
+      "language_name": "Sichuan Yi",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ilo",
+      "language_name": "Iloko",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ind",
+      "language_name": "Indonesian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "isl",
+      "language_name": "Icelandic",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ita",
+      "language_name": "Italian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "jav",
+      "language_name": "Javanese",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "jpn",
+      "language_name": "Japanese",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kan",
+      "language_name": "Kannada",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kas",
+      "language_name": "Kashmiri",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kat",
+      "language_name": "Georgian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kaz",
+      "language_name": "Kazakh",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kbd",
+      "language_name": "Kabardian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kea",
+      "language_name": "Kabuverdianu",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kek",
+      "language_name": "Qʼeqchiʼ",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kgp",
+      "language_name": "Kaingang",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "khm",
+      "language_name": "Khmer",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kik",
+      "language_name": "Kikuyu",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kin",
+      "language_name": "Kinyarwanda",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kir",
+      "language_name": "Kyrgyz",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kok",
+      "language_name": "Konkani",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kor",
+      "language_name": "Korean",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ksh",
+      "language_name": "Colognian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kur",
+      "language_name": "Kurdish",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "kxv",
+      "language_name": "Kuvi",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "lao",
+      "language_name": "Lao",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "lav",
+      "language_name": "Latvian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "lij",
+      "language_name": "Ligurian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "lin",
+      "language_name": "Lingala",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "lit",
+      "language_name": "Lithuanian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "lld",
+      "language_name": "Ladin",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "lmo",
+      "language_name": "Lombard",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ltz",
+      "language_name": "Luxembourgish",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mad",
+      "language_name": "Madurese",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mai",
+      "language_name": "Maithili",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mal",
+      "language_name": "Malayalam",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mar",
+      "language_name": "Marathi",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mdh",
+      "language_name": "Maguindanaon",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "min",
+      "language_name": "Minangkabau",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mkd",
+      "language_name": "Macedonian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mlt",
+      "language_name": "Maltese",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mni",
+      "language_name": "Manipuri",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mon",
+      "language_name": "Mongolian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mri",
+      "language_name": "Māori",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mrw",
+      "language_name": "Maranao",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "msa",
+      "language_name": "Malay",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "mya",
+      "language_name": "Burmese",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "nds",
+      "language_name": "Low German",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "nep",
+      "language_name": "Nepali",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "nld",
+      "language_name": "Dutch",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "nno",
+      "language_name": "Norwegian Nynorsk",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "nor",
+      "language_name": "Norwegian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "nqo",
+      "language_name": "N’Ko",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "nso",
+      "language_name": "Northern Sotho",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "nya",
+      "language_name": "Nyanja",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "oci",
+      "language_name": "Occitan",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ori",
+      "language_name": "Odia",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "orm",
+      "language_name": "Oromo",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "pam",
+      "language_name": "Pampanga",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "pan",
+      "language_name": "Punjabi",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "pcm",
+      "language_name": "Nigerian Pidgin",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "pms",
+      "language_name": "Piedmontese",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "pol",
+      "language_name": "Polish",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "por",
+      "language_name": "Portuguese",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "prg",
+      "language_name": "Prussian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "pus",
+      "language_name": "Pashto",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "quc",
+      "language_name": "Kʼicheʼ",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "que",
+      "language_name": "Quechua",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "raj",
+      "language_name": "Rajasthani",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "roh",
+      "language_name": "Romansh",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ron",
+      "language_name": "Romanian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "rus",
+      "language_name": "Russian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "sah",
+      "language_name": "Yakut",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "sat",
+      "language_name": "Santali",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "scn",
+      "language_name": "Sicilian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "shn",
+      "language_name": "Shan",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "sin",
+      "language_name": "Sinhala",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "slk",
+      "language_name": "Slovak",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "slv",
+      "language_name": "Slovenian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "snd",
+      "language_name": "Sindhi",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "som",
+      "language_name": "Somali",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "sot",
+      "language_name": "Southern Sotho",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "spa",
+      "language_name": "Spanish",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "sqi",
+      "language_name": "Albanian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "srd",
+      "language_name": "Sardinian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "srp",
+      "language_name": "Serbian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "sun",
+      "language_name": "Sundanese",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "suz",
+      "language_name": "Sunwar (Sunuwar)",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "swa",
+      "language_name": "Swahili",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "swe",
+      "language_name": "Swedish",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "syr",
+      "language_name": "Syriac",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "szl",
+      "language_name": "Silesian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tam",
+      "language_name": "Tamil",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tat",
+      "language_name": "Tatar",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tel",
+      "language_name": "Telugu",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tgk",
+      "language_name": "Tajik",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tha",
+      "language_name": "Thai",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tir",
+      "language_name": "Tigrinya",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ton",
+      "language_name": "Tongan",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tsg",
+      "language_name": "Tausug",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tsn",
+      "language_name": "Tswana",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tuk",
+      "language_name": "Turkmen",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tur",
+      "language_name": "Turkish",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "tyv",
+      "language_name": "Tuvinian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "uig",
+      "language_name": "Uyghur",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "ukr",
+      "language_name": "Ukrainian",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "urd",
+      "language_name": "Urdu",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "uzb",
+      "language_name": "Uzbek",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "vec",
+      "language_name": "Venetian",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "vie",
+      "language_name": "Vietnamese",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "vmw",
+      "language_name": "Makhuwa",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "war",
+      "language_name": "Waray (Philippines)",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "wol",
+      "language_name": "Wolof",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "xho",
+      "language_name": "Xhosa",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "xnr",
+      "language_name": "Kangri",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "yor",
+      "language_name": "Yoruba",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "yrl",
+      "language_name": "Nheengatu",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "yue",
+      "language_name": "Cantonese",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "zha",
+      "language_name": "Zhuang",
+      "download_publisher_source_status": "not_recorded",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "zho",
+      "language_name": "Chinese",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "publisher_listed_complete_meal",
+      "audio_discovery_status": "source_or_lead_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    },
+    {
+      "iso6393": "zul",
+      "language_name": "Zulu",
+      "download_publisher_source_status": "publisher_source_option",
+      "full_audio_publisher_index_status": "not_recorded",
+      "audio_discovery_status": "not_recorded",
+      "full_translation_status": "not_established_by_this_ledger",
+      "independent_review_status": "not_established_by_this_ledger"
+    }
+  ]
+}

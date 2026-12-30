@@ -189,5 +189,15 @@
       "physical": "not_tested"
     },
     "scope": "Public preparation only; no native install/store certification. D-pad, device-specific layout, same verified source counts, no autoplay."
+  },
+  "native_preparation_candidate": {
+    "android": {
+      "source": "review/devices/android-native-preparation/",
+      "workflow": ".github/workflows/android-native-preparation.yml",
+      "status": "source_static_checks_passed_build_pending",
+      "physical": "not_tested",
+      "store": "not_submitted",
+      "scope": "Offline preparation content only, debug APK only if CI builds, no normal release"
+    }
   }
 }

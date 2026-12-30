@@ -16,7 +16,7 @@ for cat,inds in groups.items():
 for r in new['records']:
  assert r['local_file'] is None and r['scholarly_review']==r['file_integrity']=='pending'
  items.append({'id':r['id'],'title':r['title'],'category':r['category'],'catalogue':r['catalogue'],'identifier':r['identifier'],'rights_source':r['rights_source'],'kind':'Yeni tarihî yazma nüsha adayı','note':r['author']+' · '+r['edition']+' · '+r['format']+' · '+r['rights']+' · Dosya bütünlüğü ve ilmî inceleme bekliyor.'})
-assert len(items)==74 and len({x['id'] for x in items})==len({x['catalogue'] for x in items})==len(items)
+assert len(items)==len(base['catalogue'])+len(new['records']) and len({x['id'] for x in items})==len({x['catalogue'] for x in items})==len(items)
 assert all(safe(x['catalogue']) and all(safe(x[k]) for k in ('identifier','rights_source') if k in x) for x in items)
 cards=[]
 for r in sorted(items,key=lambda x:(x['category'],x['title'])):

@@ -1,7 +1,7 @@
 import json,re, pathlib, sys
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
-from build_quran_download_center import targets, safe, safe_supplement
+from build_quran_download_center import targets, safe, safe_supplement, verified_pdf
 root=pathlib.Path(__file__).resolve().parents[1]
 d=json.loads((root/'portfolio/islamglobal-quran-download-catalog.json').read_text())
 assert d['target_identities']==181 and len(d['targets'])==181
@@ -13,12 +13,16 @@ assert d['target_with_publisher_option']==d['matched_translation_identities']+d[
 sup=[e for t in d['targets'] for e in t['supplemental_editions']]
 assert len(sup)==d['supplemental_editions']
 assert len({e['iso6393'] for e in sup})==len(sup)
-assert all(safe_supplement(e) and e['file_head_content_type']=='application/pdf' and e['file_head_bytes']>0 and e['rights']=='link_only; redistribution unverified' for e in sup)
+assert all(safe_supplement(e) and verified_pdf(e) and e['rights']=='link_only; redistribution unverified' for e in sup)
 for bad in ('https://idmsa.org.evil.invalid/downloads/a.pdf','http://idmsa.org/downloads/a.pdf','https://idmsa.org/downloads/a.pdf?x=y'):
  assert not safe_supplement({**sup[0],'pdf':bad})
+mon=next(e for e in sup if e['iso6393']=='mon')
+for bad in (mon['pdf']+'&extra=x',mon['pdf'].replace('4167_1.pdf','other.pdf'),mon['pdf'].replace('https://','http://')):
+ assert not safe_supplement({**mon,'pdf':bad})
+assert not verified_pdf({**mon,'file_get_status':206})
 assert d['supplemental_target_identities']==sum(bool(t['supplemental_editions']) for t in d['targets'])
 assert all(not t['editions'] for t in d['targets'] if t['supplemental_editions'])
-assert all(e['file_head_status']==200 and e['full_text_review']=='pending' for e in sup)
+assert all(verified_pdf(e) and e['full_text_review']=='pending' for e in sup)
 head=json.loads((root/'portfolio/islamglobal-quran-download-head-evidence.json').read_text())['results']
 assert len(head)==len({e['key'] for e in head})==d['matched_editions']
 assert all(e['status']==200 and int(e['content_length'])>0 for e in head)

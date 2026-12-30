@@ -80,6 +80,19 @@
       ],
       "rights": "source_link_only; redistribution unverified",
       "review": "pending"
+    },
+    {
+      "iso6393": "ace",
+      "kind": "edition_discovery_pdf",
+      "title": "Al-Qur’an al-Karim dan terjemahan bebas bersajak dalam bahasa Aceh",
+      "catalogue": "https://islamic-invitation.com/Acehnese/books/2023-al-quran-al-karim-dan-terjemahan-bebas-bersajak-dalam-bahasa-aceh-translation-of-the-meaning-of-quran-ac-h-acehnese-language",
+      "file": "https://www.islamic-invitation.net/downloads/NOBLE-QURAN_acehnese.pdf",
+      "head_status": 200,
+      "file_bytes": 211612715,
+      "scope": "Scholarly bibliography describes complete 1988 translation, 1994 IAIN Ar-Raniry edition; redistributor file edition and authorization not verified; excluded from full-source count",
+      "bibliography": "https://jurnal.arraniry.ac.id/index.php/almuashirah/article/download/10453/10453-28246-1-PB.pdf",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
     }
   ]
 }
