@@ -15,8 +15,7 @@ release. Independent edition rights and academic review remain open.
 
 The official OpenTimestamps client 0.7.2 submitted only the commitment (hashed
 with protocol nonce) to four free public calendar servers: Alice, Bob, Finney,
-and Catallaxy. All four returned pending attestations; no independently
-verified Bitcoin block for this NEW archive yet. No payment, personal data,
+and Catallaxy. All four initially returned pending attestations. At 18:24 Manila on 30 December, the original proof was upgraded on a copy, producing Bitcoin attestations at heights 982265, 982266 and 982268. Two independent public block APIs returned matching heights, hashes and headers. The OTS Merkle paths, header hashes and proof of work were verified; at least 25 confirmations were observed. This is not full-node validation. See `bitcoin-anchor-verification.json` and `ISLAMGLOBAL-work-archive-commitment.anchored.json.ots`. The original pending receipt remains unchanged. No payment, personal data,
 wallet or blockchain write fee from the project. The previous holding proof
 is separate. No national blockchain registry or copyright ownership is
 claimed: the Bitcoin commitment is globally independently verifiable.
@@ -25,9 +24,6 @@ Use the original publisher copy (do not modify bytes). Copy the exact
 catalogue files at the stated revision to catalogues/ and put the publisher
 PDF under publisher-files/princeton-aco002839.pdf. Verify the manifest,
 then verify the individual PDF proof via scripts/release_provenance.py.
-Run official OpenTimestamps upgrade on a copy of the OTS file; once a Bitcoin
-attestation is returned validate it against independent canonical header data,
-preferably a fully verified node. Preserve the original receipt and never
-repeat the same stamp. Future books will be independently versioned and
+The anchored proof is now available. Verify it against independent canonical header data, preferably a fully verified node. Preserve the original receipt and never repeat the same stamp. Future books will be independently versioned and
 hashed, not silently substituted or described as content if only a record
 exists.
