@@ -1011,7 +1011,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    const tab=await ctx.newPage(),outside=[];
    tab.on('request',r=>{if(new URL(r.url()).origin!==new URL(base).origin)outside.push(r.url())});
    let total=0,choices=0;
-   for(const [file,n] of [['genclik',9],['psikoloji',9]]){
+   for(const [file,n,choiceCount] of [['genclik',9,10],['psikoloji',9,8]]){
     await go(tab,'/'+file+'-dersleri.html');
     assert.equal(await tab.locator('article:not(.scope-withheld)').count(),n);
     assert.deepEqual(await tab.locator('.ig-chapter-nav a').evaluateAll(ns=>ns.map(a=>a.hash.slice(1))),await tab.locator('article:not(.scope-withheld)').evaluateAll(ns=>ns.map(x=>x.id)));
@@ -1021,10 +1021,12 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert(await tab.locator('article:not(.scope-withheld)').evaluateAll(ns=>ns.every(x=>x.querySelectorAll('.ig-trace a[rel~=noreferrer]').length>=2)));
     assert.equal(await tab.locator('form,input,textarea,iframe').count(),0);
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),file);
-    choices+=await tab.locator('.ig-option p:visible').count();
+    const actualChoices=await tab.locator('.ig-option p:visible').count();
+    assert.equal(actualChoices,choiceCount,file);
+    choices+=actualChoices;
     total+=n;await ctx.setOffline(false);
    }
-   assert.equal(choices,20);await go(tab,'/kisa.html');assert.equal(await tab.locator('.mini-card:visible').count(),168);
+   assert.equal(total,18);assert.equal(choices,18);await go(tab,'/kisa.html');assert.equal(await tab.locator('.mini-card:visible').count(),168);
    await go(tab,'/kuran-delil.html');assert.equal(await tab.locator('[data-seq]:visible').count(),29);
    assert.deepEqual(outside,[]);
    return {width,total,choices,offsite:0,scriptless:true};

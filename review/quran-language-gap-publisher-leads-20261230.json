@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-30",
+  "base_revision": "eb70a26f7362fffc8029393a787a2c45ef6a1900ab5f6ddf2091c152676da6d4",
+  "scope": "Research leads for ten target languages lacking the project's recorded publisher download option. Three Tanzil-hosted translation files acquired solely for non-commercial technical verification, all 6236 ordered coordinates; no textual/linguistic validation, independent scholarly review or reuse permission, no publication or public count change. Raw texts excluded.",
+  "baseline_counts": {
+    "target_iso_identities": 181,
+    "download_source_or_arabic_portal": 87,
+    "download_source_not_recorded": 94,
+    "publisher_listed_complete_meal_audio": 32,
+    "full_meal_audio_index_not_recorded": 149,
+    "audio_source_or_lead_recorded": 44,
+    "audio_source_or_lead_not_recorded": 137
+  },
+  "rows": [
+    {
+      "iso6393": "ace",
+      "language_name": "Achinese",
+      "existing_download_status": "not_recorded",
+      "sources": [
+        "https://kemenag.go.id/ar/nasional/kabalitbangdiklat-kemenag-sedang-lakukan-penerjemahan-alquran-ke-bahasa-sunda-dan-palembang-z8iclt",
+        "https://kemenag.go.id/nasional/bmbpsdm-kemenag-hadirkan-terjemahan-al-qur-an-dalam-30-bahasa-daerah-sepanjang-ramadan-AWK73"
+      ],
+      "classification": "official_publication_announcement",
+      "note": "Kemenag 2018 reports launch in Acehnese with UIN Ar-Raniry; 2025 program is short translated recitation excerpts, not full spoken Quran.",
+      "next_verification": "Confirm publisher edition and direct complete file; request rights and independent review.",
+      "download_file_verified": false,
+      "independent_review": "pending",
+      "reuse_permission": "pending",
+      "public_count_change": 0
+    },
+    {
+      "iso6393": "mad",
+      "language_name": "Madurese",
+      "existing_download_status": "not_recorded",
+      "sources": [
+        "https://kemenag.go.id/ar/nasional/kabalitbangdiklat-kemenag-sedang-lakukan-penerjemahan-alquran-ke-bahasa-sunda-dan-palembang-z8iclt",
+        "https://kemenag.go.id/nasional/bmbpsdm-kemenag-hadirkan-terjemahan-al-qur-an-dalam-30-bahasa-daerah-sepanjang-ramadan-AWK73"
+      ],
+      "classification": "official_publication_announcement",
+      "note": "Kemenag 2018 reports launch in Madurese with IAIN Madura; Ramadan short clips are not full spoken Quran.",
+      "next_verification": "Confirm edition, direct complete file, rights and independent review.",
+      "download_file_verified": false,
+      "independent_review": "pending",
+      "reuse_permission": "pending",
+      "public_count_change": 0
+    },
+    {
+      "iso6393": "min",
+      "language_name": "Minangkabau",
+      "existing_download_status": "not_recorded",
+      "sources": [
+        "https://kemenag.go.id/ar/nasional/kabalitbangdiklat-kemenag-sedang-lakukan-penerjemahan-alquran-ke-bahasa-sunda-dan-palembang-z8iclt",
+        "https://eperpus.kemenag.go.id/index.php/buku-isbn/54156",
+        "https://kemenag.go.id/nasional/bmbpsdm-kemenag-hadirkan-terjemahan-al-qur-an-dalam-30-bahasa-daerah-sepanjang-ramadan-AWK73"
+      ],
+      "classification": "official_publication_and_library_reference",
+      "note": "Kemenag lists previously published Minang translation; ministry library records 2013 validation report (not the translation itself). Short audio-video clips are not full audio.",
+      "next_verification": "Find actual translator/edition, file, Arabic alignment and rights; not the validation report as meal.",
+      "download_file_verified": false,
+      "independent_review": "pending",
+      "reuse_permission": "pending",
+      "public_count_change": 0
+    },
+    {
+      "iso6393": "jav",
+      "language_name": "Javanese",
+      "existing_download_status": "not_recorded",
+      "sources": [
+        "https://kemenag.go.id/ar/nasional/kabalitbangdiklat-kemenag-sedang-lakukan-penerjemahan-alquran-ke-bahasa-sunda-dan-palembang-z8iclt",
+        "https://kemenag.go.id/nasional/fitur-terjemah-bahasa-daerah-hadir-di-laman-utama-qur-an-kemenag-pQtaO",
+        "https://kemenag.go.id/nasional/bmbpsdm-kemenag-hadirkan-terjemahan-al-qur-an-dalam-30-bahasa-daerah-sepanjang-ramadan-AWK73"
+      ],
+      "classification": "official_regional_online_edition",
+      "note": "Ministry reports Javanese Banyumasan regional translation on Qur'an Kemenag. Dialect coverage is not whole Javanese parity. Audio clips are excerpts.",
+      "next_verification": "Verify Banyumasan edition identity, actual 114-surah direct download, rights; keep other variants separate.",
+      "download_file_verified": false,
+      "independent_review": "pending",
+      "reuse_permission": "pending",
+      "public_count_change": 0
+    },
+    {
+      "iso6393": "sun",
+      "language_name": "Sundanese",
+      "existing_download_status": "not_recorded",
+      "sources": [
+        "https://kemenag.go.id/nasional/fitur-terjemah-bahasa-daerah-hadir-di-laman-utama-qur-an-kemenag-pQtaO",
+        "https://kemenag.go.id/en/nasional/kemenag-terbitkan-terjemahan-al-quran-berbahasa-palembang-dan-sunda-teaema",
+        "https://tashih.kemenag.go.id/info-penerbit/detail/4e544977",
+        "https://kemenag.go.id/nasional/bmbpsdm-kemenag-hadirkan-terjemahan-al-qur-an-dalam-30-bahasa-daerah-sepanjang-ramadan-AWK73"
+      ],
+      "classification": "official_regional_online_edition",
+      "note": "Ministry launched Sundanese translation and lists it in official Quran platform; 2026 tashih catalogue is a distinct print record, not proof of permission. Clips remain excerpts.",
+      "next_verification": "Match exact digital and printed editions, test direct file and rights.",
+      "download_file_verified": false,
+      "independent_review": "pending",
+      "reuse_permission": "pending",
+      "public_count_change": 0
+    },
+    {
+      "iso6393": "fin",
+      "language_name": "Finnish",
+      "existing_download_status": "not_recorded",
+      "sources": [
+        "https://kansalliskirjasto.finna.fi/Record/fikka.4187998",
+        "https://quran.com/kaf/translations",
+        "https://www.alislam.org/library/books/quran-finnish/info"
+      ],
+      "classification": "bibliography_and_distinct_publisher_pdf_lead",
+      "note": "National library identifies 2013 Arabic-to-Finnish Jaakko Hämeen-Anttila edition (Basam Books, 589p, ISBN 978-952-260-196-4). Quran.com has generic Finnish listing; the 2023 Ahmadiyya-published Finnish PDF uses a distinct English intermediary. Never merge or imply theological approval.",
+      "next_verification": "Identify original exact edition, rights holder and direct download; keep distinct editions and doctrinal provenance separately reviewed.",
+      "download_file_verified": false,
+      "independent_review": "pending",
+      "reuse_permission": "pending",
+      "public_count_change": 0
+    },
+    {
+      "iso6393": "est",
+      "language_name": "Estonian",
+      "existing_download_status": "not_recorded",
+      "sources": [
+        "https://eestimoslemid.ee/en/quran/"
+      ],
+      "classification": "partial_official_project",
+      "note": "Eesti Moslemite Ühendus states approximately 21.75/30 juz translated; first draft not publication-ready.",
+      "next_verification": "Monitor publisher progress and independent review; do not count full translation or downloadable edition.",
+      "download_file_verified": false,
+      "independent_review": "pending",
+      "reuse_permission": "pending",
+      "public_count_change": 0
+    },
+    {
+      "iso6393": "tat",
+      "language_name": "Tatar",
+      "existing_download_status": "not_recorded",
+      "sources": [
+        "https://huzurshop.ru/catalog/knigi-na-tatarskom/kelam_sherif_megnevi_terzheme_bez_arabskogo_teksta/",
+        "https://iucat.iu.edu/iub/19601809",
+        "https://quran.com/kaf/translations",
+        "https://huzurshop.ru/catalog/Quran/audiokniga_kelam_sherif_megnevi_terzheme/",
+        "https://tanzil.net/trans/"
+      ],
+      "classification": "publisher_print_and_audio_catalogue",
+      "note": "Huzur identifies Tatarstan Muslim religious administration's Tatar commentary/meaning translation. Indiana University records 2020 edition. Quran.com lists generic Tatar translation, identity not matched. Publisher also offers commercial spoken rendition; no purchase or complete free index verified. Separate Tanzil-hosted edition technically verified; do not conflate identities.",
+      "next_verification": "Seek exact edition file, permission, manuscript and language review; audio already a lead in project, no duplicate or full audio count.",
+      "download_file_verified": true,
+      "independent_review": "pending",
+      "reuse_permission": "pending",
+      "public_count_change": 0,
+      "technical_file_evidence": {
+        "provider": "Tanzil",
+        "provider_translation_id": "tt.nugman",
+        "translator_as_listed": "Yakub Ibn Nugman",
+        "format": "UTF-8 numbered TXT",
+        "http_status": 200,
+        "content_disposition": "attachment; filename=tt.nugman.txt",
+        "bytes": 2218112,
+        "sha256": "98fd0fb33c7b8492feee5af326b212b66179d62663534471ebd815443beb0f79",
+        "expected_coordinates": 6236,
+        "ordered_coordinates_exact": true,
+        "duplicate_coordinates": 0,
+        "missing_coordinates": 0,
+        "all_rows_nonempty": true,
+        "source_catalog": "https://tanzil.net/trans/",
+        "checked": "2026-12-30",
+        "rights_note": "Tanzil permits non-commercial use subject to its stated conditions, prohibits reproducing its translation list without permission, and disclaims guarantee of accuracy. No blanket downstream license or independent scholarly approval established. Retain evidence hashes; no raw text redistribution."
+      }
+    },
+    {
+      "iso6393": "div",
+      "language_name": "Dhivehi",
+      "existing_download_status": "not_recorded",
+      "sources": [
+        "https://quran.com/kaf/translations",
+        "https://presidency.gov.mv/Press/Article/16926",
+        "https://tanzil.net/trans/"
+      ],
+      "classification": "reader_catalogue_and_official_audio_announcement",
+      "note": "Quran.com lists Maldives President's Office and Abu Bakr Ibrahim Ali editions. President's Office describes 2016 PSM audiovisual translation launch. Actual 114-surah index/recording, file rights and text completeness are not verified. Separate Tanzil-hosted edition technically verified; do not conflate identities.",
+      "next_verification": "Find official PSM delivery manifest, text download, direct edition ID and permission. Audio lead only; no complete coverage claim.",
+      "download_file_verified": true,
+      "independent_review": "pending",
+      "reuse_permission": "pending",
+      "public_count_change": 0,
+      "technical_file_evidence": {
+        "provider": "Tanzil",
+        "provider_translation_id": "dv.divehi",
+        "translator_as_listed": "Office of the President of Maldives",
+        "format": "UTF-8 numbered TXT",
+        "http_status": 200,
+        "content_disposition": "attachment; filename=dv.divehi.txt",
+        "bytes": 2684527,
+        "sha256": "a0a44c063a905bee31a63e524dc02fdb48ec8cab8b8147f2e477928b5313cfba",
+        "expected_coordinates": 6236,
+        "ordered_coordinates_exact": true,
+        "duplicate_coordinates": 0,
+        "missing_coordinates": 0,
+        "all_rows_nonempty": true,
+        "source_catalog": "https://tanzil.net/trans/",
+        "checked": "2026-12-30",
+        "rights_note": "Tanzil permits non-commercial use subject to its stated conditions, prohibits reproducing its translation list without permission, and disclaims guarantee of accuracy. No blanket downstream license or independent scholarly approval established. Retain evidence hashes; no raw text redistribution."
+      }
+    },
+    {
+      "iso6393": "nor",
+      "language_name": "Norwegian",
+      "existing_download_status": "not_recorded",
+      "sources": [
+        "https://noor92publications.no/product/den-hellige-koranen/",
+        "https://norskkoran.no/",
+        "https://quran.com/kaf/translations",
+        "https://tanzil.net/trans/"
+      ],
+      "classification": "publisher_digital_edition_lead",
+      "note": "Noor 92 lists 2024 1,158-page Arabic/Bokmål edition, Yasir Hussain from Muhammad Tahir-ul-Qadri's Urdu rendition. Publisher reading site is JavaScript based; no direct complete PDF verified. Existing separate Norwegian audio index already recorded. Not Nynorsk parity. Separate Tanzil-hosted edition technically verified; do not conflate identities.",
+      "next_verification": "Verify whole edition file and rights; do not map to Nynorsk or conflate with existing audio edition.",
+      "download_file_verified": true,
+      "independent_review": "pending",
+      "reuse_permission": "pending",
+      "public_count_change": 0,
+      "technical_file_evidence": {
+        "provider": "Tanzil",
+        "provider_translation_id": "no.berg",
+        "translator_as_listed": "Einar Berg",
+        "format": "UTF-8 numbered TXT",
+        "http_status": 200,
+        "content_disposition": "attachment; filename=no.berg.txt",
+        "bytes": 767682,
+        "sha256": "20efa48f1d71a1cb735e9e97c30203efabb65a42b56b2b812aea3ce04429be36",
+        "expected_coordinates": 6236,
+        "ordered_coordinates_exact": true,
+        "duplicate_coordinates": 0,
+        "missing_coordinates": 0,
+        "all_rows_nonempty": true,
+        "source_catalog": "https://tanzil.net/trans/",
+        "checked": "2026-12-30",
+        "rights_note": "Tanzil permits non-commercial use subject to its stated conditions, prohibits reproducing its translation list without permission, and disclaims guarantee of accuracy. No blanket downstream license or independent scholarly approval established. Retain evidence hashes; no raw text redistribution."
+      }
+    }
+  ],
+  "verified_new_downloads": 3,
+  "verified_new_full_audio": 0,
+  "independent_approvals": 0,
+  "public_count_changes": 0
+}
