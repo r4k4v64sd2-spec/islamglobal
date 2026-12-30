@@ -16,6 +16,17 @@ for(const engine of [chromium,webkit]){
     await page.locator('.language:visible summary').click();
     const links=await page.locator('.language:visible .file').evaluateAll(a=>a.map(x=>x.href));
     assert.ok(links.length);assert.ok(links.every(x=>x.startsWith('https://quranenc.com/downloads/')));
+    await page.locator('#qdc-reset').click();
+    for (const row of data.targets.filter(x=>x.supplemental_editions.length)){
+      const card=page.locator(`.language[data-iso="${row.iso6393}"]`);
+      assert.equal(await card.getAttribute('data-ready'),'true');
+      await card.locator('summary').click();
+      for(const edition of row.supplemental_editions){
+        assert.equal(await card.locator('a').evaluateAll(a=>a.some(x=>x.href===edition.pdf),edition.pdf),true);
+        assert.equal(await card.locator('a').evaluateAll(a=>a.some(x=>x.href===edition.catalog),edition.catalog),true);
+      }
+      await card.locator('summary').click();
+    }
     await page.locator('#qdc-search').fill('impossible-no-match-123');
     assert.ok(await page.locator('#qdc-empty').isVisible());
     await page.locator('#qdc-reset').click();

@@ -1,7 +1,7 @@
 import json,re, pathlib, sys
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
-from build_quran_download_center import targets, safe
+from build_quran_download_center import targets, safe, safe_supplement
 root=pathlib.Path(__file__).resolve().parents[1]
 d=json.loads((root/'portfolio/islamglobal-quran-download-catalog.json').read_text())
 assert d['target_identities']==181 and len(d['targets'])==181
@@ -11,7 +11,11 @@ assert d['matched_editions']==sum(len(x['editions']) for x in d['targets'])
 assert d['publisher_catalog_editions']==d['matched_editions']+len(d['unmatched_publisher_editions'])
 assert d['target_with_publisher_option']==d['matched_translation_identities']+d['arabic_publisher_portal']+d['supplemental_target_identities']
 sup=[e for t in d['targets'] for e in t['supplemental_editions']]
-assert len(sup)==d['supplemental_editions']==2
+assert len(sup)==d['supplemental_editions']
+assert len({e['iso6393'] for e in sup})==len(sup)
+assert all(safe_supplement(e) and e['file_head_content_type']=='application/pdf' and e['file_head_bytes']>0 and e['rights']=='link_only; redistribution unverified' for e in sup)
+for bad in ('https://idmsa.org.evil.invalid/downloads/a.pdf','http://idmsa.org/downloads/a.pdf','https://idmsa.org/downloads/a.pdf?x=y'):
+ assert not safe_supplement({**sup[0],'pdf':bad})
 assert d['supplemental_target_identities']==sum(bool(t['supplemental_editions']) for t in d['targets'])
 assert all(not t['editions'] for t in d['targets'] if t['supplemental_editions'])
 assert all(e['file_head_status']==200 and e['full_text_review']=='pending' for e in sup)
