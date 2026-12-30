@@ -2547,7 +2547,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
  await check(engine+' locale unavailable fallback',async()=>{const pattern='**/locales/navigation.json';await page.route(pattern,r=>r.abort());try{await go(page,'/locale?lang=ar');await page.waitForFunction(()=>document.getElementById('locale-status')?.textContent.includes('Reload to retry'));assert.equal(await page.locator('#locale-picker').inputValue(),'en');assert.equal(await page.locator('#locale-picker').isDisabled(),true);assert.equal(await page.locator('html').getAttribute('lang'),'en');assert.equal(await page.locator('#locale-quran-title').textContent(),'Quran');assert.equal(await page.locator('#locale-quran').getAttribute('href'),'/kuran');}finally{await page.unroute(pattern)}await page.reload();await page.waitForFunction(()=>document.documentElement.lang==='ar'&&!document.getElementById('locale-picker').disabled);return {failure:'English fallback',recovered:'Arabic navigation'}});
 
  await check(engine+' thirty-two localized listening routes',async()=>{
-  for(const [code,dir,edition] of [['fr','ltr','french_rashid'],['pt','ltr','portuguese_nasr'],['fa','rtl','persian_ih'],['nl','ltr','dutch_center'],["vi","ltr","vietnamese_rwwad"],["so","ltr","somali_yacob"],["fil","ltr","tagalog_rwwad"],["ta","ltr","tamil_omar_brief"],["de","ltr","english_rwwad"],["ru","ltr","english_rwwad"],["id","ltr","english_rwwad"],["ms","ltr","english_rwwad"],["ur","rtl","english_rwwad"],["hi","ltr","english_rwwad"],["bn","ltr","english_rwwad"],["zh-Hans","ltr","english_rwwad"],["zh-Hant","ltr","english_rwwad"],["ja","ltr","english_rwwad"],["ko","ltr","english_rwwad"],["en","ltr","english_rwwad"],["es","ltr","english_rwwad"],["ar","rtl","english_rwwad"],["it","ltr","english_rwwad"],["pl","ltr","english_rwwad"],["uk","ltr","english_rwwad"],["sw","ltr","english_rwwad"],["th","ltr","english_rwwad"],["te","ltr","english_rwwad"],["pa","ltr","english_rwwad"],["ha","ltr","english_rwwad"],["am","ltr","english_rwwad"],["uz","ltr","english_rwwad"]]){
+  for(const [code,dir,edition] of [['fr','ltr','french_rashid'],['pt','ltr','portuguese_nasr'],['fa','rtl','persian_ih'],['nl','ltr','dutch_center'],["vi","ltr","vietnamese_rwwad"],["so","ltr","somali_yacob"],["fil","ltr","tagalog_rwwad"],["ta","ltr","tamil_omar_brief"],["de","ltr","english_rwwad"],["ru","ltr","english_rwwad"],["id","ltr","english_rwwad"],["ms","ltr","english_rwwad"],["ur","rtl","english_rwwad"],["hi","ltr","english_rwwad"],["bn","ltr","english_rwwad"],["zh-Hans","ltr","chinese_suliman"],["zh-Hant","ltr","chinese_suliman"],["ja","ltr","english_rwwad"],["ko","ltr","english_rwwad"],["en","ltr","english_rwwad"],["es","ltr","english_rwwad"],["ar","rtl","english_rwwad"],["it","ltr","english_rwwad"],["pl","ltr","english_rwwad"],["uk","ltr","english_rwwad"],["sw","ltr","english_rwwad"],["th","ltr","english_rwwad"],["te","ltr","english_rwwad"],["pa","ltr","english_rwwad"],["ha","ltr","english_rwwad"],["am","ltr","english_rwwad"],["uz","ltr","english_rwwad"]]){
    const audioContext=await browser.newContext(contextOptions);
    try{
     const tab=await audioContext.newPage();
@@ -2568,7 +2568,14 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),code+' headphone layout');
     await tab.locator('#ig-space').click();
     assert((await tab.locator('#audio').getAttribute('data-selected-src')).endsWith('/'+edition+'/001001.mp3'));
-    assert.equal(await tab.locator('#edition option').count(),11);
+    assert.equal(await tab.locator('#edition option').count(),13);
+    for(const key of ['chinese_suliman','assamese_rafeeq']){
+     await tab.locator('#edition').selectOption(key);
+     assert.equal(await tab.locator('#audio').getAttribute('src'),null);
+     assert((await tab.locator('#audio').getAttribute('data-selected-src')).endsWith('/'+key+'/001001.mp3'));
+     assert((await tab.locator('#audio-source').getAttribute('href')).endsWith('/'+key+'/index.html'));
+    }
+    await tab.locator('#edition').selectOption(edition);
     assert.equal(await tab.locator('.ig-language a[lang]').count(),33);
     assert.equal(await tab.locator('meta[name="robots"]').getAttribute('content'),'noindex,follow');
     await tab.locator('.skip').focus();
