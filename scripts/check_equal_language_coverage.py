@@ -12,6 +12,10 @@ def targets(base,extra):
         out.setdefault(iso,[]).append(tag)
     if len(out)!=181 or len({t for ts in out.values() for t in ts})!=sum(map(len,out.values())):raise ValueError('target identity or route collision')
     return dict(sorted(out.items()))
+def page_payload(site_root,root,variants):
+    # A page unit binds every existing locale route, not just the base source.
+    route_hashes={name:hashlib.sha256((site_root/name).read_bytes()).hexdigest() for name in sorted(variants)}
+    return {'source_bytes_sha256':route_hashes[root],'routes':sorted(variants),'route_bytes_sha256':route_hashes}
 def inventory():
     base=read('site/locales/current-languages.json')['rows']; extra=read('site/locales/language-goal-extension.json')['rows']
     languages=targets(base,extra)
@@ -46,7 +50,7 @@ def inventory():
                 group=name[:-len(suffix)]+'.html';break
         groups.setdefault(group,[]).append(name)
     for root,variants in sorted(groups.items()):
-        add('page_and_ui',root,{'source_bytes_sha256':hashlib.sha256((ROOT/'site'/root).read_bytes()).hexdigest(),'routes':variants})
+        add('page_and_ui',root,page_payload(ROOT/'site',root,variants))
     assert len({x['id'] for x in result})==len(result)
     return languages,result,groups
 def row(unit,iso):

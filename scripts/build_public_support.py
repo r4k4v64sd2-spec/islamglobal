@@ -49,14 +49,14 @@ def app_outputs(s,css):
     if count!=1:raise ValueError('Invalid scoped service worker cache declaration')
     offline=s.replace('href="/ig-holding.svg"','href="./ig-holding.svg"').replace('href="/holding.css"','href="./holding.css"').replace('href="/" aria-label="ISLAMGLOBAL ana sayfa"','href="./index.html" aria-label="ISLAMGLOBAL ana sayfa"').replace('<a class="btn secondary" href="/app/">Uygulama ve indirme</a>','')
     offline=offline.replace('href="/language-gaps.', 'href="./language-gaps.')
-    offline=offline.replace('href="/media-kit"','href="./media-kit.html"')
+    offline=offline.replace('href="/media-kit"','href="./media-kit.html"').replace('href="/project-identity.json"','href="./project-identity.json"')
     gap_files=[]
     for name in ('language-gaps.html','language-gaps.css','language-gaps.csv','language-gaps.json'):
         data=(H.parent/name).read_bytes()
         if name.endswith('.html'):
             data=data.replace(b'href="/language-gaps.',b'href="./language-gaps.').replace(b'href="/#destek"',b'href="./index.html#destek"')
         gap_files.append((name,data))
-    for name in ('media-kit.html','media-kit.css'):
+    for name in ('media-kit.html','media-kit.css','project-identity.json'):
         data=(H.parent/name).read_bytes()
         if name.endswith('.html'):
             for old,new in [(b'href="/"',b'href="./index.html"'),(b'href="/#',b'href="./index.html#'),(b'href="/language-gaps"',b'href="./language-gaps.html"'),(b'href="/ig-holding.svg"',b'href="./ig-holding.svg"'),(b'href="/holding.css"',b'href="./holding.css"'),(b'href="/media-kit.css"',b'href="./media-kit.css"')]:

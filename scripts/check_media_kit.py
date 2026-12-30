@@ -27,9 +27,10 @@ for base in (holding,root/'site'):
         assert p.is_file() or p.with_suffix('.html').is_file(),str(p)
 with zipfile.ZipFile(holding/'app/islamglobal-hazirlik.zip') as z:
     assert not z.testzip()
+    assert len(z.namelist())==14 and "project-identity.json" in z.namelist()
     assert 'href="./media-kit.html"' in z.read('index.html').decode()
     m=audit(z.read('media-kit.html').decode())
     for link in m.links:
         path=urlsplit(link).path
         assert not path.startswith('/') and (not path or path.removeprefix('./') in z.namelist()),link
-    print('4 multilingual outreach notices; live-candidate links and 13-file offline bundle verified; publication not claimed.')
+    print('4 multilingual outreach notices; live-candidate links and offline bundle verified; publication not claimed.')

@@ -169,6 +169,8 @@ jobs:
       - run: python3 scripts/check_requirement_crosswalk.py
       - run: python3 scripts/check_topic_locale_index.py
       - run: python3 scripts/check_equal_language_coverage.py
+      - run: python3 -m unittest discover -s scripts -p test_equal_language_route_hashes.py
+      - run: python3 scripts/check_project_identity.py
       - run: node scripts/check_task_console.mjs
       - run: node scripts/check_progress.mjs
       - run: node scripts/check_discovery.mjs
