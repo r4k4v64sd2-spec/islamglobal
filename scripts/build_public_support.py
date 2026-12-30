@@ -1,5 +1,5 @@
 """Build public open-work/support page from the holding status; no private records."""
-import pathlib,re,json,argparse,datetime
+import pathlib,re,json,argparse,datetime,hashlib,zipfile,io
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 H=ROOT/'deploy/holding-20261230/index.html'
 SITE=ROOT/'site'
@@ -25,6 +25,28 @@ def section(s):
 def render(s):
     content=section(s)
     return '''<!doctype html><html lang="tr" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,follow"><meta name="description" content="ISLAMGLOBAL açık iş planı, doğrulanmış geliştirme envanteri ve gönüllü destek çağrısı."><title>Açık işler ve gönüllü destek · ISLAMGLOBAL</title><link rel="icon" href="/ig-book.svg"><link rel="stylesheet" href="/support.css"></head><body><a class="skip" href="#main">İçeriğe geç</a><header class="bar"><div class="wrap nav"><a class="brand" href="/" aria-label="ISLAMGLOBAL ana sayfa"><span class="brand-mark" aria-hidden="true">✧</span>ISLAMGLOBAL</a><a class="btn secondary" href="/gelistirme">Geliştirme durumu</a></div></header><main id="main" tabindex="-1"><section class="wrap" aria-labelledby="page-title"><p class="eyebrow">AÇIK İŞLER · İŞ BİRLİĞİ</p><h1 id="page-title">Birlikte geliştirelim.</h1><p class="lead">ISLAMGLOBAL ücretsiz ve reklamsız bilgi erişimi için doğruluğu, şeffaflığı ve gönüllü katkıyı esas alır. Tamamlanan teknik çalışmalar ve halen gereken bağımsız onaylar ayrı izlenir.</p><div class="hero-actions"><a class="btn secondary" href="/quran-download.html">Kur’an kaynakları</a><a class="btn secondary" href="/quran-audio-languages.html">Sesli kaynaklar</a><a class="btn secondary" href="/iletisim">İletişim</a></div></section>'''+content+'''</main><footer><div class="wrap foot"><p>ISLAMGLOBAL · Ücretsiz · Reklamsız · Takipsiz</p><a href="/">Ana sayfa</a></div></footer></body></html>\n'''
+def app_outputs(s,css):
+    app=H.parent/'app'
+    html=(app/'index.html').read_text(encoding='utf-8')
+    html=html.replace(section(html),section(s),1).replace('href="./icon-192.png" type="image/svg+xml"','href="./icon-192.png" type="image/png"')
+    link='<a class="btn secondary" href="#gelistirici">GitHub ile katkı</a>'
+    if link not in html:html=html.replace('<a class="btn secondary" href="#kurulum">Uygulama ve indirme</a>','<a class="btn secondary" href="#kurulum">Uygulama ve indirme</a>'+link)
+    app_css=css+'\nbutton.btn{font:inherit;border:0;cursor:pointer}button[hidden]{display:none!important}\n'
+    payload=[html.encode(),app_css.encode()]
+    for name in ('install.js','manifest.webmanifest','icon-192.png','icon-512.png'):
+        payload.append((app/name).read_bytes())
+    version=hashlib.sha256(b'\0'.join(payload)).hexdigest()[:16]
+    sw,count=re.subn(r"const CACHE='ig-holding-app-[^']+';",f"const CACHE='ig-holding-app-{version}';",(app/'sw.js').read_text(encoding='utf-8'))
+    if count!=1:raise ValueError('Invalid scoped service worker cache declaration')
+    offline=s.replace('href="/ig-holding.svg"','href="./ig-holding.svg"').replace('href="/holding.css"','href="./holding.css"').replace('href="/" aria-label="ISLAMGLOBAL ana sayfa"','href="./index.html" aria-label="ISLAMGLOBAL ana sayfa"').replace('<a class="btn secondary" href="/app/">Uygulama ve indirme</a>','')
+    with zipfile.ZipFile(app/'islamglobal-hazirlik.zip') as old_zip:
+        readme=old_zip.read('README.txt')
+    archive=io.BytesIO()
+    with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+        for name,raw in [('index.html',offline.encode()),('holding.css',css.encode()),('ig-holding.svg',(H.parent/'ig-holding.svg').read_bytes()),('README.txt',readme)]:
+            info=zipfile.ZipInfo(name,date_time=(2026,12,30,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o644<<16
+            z.writestr(info,raw,compresslevel=9)
+    return {app/'index.html':html.encode(),app/'holding.css':app_css.encode(),app/'sw.js':sw.encode(),app/'islamglobal-hazirlik.zip':archive.getvalue()}
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--as-of',help='Verified evidence snapshot in ISO8601 with UTC+08:00 offset; only when facts updated')
@@ -39,10 +61,13 @@ def main():
         s,count=re.subn(r'<time datetime="[^"]+">[^<]+</time>',f'<time datetime="{stamp.isoformat()}">{human}</time>',s)
         if count!=1:raise ValueError('Timestamp not unique')
     page=render(s);css=(H.parent/'holding.css').read_text(encoding='utf-8')
+    app_files=app_outputs(s,css)
     if args.check:
+        assert all(path.read_bytes()==data for path,data in app_files.items()),'Holding app or ZIP snapshot is stale'
         assert s==old and (SITE/'destek.html').read_text(encoding='utf-8')==page and (SITE/'support.css').read_text(encoding='utf-8')==css
         for f in ('index.html','gelistirme.html','iletisim.html'):assert 'href="/destek.html"' in (SITE/f).read_text(encoding='utf-8')
         print('Public support counts, persistent candidate page, navigation and stylesheet match.')
     else:
+        for path,data in app_files.items():path.write_bytes(data)
         H.write_text(s,encoding='utf-8');(SITE/'destek.html').write_text(page,encoding='utf-8');(SITE/'support.css').write_text(css,encoding='utf-8')
 if __name__=='__main__':main()
