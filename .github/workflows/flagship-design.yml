@@ -207,6 +207,7 @@ jobs:
       - run: python3 scripts/generate_pwa_review_icons.py
       - run: node scripts/check_pwa_review.mjs
       - run: python3 scripts/check_device_coverage.py
+      - run: node scripts/check_watch_reminders.mjs
       - run: node scripts/check_qibla.mjs
       - run: node scripts/check_prayer.mjs
       - run: node review/prayer/check-authority-benchmark.mjs

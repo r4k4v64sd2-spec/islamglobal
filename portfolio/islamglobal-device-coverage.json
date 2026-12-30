@@ -3,7 +3,7 @@
   "scope": "Full release only. Platform plan; not physical-device compatibility, native builds, store approvals or production certification.",
   "parent": "Existing 2027 accessibility and device acceptance; no new top-level work count",
   "criteria": [
-    "all approved content in 181 languages",
+    "all approved content in 181 languages on full screens; 181 equal reviewed notification labels on wearables",
     "screen-reader and keyboard or remote controls",
     "RTL and text zoom",
     "offline user-selected access",
@@ -74,18 +74,22 @@
     {
       "id": "watchos",
       "name": "Apple Watch / watchOS",
-      "delivery": "Native SwiftUI target; browser-size design prototype only",
+      "delivery": "iPhone-originated reminders mirrored by watchOS; no full lesson UI",
       "physical": "not_tested",
       "native": "not_built",
-      "store": "not_submitted"
+      "store": "not_submitted",
+      "watch_scope": "notification_only",
+      "reminder_delivery": "not_tested"
     },
     {
       "id": "wearos",
       "name": "Wear OS / compatible Galaxy Watch",
-      "delivery": "Compose for Wear OS, tiles and complications; web prototype only",
+      "delivery": "Paired Android notification bridging; no full lesson UI",
       "physical": "not_tested",
       "native": "not_built",
-      "store": "not_submitted"
+      "store": "not_submitted",
+      "watch_scope": "notification_only",
+      "reminder_delivery": "not_tested"
     },
     {
       "id": "harmonyos",
@@ -98,10 +102,12 @@
     {
       "id": "huaweiwatch",
       "name": "HarmonyOS wearables",
-      "delivery": "DevEco native wearable target; model/region capabilities separate",
+      "delivery": "Supported phone-originated notification forwarding through Huawei Health; no full lesson UI",
       "physical": "not_tested",
       "native": "not_built",
-      "store": "not_submitted"
+      "store": "not_submitted",
+      "watch_scope": "notification_only",
+      "reminder_delivery": "not_tested"
     },
     {
       "id": "androidtv",
@@ -138,7 +144,7 @@
     {
       "id": "other",
       "name": "Other accessible browsers, e-readers and wearables",
-      "delivery": "Capability-first fallback; supported models individually verified",
+      "delivery": "Capability-first web for other screens; supported paired wearables notification-only, individually verified",
       "physical": "not_tested",
       "native": "not_built",
       "store": "not_submitted"
@@ -260,5 +266,47 @@
         "signer": "unsigned review"
       }
     }
+  },
+  "watch_notifications": {
+    "user_decision": "2026-12-30 15:05 Manila: wearable notification-only, full learning interfaces remain on phone/tablet/computer/TV",
+    "review_path": "review/devices/watch-notifications.html",
+    "scope": "opt-in local calendar file with DISPLAY alarms; user imports and confirms actual mirrored delivery; no real native or background push",
+    "supported_paths": [
+      {
+        "platform": "watchOS",
+        "source": "https://support.apple.com/en-us/108369",
+        "method": "iPhone notification mirroring"
+      },
+      {
+        "platform": "Wear OS",
+        "source": "https://developer.android.com/training/wearables/notifications/bridger",
+        "method": "paired Android notification bridge"
+      },
+      {
+        "platform": "Huawei wearable",
+        "source": "https://consumer.huawei.com/en/support/content/en-us15958509/",
+        "method": "Huawei Health forwarding"
+      },
+      {
+        "platform": "Other watches/bands",
+        "method": "capability verification per device and companion app",
+        "status": "unverified"
+      }
+    ],
+    "formats": [
+      "RFC 5545 VEVENT and DISPLAY VALARM"
+    ],
+    "standard": "https://www.rfc-editor.org/rfc/rfc5545.html",
+    "labels": [
+      "tr",
+      "en"
+    ],
+    "language_target": 181,
+    "receipt": "not_tested",
+    "native_schedule": "not_built",
+    "requirement": "actual delivery, missed/duplicate handling, cancellation, timezone/DST and permissions individually verified; no assumption that imports preserve alarms",
+    "privacy": "no location, tracking, account, permission, automatic network or email; explicit verified times and user action; private label default",
+    "max_events": 150,
+    "max_days": 90
   }
 }
