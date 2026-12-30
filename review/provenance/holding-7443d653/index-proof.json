@@ -1,0 +1,27 @@
+{
+  "index": 16,
+  "receipt": {
+    "anchor_status": "NOT_ANCHORED",
+    "commitment": {
+      "file_count": 22,
+      "manifest_sha256": "06f8effd32dba04421cb9af1b22b1189c22b2cda4c141eab766990d9416d1e45",
+      "merkle_root": "3f087de1b78c269453ca7938cf80fc3a3189b2b4ac1b33f8a66f79ee689cc5fa",
+      "revision": "7443d6537ef93471419a98ab88f464f5c15e19d2fb31f18333f82ac766b5d0a7",
+      "schema": "ISLAMGLOBAL-release-merkle-sha256-v1",
+      "scope": "holding-preparation"
+    },
+    "commitment_sha256": "356e38db145f36eca8c9cd06d0e97be5cdbe9e4e5265a3e7191d80a708991b0a"
+  },
+  "row": {
+    "bytes": 15081,
+    "path": "index.html",
+    "sha256": "f821d462d153f8311efb590f3612d265c50929d2183d7d2ade4e8af99748fd4f"
+  },
+  "siblings": [
+    "576f8fcd11feb145be0b6c5c21653356dc8895efdc2ddd75affe335ac2ea5f18",
+    "a2c59870412d17b455682143c73f89163cde73dec3ecafa749b645e6f9faed22",
+    "b1505ac5f60952e7f614e7e869ec57d0512713596f6913f9010da7e4c558acd9",
+    "1f09ba8e87de50acffba2c9c6317ca2c6c40e8471efeaa75db2d4b363df102ee",
+    "c1dd48d46fcae329f92dcf71e1ae92b123e12c2bfc5dc0fda28b430c63baa5c6"
+  ]
+}

@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='ig-holding-app-fe7d211d53af76e8';
+const CACHE='ig-holding-app-43d05ce3d39aa814';
 const ASSETS=['/app/','/app/index.html','/app/holding.css','/app/install.js','/app/manifest.webmanifest','/app/icon-192.png','/app/icon-512.png','/app/compact.html','/app/tv.html','/app/device-view.css','/app/device-nav.js'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ig-holding-app-')&&k!==CACHE).map(k=>caches.delete(k))))));

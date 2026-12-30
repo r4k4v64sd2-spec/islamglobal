@@ -49,11 +49,18 @@ def app_outputs(s,css):
     if count!=1:raise ValueError('Invalid scoped service worker cache declaration')
     offline=s.replace('href="/ig-holding.svg"','href="./ig-holding.svg"').replace('href="/holding.css"','href="./holding.css"').replace('href="/" aria-label="ISLAMGLOBAL ana sayfa"','href="./index.html" aria-label="ISLAMGLOBAL ana sayfa"').replace('<a class="btn secondary" href="/app/">Uygulama ve indirme</a>','')
     offline=offline.replace('href="/language-gaps.', 'href="./language-gaps.')
+    offline=offline.replace('href="/media-kit"','href="./media-kit.html"')
     gap_files=[]
     for name in ('language-gaps.html','language-gaps.css','language-gaps.csv','language-gaps.json'):
         data=(H.parent/name).read_bytes()
         if name.endswith('.html'):
             data=data.replace(b'href="/language-gaps.',b'href="./language-gaps.').replace(b'href="/#destek"',b'href="./index.html#destek"')
+        gap_files.append((name,data))
+    for name in ('media-kit.html','media-kit.css'):
+        data=(H.parent/name).read_bytes()
+        if name.endswith('.html'):
+            for old,new in [(b'href="/"',b'href="./index.html"'),(b'href="/#',b'href="./index.html#'),(b'href="/language-gaps"',b'href="./language-gaps.html"'),(b'href="/ig-holding.svg"',b'href="./ig-holding.svg"'),(b'href="/holding.css"',b'href="./holding.css"'),(b'href="/media-kit.css"',b'href="./media-kit.css"')]:
+                data=data.replace(old,new)
         gap_files.append((name,data))
     with zipfile.ZipFile(app/'islamglobal-hazirlik.zip') as old_zip:
         readme=old_zip.read('README.txt')
@@ -69,6 +76,7 @@ def app_outputs(s,css):
     if b'compact.html' not in readme:
         readme+=('\nKüçük ekran için compact.html, TV için tv.html dosyalarını açabilirsiniz. Çevrimdışı pakette komut dosyası yoktur; yerel tarayıcı gezinmesi kullanılır. Native uygulama değildir.\n').encode()
     if b'language-gaps.html' not in readme:readme+=b'\n181 ISO language gap ledger: language-gaps.html / CSV / JSON. Source and review status only.\n'
+    if b'media-kit.html' not in readme:readme+=b'\nVoluntary outreach: media-kit.html (TR/EN/AR/ES; full release in preparation).\n'
     archive=io.BytesIO()
     with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         for name,raw in [('index.html',offline.encode()),('holding.css',css.encode()),('ig-holding.svg',(H.parent/'ig-holding.svg').read_bytes()),('README.txt',readme),('device-view.css',(app/'device-view.css').read_bytes()),*portable,*gap_files]:
