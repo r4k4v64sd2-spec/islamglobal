@@ -211,6 +211,7 @@ jobs:
           node scripts/check_progress_browser.mjs
           node scripts/check_pwa_review_browser.mjs
           node scripts/check_device_review_browser.mjs
+          node scripts/check_tv_review_browser.mjs
           node scripts/check_read_jump.mjs
       - name: Upload viewport screenshots and computed layout evidence
         if: always()

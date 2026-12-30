@@ -2,24 +2,147 @@
   "date": "2026-12-30",
   "scope": "Full release only. Platform plan; not physical-device compatibility, native builds, store approvals or production certification.",
   "parent": "Existing 2027 accessibility and device acceptance; no new top-level work count",
-  "criteria": ["all approved content in 181 languages", "screen-reader and keyboard or remote controls", "RTL and text zoom", "offline user-selected access", "no tracking or automatic permission", "actual physical device", "real install if applicable", "store review if native", "approved audio and local prayer-time accuracy", "secure rollback"],
+  "criteria": [
+    "all approved content in 181 languages",
+    "screen-reader and keyboard or remote controls",
+    "RTL and text zoom",
+    "offline user-selected access",
+    "no tracking or automatic permission",
+    "actual physical device",
+    "real install if applicable",
+    "store review if native",
+    "approved audio and local prayer-time accuracy",
+    "secure rollback"
+  ],
   "platforms": [
-    {"id":"ios","name":"iPhone iOS","delivery":"Safari web/PWA; native app separate","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"ipados","name":"iPadOS","delivery":"Safari and tablet PWA; native layout separate","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"android","name":"Android phones/tablets","delivery":"Responsive web/PWA; Android app separate","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"macos","name":"macOS","delivery":"Safari/Chromium web; native or Dock separate","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"windows","name":"Windows","delivery":"Browser/PWA; native package separate","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"linux","name":"Linux","delivery":"Browser and supported install; native packages separate","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"chromeos","name":"ChromeOS","delivery":"Browser/PWA; keyboard and touch","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"watchos","name":"Apple Watch / watchOS","delivery":"Native SwiftUI target; browser-size design prototype only","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"wearos","name":"Wear OS / compatible Galaxy Watch","delivery":"Compose for Wear OS, tiles and complications; web prototype only","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"harmonyos","name":"HarmonyOS phones/tablets","delivery":"Supported browser and separate HarmonyOS app","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"huaweiwatch","name":"HarmonyOS wearables","delivery":"DevEco native wearable target; model/region capabilities separate","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"androidtv","name":"Android TV / Google TV","delivery":"Remote-first layout; native Android TV app separate","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"tvos","name":"Apple TV / tvOS","delivery":"Native tvOS separate; no browser app assumption","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"smarttv","name":"Other Smart TV browsers / Tizen / webOS","delivery":"Remote focus and each manufacturer's supported web/app path","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"spatial","name":"Vision Pro / supported XR browsers","delivery":"Accessible 2D web; spatial experience separately","physical":"not_tested","native":"not_built","store":"not_submitted"},
-    {"id":"other","name":"Other accessible browsers, e-readers and wearables","delivery":"Capability-first fallback; supported models individually verified","physical":"not_tested","native":"not_built","store":"not_submitted"}
+    {
+      "id": "ios",
+      "name": "iPhone iOS",
+      "delivery": "Safari web/PWA; native app separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "ipados",
+      "name": "iPadOS",
+      "delivery": "Safari and tablet PWA; native layout separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "android",
+      "name": "Android phones/tablets",
+      "delivery": "Responsive web/PWA; Android app separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "macos",
+      "name": "macOS",
+      "delivery": "Safari/Chromium web; native or Dock separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "delivery": "Browser/PWA; native package separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "delivery": "Browser and supported install; native packages separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "chromeos",
+      "name": "ChromeOS",
+      "delivery": "Browser/PWA; keyboard and touch",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "watchos",
+      "name": "Apple Watch / watchOS",
+      "delivery": "Native SwiftUI target; browser-size design prototype only",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "wearos",
+      "name": "Wear OS / compatible Galaxy Watch",
+      "delivery": "Compose for Wear OS, tiles and complications; web prototype only",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "harmonyos",
+      "name": "HarmonyOS phones/tablets",
+      "delivery": "Supported browser and separate HarmonyOS app",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "huaweiwatch",
+      "name": "HarmonyOS wearables",
+      "delivery": "DevEco native wearable target; model/region capabilities separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "androidtv",
+      "name": "Android TV / Google TV",
+      "delivery": "Remote-first layout; native Android TV app separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "tvos",
+      "name": "Apple TV / tvOS",
+      "delivery": "Native tvOS separate; no browser app assumption",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "smarttv",
+      "name": "Other Smart TV browsers / Tizen / webOS",
+      "delivery": "Remote focus and each manufacturer's supported web/app path",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "spatial",
+      "name": "Vision Pro / supported XR browsers",
+      "delivery": "Accessible 2D web; spatial experience separately",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "other",
+      "name": "Other accessible browsers, e-readers and wearables",
+      "delivery": "Capability-first fallback; supported models individually verified",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    }
   ],
   "cost_policy": "Zero authorized spending. Apple and Google store programs may require paid developer registration; eligibility or fee waiver must be verified separately. Do not enroll, purchase or charge users without owner authorization.",
   "primary_docs": [
@@ -29,5 +152,19 @@
     "https://developer.android.com/docs/quality-guidelines/tv-app-quality",
     "https://support.google.com/googleplay/android-developer/answer/6112435",
     "https://developer.huawei.com/consumer/en/multidevice/wearables/get-started/"
-  ]
+  ],
+  "tv_review": {
+    "path": "review/devices/tv.html",
+    "browser_viewports_planned": [
+      "1280x720",
+      "1920x1080",
+      "3840x2160"
+    ],
+    "intended_checks": [
+      "directional D-pad spatial focus",
+      "large text",
+      "no automatic media or external requests"
+    ],
+    "native_or_physical_claim": false
+  }
 }
