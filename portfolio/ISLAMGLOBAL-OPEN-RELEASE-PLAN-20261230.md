@@ -30,7 +30,7 @@ Kamusal hazırlık ekranı production 93dc9006-e0e9-4270-89e1-45dacc30677e; tam 
 | E5 Akıllı TV | APP, TAS | Android TV/Google TV, tvOS, Tizen/webOS; yön tuşu, 720p/1080p/4K, okunabilirlik, gerçek donanım | Açık / dış bağımlılık |
 | E6 Kişisel veri | APP, VER | Zorunlu olmayan giriş, OAuth/RLS, veri export/silme, izin, takip yok, cihazlar arası güvenlik | Açık |
 | F1 Tam tasarım | TAS | Mat beyaz/zümrüt, tüm sayfa içerik ve durumları, dar/mobil/RTL/ekran okuyucu/gerçek etkileşim | Açık |
-| F2 SEO ve AI keşif | DEN | Gerçek canonical, hreflang, sitemap, llms.txt, structured data, açık izinli indeksleme; tam yayından sonra erişim ve sonuç ölçümü | Açık |
+| F2 SEO ve AI keşif | DEN | Gerçek canonical, hreflang, sitemap, llms.txt, structured data, açık izinli indeksleme; yerel ISLAMGLOBAL MCP kaynak-durum eklentisi (181 dil + 4 proje kaydı, search/fetch, yalnız kamusal durum verisi); HTTPS sunucu, kimlik/alan doğrulama, eklenti inceleme ve dizin yayını açık; tam yayından sonra erişim ve sonuç ölçümü | Açık |
 | F3 Son bütünlük | DEN, YAY | Yeni head için exact CI, güvenlik, tüm bağlantılar, kaynak lisansı, erişilebilirlik ve açık engel yok | Açık |
 | F4 Gerçek canlı tam yayın | YAY-09,10,12 | Yalnız bağımsız onay ve yönetici yayım kararı sonrası canlı revizyon eşleşmesi, kanıt defteri | Beklemede |
 

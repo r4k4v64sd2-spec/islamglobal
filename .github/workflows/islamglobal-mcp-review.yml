@@ -1,0 +1,58 @@
+name: ISLAMGLOBAL MCP source-status review
+on:
+  pull_request:
+    paths:
+      - 'review/plugins/islamglobal-mcp/**'
+      - 'deploy/holding-20261230/language-gaps.json'
+      - 'site/locales/current-languages.json'
+      - 'site/locales/language-goal-extension.json'
+      - 'site/locales/navigation.json'
+      - '.github/workflows/islamglobal-mcp-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout exact public source revision
+        env:
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        shell: bash
+        run: |
+          set -eu
+          case "$SOURCE_SHA" in
+            (*[!0-9a-f]*|'') exit 1 ;;
+          esac
+          case "${#SOURCE_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin https://github.com/r4k4v64sd2-spec/islamglobal.git
+          git -c protocol.version=2 fetch --no-tags --depth=1 origin "$SOURCE_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+      - name: Validate snapshot and test actual MCP protocol
+        working-directory: review/plugins/islamglobal-mcp
+        run: |
+          python3 -m venv /tmp/ig-mcp-venv
+          /tmp/ig-mcp-venv/bin/python -m pip install --disable-pip-version-check -r requirements.txt
+          /tmp/ig-mcp-venv/bin/python build_catalog.py --check
+          /tmp/ig-mcp-venv/bin/python test_plugin.py
+      - name: Package local review only
+        run: |
+          mkdir -p review-package
+          cd review/plugins/islamglobal-mcp
+          zip -qr ../../../review-package/islamglobal-source-status-review.zip plugin.json mcp.json server.py build_catalog.py catalog.json requirements.txt test_plugin.py README.md review-cases.json skills assets
+          cd ../../../review-package
+          sha256sum islamglobal-source-status-review.zip > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: islamglobal-source-status-review-only
+          path: review-package/
+          if-no-files-found: error
+          retention-days: 3
