@@ -33,3 +33,6 @@ Her mevcut saatlik otomasyon çalışmasında IslamGlobal ana sayfa, akademi, Ku
 
 ## Erişilebilir geçmiş taleplerin kayıpsız izlenmesi
 `portfolio/islamglobal-requirement-crosswalk.json` dosyası 100 eski operasyonel kabul maddesini ve 11 ayrıntı kaydını mevcut üst görevlere bağlar. Bu ayrı görev kuyruğu değildir. `python3 scripts/check_requirement_crosswalk.py` kapsam, kimlik, ebeveyn ve sahte kabul denetimini yapar. 181 dil, 365 özgün ders ve 2000+ konu hedeflerini koru. Her yeni istek mevcut kabul maddesiyle karşılaştırılmalı; özel sohbet veya kişisel bilgi kamu deposuna kopyalanmaz. Kapsam kaydı tamamlanmış iş anlamına gelmez.
+
+
+**30 Aralık 2026 güncel medya kararı (proje sahibi):** Önceki medya kapsamı tarihsel kayıttır. Müzik ayrı `/muzik.html` sayfasında yalnız Elfabex Sounds YouTube kanalına dış bağlantı; video `/videolar.html` yalnız Hayalhanem YouTube kanalına ve doğrulanmış popüler videolar sekmesine dış bağlantıdır. Kur’an tilâveti ve sesli meâl ayrı kalır. Yerel medya barındırma, iframe, autoplay, kopyalama, frekans veya tedavi iddiası yok. Yayın ve ilmî inceleme kapıları korunur.

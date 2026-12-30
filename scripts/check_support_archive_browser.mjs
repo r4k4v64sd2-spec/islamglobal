@@ -1,5 +1,9 @@
 import assert from 'node:assert/strict';
 import {chromium,webkit} from 'playwright';
+import {readFileSync} from 'node:fs';
+const read=name=>JSON.parse(readFileSync(new URL('../portfolio/'+name,import.meta.url),'utf8'));
+const archiveCount=read('islamglobal-offline-library-audit.json').catalogue.length+read('islamglobal-historical-manuscripts.json').records.length;
+const gapCount=read('islamglobal-quran-download-catalog.json').target_identities;
 for(const engine of [chromium,webkit]){
  const browser=await engine.launch();
  try{
@@ -12,17 +16,26 @@ for(const engine of [chromium,webkit]){
    assert.equal(await page.locator('#destek .work-grid article').count(),8);
    assert.ok(await page.getByRole('heading',{name:'Büyük desteğe ihtiyacımız var. ✍'}).isVisible());
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await page.getByRole('link',{name:'181 dilin açık iş tablosu'}).click();
+   assert.equal(await page.locator('tbody tr').count(),gapCount);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   assert.equal(await page.locator('a[download]').count(),2);
+   const csv=await page.request.get(new URL('/language-gaps.csv',page.url()).href);
+   assert.equal(csv.status(),200);
+   assert.equal((await csv.text()).split(/\r?\n/).filter(Boolean).length,gapCount+1);
+   const json=await page.request.get(new URL('/language-gaps.json',page.url()).href);
+   assert.equal(json.status(),200);assert.equal((await json.json()).rows.length,gapCount);
    await page.goto('http://127.0.0.1:8000/tarihi-eserler.html');
-   assert.equal(await page.locator('.language').count(),74);
+   assert.equal(await page.locator('.language').count(),archiveCount);
    await page.locator('#qdc-search').fill('2018371612');
    // Search by visible work title rather than archive IDs.
    await page.locator('#qdc-search').fill('Beyzâvî');
    assert.equal(await page.locator('.language:visible').count(),1);
    await page.locator('.language:visible summary').click();
    assert.equal(await page.locator('.language:visible a[href*="loc.gov/item/2018371612"]').count(),1);
-   assert.equal(await page.locator('#qdc-count').textContent(),'1 / 74 kayıt');
+   assert.equal(await page.locator('#qdc-count').textContent(),`1 / ${archiveCount} kayıt`);
    await page.locator('#qdc-reset').click();
-   assert.equal(await page.locator('.language:visible').count(),74);
+   assert.equal(await page.locator('.language:visible').count(),archiveCount);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    assert.deepEqual(errors,[]);assert.deepEqual(external,[]);await c.close();
   }

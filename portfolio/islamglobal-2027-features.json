@@ -1864,6 +1864,19 @@
     ],
     "checked_on": "2026-12-15",
     "acceptance": "Yalnız ayrı dış bağlantı; otomatik oynatma, iframe, dosya kopyalama, reklam geliri, sponsor ve tıbbi/frekans tedavi iddiası yok. Müzik hakkındaki ilmî görüş ayrılığı ve harici reklamlar açık; kanal ilmî kaynak onayı değildir. Bağımsız içerik ve yayın incelemesi gerekli.",
-    "production_verified": null
+    "production_verified": null,
+    "current_routing": {
+      "decision_date": "2026-12-30",
+      "video": {
+        "route": "/videolar",
+        "url": "https://www.youtube.com/channel/UCaDpCyQiDfjLJ5jTmzZz7ZA"
+      },
+      "music": {
+        "route": "/muzik.html",
+        "url": "https://www.youtube.com/channel/UCrVP5ajXdOU-NuQbBpKJDsA"
+      },
+      "scope": "External channel navigation only; earlier two-channel evidence is preserved, not active approval; no embedded playback, download or clinical claims.",
+      "production_verified": null
+    }
   }
 }

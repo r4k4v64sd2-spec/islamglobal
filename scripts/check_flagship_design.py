@@ -383,12 +383,21 @@ for center in future['centers']:
     assert sum(r['center']==center['id'] for r in features)==7
 media=future['media_exception']
 v=(site/'videolar.html').read_text(encoding='utf-8')
-vp=Page(v)
+m=(site/'muzik.html').read_text(encoding='utf-8')
+vp=Page(v); mp=Page(m)
 assert media['parent']=='GW-011' and media['production_verified'] is None
-assert 'elfabex' in vp.ids and 'noindex,follow' in v and '<iframe' not in v and '<audio' not in v
-assert all(c['url'] in vp.links for c in media['channels'])
-assert 'UCBswj54kWtaTec4j7rqL5BQ' in v and 'UCrVP5ajXdOU-NuQbBpKJDsA' in v
-print('2027: 105 mapped acceptance subitems; two external media links, no embedded playback, no production claim.')
+assert {'https://www.youtube.com/channel/UCBswj54kWtaTec4j7rqL5BQ','https://www.youtube.com/channel/UCrVP5ajXdOU-NuQbBpKJDsA'}=={c['url'] for c in media['channels']}, 'historical evidence preserved'
+assert media['current_routing']['music']['route']=='/muzik.html' and media['current_routing']['video']['route']=='/videolar'
+assert {u for u in vp.links if u.startswith('http')}=={'https://www.youtube.com/@hayalhanem/videos?sort=p','https://www.youtube.com/channel/UCaDpCyQiDfjLJ5jTmzZz7ZA'}
+assert {u for u in mp.links if u.startswith('http')}=={'https://www.youtube.com/channel/UCrVP5ajXdOU-NuQbBpKJDsA'}
+assert 'elfabex' not in v.lower() and 'UCBswj54kWtaTec4j7rqL5BQ' not in m
+for body in (v,m):
+    assert 'noindex,follow' in body and not re.search(r'<(?:iframe|audio|video|embed|object)\b|\bautoplay\b|\bdownload(?:\s|=|>)',body,re.I)
+assert '/muzik.html' in vp.links and '/videolar' in mp.links and '/dinle' in mp.links
+assert '/muzik.html' in h.links and '/muzik.html' in Page((site/'en.html').read_text(encoding='utf-8')).links
+assert 'risaleinurtv.com' not in (site/'en.html').read_text(encoding='utf-8')
+assert 'hastalık tedavisi sağladığı iddia edilmemektedir' in m
+print('2027: separate Hayalhanem video and Elfabex Sounds music routes; external only, no production claim.')
 
 # The card retains the verse and two independent controls; no new logo is rendered.
 assert '/dua-hands.svg' not in home and '/dua-hands.svg' not in contact
