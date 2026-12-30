@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=ISLAMGLOBAL Preparation Review
+Name[tr]=ISLAMGLOBAL Hazırlık İncelemesi
+Name[ar]=ISLAMGLOBAL
+Comment=Offline preparation screen; not the full release
+Exec=/usr/bin/islamglobal-preparation-review
+Icon=applications-education
+Terminal=false
+Categories=Education;
+StartupNotify=false

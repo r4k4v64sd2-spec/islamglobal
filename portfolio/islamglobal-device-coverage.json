@@ -265,6 +265,26 @@
         "runtime_required": ".NET 8 Desktop Runtime",
         "signer": "unsigned review"
       }
+    },
+    "linux": {
+      "source": "review/devices/desktop-native-preparation/linux/",
+      "workflow": ".github/workflows/linux-native-preparation.yml",
+      "status": "local_deb_build_and_extracted_locale_selftest_verified_gui_ci_pending",
+      "physical": "not_tested",
+      "store": "not_submitted",
+      "scope": "Native GTK3 offline preparation screen only, TR/EN/AR reuse, English fallback; Debian-family package with distribution dependencies; separate RPM/Flatpak/AppImage, physical accessibility and full release remain open.",
+      "evidence": {
+        "tested_on": "Debian 13 cloud Linux",
+        "package": "islamglobal-preparation-review_0.1.0_all.deb",
+        "package_sha256": "c2382b3fea35cb8990012b9b59ba6bbb2f3684676d6240b91ac8e023696f4c56",
+        "package_extracted": "pass",
+        "locale_self_test": "pass 3 existing languages, 8 selection cases",
+        "desktop_file_validation": "pass",
+        "physical_gui": "not_tested",
+        "virtual_gui": "pending_ci",
+        "installed": false,
+        "signer": "unsigned review only"
+      }
     }
   },
   "watch_notifications": {
