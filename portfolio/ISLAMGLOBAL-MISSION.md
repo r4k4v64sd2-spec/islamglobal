@@ -36,3 +36,6 @@ Her mevcut saatlik otomasyon çalışmasında IslamGlobal ana sayfa, akademi, Ku
 
 
 **30 Aralık 2026 güncel medya kararı (proje sahibi):** Önceki medya kapsamı tarihsel kayıttır. Müzik ayrı `/muzik.html` sayfasında yalnız Elfabex Sounds YouTube kanalına dış bağlantı; video `/videolar.html` yalnız Hayalhanem YouTube kanalına ve doğrulanmış popüler videolar sekmesine dış bağlantıdır. Kur’an tilâveti ve sesli meâl ayrı kalır. Yerel medya barındırma, iframe, autoplay, kopyalama, frekans veya tedavi iddiası yok. Yayın ve ilmî inceleme kapıları korunur.
+
+## 30 Aralık 2026 — Ana sayfa tasarım kararı
+Ana giriş ekranlarında ücret/reklam/kaynak odaklılık ifadeleri tanıtım sloganı olarak gösterilmez. Ücretsiz, reklamsız, kaynaklı ve takipsiz çalışma ilkeleri değişmez; yayın/mahremiyet/destek belgeleri bunları açıkça korur. Ana sayfaların paleti İslami zümrüt yeşili, mat beyaz ve zarif pastel pembe; kaynak ve okunabilirlik öncelikli, animasyon ve gereksiz görsel yük yok. Sonraki arayüz revizyonlarında aynı yaklaşımı koru; bütün onay ve güvenlik kapıları aynen geçerlidir.

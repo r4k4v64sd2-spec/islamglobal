@@ -1,0 +1,65 @@
+/* 2026-12-30: coordinated landing surfaces. Emerald, matte white, restrained rose.
+   Scope only home and localized entry pages; preserve legal/editorial pages and noindex. */
+.ig-v4,.ig-home-en,.ig-localized {
+  --home-forest:#123d2e;--home-green:#196747;--home-paper:#fffefd;
+  --home-matte:#f8fbf8;--home-rose:#e6b5c4;--home-rose-light:#f9edf1;
+  --home-rose-ink:#8b435e;--home-border:#d3e1d7;--home-copy:#244735;
+  --home-muted:#536a5a;--home-soft:#e9f4ec;
+}
+.ig-v4 {--bg:var(--home-matte);--ink:var(--home-forest);--muted:var(--home-muted);--card:var(--home-paper);--line:var(--home-border);background:var(--bg)}
+.ig-v4 .v4-header {background:var(--card)}
+.ig-v4 .v4-welcome {
+  background:radial-gradient(ellipse at 85% 12%,#f1d6df 0,transparent 43%),radial-gradient(ellipse at 4% 90%,#dcefe1 0,transparent 50%),linear-gradient(135deg,#fffefd,#f0f7f0);
+  border-color:var(--home-border);
+}
+.ig-v4 .v4-hero{padding-block:clamp(28px,5.4vw,68px)}
+.ig-v4 .v4-bismillah{color:var(--home-forest);margin-top:0}
+.ig-v4 h1{font-family:Georgia,"Times New Roman",serif;line-height:1.06;letter-spacing:-.045em;font-size:clamp(42px,5.6vw,76px);font-weight:600}
+.ig-v4 h1 em{font-weight:500;color:var(--home-green);font-style:italic}
+.ig-v4 .ig-moon{background:radial-gradient(ellipse at 100% 0,var(--home-rose-light),transparent 58%),var(--home-paper);border-color:var(--home-border);border-inline-start:3px solid var(--home-rose);box-shadow:0 10px 28px #123d2e0c}
+.ig-v4 .ig-moon a:focus-visible{outline-color:var(--home-rose-ink)}
+.ig-v4 .v4-reading{padding:clamp(24px,3.7vw,46px);border:1px solid #74a28b;border-radius:7rem 7rem 24px 24px;background:radial-gradient(ellipse at 80% 0,#307b56,transparent 56%),var(--ig-spiral),linear-gradient(145deg,#174b36,#103c2c);box-shadow:0 22px 50px #123d2e22,inset 0 1px 0 #fff5}
+.ig-v4 .v4-reading-top{color:#f7e8ee}
+.ig-v4 .v4-ornament{color:#e6b5c42c;right:-2px;top:-42px}
+.ig-v4 .v4-reading h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.025em}
+.ig-v4 .v4-reading .v4-primary{background:#f5e0e8;color:#123d2e;border:1px solid #e6b5c4}
+.ig-v4 .v4-reading .v4-primary:hover{background:#fffefd}
+.ig-v4 .v4-card{border-color:var(--home-border);border-radius:18px;box-shadow:0 8px 22px #123d2e0b}
+.ig-v4 .v4-card:nth-child(3n+2) .v4-icon{background:var(--home-rose-light);color:var(--home-rose-ink)}
+.ig-v4 .v4-card:hover{border-color:#a56b83}
+.ig-v4 .v4-principles{border-inline-start-color:var(--home-rose)}
+.ig-v4 .v4-foundations .foundation-num{background:var(--home-rose-light);color:var(--home-forest);border-color:#e2c3d0}
+.ig-v4 .v4-learning-return{border-inline-start-color:var(--home-rose)}
+.ig-v4 .v4-suggestions a:hover{background:var(--home-rose-light)}
+.ig-v4 .v4-navigation a[aria-current=page]{border-bottom-color:var(--home-rose-ink)}
+.dark .ig-v4{--bg:#10281e;--ink:#f2f8ef;--muted:#c4d8ca;--card:#1a3427;--line:#4b6c59;--home-paper:#1a3427;--home-border:#4b6c59;--home-forest:#f2f8ef;--home-green:#bce3cd;--home-rose-light:#583545;--home-rose-ink:#f8cddd}
+.dark .ig-v4 .v4-welcome{background:radial-gradient(ellipse at 85% 15%,#52313e,transparent 48%),linear-gradient(145deg,#142c20,#193b2c)}
+.dark .ig-v4 .ig-moon{color:#173b2e;background:linear-gradient(120deg,#fbfffb,#f7e9ee)}
+.dark .ig-v4 .ig-moon strong{color:#173b2e}
+.dark .ig-v4 h1 em{color:#bce3cd}
+.dark .ig-v4 .v4-card:nth-child(3n+2) .v4-icon{color:#f8cddd}
+.dark .ig-v4 .v4-foundations .foundation-num{color:#f5ebef}
+@media(max-width:760px){.ig-v4 .v4-reading{border-radius:3rem 3rem 20px 20px}.ig-v4 h1{font-size:clamp(40px,10vw,58px)}.ig-v4 .v4-navigation a[aria-current=page]{background:var(--home-rose-light);color:var(--home-forest);border-color:#c59bad;box-shadow:inset 0 -2px #a56b83}}
+/* English and localized landing pages use the same family, with no legacy marketing. */
+html:has(body.ig-home-en){color-scheme:light;background:#f8fbf8;color:#123d2e}
+body.ig-home-en,body.ig-localized{background:var(--home-matte);color:var(--home-copy);min-height:100vh;--bg:var(--home-matte);--ink:var(--home-copy);--card:var(--home-paper);--line:var(--home-border);--muted:var(--home-muted)}
+.ig-home-en header,.ig-home-en footer,.ig-localized header{background:var(--home-paper);border-color:var(--home-border)}
+.ig-home-en a,.ig-localized a{color:var(--home-forest)}
+.ig-home-en .directory-nav{gap:.65rem;flex-wrap:wrap}
+.ig-home-en .directory-nav a{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--home-border);border-radius:999px;padding:0 .85rem;background:var(--home-paper);text-decoration:none}
+.ig-home-en .directory-nav a:hover{background:var(--home-rose-light)}
+.ig-home-en .hero,.ig-localized .hero{border:1px solid var(--home-border);background:radial-gradient(ellipse at 95% 0,#f1d6df,transparent 48%),linear-gradient(150deg,#fffefd,#e9f4ec);border-radius:26px;padding:clamp(1.3rem,4vw,3rem);margin-block:1rem;box-shadow:0 14px 38px #123d2e0b}
+.ig-home-en .hero h1,.ig-localized .hero h1{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.035em;color:var(--home-forest)}
+.ig-home-en .hero .brand-art{max-width:88px;width:88px;height:88px;box-shadow:none;justify-self:center}
+.ig-home-en .label{color:var(--home-green);font-weight:750;letter-spacing:.15em}
+.ig-home-en section{border-color:var(--home-border)}
+.ig-home-en .notice,.ig-localized .notice,.ig-home-en .friday-reminder{background:var(--home-rose-light);color:var(--home-forest);border-color:#d5a5b5;border-inline-start:3px solid #c58ba1;border-radius:10px}
+.ig-home-en article,.ig-localized .card{background:var(--home-paper);color:var(--home-forest);border:1px solid var(--home-border);border-radius:18px;box-shadow:0 6px 22px #123d2e0b}
+.ig-localized .card:nth-child(3n+2){background:var(--home-rose-light)}
+.ig-localized .card{padding:1.15rem;display:flex;align-items:center;min-height:56px;font-weight:700}
+.ig-localized .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.ig-home-en :focus-visible,.ig-localized :focus-visible{outline:3px solid var(--home-rose-ink);outline-offset:3px}
+.ig-localized .hero{margin-inline:auto;width:min(1160px,calc(100% - 28px))}
+.ig-localized .hero .wrap{width:100%}
+@media(max-width:430px){.ig-localized .grid{grid-template-columns:1fr}.ig-home-en .hero{display:block}.ig-home-en .hero .brand-art{margin-inline:auto}}
+@media(forced-colors:active),print{.ig-v4 .v4-welcome,.ig-v4 .v4-reading,.ig-home-en .hero,.ig-localized .hero{background-image:none;box-shadow:none}}

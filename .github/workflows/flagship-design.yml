@@ -212,6 +212,7 @@ jobs:
           trap 'kill "$server" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
           node scripts/check_visual_evidence.mjs
+          node scripts/check_home_rose_browser.mjs
           node scripts/check_http_routes.mjs http://127.0.0.1:8000
           node scripts/check_browser.mjs
           node scripts/check_qibla_browser.mjs

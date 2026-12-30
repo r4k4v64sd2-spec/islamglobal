@@ -25,7 +25,7 @@ try{
      assert(layout.scroll<=layout.width+1,JSON.stringify(layout));assert(layout.heading&&layout.title);
      if(key==='rtl')assert.equal(layout.dir,'rtl');
      if(key==='contact'){assert.equal(layout.heading,'İletişim');assert.equal(await page.locator('#contact-dua').count(),1);}
-     if(key==='home')assert.equal(layout.heading.replace(/\s+/g,' '),'İslam’ı kaynağından öğren.');
+     if(key==='home')assert.equal(layout.heading.replace(/\s+/g,' '),'İlimle öğren. Hikmetle yaşa.');
      if(key==='catalog'){
       assert.equal(await page.locator('.world-method').evaluate(n=>n.open),false);
       assert.equal(await page.locator('.world-goal-details').evaluate(n=>n.open),false);

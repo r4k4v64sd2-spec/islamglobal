@@ -424,6 +424,22 @@ for css_file in ('academy.css','study.css','style.css'):
 for css_file in ('home-v4.css','world-languages.css'):
     assert 'var(--ig-spiral)' in (site/css_file).read_text(encoding='utf-8')
 print('Matte/emerald visual tokens and static depth checked.')
+# Home copy and the new green, matte white and rose palette are explicit design requirements.
+for path in (site/'index.html',site/'en.html',site/'locale.html',site.parent/'deploy/holding-20261230/index.html',site.parent/'deploy/holding-20261230/app/index.html',site.parent/'deploy/holding-20261230/app/compact.html',site.parent/'deploy/holding-20261230/app/tv.html'):
+    landing=path.read_text(encoding='utf-8')
+    assert not re.search(r'ücretsiz|reklamsız|takipsiz|kaynak odaklı|ad-free|advertisement-free|مجاني',landing,re.I),path
+    assert 'noindex,follow' in landing,path
+assert 'ücretsiz' in (site.parent/'portfolio/ISLAMGLOBAL-MISSION.md').read_text(encoding='utf-8').lower()
+pal=(site/'home-rose.css').read_text(encoding='utf-8')
+assert '--home-forest:#123d2e' in pal and '--home-paper:#fffefd' in pal and '--home-rose:#e6b5c4' in pal
+def luma(c):
+    rgb=[int(c[i:i+2],16)/255 for i in (1,3,5)]
+    return sum(w*(v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4) for v,w in zip(rgb,(.2126,.7152,.0722)))
+for fg,bg in (('#123d2e','#fffefd'),('#196747','#fffefd'),('#8b435e','#f9edf1'),('#536a5a','#f8fbf8'),('#123d2e','#f5e0e8'),('#68354a','#f9edf1'),('#f7e8ee','#174b36'),('#f8cddd','#583545')):
+    low,high=sorted((luma(fg),luma(bg)))
+    assert (high+.05)/(low+.05)>=4.5,(fg,bg)
+print('Seven landing surfaces: no principle slogans, noindex preserved, eight palette text contrasts pass 4.5:1.')
+
 
 # Sources and practical exercises are part of the same review unit as the pages.
 import subprocess
