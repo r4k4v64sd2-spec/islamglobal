@@ -214,10 +214,8 @@ LEARNING = {
 }
 
 GUIDES = {
-    "https://www.aile.gov.tr/ksgm/siddete-maruz-kalindiginda/": "guide:tr-help",
-    "https://iacvawc.gov.ph/national-directory-for-vaw-services/": "guide:ph-help",
-    "https://www.aile.gov.tr/sss/kadinin-statusu-genel-mudurlugu/q-00030/": "guide:tr-protection",
-    "https://higm.adalet.gov.tr/Home/SSSorularDetay/17": "guide:tr-legal",
+    "https://www.who.int/news-room/commentaries/detail/health-workers-listening-when-women-need-it-most": "guide:who-health",
+    "https://www.unodc.org/e4j/ar/crime-prevention-criminal-justice/module-3/key-issues/3--key-components-of-the-right-of-access-to-legal-aid.html": "guide:un-legal",
     "https://carecouragechange.euro.who.int/lives": "guide:who-support"
 }
 
@@ -568,8 +566,10 @@ def build(records=None):
             assert {'16','91'} <= {edition for _,edition,_ in tafsirs}, lesson['id']
         if lesson['id'].startswith(('IG-22-T','IG-23-T')):
             assert any(key.startswith('hadith:') for key in keys), lesson['id']
-        if lesson['id'] in ('IG-26-T009','IG-26-T010'):
-            assert {'guide:tr-help','guide:ph-help'} <= keys
+        if lesson['id']=='IG-26-T009':
+            assert {'guide:who-support','guide:who-health'} <= keys
+        if lesson['id']=='IG-26-T010':
+            assert 'guide:un-legal' in keys
         if lesson['id'].startswith('IG-28-T'):
             assert any(k.startswith('education:') for k in keys)
         if lesson['id']=='IG-27-T008':

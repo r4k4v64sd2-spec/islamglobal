@@ -152,7 +152,7 @@ def approved_hashes(headers):
         "style-src": ["'self'", "'unsafe-inline'"],
         "img-src": ["'self'", "data:"],
         "font-src": ["'self'"],
-        "connect-src": ["'self'", "https://raw.githubusercontent.com", "https://eth.drpc.org", "https://ethereum-rpc.publicnode.com"],
+        "connect-src": ["'self'", "https://eth.drpc.org", "https://ethereum-rpc.publicnode.com"],
         "media-src": ["'self'", "https://d.quranenc.com"],
         "worker-src": ["'self'"], "manifest-src": ["'self'"], "frame-src": ["'none'"],
     }

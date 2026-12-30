@@ -7,7 +7,7 @@ def esc(x):return html.escape(str(x),quote=True)
 def safe(u):
  p=urlsplit(u);return p.scheme=='https' and bool(p.netloc) and not p.username and not p.password
 base=read('portfolio/islamglobal-offline-library-audit.json');new=read('portfolio/islamglobal-historical-manuscripts.json')
-groups={'Hadis ve sünnet':set(range(0,23))|{24,32,38,39,51,55,56},'Tefsir ve Kur’an ilimleri':{23,33,34,41,44,46,48,57,69,70},'Fıkıh, usul ve hukuk tarihi':{29,30,31,40,45,50,53,58,61},'Akaid, ahlak ve tasavvuf':{25,42,43,47,49,52,54},'Siyer, sahâbe ve tarih':{26,27,28,59},'Ansiklopedi, yazma eser ve kurumsal kataloglar':{35,36,37,60,62,63,64,65,66,67,68}}
+groups={'Hadis ve sünnet':set(range(0,23))|{24,32,38,39,51,55,56},'Tefsir ve Kur’an ilimleri':{23,33,34,41,44,46,48,57,69,70},'Fıkıh, usul ve hukuk tarihi':{29,30,31,40,45,50,53,58,61},'Akaid, ahlak ve tasavvuf':{25,42,43,47,49,52,54},'Siyer, sahâbe ve tarih':{26,27,28,59},'Ansiklopedi, yazma eser ve kurumsal kataloglar':{35,36,37,60,64,65,66,67,68},'İbadet araçları ve teknik kaynaklar (kitap değil)':{62,63}}
 assert set().union(*groups.values())==set(range(len(base['catalogue']))) and sum(map(len,groups.values()))==len(base['catalogue'])
 items=[]
 for cat,inds in groups.items():

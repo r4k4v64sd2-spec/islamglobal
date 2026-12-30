@@ -5,7 +5,7 @@ from release_security import audit_tree, audit_markup, digest, approved_hashes
 
 def policy(script=""):
     h = "/*\n  Content-Security-Policy: default-src 'none'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'"
-    return h + (" '" + digest(script) + "'" if script else "") + "; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://eth.drpc.org https://ethereum-rpc.publicnode.com; media-src 'self' https://d.quranenc.com; worker-src 'self'; manifest-src 'self'; frame-src 'none'\n"
+    return h + (" '" + digest(script) + "'" if script else "") + "; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://eth.drpc.org https://ethereum-rpc.publicnode.com; media-src 'self' https://d.quranenc.com; worker-src 'self'; manifest-src 'self'; frame-src 'none'\n"
 
 class ReleaseSecurityTest(unittest.TestCase):
     def setUp(self):

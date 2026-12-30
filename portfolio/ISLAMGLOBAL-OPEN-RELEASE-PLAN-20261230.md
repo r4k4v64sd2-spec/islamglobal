@@ -18,7 +18,7 @@ Kamusal hazırlık ekranı production 7585018f-0fa4-4c2e-870d-9444878801b1 (7443
 | C2 Özgün Arapça mushaf | KUR, ILM | Tanzil özgün dosya/hash, 114 sûre/6236 ayet, bağımsız karşılaştırma ve uzman incelemesi | Kısmi |
 | C3 Sesli mealler | KUR, DIL | 32 dil yayıncı tarafından tam kapsamlı meal kaynağı olarak listelenmiş; diğer 149 bu ölçütte doğrulanmamış; toplam 44 kaynak/araştırma adayı. Özgün tilavet ayrı; insan dinleme ve izin ayrı | Açık |
 | C4 İndirme ve oynatma deneyimi | KUR, APP, TAS | Doğru dosya tipi, güvenli bağlantı, offline/erişilebilir seçenekler, cihaz üstünde dinleme | Açık |
-| D1 Ders tahkiki | ILM, MAR | 473 taslak, 1459 kaynak, 2191 ilişki; ayet/hadis/eser referans doğruluğu ve bağımsız ilmî onay | Açık / dış bağımlılık |
+| D1 Ders tahkiki | ILM, MAR | 473 taslak, 1457 kaynak, 2188 ilişki; ayet/hadis/eser referans doğruluğu ve bağımsız ilmî onay | Açık / dış bağımlılık |
 | D2 Hadis kalitesi | ILM, KUR | Eser/baskı/numara/metin/sıhhat, şerh ve görüş farklılığı; bağımsız uzman kaydı | Açık / dış bağımlılık |
 | D3 Günlük öğrenme | MAR | 365 günün özgün kaynaklı eğitim içeriği; 20 dönüşümlü günlük tema var, 345 benzersiz gün teması açık. Ayrı 30 Mârifetullah taslağı / 335 eksik; 365 gün Kur’an okuma dağılımı ayrı. Delilsiz özel fazilet iddiası yok | Açık |
 | D4 Kitap ve tarih arşivi | HAZ, ILM | 71 kayıt ve 12 yeni tarihî eser adayı için gerçek edisyon, link, yazılı izin/PD gerekçesi ve tam metin izinli dağıtım; yeni kaynaklar aynı şema | Açık / dış bağımlılık |
@@ -60,3 +60,9 @@ Mevcut proje, canonical halka açık hazırlık URL’si ve resmî kaynak deposu
 - F5: OCHA 30 Kasım proje tablosunda iki Gazze kuruluşunun mevcut beslenme ve WASH finansmanı doğrulandı; yeni karşılanmamış acil ihtiyaç, teslimat erişimi ve yasal alıcı doğrulanmadı. Hiçbir ödeme veya yeni iletişim yok. Önceki Mindanao dört gönderimden biri NCMF BPE adresinde kalıcı teslim hatası; eski hedefe tekrar gönderilmez.
 
 - F3: Önceki kamusal hazırlık OTS kanıtı Bitcoin 982258 blok başlığına yükseldi; iki ayrı sağlayıcı üzerinden hash, Merkle, PoW eşleşti; 7 onay gözlendi. Yerel tam düğüm yok. Yeni 5 katalog + 1 gerçek kaynak PDF Merkle kanıtı dört ücretsiz takvim tarafından kabul edildi; zincir onayı ayrıca beklenir. Eser içeriği, kişisel veri, telif onayı veya patent zincirde değildir.
+
+## 13:24 Manila küresel kapsam denetimi
+- Önceden kamu adayına karışan GLOBALWEP/Vaulta/kripto görevleri artık yalnız eski inceleme panosu olarak korunur; 257 iş ve kanıt silinmedi. ISLAMGLOBAL durum sayfası sadece gerçek proje ölçümlerinden üretilir, dış GitHub isteği yok.
+- IG-26-T009/T010 ülke odaklı acil yardım ve aile hukuku örnekleri kaldırıldı; evrensel güvenli başvuru ilkeleri ve uluslararası DSÖ/BM kaynakları kullanıldı. 473 ders korunuyor, 1457 kaynak ve 2188 ilişki güncel; ülkeye özgü eski kaynakların önceki revizyonu korunur.
+- Genel sayfalarda kişisel/yerel bölge ayrıntıları kullanılmaz. 181 dil ve 250 ülke/bölge eşit yaklaşımı (ülke kurumları ayrı kapsam, hiçbir ulusal mevzuat evrensel değil) korunur. Sağlık, bilim, felsefe, ekonomi gibi yardımcı alanlar kaynaklı ve açıkça eğitim/bağlam olarak ayrılır; dinî hüküm yerine sunulmaz.
+- D4: Aynı isimli dört hadis eseri müellifleriyle ayrıldı; mükerrer sanılarak gerçek ayrı eserler silinmedi. Namaz vakti API/araç bağlantıları kitap olmayan teknik rafa taşındı. 250 ülke/bölge için ayrı, eşit dizin; yalnız 71 bölgede 83 incelenmiş konuya özgü kaynak bağlantısı gösterilir, diğer 179 bu ölçütte açık. Yerel ofis ve genel coğrafi kaynaklar ana bilgi rehberine alınmaz.

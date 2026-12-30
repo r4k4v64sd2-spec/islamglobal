@@ -26,10 +26,10 @@ for(const [name,type] of [['Chromium',chromium],['WebKit',webkit]]){
    assert.equal(await p.evaluate(()=>!!window.localRan),mode!=='holding',name+' '+mode+' local script');
    if(mode!=='holding'){
     await p.waitForFunction(()=>Array.isArray(window.result));
-    assert.deepEqual(await p.evaluate(()=>window.result),[true,mode==='full-candidate']);
+    assert.deepEqual(await p.evaluate(()=>window.result),[true,false]);
    }
    assert.deepEqual(blocked,[],name+' '+mode+' forbidden resource never reaches network');
-   assert.equal(approved.length,mode==='full-candidate'?1:0);
+   assert.equal(approved.length,false?1:0);
    checks++;
    await ctx.close();
   }

@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {chromium,webkit} from 'playwright';
-const html=fs.readFileSync('site/progress.html','utf8');
+const html=fs.readFileSync('review/globalwep-progress-legacy.html','utf8');
 const s=JSON.parse(html.match(/<script type="application\/json" id="snapshot">([\s\S]*?)<\/script>/)[1]);
 const root='https://raw.githubusercontent.com/r4k4v64sd2-spec/islamglobal/';
-const csp=fs.readFileSync('site/_headers','utf8').match(/^  Content-Security-Policy: (.+)$/m)[1];
+const legacyScript=html.split('</script><script>')[1].split('</script>')[0];
+const {createHash:legacyHash}=await import('node:crypto');
+const csp="default-src 'none'; script-src 'sha256-"+legacyHash('sha256').update(legacyScript).digest('base64')+"'; style-src 'unsafe-inline'; connect-src https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'";
 const injected=html.replace('</body>','<script>window.igUnapprovedScriptRan=true;</script></body>');
 assert.notEqual(injected,html);
 for(const engine of [chromium,webkit]){

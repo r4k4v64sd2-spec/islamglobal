@@ -647,26 +647,9 @@
   ]
 ]);
     const guides=new Map([
-  [
-    "https://www.aile.gov.tr/ksgm/siddete-maruz-kalindiginda/",
-    "guide:tr-help"
-  ],
-  [
-    "https://iacvawc.gov.ph/national-directory-for-vaw-services/",
-    "guide:ph-help"
-  ],
-  [
-    "https://www.aile.gov.tr/sss/kadinin-statusu-genel-mudurlugu/q-00030/",
-    "guide:tr-protection"
-  ],
-  [
-    "https://higm.adalet.gov.tr/Home/SSSorularDetay/17",
-    "guide:tr-legal"
-  ],
-  [
-    "https://carecouragechange.euro.who.int/lives",
-    "guide:who-support"
-  ]
+  ["https://www.who.int/news-room/commentaries/detail/health-workers-listening-when-women-need-it-most","guide:who-health"],
+  ["https://www.unodc.org/e4j/ar/crime-prevention-criminal-justice/module-3/key-issues/3--key-components-of-the-right-of-access-to-legal-aid.html","guide:un-legal"],
+  ["https://carecouragechange.euro.who.int/lives","guide:who-support"]
 ]);
     const prepare=(r,i)=>{
       const url=new URL(r.url);

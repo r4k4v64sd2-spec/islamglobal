@@ -9,7 +9,9 @@ def update_counts(s):
     a=read('portfolio/islamglobal-quran-audio-directory.json')
     n=q['target_identities']; dl=q['target_with_publisher_option']; missing=q['target_missing']; al=a['publisher_listed_full_meal_languages']
     if n!=181 or a['target_languages']!=n or dl+missing!=n or not 0<=al<=n:raise ValueError('Invalid evidence counts')
+    lessons=read('site/ders-katalogu.json');source_count=f"{len(lessons['sources']):,}".replace(',','.')
     for pattern,repl in [
+      (r"\d+ ders taslağı, [0-9.]+ kaynak kaydı",f"{len(lessons['lessons'])} ders taslağı, {source_count} kaynak kaydı"),
       (r'<strong>\d+ / 181</strong><span>İndirme için yayıncı kaynak seçeneği',f'<strong>{dl} / 181</strong><span>İndirme için yayıncı kaynak seçeneği'),
       (r'<strong>\d+</strong><span>İndirme kaynağı araştırılan dil',f'<strong>{missing}</strong><span>İndirme kaynağı araştırılan dil'),
       (r'<strong>\d+ / 181</strong><span>Yayıncı listesinde tam sesli meal kaynağı',f'<strong>{al} / 181</strong><span>Yayıncı listesinde tam sesli meal kaynağı'),
@@ -85,15 +87,16 @@ def app_outputs(s,css):
     return {app/'index.html':html.encode(),app/'holding.css':app_css.encode(),app/'sw.js':sw.encode(),app/'islamglobal-hazirlik.zip':archive.getvalue()}
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--as-of',help='Verified evidence snapshot in ISO8601 with UTC+08:00 offset; only when facts updated')
+    p.add_argument('--as-of',help='Verified evidence snapshot in timezone-aware ISO8601; public display UTC')
     p.add_argument('--check',action='store_true')
     args=p.parse_args()
     old=H.read_text(encoding='utf-8');s=update_counts(old)
     if s!=old and not args.as_of:raise SystemExit('Evidence counts changed: --as-of verified timestamp required')
     if args.as_of:
         stamp=datetime.datetime.fromisoformat(args.as_of)
-        if stamp.utcoffset()!=datetime.timedelta(hours=8):raise ValueError('Manila offset required')
-        human=f'{stamp.day:02d}.{stamp.month:02d}.{stamp.year} · {stamp:%H:%M} (Manila)'
+        if stamp.utcoffset() is None:raise ValueError('Timezone-aware timestamp required')
+        stamp=stamp.astimezone(datetime.timezone.utc)
+        human=f'{stamp.day:02d}.{stamp.month:02d}.{stamp.year} · {stamp:%H:%M} UTC'
         s,count=re.subn(r'<time datetime="[^"]+">[^<]+</time>',f'<time datetime="{stamp.isoformat()}">{human}</time>',s)
         if count!=1:raise ValueError('Timestamp not unique')
     page=render(s);css=(H.parent/'holding.css').read_text(encoding='utf-8')

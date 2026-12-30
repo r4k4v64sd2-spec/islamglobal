@@ -12,6 +12,12 @@ on:
       - 'site/akademi.html'
       - 'site/gelistirme.html'
       - 'site/progress.html'
+      - 'scripts/build_public_project_status.py'
+      - 'scripts/build_global_institution_directory.py'
+      - 'scripts/check_global_scope.py'
+      - 'site/dunya-kurumlari.html'
+      - 'portfolio/islamglobal-country-area-labels.json'
+      - 'review/globalwep-progress-legacy.html'
       - 'scripts/check_progress.mjs'
       - 'scripts/check_progress_browser.mjs'
       - 'site/istatistik.html'
@@ -184,6 +190,9 @@ jobs:
         working-directory: review/charity-ledger
         run: python3 -m unittest -v
       - run: node scripts/check_task_console.mjs
+      - run: python3 scripts/build_public_project_status.py --check
+      - run: python3 scripts/build_global_institution_directory.py --check
+      - run: python3 scripts/check_global_scope.py
       - run: node scripts/check_progress.mjs
       - run: node scripts/check_discovery.mjs
       - run: node --check site/world-languages.js
