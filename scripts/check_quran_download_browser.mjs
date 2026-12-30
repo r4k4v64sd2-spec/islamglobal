@@ -21,9 +21,10 @@ for(const engine of [chromium,webkit]){
       const card=page.locator(`.language[data-iso="${row.iso6393}"]`);
       assert.equal(await card.getAttribute('data-ready'),'true');
       await card.locator('summary').click();
+      const hrefs=await card.locator('a').evaluateAll(anchors=>anchors.map(a=>a.href));
       for(const edition of row.supplemental_editions){
-        assert.equal(await card.locator('a').evaluateAll(a=>a.some(x=>x.href===edition.pdf),edition.pdf),true);
-        assert.equal(await card.locator('a').evaluateAll(a=>a.some(x=>x.href===edition.catalog),edition.catalog),true);
+        assert.ok(hrefs.includes(edition.pdf),`Missing PDF link: ${row.iso6393}`);
+        assert.ok(hrefs.includes(edition.catalog),`Missing catalogue link: ${row.iso6393}`);
       }
       await card.locator('summary').click();
     }
