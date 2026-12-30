@@ -19,7 +19,7 @@ else:
  quran=read(site/'kuran.json');expected={f'{s["number"]:03d}{v:03d}.mp3' for s in quran for v in range(1,s['verses']+1)}
  assert len(expected)==6236
  manifests={}
- for key in ['chinese_suliman','assamese_rafeeq']:
+ for key,translator in qenc.values():
   p=pathlib.Path(sys.argv[1])/f'{key}.json';j=read(p)
   assert j['translation']==key and j['total']==j['available']==6236 and len(j['files'])==6236 and set(j['files'])==expected
   manifests[key]={'source':f'https://d.quranenc.com/data/audio/{key}/files.json','generated':j['generated'],'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'expected_coordinates_exact':True}

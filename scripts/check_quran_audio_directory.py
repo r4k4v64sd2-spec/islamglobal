@@ -1,4 +1,4 @@
-import json,pathlib
+import json,pathlib,re
 from html.parser import HTMLParser
 root=pathlib.Path(__file__).resolve().parents[1]
 d=json.loads((root/'portfolio/islamglobal-quran-audio-directory.json').read_text())
@@ -9,9 +9,39 @@ assert sum(map(full,d['rows']))==d['publisher_listed_full_meal_languages']
 assert sum(bool(r['sources']) for r in d['rows'])==d['target_with_any_source_or_lead']
 assert d['target_with_any_source_or_lead']+d['no_source_or_lead']==181
 assert d['independently_approved_audio_languages']==0
-assert len(d['audio_manifest_sources'])==2 and all(x['expected_coordinates_exact'] for x in d['audio_manifest_sources'].values())
+assert len(d['audio_manifest_sources'])==13 and all(x['expected_coordinates_exact'] for x in d['audio_manifest_sources'].values())
 sources=[s for r in d['rows'] for s in r['sources']]
 assert sum(s['provider']=='QuranEnc' for s in sources)==13
+# Compare provider metadata evidence against the exact source records. This is not an audio-content or approval test.
+proof=json.loads((root/'review/quranenc-audio-manifest-verification-20261230.json').read_text())
+qenc={s['edition']:s for s in sources if s['provider']=='QuranEnc'}
+manifest_rows={m['key']:m for m in proof['manifests']}
+version_rows={m['key']:m for m in proof['catalogue']['matched_audio_editions']}
+assert len(proof['manifests'])==len(manifest_rows)==len(version_rows)==13
+assert set(qenc)==set(d['audio_manifest_sources'])==set(manifest_rows)==set(version_rows)
+assert proof['expected_ayahs_per_edition']==6236
+assert proof['catalogue']['edition_count']==79 and proof['catalogue']['audio_text_version_equivalence']=='not_verified'
+def verify_manifest(m,key,evidence):
+    assert m['manifest_verified'] is True
+    assert m['http_status']==200 and m['source']==m['final_url']==f'https://d.quranenc.com/data/audio/{key}/files.json'
+    assert m['translation']==key and m['reported_total']==m['reported_available']==m['listed_count']==m['unique_count']==6236
+    assert m['missing']==m['unexpected']==0
+    assert m['bytes']>0 and re.fullmatch('[a-f0-9]{64}',m['sha256'])
+    assert evidence=={'source':m['source'],'generated':m['generated'],'sha256':m['sha256'],'expected_coordinates_exact':True}
+for key,entry in qenc.items():
+    m=manifest_rows[key];ev=d['audio_manifest_sources'][key]
+    verify_manifest(m,key,ev)
+    assert entry['manifest_evidence']==ev
+    assert version_rows[key]['version'] and version_rows[key]['title']
+    assert m['iso']==next(r['iso6393'] for r in d['rows'] if entry in r['sources'])
+# Verify rejection of incomplete, duplicate, wrong-edition and hash-mismatched evidence.
+k=next(iter(qenc));original=manifest_rows[k];ev=d['audio_manifest_sources'][k]
+for field,value in [('missing',1),('unique_count',6235),('translation','other'),('sha256','0'*64)]:
+    changed=dict(original);changed[field]=value
+    try:verify_manifest(changed,k,ev)
+    except AssertionError:pass
+    else:raise AssertionError('accepted invalid manifest evidence: '+field)
+print('13 exact publisher manifest evidence records, 81,068 listed coordinates, 13 catalogue version labels, 4 rejection checks; no audio-content certification.')
 assert sum(s['provider']=='MP3Quran' for s in sources)==22
 sup=[s for s in sources if s['provider']=='EDC Quran Translations']
 assert len(sup)==8 and all(s['index_evidence']['surahs']==list(range(1,115)) and s['audio_rights'].startswith('source_link_only;') for s in sup)
