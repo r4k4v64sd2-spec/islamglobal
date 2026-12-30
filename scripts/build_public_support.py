@@ -39,8 +39,13 @@ def app_outputs(s,css):
     payload=[html.encode(),app_css.encode()]
     for name in ('install.js','manifest.webmanifest','icon-192.png','icon-512.png','compact.html','tv.html','device-view.css','device-nav.js'):
         payload.append((app/name).read_bytes())
+    # Rotate cache when the worker logic changes, while normalizing its own generated ID.
+    sw_source=(app/'sw.js').read_text(encoding='utf-8')
+    sw_normalized,version_count=re.subn(r"const CACHE='ig-holding-app-[^']+';","const CACHE='ig-holding-app-VERSION';",sw_source)
+    if version_count!=1:raise ValueError('Invalid scoped service worker cache declaration')
+    payload.append(sw_normalized.encode('utf-8'))
     version=hashlib.sha256(b'\0'.join(payload)).hexdigest()[:16]
-    sw,count=re.subn(r"const CACHE='ig-holding-app-[^']+';",f"const CACHE='ig-holding-app-{version}';",(app/'sw.js').read_text(encoding='utf-8'))
+    sw,count=re.subn(r"const CACHE='ig-holding-app-[^']+';",f"const CACHE='ig-holding-app-{version}';",sw_source)
     if count!=1:raise ValueError('Invalid scoped service worker cache declaration')
     offline=s.replace('href="/ig-holding.svg"','href="./ig-holding.svg"').replace('href="/holding.css"','href="./holding.css"').replace('href="/" aria-label="ISLAMGLOBAL ana sayfa"','href="./index.html" aria-label="ISLAMGLOBAL ana sayfa"').replace('<a class="btn secondary" href="/app/">Uygulama ve indirme</a>','')
     offline=offline.replace('href="/language-gaps.', 'href="./language-gaps.')

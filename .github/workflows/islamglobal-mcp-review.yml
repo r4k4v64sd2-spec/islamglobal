@@ -43,11 +43,18 @@ jobs:
           /tmp/ig-mcp-venv/bin/python -m pip install --disable-pip-version-check -r requirements.txt
           /tmp/ig-mcp-venv/bin/python build_catalog.py --check
           /tmp/ig-mcp-venv/bin/python test_plugin.py
+      - name: Check published Python dependency advisories
+        working-directory: review/plugins/islamglobal-mcp
+        run: |
+          python3 -m venv /tmp/ig-audit-venv
+          /tmp/ig-audit-venv/bin/python -m pip install --disable-pip-version-check pip-audit==2.10.1
+          /tmp/ig-audit-venv/bin/python -m pip_audit --strict -r requirements.txt
       - name: Build and exercise remote Worker candidate with SDK
         working-directory: review/plugins/islamglobal-mcp/remote
         run: |
           /tmp/ig-mcp-venv/bin/python build_records.py
           npm ci --ignore-scripts --no-audit --no-fund
+          npm audit --audit-level=high
           npm run build
           npm test
       - name: Package local review only
@@ -57,7 +64,7 @@ jobs:
           zip -qr ../../../review-package/islamglobal-source-status-review.zip plugin.json mcp.json server.py build_catalog.py catalog.json requirements.txt test_plugin.py README.md review-cases.json skills assets
           cd ../../../review-package
           sha256sum islamglobal-source-status-review.zip > SHA256SUMS
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: islamglobal-source-status-review-only
           path: review-package/

@@ -4,8 +4,8 @@ from pathlib import Path
 from release_security import audit_tree, audit_markup, digest, approved_hashes
 
 def policy(script=""):
-    h = "/*\n  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'"
-    return h + (" '" + digest(script) + "'" if script else "") + "\n"
+    h = "/*\n  Content-Security-Policy: default-src 'none'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'"
+    return h + (" '" + digest(script) + "'" if script else "") + "; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://eth.drpc.org https://ethereum-rpc.publicnode.com; media-src 'self' https://d.quranenc.com; worker-src 'self'; manifest-src 'self'; frame-src 'none'\n"
 
 class ReleaseSecurityTest(unittest.TestCase):
     def setUp(self):
@@ -53,6 +53,18 @@ class ReleaseSecurityTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Potential secret pattern: leak.js") as got:
             audit_tree(self.root)
         self.assertNotIn(key,str(got.exception))
+    def test_secret_in_csv_and_yaml_redacted(self):
+        for name, key in [("data.csv","sk_live_"+"X"*24),("settings.yaml","xoxb-"+"X"*30),("links.md","sk-proj-"+"X"*50)]:
+            p=self.root/name
+            p.write_text(key,encoding="utf-8")
+            with self.assertRaisesRegex(ValueError,"Potential secret pattern") as got:
+                audit_tree(self.root)
+            self.assertNotIn(key,str(got.exception))
+            p.unlink()
+    def test_resource_policy_fails_closed(self):
+        for old,new in [("default-src 'none'","default-src *"),("connect-src 'self'","connect-src *"),("media-src 'self'","media-src 'self' https://unknown.invalid"),("frame-src 'none'","frame-src *"),("worker-src 'self'","worker-src blob:")]:
+            with self.assertRaisesRegex(ValueError,"resource allowlist"):
+                approved_hashes(policy().replace(old,new))
     def test_unsafe_markup(self):
         for bad in ('<script src="https://example.invalid/app.js"></script>',
                     '<script src="//example.invalid/app.js"></script>',

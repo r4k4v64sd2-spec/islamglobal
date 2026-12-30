@@ -52,7 +52,7 @@ jobs:
           "${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}/build-tools/35.0.0/aapt2" dump permissions build/islamglobal-preparation-debug.apk | tee build/manifest-permissions.txt
           if grep -E 'uses-permission' build/manifest-permissions.txt; then echo 'Unexpected packaged permission'; exit 1; fi
           sha256sum build/islamglobal-preparation-debug.apk > build/SHA256SUMS
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: islamglobal-android-debug-preparation-review-only
           path: review/devices/android-native-preparation/build/

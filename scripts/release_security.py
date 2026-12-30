@@ -17,9 +17,12 @@ FORBIDDEN_SUFFIXES = {".pem", ".key", ".p12", ".pfx", ".sqlite", ".sqlite3", ".d
 SECRET_PATTERNS = (
     ("private-key-marker", re.compile(rb"-----BEGIN (?:RSA |EC |DSA |OPENSSH |ENCRYPTED )?PRIVATE KEY-----")),
     ("github-token-pattern", re.compile(rb"(?<![A-Za-z0-9_])(?:gh[pousr]_[A-Za-z0-9_]{30,255}|github_pat_[A-Za-z0-9_]{50,255})(?![A-Za-z0-9_])")),
+    ("slack-token-pattern", re.compile(rb"(?<![A-Za-z0-9_])xox[baprs]-[A-Za-z0-9-]{20,200}(?![A-Za-z0-9_-])")),
+    ("stripe-live-key-pattern", re.compile(rb"(?<![A-Za-z0-9_])(?:sk_live_|rk_live_)[A-Za-z0-9]{16,255}(?![A-Za-z0-9_])")),
+    ("openai-key-pattern", re.compile(rb"(?<![A-Za-z0-9_])sk-(?:proj-|svcacct-|admin-)?[A-Za-z0-9_-]{40,255}(?![A-Za-z0-9_-])")),
     ("aws-access-key-pattern", re.compile(rb"(?<![A-Z0-9])(?:AKIA|ASIA)[A-Z0-9]{16}(?![A-Z0-9])")),
 )
-TEXT_EXT = {".html", ".htm", ".js", ".mjs", ".json", ".css", ".svg", ".txt", ".xml", ".webmanifest"}
+TEXT_EXT = {".html", ".htm", ".js", ".mjs", ".json", ".css", ".svg", ".txt", ".xml", ".webmanifest", ".csv", ".tsv", ".md", ".yaml", ".yml", ".map"}
 
 def name_allowed(name):
     folded = name.casefold()
@@ -144,6 +147,18 @@ def approved_hashes(headers):
         if p:
             if p[0] in directives:raise ValueError("Duplicate CSP directive")
             directives[p[0]]=p[1:]
+    allowed = {
+        "default-src": ["'none'"],
+        "style-src": ["'self'", "'unsafe-inline'"],
+        "img-src": ["'self'", "data:"],
+        "font-src": ["'self'"],
+        "connect-src": ["'self'", "https://raw.githubusercontent.com", "https://eth.drpc.org", "https://ethereum-rpc.publicnode.com"],
+        "media-src": ["'self'", "https://d.quranenc.com"],
+        "worker-src": ["'self'"], "manifest-src": ["'self'"], "frame-src": ["'none'"],
+    }
+    for directive, value in allowed.items():
+        if directives.get(directive) != value:
+            raise ValueError("Missing or unsafe resource allowlist: " + directive)
     for directive, value in {"object-src":["'none'"],"form-action":["'self'"],"frame-ancestors":["'self'"],"base-uri":["'self'"]}.items():
         if directives.get(directive)!=value:raise ValueError("Missing restrictive CSP directive: "+directive)
     scripts=directives.get("script-src",[])

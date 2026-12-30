@@ -76,7 +76,7 @@ jobs:
           python3 scripts/assemble_review_candidate.py --artifact recovery-quarantine --out review-candidate | tee review-audit.json
       - name: Preserve freshly recovered quarantine for review
         if: steps.recovery.outputs.source == 'fresh'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: islamglobal-refreshed-preview-recovery-assets
           path: recovery-quarantine/
@@ -136,7 +136,7 @@ jobs:
           BASH
       - name: Save assembled guide browser evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: islamglobal-assembled-browser-evidence
           path: assembled-guide-browser-evidence.json
@@ -157,7 +157,7 @@ jobs:
           done
           (cd assembled-review-package && sha256sum islamglobal-assembled-review.tar.gz review-audit.json revision.txt files.txt REVIEW-ONLY.txt > SHA256SUMS && sha256sum -c SHA256SUMS)
       - name: Upload assembled review package
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: islamglobal-assembled-review-${{ github.event.pull_request.head.sha || github.sha }}
           path: assembled-review-package/
@@ -165,7 +165,7 @@ jobs:
           if-no-files-found: error
       - name: Save review audit only
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: islamglobal-assembled-review-audit
           path: review-audit.json

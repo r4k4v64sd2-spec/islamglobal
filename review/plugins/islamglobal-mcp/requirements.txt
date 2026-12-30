@@ -1,2 +1,2 @@
 # Tested official SDK, Python 3.12.
-mcp==1.29.0
+mcp==1.30.0

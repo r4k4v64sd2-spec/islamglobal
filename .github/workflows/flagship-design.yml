@@ -162,6 +162,7 @@ jobs:
       - run: python3 -m unittest discover -s scripts -p test_audit_external_zip.py
       - run: python3 -m unittest discover -s scripts -p test_serve.py
       - run: python3 -m unittest discover -s scripts -p test_release_security.py
+      - run: python3 scripts/check_workflow_security.py
       - run: python3 scripts/release_security.py --root site --headers site/_headers
       - run: python3 scripts/check_content.py
       - run: python3 scripts/check_flagship_design.py
@@ -184,6 +185,7 @@ jobs:
       - run: node scripts/check_offline_library.mjs
       - run: python3 scripts/build_language_gaps.py --check
       - run: python3 scripts/build_public_support.py --check
+      - run: node scripts/check_holding_cache_scope.mjs
       - run: python3 scripts/build_historical_archive.py
       - run: git diff --exit-code -- site/tarihi-eserler.html
       - run: python3 scripts/check_quran_download_center.py
@@ -211,6 +213,7 @@ jobs:
           server=$!
           trap 'kill "$server" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/check_security_headers_browser.mjs
           node scripts/check_visual_evidence.mjs
           node scripts/check_home_rose_browser.mjs
           node scripts/check_http_routes.mjs http://127.0.0.1:8000
@@ -230,7 +233,7 @@ jobs:
           node scripts/check_read_jump.mjs
       - name: Upload viewport screenshots and computed layout evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: islamglobal-visual-${{ github.event.pull_request.head.sha || github.sha }}
           path: visual-evidence/
@@ -249,7 +252,7 @@ jobs:
           done
           (cd release && sha256sum islamglobal-site.tar.gz > SHA256SUMS && sha256sum -c SHA256SUMS)
       - name: Upload verified release candidate (not a deployment)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: islamglobal-site-${{ github.event.pull_request.head.sha || github.sha }}
           path: release/

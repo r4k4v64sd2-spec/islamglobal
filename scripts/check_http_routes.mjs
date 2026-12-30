@@ -80,7 +80,7 @@ function validateSecurity(path,headers) {
     const matches=csp.filter(x=>x.split(/\s+/)[0].toLowerCase()===name);
     assert.deepEqual(matches,[name+" 'self'"],path+': missing or ambiguous '+name);
   }
-  for(const [name,value] of [['x-frame-options','sameorigin'],['x-content-type-options','nosniff'],['x-permitted-cross-domain-policies','none'],['referrer-policy','strict-origin-when-cross-origin']]) assert.equal((headers.get(name)||'').trim().toLowerCase(),value,path+': invalid '+name);
+  for(const [name,value] of [['x-frame-options','sameorigin'],['x-content-type-options','nosniff'],['x-permitted-cross-domain-policies','none'],['referrer-policy','no-referrer']]) assert.equal((headers.get(name)||'').trim().toLowerCase(),value,path+': invalid '+name);
 }
 async function probe(base,verifyBytes=false) {
   for (const path of Object.keys(routes)) {
@@ -127,7 +127,7 @@ async function selftest() {
   assert.throws(()=>validateRobots('/dinle', production, ''));
   assert.throws(()=>validateRobots('/curriculum-legacy', production, 'index, follow'));
   console.log('Seven indexing policy assertions passed (synthetic headers).');
-  const goodHeaders={'content-security-policy':"frame-ancestors 'self'; base-uri 'self'",'x-frame-options':'SAMEORIGIN','x-content-type-options':'nosniff','x-permitted-cross-domain-policies':'none','referrer-policy':'strict-origin-when-cross-origin'};
+  const goodHeaders={'content-security-policy':"frame-ancestors 'self'; base-uri 'self'",'x-frame-options':'SAMEORIGIN','x-content-type-options':'nosniff','x-permitted-cross-domain-policies':'none','referrer-policy':'no-referrer'};
   validateSecurity('/world-languages',new Headers(goodHeaders));
   for(const key of Object.keys(goodHeaders)){const bad={...goodHeaders};delete bad[key];assert.throws(()=>validateSecurity('/world-languages',new Headers(bad)));}
   assert.throws(()=>validateSecurity('/world-languages',new Headers({...goodHeaders,'content-security-policy':"frame-ancestors 'self'; frame-ancestors *; base-uri 'self'"})));
