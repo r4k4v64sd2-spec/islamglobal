@@ -18,7 +18,7 @@ Kamusal hazırlık ekranı production 7585018f-0fa4-4c2e-870d-9444878801b1 (7443
 | C2 Özgün Arapça mushaf | KUR, ILM | Tanzil özgün dosya/hash, 114 sûre/6236 ayet, bağımsız karşılaştırma ve uzman incelemesi | Kısmi |
 | C3 Sesli mealler | KUR, DIL | 32 dil yayıncı tarafından tam kapsamlı meal kaynağı olarak listelenmiş; diğer 149 bu ölçütte doğrulanmamış; toplam 44 kaynak/araştırma adayı. Özgün tilavet ayrı; insan dinleme ve izin ayrı | Açık |
 | C4 İndirme ve oynatma deneyimi | KUR, APP, TAS | Doğru dosya tipi, güvenli bağlantı, offline/erişilebilir seçenekler, cihaz üstünde dinleme | Açık |
-| D1 Ders tahkiki | ILM, MAR | 473 taslak, 1457 kaynak, 2188 ilişki; ayet/hadis/eser referans doğruluğu ve bağımsız ilmî onay | Açık / dış bağımlılık |
+| D1 Ders tahkiki | ILM, MAR | 467 taslak, 1446 kaynak, 2175 ilişki; ayet/hadis/eser referans doğruluğu ve bağımsız ilmî onay | Açık / dış bağımlılık |
 | D2 Hadis kalitesi | ILM, KUR | Eser/baskı/numara/metin/sıhhat, şerh ve görüş farklılığı; bağımsız uzman kaydı | Açık / dış bağımlılık |
 | D3 Günlük öğrenme | MAR | 365 günün özgün kaynaklı eğitim içeriği; 20 dönüşümlü günlük tema var, 345 benzersiz gün teması açık. Ayrı 30 Mârifetullah taslağı / 335 eksik; 365 gün Kur’an okuma dağılımı ayrı. Delilsiz özel fazilet iddiası yok | Açık |
 | D4 Kitap ve tarih arşivi | HAZ, ILM | 71 kayıt ve 12 yeni tarihî eser adayı için gerçek edisyon, link, yazılı izin/PD gerekçesi ve tam metin izinli dağıtım; yeni kaynaklar aynı şema | Açık / dış bağımlılık |
@@ -71,3 +71,8 @@ Mevcut proje, canonical halka açık hazırlık URL’si ve resmî kaynak deposu
 - 6 genel tıp, egzersiz ve tarama ders gövdesi kamu adayından ve aramadan çıkarıldı; 418 tarihsel konu kimliği korunuyor, 412 görünür alt konu + 44 giriş + 11 temel = 467 taslak, 1446 kaynak ve 2175 ilişki. Önceki revizyon ve geri çekme nedenleri inceleme kaydında. 12 gerekli destek dersi açıkça kapsam gerekçesine bağlandı (onay değildir); güvenlik ve ehil yardım gereksinimi korunuyor.
 - Kalıcı AGENTS/amaç kuralı ve 467 içerik + 276 kamusal dosya hash kapsam envanteri; doğrulanmamış yeni/düzenlenmiş içerik, kaynaksız kayıt, kapsam gerekçesi yokluğu veya sahte onay CI engelidir. Kapsam incelemesi ilmî onay yerine geçmez.
 - Eski 11 sesli meâl sayısı gerçek arayüzdeki 13 dış edisyon seçeneğiyle düzeltildi; tüm sesli dil kapsamı ve izin ayrı.
+
+## 15:02 Manila — İncelemeyi hızlandırma (gerçek onay değil)
+- f6e4a1fc exact-head flagship 52697421269: tarayıcı, erişilebilirlik ve paketleme başarılı; paket 18219455996. Toplam 6/8 workflow başarılı, Windows başarılı; iOS ve macOS işleri iptal edildi, bu sürümde tamamlanmış sayılmaz. Kamuya tam yayın yapılmadı.
+- D1: Özel kanıt kabul konsolu artık 467 açık ders, 1446 kaynak ve 2175 eşleşme ile eşleşir. 45 ayrı uzman paketi (11 temel ders grubu + 44 ilim dalı) mevcut gerçek kimliklerden oluşturulur, tam katalog/metin SHA-256 ile bağlanır. 467/467 benzersiz ders ve 2175/2175 kaynak ilişkisi doğrulandı; hiçbir inceleme/onay üretilmedi. Uzmanlar paralel çalışabilir, her kayıt ayrı karar ve belge gerektirir. Kayıtlar yerelde, kişi ve izin belgeleri kamu reposuna yüklenmez.
+- Yayımcı lisansları: Yazılı kapsamlı koşullu izinlerin tam metinleri özel tutulur; her edisyon, sürüm, atıf, yeniden dağıtım formatı ve ses hakkı ayrı doğrulanır. Yayımcı meali/sesli meal hakkı tilavet veya bağımsız ilmî onay yerine geçmez. Bekleyen kurumlara mükerrer gönderim yapılmaz; öncelikli paketler konuya göre, kullanıcı onayı sonrası iletilir.
