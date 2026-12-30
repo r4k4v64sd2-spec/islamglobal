@@ -244,10 +244,21 @@
     "windows": {
       "source": "review/devices/desktop-native-preparation/windows/",
       "workflow": ".github/workflows/desktop-native-preparation.yml",
-      "status": "source_static_checks_passed_build_pending",
+      "status": "native_exe_locale_selftest_verified_physical_pending",
       "physical": "not_tested",
       "store": "not_submitted",
-      "scope": "Native preparation only; standard public hosted runner; no store or production certification"
+      "scope": "Native preparation only, framework-dependent unsigned Windows EXE; non-GUI locale self-test, no physical, store or production certification",
+      "evidence": {
+        "revision": "1936f715435a54dbf2c8f27734718828160dd3efecc4aa6cc6e0d0ca017361e3",
+        "workflow_run": 52669998630,
+        "job_id": 162998701825,
+        "artifact_id": 18207740514,
+        "archive_sha256": "418b861061951ee78aac0dbcb0cf16f556c17ebc51707dd5364dd62cd18cae30",
+        "inner_sha256": "18a278752e235c7f8a3d76fa6787ae0f4cf3edd5e783c8af3a8648f46d54b321",
+        "runtime_test": "PASS Windows executable localization self-test",
+        "runtime_required": ".NET 8 Desktop Runtime",
+        "signer": "unsigned review"
+      }
     }
   }
 }

@@ -120,6 +120,52 @@
       "scope": "University catalogue 811 pages, thesis reports complete 30 juz; publisher standalone full PDF not verified.",
       "rights": "source_link_only; redistribution unverified",
       "review": "pending"
+    },
+    {
+      "iso6393": "fin",
+      "kind": "bibliographic_publisher_edition",
+      "title": "Pyhä Koraani — Finnish parallel edition, Islam International Publications Ltd",
+      "catalogue": "https://www.alislam.org/library/books/quran-finnish/info",
+      "bibliography": "https://eduskunnankirjasto.finna.fi/Record/ekk.994356532406250/Details?lng=en-gb",
+      "scope": "2023/2024 Ahmadiyya publisher edition translated through English by Jaakko Hämeen-Anttila; independent doctrinal and language assessment needed; not counted as approved downloadable meal",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "est",
+      "kind": "bibliographic_publisher_edition",
+      "title": "Koraan — Haljand Udam translation",
+      "catalogue": "https://www.avita.ee/36612/koraan",
+      "scope": "Print edition publisher catalogue; free complete downloadable file not established",
+      "rights": "unverified; no file",
+      "review": "pending"
+    },
+    {
+      "iso6393": "lav",
+      "kind": "bibliographic_publisher_edition",
+      "title": "Korāns — Uldis Bērziņš",
+      "catalogue": "https://www.neputns.lv/collections/arhivs/products/korans",
+      "scope": "Latvian publisher edition, with translator introduction and specialist commentary; no free complete publisher PDF verified",
+      "rights": "unverified; no file",
+      "review": "pending"
+    },
+    {
+      "iso6393": "nor",
+      "kind": "publisher_print_and_online_portal",
+      "title": "Koranen på norsk — ICC/Koranstiftelsen",
+      "catalogue": "https://leskoranen.no/",
+      "scope": "Publisher states complete Norwegian translation with commentary, print purchase and online reading; free complete downloadable PDF not verified; separate full audio index already recorded",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "tat",
+      "kind": "official_institutional_app_confirmation",
+      "title": "Кәлам Шәриф — Spiritual Administration of Muslims of Tatarstan",
+      "catalogue": "https://dumrt.ru/netcat_files/561/749/Umma_2021_02___.pdf",
+      "scope": "Institutional February 2021 bulletin describes free Tatar and Russian apps and sources produced by religious/scholarly specialists; Tatar full standalone PDF and reuse rights unverified",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
     }
   ]
 }

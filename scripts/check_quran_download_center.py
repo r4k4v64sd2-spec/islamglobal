@@ -22,6 +22,11 @@ for bad in (mon['pdf']+'&extra=x',mon['pdf'].replace('4167_1.pdf','other.pdf'),m
 assert not verified_pdf({**mon,'file_get_status':206})
 assert d['supplemental_target_identities']==sum(bool(t['supplemental_editions']) for t in d['targets'])
 assert all(not t['editions'] for t in d['targets'] if t['supplemental_editions'])
+by_iso={t['iso6393']:t for t in d['targets']}
+assert [e['key'] for e in by_iso['ckb']['editions']]==['kurdish_bamoki']
+assert by_iso['kur']['editions']==[] and len(by_iso['kur']['supplemental_editions'])==1
+assert 'Kurmanji (kmr)' in by_iso['kur']['supplemental_editions'][0]['edition_note']
+assert len({e['key'] for t in d['targets'] for e in t['editions']})==d['matched_editions']
 assert all(verified_pdf(e) and e['full_text_review']=='pending' for e in sup)
 head=json.loads((root/'portfolio/islamglobal-quran-download-head-evidence.json').read_text())['results']
 assert len(head)==len({e['key'] for e in head})==d['matched_editions']

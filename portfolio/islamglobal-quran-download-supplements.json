@@ -420,6 +420,20 @@
       "file_get_bytes": 4558890,
       "rights": "link_only; redistribution unverified",
       "full_text_review": "pending"
+    },
+    {
+      "iso6393": "kur",
+      "title": "Translation of the Meanings of the Quran — Kurdish (Kurmanji, kmr)",
+      "publisher": "King Fahd Complex via IslamHouse",
+      "catalog": "https://islamhouse.com/ar/books/2832107/",
+      "pdf": "https://d1.islamhouse.com/data/kmr/ih_books/single/kd_Translation_of_the_Meanings_Quran.pdf",
+      "catalog_attachment_date": "2021-07-09",
+      "edition_note": "Official catalogue identifies Kurmanji (kmr); representative source for kur macrolanguage target, not whole-macrolanguage parity; distinct from Sorani Bamoki edition assigned to ckb",
+      "file_head_status": 200,
+      "file_head_content_type": "application/pdf",
+      "file_head_bytes": 177653160,
+      "rights": "link_only; redistribution unverified",
+      "full_text_review": "pending"
     }
   ]
 }

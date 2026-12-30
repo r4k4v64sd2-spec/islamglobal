@@ -7,8 +7,8 @@
   "scope": "Publisher/source discovery evidence only. No completeness, verified translation, scholarly approval, permission or publication certification. Not recorded is not a worldwide absence. Arabic original recitation is not a translated meal.",
   "counts": {
     "target_iso_identities": 181,
-    "download_source_or_arabic_portal": 86,
-    "download_source_not_recorded": 95,
+    "download_source_or_arabic_portal": 87,
+    "download_source_not_recorded": 94,
     "publisher_listed_complete_meal_audio": 32,
     "full_meal_audio_index_not_recorded": 149,
     "audio_source_or_lead_recorded": 44,
@@ -252,7 +252,7 @@
     {
       "iso6393": "ckb",
       "language_name": "Central Kurdish",
-      "download_publisher_source_status": "not_recorded",
+      "download_publisher_source_status": "publisher_source_option",
       "full_audio_publisher_index_status": "not_recorded",
       "audio_discovery_status": "not_recorded",
       "full_translation_status": "not_established_by_this_ledger",
