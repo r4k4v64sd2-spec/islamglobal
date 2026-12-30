@@ -1,0 +1,38 @@
+# ISLAMGLOBAL — Filipinler yardım amacı ve şeffaf kayıt taslağı
+Durum: yalnızca test ve planlama. Gerçek bağış yok; canlı bağış butonu, alıcı hesabı, ödeme API'si, cüzdan veya para transferi yok.
+
+## Amaç
+ISLAMGLOBAL'da ticari kâr/komisyon, reklam, kişisel takip veya proje sahibine gelir dağıtımı yok. Gelecekte yasal izinler alınırsa, gönüllü yardımlar Filipinler'in belgelenmiş ihtiyaçlarına (Mindanao dahil) ve yalnız bağışın açık amacına göre kullanılabilir: cami/mescit, gıda, kıyafet, İslami eğitim ve diğer doğrulanmış insani ihtiyaçlar. Gıda ve giysi insani ihtiyaç ölçütlerine göre, yardım herhangi bir inanç değişikliği şartına bağlanmadan sunulur. Zekât ve vakıf bağışları bağımsız ilmî ve hukuki şartlar belirlenmeden genel fonlara katılmaz. Bağışta görünen brüt tutar, işlem masrafı ve net tutar ayrı raporlanır. Bağışların tamamının net olarak hayra aktarılması ancak ücretler ayrıca karşılanabiliyorsa ve mutabakat kanıtlanıyorsa söylenebilir.
+
+## Yasal hazırlık ve gerçek yayın kapıları
+1. Mevcut SEC kayıtlı, DSWD yetkili hayır kurumu veya uygun vakıfla yazılı iş birliğini tercih et; bağımsız vakıf kurmanın sermaye/masraf koşulları olabilir. Kurumun bankadaki unvanını, yetkisini, kayıt/izin süresini, proje bütçesi ve hak sahipliği niteliğini doğrula. Kişisel hesap yok.
+2. Filipinler DSWD/ilgili yerel yetkiliden açık yazılı bağış toplama/online duyuru izni ve hangi faaliyetlerin kapsandığını teyit et; kayıtlı ortak üzerinden ödeme de otomatik muafiyet değildir. İzin yoksa bağış butonu, ödeme linki veya banka/wallet bilgisi yok. İzin kapsamı/yer/bütçe dışına fon kaydırma yok.
+3. Doğrulanmış banka veya BSP denetimli ödeme sağlayıcısının kurumsal kanalı, geçerli anlaşma ve gerçek işlem ücretleri; kart verisi ISLAMGLOBAL'e gelmez. Bağışçı ve alıcıya ilişkin BIR belge, makbuz, yükümlülük ve vergi muafiyetleri uzman tarafından teyit edilir. Vergi indirimi otomatik garanti edilmez.
+4. SEC/AMLC risk-temelli kurum doğrulaması, gerçek yararlanıcı ve yetkili temsilci incelemesi, uygulanabilir yaptırım kontrolü, çıkar çatışması ve sahte fatura denetimi. Nitelikli bağımsız yerel denetçiler, ilmi danışmanlar ve CPA; yardım yapan ve alan kişi mahremiyeti.
+5. Kullanıcı onayı, kayıtlı yetkili kurumun bütçesi, izin, güvenlik, sağlayıcı şartı, mutabakat, gerçek test ve bağımsız dış inceleme tamamlandıktan sonra ayrıca canlıya alma kararı. Mevcut masrafsız geliştirme ilkesi korunur; hiçbir ücret, hesap, gerçek ödeme veya bağış çağrısı bu taslaktan yetkilendirilmez.
+
+## Sistem hedefi
+- Fonlar: cami/mescit, gıda, giyim, eğitim ve yalnız belgelenmiş diğer ihtiyaç. Finansman kaynağı, bağış amacı, brüt, ücret, net, iade ve kalan tahsis ayrı. Platform gideri varsa ayrı açık finansman hesabında; bağış fonuna karıştırılmaz.
+- Her makbuz ve sağlayıcı olayının benzersiz kimliği, imzalı webhook doğrulaması, idempotency, para birimi/kur ve kuruş bazlı çift taraflı muhasebe. Brüt-net ve fon bakiyesi denge kontrolü. Bekleyen ödeme gerçek tamamlanan sayılmaz.
+- Önceden onaylanan doğrulanmış kurum/bütçe/amaç üzerinden sistem ödeme önerisi hazırlar. Yeni alıcı, banka hesabı değişikliği, onaysız tutar, izin bitişi, kara para risk uyarısı veya mutabakat farkı bloklar. Ayrı yetkili iki kişi alıcı ve bütçeyi onaylar; gerçek transfer yalnız yetkili kurumun banka/PSP iş akışında bağımsız onay ve kesin banka kanıtıyla tamamlanır. AI tek başına para gönderemez.
+- İade/chargeback ve başarısız işlem, mükerrer önleme, günlük üçlü mutabakat (sağlayıcı/banka/defter), uzlaştırılamayan farkta otomatik durdurma. Yetkili insan denetimi ve bağımsız muhasebe kontrolü kaldırılmaz.
+- Halka anonimleştirilmiş aylık brüt bağış, kesintiler, iadeler, net fon, doğrulanmış gider ve kalan bakiye; harcama kategorisi, tarih ve bağımsız rapor. Ham finansal kayıt, çocuk/bağışçı kimliği veya hesap bilgisi blockchain'e yazılmaz; yalnız toplu raporun hash'i ayrı doğrulanabilir.
+
+## Bu prototipin gerçek sınırları
+`ledger.py` yalnız sentetik DEMO kimlikleri kabul eden kısıtlı-fon alt defteridir. 23 testle tam sayı kuruş, brüt/net denklik, ayrılmış fonlar, benzersiz işlem/banka kanıtı, bütçe, iki farklı örnek onay kimliği, alıcı değişikliği, durdurma, iade, yeniden oynatma ve hash zinciri sınanır. Gerçek kimlik doğrulama, kalıcı transactional veritabanı, çift taraflı genel muhasebe, imzalı webhook, banka/PSP entegrasyonu, gerçek ödemeler ve izinler henüz yok. Hash zinciri değişikliği gösterebilir; tek başına defterin gerçeğe uygunluğunu veya harici denetimi kanıtlamaz.
+
+`example-demo-report.json` tamamen kurgusal sayısal örnektir; alınan gerçek bağış veya yapılan ödeme değildir.
+```sh
+cd review/charity-ledger
+python -m unittest -v
+```
+
+Resmî ön inceleme kaynakları (erişim 2026-12-30):
+- DSWD kamu bağış izni ve online kapsam: https://helps.dswd.gov.ph/Home/PubSolFAQ/ ve https://dswd.gov.ph/issuances/MCs/MC_2024-009.pdf
+- DSWD Kaagapay yetkili kuruluş altyapısı: https://www.dswd.gov.ph/dswds-kaagapay-portal-ensures-legitimacy-of-public-solicitation-activities/
+- SEC kayıtlı hayır kuruluşları: https://www.sec.gov.ph/foundations/frequently-asked-questions/
+- BIR nakdi bağış makbuz/vergilendirme: https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%2010-2026%20Digest.pdf
+- BSP ödeme sistemi: https://www.bsp.gov.ph/PaymentAndSettlement/FAQ_OPS_Registration.pdf
+- SEC AML NPO denetimi: https://www.sec.gov.ph/wp-content/uploads/2020/02/2019MCNo25.pdf
+- NPC kişisel veri: https://privacy.gov.ph/data-privacy-act/
+Hukuki ve vergisel koşullar, ilgili yetkili kurum ve yerel uzman tarafından özel durum için doğrulanmalıdır.

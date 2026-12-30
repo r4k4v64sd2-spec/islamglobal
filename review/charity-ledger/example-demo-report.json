@@ -1,0 +1,56 @@
+{
+  "mode": "DEMO_ONLY",
+  "real_payments": 0,
+  "currency": "PHP",
+  "units": "centavos",
+  "frozen": false,
+  "categories": {
+    "mosque": {
+      "gross": 0,
+      "fees": 0,
+      "net": 0,
+      "refunds": 0,
+      "reserved": 0,
+      "disbursed": 0,
+      "available": 0
+    },
+    "food": {
+      "gross": 10000,
+      "fees": 200,
+      "net": 9800,
+      "refunds": 0,
+      "reserved": 0,
+      "disbursed": 5000,
+      "available": 4800
+    },
+    "clothing": {
+      "gross": 0,
+      "fees": 0,
+      "net": 0,
+      "refunds": 0,
+      "reserved": 0,
+      "disbursed": 0,
+      "available": 0
+    },
+    "education": {
+      "gross": 0,
+      "fees": 0,
+      "net": 0,
+      "refunds": 0,
+      "reserved": 0,
+      "disbursed": 0,
+      "available": 0
+    },
+    "other_verified_need": {
+      "gross": 0,
+      "fees": 0,
+      "net": 0,
+      "refunds": 0,
+      "reserved": 0,
+      "disbursed": 0,
+      "available": 0
+    }
+  },
+  "event_count": 5,
+  "head_hash": "5501808173e90b68444e005c19ecf0927e59c9e69c5b0154cded2136b6fb7e28"
+}
