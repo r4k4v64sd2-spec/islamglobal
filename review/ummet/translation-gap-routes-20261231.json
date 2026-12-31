@@ -1,0 +1,511 @@
+{
+  "schema": 1,
+  "date": "2026-12-31",
+  "base_matrix": "translation-coverage-20261231.json",
+  "source_catalog": {
+    "opus_out": {
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-tc-bible-big-deu_eng_fra_por_spa-mul",
+      "sha256": "64080dc85a89233c3ee0bc3f1cb09d453e8470b306e91af4399bad392855c7cb",
+      "license_claim": "Apache-2.0",
+      "direction": "eng/deu/fra/por/spa to multilingual",
+      "documented_entries": 1196
+    },
+    "opus_in": {
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-tc-bible-big-mul-deu_eng_fra_por_spa",
+      "sha256": "b977fd9ca675f550e850c1232cb036fd49d0423c4a99c7ef36d35b881aad02b8",
+      "license_claim": "Apache-2.0",
+      "direction": "multilingual to eng/deu/fra/por/spa",
+      "documented_entries": 1091
+    },
+    "nheengatu": {
+      "url": "https://huggingface.co/voz-ancestral/nheengatu-portuguese-qwen-2b",
+      "license_claim": "Apache-2.0 model; per-layer source rights and required credit preserved",
+      "direction": "Portuguese ↔ Nheengatu",
+      "limitation": "No native speaker evaluation established; domain and community orthography review needed."
+    }
+  },
+  "counts": {
+    "base_model_candidates": 153,
+    "previous_missing": 28,
+    "new_declared_model_candidates": 20,
+    "total_distinct_candidates": 173,
+    "remaining_no_local_candidate": 8,
+    "runtime_verified": 0,
+    "independent_review": 0
+  },
+  "scope": "Documented candidates only. OPUS multilingual model cards describe heterogeneous corpora including Bible data; not a religious-source translator; ordinary secular conversation evaluation only if independent acceptance. Source/target language declarations do not guarantee quality, rights for corpus, actual device operation or permission. No model weights downloaded, no chat or paid API used.",
+  "rows": [
+    {
+      "iso6393": "ast",
+      "language": "Asturian",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "ast"
+      ],
+      "target_language_labels": [
+        "ast"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "bal",
+      "language": "Baluchi (Latin)",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "bal"
+      ],
+      "target_language_labels": [
+        "bal",
+        "bal_Latn"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "Latin output option bal_Latn explicit; reverse source broad bal, Latin-specific reverse quality not verified."
+    },
+    {
+      "iso6393": "bgc",
+      "language": "Haryanvi",
+      "declared_model_candidate": false,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "token_only_no_declared_direction",
+      "sources": [
+        "https://huggingface.co/Helsinki-NLP/opus-mt-tc-bible-big-deu_eng_fra_por_spa-iir"
+      ],
+      "notes": "bgc token appears in valid labels but not proven model target language list; no live model confirmed."
+    },
+    {
+      "iso6393": "blo",
+      "language": "Anii",
+      "declared_model_candidate": false,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "vendor_marketing_only",
+      "sources": [
+        "https://vambo.ai/languages/anii"
+      ],
+      "notes": "Provider page claims Anii translation; no free local weights or verified API/price/actual tests."
+    },
+    {
+      "iso6393": "csw",
+      "language": "Swampy Cree",
+      "declared_model_candidate": false,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "script_locale_only",
+      "sources": [
+        "https://www.unicode.org/cldr/charts/48/summary/csw.html"
+      ],
+      "notes": "CLDR confirms script/locale; does not prove model."
+    },
+    {
+      "iso6393": "dsb",
+      "language": "Lower Sorbian",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "dsb"
+      ],
+      "target_language_labels": [
+        "dsb"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "gaa",
+      "language": "Ga",
+      "declared_model_candidate": false,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "cloud_catalog_only",
+      "sources": [
+        "https://docs.cloud.google.com/translate/docs/languages"
+      ],
+      "notes": "Google Cloud NMT explicitly lists gaa, but billing and external data transfer are not authorized; no use."
+    },
+    {
+      "iso6393": "hsb",
+      "language": "Upper Sorbian",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "hsb"
+      ],
+      "target_language_labels": [
+        "hsb"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "iii",
+      "language": "Sichuan Yi",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "iii"
+      ],
+      "target_language_labels": [
+        "iii"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "kea",
+      "language": "Kabuverdianu",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "kea"
+      ],
+      "target_language_labels": [
+        "kea"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "kgp",
+      "language": "Kaingang",
+      "declared_model_candidate": false,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "linguistic_research_only",
+      "sources": [
+        "https://revistas.unlp.edu.ar/JAIIO/article/view/22218"
+      ],
+      "notes": "Research leads do not establish a Kaingang model."
+    },
+    {
+      "iso6393": "kik",
+      "language": "Kikuyu",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "kik"
+      ],
+      "target_language_labels": [
+        "kik"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "kok",
+      "language": "Konkani",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "kok"
+      ],
+      "target_language_labels": [
+        "kok"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "ksh",
+      "language": "Colognian",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "ksh"
+      ],
+      "target_language_labels": [
+        "ksh"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "kxv",
+      "language": "Kuvi",
+      "declared_model_candidate": false,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "research_dataset_only",
+      "sources": [
+        "https://ufal.mff.cuni.cz/wat2026english-indicmultimodaltranslation"
+      ],
+      "notes": "Kuvi caption shared task; not a general chat translation model."
+    },
+    {
+      "iso6393": "lld",
+      "language": "Ladin",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "lld"
+      ],
+      "target_language_labels": [
+        "lld_Latn"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "mdh",
+      "language": "Maguindanaon",
+      "declared_model_candidate": false,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "token_or_research_only",
+      "sources": [
+        "https://huggingface.co/Helsinki-NLP/opus-mt-tc-bible-big-deu_eng_fra_por_spa-pqw"
+      ],
+      "notes": "mdh target label exists but absent from declared target language list; no count."
+    },
+    {
+      "iso6393": "nqo",
+      "language": "N’Ko",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "nqo"
+      ],
+      "target_language_labels": [
+        "nqo"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "pam",
+      "language": "Pampanga",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "pam"
+      ],
+      "target_language_labels": [
+        "pam"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "pcm",
+      "language": "Nigerian Pidgin",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "pcm"
+      ],
+      "target_language_labels": [
+        "pcm"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "pms",
+      "language": "Piedmontese",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "pms"
+      ],
+      "target_language_labels": [
+        "pms"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "prg",
+      "language": "Prussian",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "prg"
+      ],
+      "target_language_labels": [
+        "prg_Latn"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "sat",
+      "language": "Santali",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "sat"
+      ],
+      "target_language_labels": [
+        "sat",
+        "sat_Latn"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "vmw",
+      "language": "Makhuwa",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "vmw"
+      ],
+      "target_language_labels": [
+        "vmw"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    },
+    {
+      "iso6393": "xnr",
+      "language": "Kangri",
+      "declared_model_candidate": false,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "gated_one_direction_research",
+      "sources": [
+        "https://huggingface.co/LovnishVerma/kangri-hindi-translator"
+      ],
+      "notes": "Gated one-way Kangri→Hindi LoRA using Dogri proxy and synthetic sentences; reverse direction absent. No login or data sharing."
+    },
+    {
+      "iso6393": "yrl",
+      "language": "Nheengatu",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "author_card_model_candidate",
+      "sources": [
+        "nheengatu"
+      ],
+      "notes": "Portuguese pivot. Model card Apache-2.0; actual use requires native community review and source credits."
+    },
+    {
+      "iso6393": "yue",
+      "language": "Cantonese",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "yue"
+      ],
+      "target_language_labels": [
+        "yue_Hans",
+        "yue_Hant"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "Explicit Cantonese yue input and Hans/Hant output; script-specific quality unverified; Chinese macro not substituted."
+    },
+    {
+      "iso6393": "zha",
+      "language": "Zhuang",
+      "declared_model_candidate": true,
+      "runtime_verified": false,
+      "independent_review": false,
+      "status": "documented_source_and_target",
+      "source_language_labels": [
+        "zha"
+      ],
+      "target_language_labels": [
+        "zha"
+      ],
+      "sources": [
+        "opus_out",
+        "opus_in"
+      ],
+      "notes": "No inference run; target script and reverse language direction subject to qualified review."
+    }
+  ]
+}

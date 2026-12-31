@@ -201,6 +201,7 @@ jobs:
           node review/ummet/test.mjs
           node review/ummet/test-device-translation.mjs
           node review/ummet/check-translation-coverage.mjs
+          node review/ummet/check-gap-routes.mjs
           python3 review/ummet/build_offline.py
           git diff --exit-code -- review/ummet/offline.html
       - run: node scripts/check_task_console.mjs
