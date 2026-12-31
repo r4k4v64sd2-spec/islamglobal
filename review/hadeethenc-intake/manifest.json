@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-31",
+  "scope": "Private source intake; not local approved publication",
+  "provider": "HadeethEnc.com",
+  "terms_url": "https://hadeethenc.com/en/home",
+  "api_docs": "https://hadeethenc.com/en/api-docs",
+  "developer_portal": "https://dev.islamiccontent.org/",
+  "conditions": [
+    "unaltered publisher content",
+    "clearly attributed source and publisher",
+    "edition/version retained and kept current",
+    "free access; no inappropriate advertisements",
+    "notify provider of translation issues",
+    "separate independent scholarly and language review"
+  ],
+  "language_catalog": {
+    "url": "https://hadeethenc.com/api/v1/languages",
+    "sha256": "40cbc86cc9e702d31b23960146f485481afcd02f374feb58d6eee6b718244754",
+    "provider_count": 72,
+    "target_matches": 64,
+    "entries": [
+      {
+        "provider_code": "ar",
+        "iso_id": "ara",
+        "target": true
+      },
+      {
+        "provider_code": "en",
+        "iso_id": "eng",
+        "target": true
+      },
+      {
+        "provider_code": "ur",
+        "iso_id": "urd",
+        "target": true
+      },
+      {
+        "provider_code": "es",
+        "iso_id": "spa",
+        "target": true
+      },
+      {
+        "provider_code": "id",
+        "iso_id": "ind",
+        "target": true
+      },
+      {
+        "provider_code": "ug",
+        "iso_id": "uig",
+        "target": true
+      },
+      {
+        "provider_code": "bn",
+        "iso_id": "ben",
+        "target": true
+      },
+      {
+        "provider_code": "fr",
+        "iso_id": "fra",
+        "target": true
+      },
+      {
+        "provider_code": "tr",
+        "iso_id": "tur",
+        "target": true
+      },
+      {
+        "provider_code": "ru",
+        "iso_id": "rus",
+        "target": true
+      },
+      {
+        "provider_code": "bs",
+        "iso_id": "bos",
+        "target": true
+      },
+      {
+        "provider_code": "si",
+        "iso_id": "sin",
+        "target": true
+      },
+      {
+        "provider_code": "hi",
+        "iso_id": "hin",
+        "target": true
+      },
+      {
+        "provider_code": "zh",
+        "iso_id": "zho",
+        "target": true
+      },
+      {
+        "provider_code": "fa",
+        "iso_id": "fas",
+        "target": true
+      },
+      {
+        "provider_code": "vi",
+        "iso_id": "vie",
+        "target": true
+      },
+      {
+        "provider_code": "tl",
+        "iso_id": "tgl",
+        "target": false
+      },
+      {
+        "provider_code": "ku",
+        "iso_id": "kur",
+        "target": true
+      },
+      {
+        "provider_code": "ha",
+        "iso_id": "hau",
+        "target": true
+      },
+      {
+        "provider_code": "pt",
+        "iso_id": "por",
+        "target": true
+      },
+      {
+        "provider_code": "ml",
+        "iso_id": "mal",
+        "target": true
+      },
+      {
+        "provider_code": "te",
+        "iso_id": "tel",
+        "target": true
+      },
+      {
+        "provider_code": "sw",
+        "iso_id": "swa",
+        "target": true
+      },
+      {
+        "provider_code": "ta",
+        "iso_id": "tam",
+        "target": true
+      },
+      {
+        "provider_code": "my",
+        "iso_id": "mya",
+        "target": true
+      },
+      {
+        "provider_code": "th",
+        "iso_id": "tha",
+        "target": true
+      },
+      {
+        "provider_code": "de",
+        "iso_id": "deu",
+        "target": true
+      },
+      {
+        "provider_code": "ja",
+        "iso_id": "jpn",
+        "target": true
+      },
+      {
+        "provider_code": "ps",
+        "iso_id": "pus",
+        "target": true
+      },
+      {
+        "provider_code": "as",
+        "iso_id": "asm",
+        "target": true
+      },
+      {
+        "provider_code": "sq",
+        "iso_id": "sqi",
+        "target": true
+      },
+      {
+        "provider_code": "sv",
+        "iso_id": "swe",
+        "target": true
+      },
+      {
+        "provider_code": "am",
+        "iso_id": "amh",
+        "target": true
+      },
+      {
+        "provider_code": "nl",
+        "iso_id": "nld",
+        "target": true
+      },
+      {
+        "provider_code": "gu",
+        "iso_id": "guj",
+        "target": true
+      },
+      {
+        "provider_code": "ky",
+        "iso_id": "kir",
+        "target": true
+      },
+      {
+        "provider_code": "ne",
+        "iso_id": "nep",
+        "target": true
+      },
+      {
+        "provider_code": "yo",
+        "iso_id": "yor",
+        "target": true
+      },
+      {
+        "provider_code": "lt",
+        "iso_id": "lit",
+        "target": true
+      },
+      {
+        "provider_code": "prs",
+        "iso_id": "prs",
+        "target": false
+      },
+      {
+        "provider_code": "sr",
+        "iso_id": "srp",
+        "target": true
+      },
+      {
+        "provider_code": "so",
+        "iso_id": "som",
+        "target": true
+      },
+      {
+        "provider_code": "tg",
+        "iso_id": "tgk",
+        "target": true
+      },
+      {
+        "provider_code": "rw",
+        "iso_id": "kin",
+        "target": true
+      },
+      {
+        "provider_code": "ro",
+        "iso_id": "ron",
+        "target": true
+      },
+      {
+        "provider_code": "hu",
+        "iso_id": "hun",
+        "target": true
+      },
+      {
+        "provider_code": "cs",
+        "iso_id": "ces",
+        "target": true
+      },
+      {
+        "provider_code": "mos",
+        "iso_id": "mos",
+        "target": false
+      },
+      {
+        "provider_code": "mg",
+        "iso_id": "mlg",
+        "target": false
+      },
+      {
+        "provider_code": "ff",
+        "iso_id": "ful",
+        "target": true
+      },
+      {
+        "provider_code": "it",
+        "iso_id": "ita",
+        "target": true
+      },
+      {
+        "provider_code": "om",
+        "iso_id": "orm",
+        "target": true
+      },
+      {
+        "provider_code": "kn",
+        "iso_id": "kan",
+        "target": true
+      },
+      {
+        "provider_code": "wo",
+        "iso_id": "wol",
+        "target": true
+      },
+      {
+        "provider_code": "bg",
+        "iso_id": "bul",
+        "target": true
+      },
+      {
+        "provider_code": "az",
+        "iso_id": "aze",
+        "target": true
+      },
+      {
+        "provider_code": "el",
+        "iso_id": "ell",
+        "target": true
+      },
+      {
+        "provider_code": "ak",
+        "iso_id": "aka",
+        "target": true
+      },
+      {
+        "provider_code": "uz",
+        "iso_id": "uzb",
+        "target": true
+      },
+      {
+        "provider_code": "uk",
+        "iso_id": "ukr",
+        "target": true
+      },
+      {
+        "provider_code": "ka",
+        "iso_id": "kat",
+        "target": true
+      },
+      {
+        "provider_code": "ln",
+        "iso_id": "lin",
+        "target": true
+      },
+      {
+        "provider_code": "mk",
+        "iso_id": "mkd",
+        "target": true
+      },
+      {
+        "provider_code": "km",
+        "iso_id": "khm",
+        "target": true
+      },
+      {
+        "provider_code": "bm",
+        "iso_id": "bam",
+        "target": false
+      },
+      {
+        "provider_code": "pa",
+        "iso_id": "pan",
+        "target": true
+      },
+      {
+        "provider_code": "mr",
+        "iso_id": "mar",
+        "target": true
+      },
+      {
+        "provider_code": "da",
+        "iso_id": "dan",
+        "target": true
+      },
+      {
+        "provider_code": "rn",
+        "iso_id": "run",
+        "target": false
+      },
+      {
+        "provider_code": "yao",
+        "iso_id": "yao",
+        "target": false
+      },
+      {
+        "provider_code": "kmr",
+        "iso_id": "kmr",
+        "target": false
+      },
+      {
+        "provider_code": "ms",
+        "iso_id": "msa",
+        "target": true
+      }
+    ]
+  },
+  "categories_tr": {
+    "url": "https://hadeethenc.com/api/v1/categories/list/?language=tr",
+    "sha256": "27d7d6536aebcef05df78ac990f019d52b5a443e0f634d2f40528bb82715bb6a",
+    "count": 433,
+    "roots": 7,
+    "unique_ids": true,
+    "acyclic": true
+  },
+  "api_sample": {
+    "id": "2962",
+    "captures": [
+      {
+        "language": "ar",
+        "sha256": "4ee37b48bf2e808071195b0188741e881b9b811cfd2c7b49a3a6bbe41d98f3e7",
+        "version": "not_in_api_payload"
+      },
+      {
+        "language": "en",
+        "sha256": "349dcf6dc140746dd5da5ecac67cb108ef3c91e46125567d112544a8c08f71ca",
+        "version": "not_in_api_payload"
+      },
+      {
+        "language": "tr",
+        "sha256": "232a94bf525c694b2de25870d079aec116252c25bbdb31640522cdca7d2d6cab",
+        "version": "not_in_api_payload"
+      }
+    ],
+    "comparison_tr": "title, hadith text, explanation and Arabic grade exact; grade and attribution CSV bracketed, API not; no normalization of stored source"
+  },
+  "editions": [
+    {
+      "provider_code": "tr",
+      "iso_id": "tur",
+      "version": "v1.71.0",
+      "rows": 2150,
+      "file": "tr-provider-download.bin",
+      "sha256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+      "version_check_file": "tr-update.raw",
+      "version_check_sha256": "3a7578b328244466ac1408d6f74ea450ba9dff4e536738dffa097fec1cf1ceab",
+      "source_url": "https://hadeethenc.com/en/browse/download/tr/csv",
+      "version_url": "https://hadeethenc.com/en/check/tr/v1.71.0",
+      "version_status": "current_at_capture",
+      "independent_review": "pending",
+      "publishable": false,
+      "records": 2150,
+      "empty_translated_benefits": 1308
+    },
+    {
+      "provider_code": "en",
+      "iso_id": "eng",
+      "version": "v1.25.0",
+      "rows": 2328,
+      "file": "en-provider-download.bin",
+      "sha256": "a65e73317685f69cee26e56d2376516e375557b2e48a1d109a7eff5a6f07f48a",
+      "version_check_file": "en-update.raw",
+      "version_check_sha256": "126c54c017c1493780a4611d7c6275ac8d1e45dfe362234200315e1dfe579d6c",
+      "source_url": "https://hadeethenc.com/en/browse/download/en/csv",
+      "version_url": "https://hadeethenc.com/en/check/en/v1.25.0",
+      "version_status": "current_at_capture",
+      "independent_review": "pending",
+      "publishable": false,
+      "records": 2328,
+      "empty_translated_benefits": 1474
+    }
+  ],
+  "independently_approved_files": 0,
+  "published_files": 0,
+  "cross_edition_ids": {
+    "shared": 2150,
+    "union": 2328,
+    "note": "Provider IDs, not independent hadith count or coverage approval"
+  }
+}
