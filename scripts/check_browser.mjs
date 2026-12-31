@@ -2488,13 +2488,19 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     assert.equal(await tab.locator('#audio').getAttribute('crossorigin'),null);
     assert(await tab.locator('#audio').evaluate(a=>!a.igAlternate&&a.playbackRate===1),code+' original playback');
     assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),code+' original audio layout');
-    assert((await tab.locator('#audio').getAttribute('data-selected-src')).endsWith('/'+edition+'/001001.mp3'));
+    // Navigation can return before the deferred academy.js initializes the player.
+    // Wait for the exact source, not for playback or a weaker non-null condition.
+    await tab.waitForFunction(expected=>document.getElementById('audio')?.dataset.selectedSrc==='https://d.quranenc.com/data/audio/'+expected+'/001001.mp3',edition,{timeout:10000}).catch(e=>{throw new Error(code+' initial listening route failed: '+e.message)});
+    assert.equal(await tab.locator('#audio').getAttribute('src'),null,code+' no autoplay after initialization');
+    assert.equal(await tab.locator('#audio').getAttribute('data-selected-src'),'https://d.quranenc.com/data/audio/'+edition+'/001001.mp3');
     assert.equal(await tab.locator('#edition option').count(),13);
     for(const key of ['chinese_suliman','assamese_rafeeq']){
      await tab.locator('#edition').selectOption(key);
      assert.equal(await tab.locator('#audio').getAttribute('src'),null);
-     assert((await tab.locator('#audio').getAttribute('data-selected-src')).endsWith('/'+key+'/001001.mp3'));
-     assert((await tab.locator('#audio-source').getAttribute('href')).endsWith('/'+key+'/index.html'));
+     await tab.waitForFunction(expected=>document.getElementById('audio')?.dataset.selectedSrc==='https://d.quranenc.com/data/audio/'+expected+'/001001.mp3',key,{timeout:10000}).catch(e=>{throw new Error(code+' listening edition '+key+' failed: '+e.message)});
+     assert.equal(await tab.locator('#audio').getAttribute('src'),null,code+' no autoplay after edition switch');
+     assert.equal(await tab.locator('#audio').getAttribute('data-selected-src'),'https://d.quranenc.com/data/audio/'+key+'/001001.mp3');
+     assert.equal(await tab.locator('#audio-source').getAttribute('href'),'https://d.quranenc.com/data/audio/'+key+'/index.html');
     }
     await tab.locator('#edition').selectOption(edition);
     assert.equal(await tab.locator('.ig-language a[lang]').count(),33);

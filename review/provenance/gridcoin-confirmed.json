@@ -1,0 +1,25 @@
+{
+  "tx_id": "cf7a737f87ff129bf6627d9cd0f0ebe9645b6a7411ec6c8f8c912686ce6f4feb",
+  "height": 4177761,
+  "hash": "11ea79c8cb1d7a0c8af17c489e4496d70da0d2c6a6e529d07731688efdab834f",
+  "merkle_root": "f02d40b442e075e6a3fe1d2b4978edf749db0504b51a87b15932b1d91bfd3589",
+  "block_time": 1798760384,
+  "tx_ids": [
+    "c86a04775f5acc65a64cf0252a7dfe62cf75c5e994f07693a742d974401e1f83",
+    "21e627c4d0197d8b704b8f1971c448f7a9a17364565e5b4210f77585f83e1dcb",
+    "cf7a737f87ff129bf6627d9cd0f0ebe9645b6a7411ec6c8f8c912686ce6f4feb",
+    "e5c63d68948ca549fa818e246541428c4f976573747a141184080e7a1ba65555"
+  ],
+  "confirmations_min": 3,
+  "provider_primary": "https://explorer.gridcoin.club/api/blocks/4177761",
+  "provider_secondary": "https://api.gridcoinstats.eu/wallet/v3/mainnet/blocks/4177761",
+  "primary_network": "mainnet",
+  "secondary_network": "mainnet",
+  "primary_hash": "11ea79c8cb1d7a0c8af17c489e4496d70da0d2c6a6e529d07731688efdab834f",
+  "secondary_hash": "11ea79c8cb1d7a0c8af17c489e4496d70da0d2c6a6e529d07731688efdab834f",
+  "primary_merkle_root": "f02d40b442e075e6a3fe1d2b4978edf749db0504b51a87b15932b1d91bfd3589",
+  "secondary_merkle_root": "f02d40b442e075e6a3fe1d2b4978edf749db0504b51a87b15932b1d91bfd3589",
+  "merkle_recomputed": true,
+  "secondary_best_chain": true,
+  "full_node_verified": false
+}
