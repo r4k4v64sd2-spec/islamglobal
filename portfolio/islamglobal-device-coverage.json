@@ -242,10 +242,24 @@
     "macos": {
       "source": "review/devices/desktop-native-preparation/macos/",
       "workflow": ".github/workflows/desktop-native-preparation.yml",
-      "status": "source_static_checks_passed_build_pending",
+      "status": "native_executable_locale_selftest_verified_physical_pending",
       "physical": "not_tested",
       "store": "not_submitted",
-      "scope": "Native preparation only; standard public hosted runner; no store or production certification"
+      "scope": "Native preparation only; standard public hosted runner; no store or production certification",
+      "evidence": {
+        "revision": "38450e245362f52531ba25aa4b4736fd206d0f4b8aca1cc64b4a86ab077c116d",
+        "workflow_run": 52901591191,
+        "job_id": 163777435481,
+        "artifact_id": 18303571919,
+        "archive_sha256": "6e5905367d3b45013375a3f59da853ec749e866ccf90b44b905f1150374c1af8",
+        "inner_sha256": "7d2cddcfc872269e96b456872ce02c522a9ba61ca02860d6e899abf57db45800",
+        "runtime_test": "PASS macOS native executable localization self-test",
+        "platform": "MACOS",
+        "minos": "13.0",
+        "sdk": "15.5",
+        "physical": "not_tested",
+        "store": "not_submitted"
+      }
     },
     "windows": {
       "source": "review/devices/desktop-native-preparation/windows/",
@@ -269,7 +283,7 @@
     "linux": {
       "source": "review/devices/desktop-native-preparation/linux/",
       "workflow": ".github/workflows/linux-native-preparation.yml",
-      "status": "local_deb_build_and_extracted_locale_selftest_verified_gui_ci_pending",
+      "status": "runner_deb_and_gtk_locale_window_selftest_verified_physical_pending",
       "physical": "not_tested",
       "store": "not_submitted",
       "scope": "Native GTK3 offline preparation screen only, TR/EN/AR reuse, English fallback; Debian-family package with distribution dependencies; separate RPM/Flatpak/AppImage, physical accessibility and full release remain open.",
@@ -281,9 +295,22 @@
         "locale_self_test": "pass 3 existing languages, 8 selection cases",
         "desktop_file_validation": "pass",
         "physical_gui": "not_tested",
-        "virtual_gui": "pending_ci",
+        "virtual_gui": "pass Ubuntu hosted runner (EN, TR, AR)",
         "installed": false,
-        "signer": "unsigned review only"
+        "signer": "unsigned review only",
+        "runner": {
+          "revision": "38450e245362f52531ba25aa4b4736fd206d0f4b8aca1cc64b4a86ab077c116d",
+          "workflow_run": 52901591175,
+          "job_id": 163777435241,
+          "artifact_id": 18303347268,
+          "archive_sha256": "1811a12329bc0d01a0133cc8345240208d5abc5930d97b9cefcd8ab33475117c",
+          "package_sha256": "e796b082b91dd450c972e18d7e417f757705642372dad84c483dd6c5929a75b9",
+          "runtime_test": "PASS locale 3 shared languages, 8 selection cases; GTK native window, text, direction and accessibility role for EN, TR and AR",
+          "accessibility_limit": "AT-SPI bus unavailable in runner; no screen-reader acceptance",
+          "installed": false,
+          "physical": "not_tested",
+          "store": "not_submitted"
+        }
       }
     }
   },
