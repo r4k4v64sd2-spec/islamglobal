@@ -1,5 +1,5 @@
 import unittest, csv, io, hashlib
-from validate import validate, HEADER, sha
+from validate import validate, inspect, HEADER, AR_HEADER, sha
 def fixture(rows=None,version='v1.2.3',language='tr'):
     rows=rows if rows is not None else [['42','title ar','title','text ar','text','explanation ar','explanation','benefits ar','','grade ar','reference ar','grade','reference','tr','https://hadeethenc.com/tr/browse/hadith/42']]
     p=io.StringIO(newline='');w=csv.writer(p)
@@ -34,4 +34,30 @@ class Test(unittest.TestCase):
         b,i,u=fixture();b,i=edit(b,i,b'42,title',b'0,title');self.assertRaises(ValueError,validate,b,i,u)
     def test_missing_row(self):
         b,i,u=fixture();self.assertRaises(ValueError,validate,b,dict(i,rows=2),u)
+    def test_quarantine(self):
+        b,i,u=fixture();b,i=edit(b,i,b',explanation ar,explanation,',b',explanation ar,,')
+        r,ids=inspect(b,i,u)
+        self.assertEqual(r['missing_explanations'],1)
+        self.assertEqual(r['intake_status'],'quarantined_missing_explanation')
+        self.assertFalse(r['publishable'])
+        self.assertRaises(ValueError,validate,b,i,u)
+    def ar_fixture(self):
+        b,i,u=fixture(language='ar')
+        out=io.StringIO(newline='');w=csv.writer(out)
+        source=next(csv.reader(io.StringIO(b.decode())))[0]
+        w.writerow([source]+['']*8);w.writerow(AR_HEADER)
+        w.writerow(['42','title','text','explanation','','','grade','reference','https://hadeethenc.com/ar/browse/hadith/42'])
+        b=out.getvalue().encode()
+        return b,dict(i,provider_code='ar',sha256=sha(b)),u
+    def test_arabic_original(self):
+        b,i,u=self.ar_fixture();r,ids=inspect(b,i,u)
+        self.assertEqual((r['records'],r['missing_word_meanings'],r['empty_benefits']),(1,1,1))
+        self.assertEqual(ids,{'42'})
+        self.assertFalse(r['publishable'])
+    def test_arabic_wrong_link(self):
+        b,i,u=self.ar_fixture();b,i=edit(b,i,b'/ar/browse',b'/tr/browse')
+        self.assertRaises(ValueError,inspect,b,i,u)
+    def test_arabic_missing_text(self):
+        b,i,u=self.ar_fixture();b,i=edit(b,i,b',text,',b',,')
+        self.assertRaises(ValueError,inspect,b,i,u)
 if __name__=='__main__':unittest.main()
