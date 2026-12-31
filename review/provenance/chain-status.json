@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "checked_on": "2027-01-01",
+  "release_state": "review_only",
+  "bitcoin_archive": {
+    "status": "anchored_verified_against_two_public_apis",
+    "scope": "five catalogue files and one locally verified historical PDF",
+    "proof_file": "work-archive-4076e25/bitcoin-anchor-verification.json",
+    "commitment_sha256": "7fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094",
+    "block_heights": [
+      982265,
+      982266,
+      982268
+    ],
+    "minimum_confirmations_at_check": 25,
+    "full_node_verified": false
+  },
+  "ethereum": {
+    "status": "not_anchored",
+    "network": "Ethereum mainnet",
+    "chain_id": 1,
+    "reference_source": "https://www.iletisim.gov.tr/englIsh/duyurular/detay/directorate-of-communications-publications-migrated-to-blockchain-infrastructure",
+    "reference_contract": "0x4d1529cdc58640405048061e42ea87bb42045121",
+    "reference_transaction": "0x7748759095c3b41819492f7797788b5d8d66fd89f936e6e3d9ee4d831d09a50f",
+    "reference_block": 25066149,
+    "reference_belongs_to_project": false,
+    "project_transaction": null,
+    "project_contract": null,
+    "official_turkiye_integration": false,
+    "proposed_commitment_sha256": "7fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094",
+    "gas_sponsor_confirmed": false,
+    "transaction_sent": false,
+    "spend_usd": 0
+  },
+  "final_release_anchor": {
+    "status": "pending_exact_approved_release",
+    "commitment_sha256": null,
+    "transaction": null
+  },
+  "rights_or_scholarly_approval": false,
+  "personal_data_on_chain": false
+}

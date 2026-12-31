@@ -222,6 +222,7 @@ jobs:
           python3 review/hadeethenc-intake/batch4/check_batch.py
           python3 review/islamhouse-intake/check_catalog.py
           node review/islamhouse-intake/check-items.cjs
+          node review/provenance/check-chain-status.cjs
           node review/check-quran-additional-eight.mjs
           npm ci --prefix review/ummet-db --ignore-scripts --no-audit --no-fund
           node review/ummet-db/test.mjs
