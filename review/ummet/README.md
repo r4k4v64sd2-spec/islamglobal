@@ -10,6 +10,9 @@
 - Tasarım zümrüt, mat beyaz, zarif pembe; iki kişilik yerel deneme, gerçek odalar/şûra/soru-cevap/moderasyon/bağış yoktur.
 
 ## İnceleme
-offline.html tek dosya olarak çevrimdışı açılabilir. Modüler geliştirme: index.html, style.css, app.mjs, core.mjs, data.json. Test: node test.mjs. 12 test grubu başarılı; 181 kaynak ve 181 hedef kontrolü ile beş sözlük kalıbının bütün mevcut dil çiftleri. Offline CSP hash kontrolü ve JS sözdizimi başarılı. Gerçek tarayıcı testi çalıştırılamadı (bu ortamda Chromium/WebKit yürütülebilir dosyası yok). Fiziksel cihaz, WCAG, sunucu, insan moderasyonu, çeviri doğruluğu, telif ve ilmî onay bekleyen kapılardır.
+offline.html tek dosya olarak çevrimdışı açılabilir. Modüler geliştirme: index.html, style.css, app.mjs, core.mjs, data.json. Test: node test.mjs. 12 test grubu başarılı; 181 kaynak ve 181 hedef kontrolü ile beş sözlük kalıbının bütün mevcut dil çiftleri. Offline CSP hash kontrolü ve JS sözdizimi başarılı. Chromium önceki CI'da 4/4, WebKit düzeltilmiş yerel tarayıcı koşusunda 4/4 (390/1440, modüler ve çevrimdışı) başarılı; birleşik yeni CI bekleniyor. Ayrıntı: browser-regression-20261231.json. Fiziksel cihaz, WCAG, sunucu, insan moderasyonu, çeviri doğruluğu, telif ve ilmî onay bekleyen kapılardır.
 
 Üretime bağlanmadan önce gerçek çeviri kapsamı ve kalite ölçümü, sunucu taraflı yetki, raporlama/itiraz, çocuk güvenliği, saklama-silme politikası, veri koruma ve bağımsız ilmî inceleme tamamlanmalı. Önceki 257 iş ve mevcut proje yayın kapıları korunur. Bu değişiklik sadece inceleme paketi, gerçek yayın değil.
+
+## Güvenli moderasyon incelemesi
+`moderation-policy.mjs` ve `test-moderation-policy.mjs`: 14 sentetik test grubu; gerçek sunucu yetkilendirmesi veya yayına hazır sohbet iddiası yok. Ayrıntı: `moderation-review.md`.
