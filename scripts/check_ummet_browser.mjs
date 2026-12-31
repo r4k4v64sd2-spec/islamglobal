@@ -26,16 +26,23 @@ try {
   try {
    for(const [mode,url] of [['offline',pathToFileURL(resolve(root,'offline.html')).href],['modular',origin+'/index.html']]){
     for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
-     const context=await browser.newContext({viewport,serviceWorkers:'block',offline:mode==='offline'});
+     const context=await browser.newContext({viewport,serviceWorkers:'block'});
      try{
       const attempted=[],errors=[];
-      await context.route('**/*',route=>{
+      // WebKit file:// navigation rejects offline emulation (run 52884353210).
+      // HTTP(S) is explicitly blocked instead, matching the existing offline-library regression.
+      await context.route(/^https?:\/\//,route=>{
        const u=route.request().url();
-       if(u.startsWith('file:')&&mode==='offline'&&u===url)return route.continue();
        if(mode==='modular'&&u.startsWith(origin+'/')&&assets.has(new URL(u).pathname))return route.continue();
        attempted.push(u);return route.abort();
       });
       const page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
+      if(mode==='offline'){
+       // Prove HTTP is unavailable even in WebKit without network emulation.
+       await assert.rejects(page.goto(origin+'/index.html'),/./);
+       assert.deepEqual(attempted,[origin+'/index.html']);attempted.length=0;
+       if(browserName==='chromium')await context.setOffline(true);
+      }
       await page.goto(url,{waitUntil:'load'});
       await page.waitForFunction(()=>document.querySelectorAll('#write option').length===181);
       for(const id of ['write','read']){
@@ -77,7 +84,7 @@ try {
       // Storage reads are only checked under HTTP where both browsers permit them.
       if(mode==='modular')assert(await page.evaluate(()=>localStorage.length===0&&sessionStorage.length===0),'No persisted user data');
       await page.screenshot({path:resolve(resultDir,browserName+'-'+mode+'-'+viewport.width+'.png'),fullPage:true});
-      count++;console.log('PASS',browserName,mode,viewport.width,'language selectors, translation state, RTL, privacy, markup, clear, layout, network');
+      count++;console.log('PASS',browserName,mode,viewport.width,'language selectors, translation state, RTL, privacy, markup, clear, layout, network',mode==='offline'?(browserName==='chromium'?'offline emulation + HTTP(S) block':'local file + HTTP(S) block; emulation not used'):'local assets only');
      }finally{await context.close();}
     }
    }

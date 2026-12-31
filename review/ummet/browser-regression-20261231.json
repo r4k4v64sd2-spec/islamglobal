@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "head": "4c195f9e7f6a446a675d1dc2bf4dc7c29545a19214e9bb48247c4d102e6284da",
+  "run": 52884353210,
+  "job": 163720590463,
+  "artifact": 18296947442,
+  "chromium": {
+    "passed": 4,
+    "expected": 4
+  },
+  "webkit": {
+    "passed": 0,
+    "expected": 4,
+    "stop": "page.goto file URL internal error at first offline scenario with offline emulation"
+  },
+  "resolution": "Align with existing check_offline_library_browser.mjs already passing on same runner: block all HTTP(S) in both offline file modes, verify block with negative local HTTP navigation, only Chromium uses offline emulation after negative control; WebKit uses local file with blocked network. All prior content/UI assertions preserved. Actual rerun pending; no WebKit PASS claim.",
+  "local_checks": [
+    "node --check",
+    "12 core tests",
+    "12 mock device tests",
+    "7 coverage negatives",
+    "6 gap negatives",
+    "8 human review negatives"
+  ],
+  "current_status": "staged_fix_not_yet_CI"
+}
