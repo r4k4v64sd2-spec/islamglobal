@@ -1,0 +1,667 @@
+{
+  "schema": 1,
+  "date": "2026-12-31",
+  "scope": "Review evidence only; no protected verse/audio bytes, publication rights, editorial approval or count change. Existing research is deduplicated by ISO identity, not by edition.",
+  "base_revision": "e61c3f47895f38ac11b6109f878e499ceb56dc9776c5e4216f08e0318bee8ed3",
+  "catalog_baseline": {
+    "targets": 181,
+    "publisher_options": 87,
+    "missing": 94,
+    "approved_local_downloads": 0
+  },
+  "provenance": [
+    {
+      "source_report": "ISLAMGLOBAL-181-Dil-Yeni-Kaynak-Kanitlari-20261231.json",
+      "sha256": "a653126ef99fc2385ad2f75b5d27997c8f7a35002518f6780f4d36c3e70fc3ef"
+    },
+    {
+      "source_report": "ISLAMGLOBAL-15-Dil-Kaynak-Denetimi-20261231.json",
+      "sha256": "153fc229ebe233650869f73dac441afc460b4f332e80f806cab21ae28f4b7630"
+    }
+  ],
+  "research_observations": 23,
+  "distinct_missing_targets_reviewed": 22,
+  "count_change": 0,
+  "targets": [
+    {
+      "iso6393": "ace",
+      "name": "Achinese",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "ace",
+          "name": "Açece",
+          "status": "official_publication_catalog",
+          "sources": [
+            "https://kemenag.go.id/ar/nasional/kabalitbangdiklat-kemenag-sedang-lakukan-penerjemahan-alquran-ke-bahasa-sunda-dan-palembang-z8iclt",
+            "https://bimasislam.kemenag.go.id/artikel/al-quran-terjemahan-dan-tafsirnya-di-indonesia"
+          ],
+          "facts": "2018 Kemenag ve UIN Ar-Raniry ortak yayımlama duyurusu; ayrıca eski şiirsel Muhjidin Yusuf edisyonu ayrı. Tam indirilebilir dosya yok.",
+          "next_step": "LPMQ orijinal metin/ISBN ve kullanım izni.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "LPMQ orijinal metin/ISBN ve kullanım izni.",
+      "priority": "rights_and_edition"
+    },
+    {
+      "iso6393": "ady",
+      "name": "Adyghe",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso": "ady",
+          "language": "Adyghe",
+          "classification": "official_download_archive_retrieved",
+          "catalog": "https://dumraikk.ru/zagruzki/",
+          "cross_reference": "https://collections.museum.tatar.ru/entity/OBJECT/285159",
+          "note": "Religious administration of Adygea and Krasnodar Krai lists F. Autlev, I. Mashbash and P. Koshubaev. Museum records a 1996 edition by Koshubaev and Mashbash; not assumed identical. ZIP returned 200, one TXT member; archive CRC passed, path safe, no executable. Follow-up fetch returned 503; exact ayah-level coverage and licence not established.",
+          "rights": "pending",
+          "completeness": "archive integrity only",
+          "publish": false,
+          "archive": {
+            "url": "https://dumraikk.ru/books/koran_adg.zip",
+            "status": 200,
+            "final_url": "https://dumraikk.ru/books/koran_adg.zip",
+            "content_type": "application/zip",
+            "bytes": 282510,
+            "sha256": "473f468da61d3d067f2e133ce37291bf71058e3ac1eefc9e6aa666fe03c0e8aa",
+            "entries": [
+              {
+                "name": "koran_adg.txt",
+                "bytes": 833029,
+                "compressed_bytes": 282386,
+                "crc32": "5c829c58"
+              }
+            ],
+            "zip_integrity_pass": true,
+            "safe_paths": true
+          },
+          "technical_page": {
+            "key": "ady-page",
+            "url": "https://dumraikk.ru/zagruzki/",
+            "final_url": "https://dumraikk.ru/zagruzki/",
+            "http_status": 200,
+            "content_type": "text/html; charset=UTF-8",
+            "bytes": 19939,
+            "sha256": "ce682f510026be6e890948720ed702f9c17007ab8770be09b07851301127df54"
+          }
+        },
+        {
+          "iso6393": "ady",
+          "name": "Adigece",
+          "status": "official_package_retrieved_structure_unverified",
+          "sources": [
+            "https://dumraikk.ru/zagruzki/",
+            "https://dumraikk.ru/books/koran_adg.zip"
+          ],
+          "facts": "İkinci edinimde önceki ZIP SHA-256 birebir eşleşti; arşivde tek güvenli metin, CP1251; 6575 toplam/6457 boş olmayan satır. Ayet numarası başı otomatik tespit edilemedi.",
+          "next_step": "Ayet-sure eşlemesi ve edisyon/yayın hakkı; metin değişmeden korunmalı.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false,
+          "file_metadata": {
+            "url": "https://dumraikk.ru/books/koran_adg.zip",
+            "method": "GET",
+            "status": 200,
+            "final_url": "https://dumraikk.ru/books/koran_adg.zip",
+            "content_type": "application/zip",
+            "content_length": "282510",
+            "bytes": 282510,
+            "sha256": "473f468da61d3d067f2e133ce37291bf71058e3ac1eefc9e6aa666fe03c0e8aa",
+            "zip_crc_ok": true,
+            "entries": [
+              {
+                "name": "koran_adg.txt",
+                "bytes": 833029
+              }
+            ],
+            "text_sha256": "eb1ce059018bf83d65d1a8cb25c7a321bd8bb092aa20a8fafdbe892f3799e543",
+            "encoding": "cp1251",
+            "lines": 6575,
+            "nonempty_lines": 6457,
+            "numbered_prefix_lines": 0,
+            "verse_prefix_sample_patterns": [],
+            "chapter_heading_candidates": 0,
+            "note": "No verses reproduced; numbering requires independent mapping."
+          }
+        }
+      ],
+      "next_action": "Ayet-sure eşlemesi ve edisyon/yayın hakkı; metin değişmeden korunmalı.",
+      "priority": "rights_and_edition"
+    },
+    {
+      "iso6393": "bak",
+      "name": "Bashkir",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "bak",
+          "name": "Başkurtça",
+          "status": "audio_publisher_lead_and_print_edition",
+          "sources": [
+            "https://islamicpublishing.org/audio-books/ba",
+            "https://islamicpublishing.org/%D0%BA%D3%A9%D1%80%D1%8C%D3%99%D0%BD-%D0%BA%D3%99%D1%80%D0%B8%D0%BC",
+            "https://www.bashinform.ru/news/social/2009-04-10/v-izdatelstve-kitap-vypuscheno-novoe-izdanie-korana-na-bashkirskom-yazyke-2078697",
+            "https://www.muslim.ru/articles/759/28066/",
+            "https://base.garant.ru/321982867/"
+          ],
+          "facts": "Yayıncı sesli meal sayfasında tek MP3 vardır; HEAD 200, audio/mpeg, 392776305 B. Ses içeriği ve 114 sûre kapsamı okunmadı. Kitap yayınevi 2009 edisyonu ve 2021 telif davası kaynakları mevcut; hangi edisyonun seslendirildiği doğrulanmadı. Yayıncı tüm hakları saklı tutuyor.",
+          "next_step": "Kapsam indeksini, edisyon/okuyucu kimliğini ve yazılı hakları al; ayrıca bağımsız dil tahkiki.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false,
+          "audio_metadata": {
+            "url": "https://dosya.erkammedya.com/ISLAMICPUBLISHING/DOKUMANLAR/SESLIKITAP/bashkir/baskirtca-kurani-kerim-meali.mp3",
+            "method": "HEAD",
+            "status": 200,
+            "final_url": "https://dosya.erkammedya.com/ISLAMICPUBLISHING/DOKUMANLAR/SESLIKITAP/bashkir/baskirtca-kurani-kerim-meali.mp3",
+            "content_type": "audio/mpeg",
+            "content_length": "392776305"
+          }
+        }
+      ],
+      "next_action": "Kapsam indeksini, edisyon/okuyucu kimliğini ve yazılı hakları al; ayrıca bağımsız dil tahkiki.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "bel",
+      "name": "Belarusian",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso": "bel",
+          "language": "Belarusian",
+          "classification": "quarantine_publisher_file_metadata_conflict; alternate host candidate",
+          "catalog": "https://www.cpsglobal.org/content/belarusian",
+          "print_catalog": "https://www.goodwordbooks.com/products/belarusian-quran-1",
+          "alternate_catalog": "https://islamland.com/bel/books/svyaty-karan",
+          "note": "CPS PDF identifies Aleksei Ismail Kryvtsov on its title page but its third PDF page identifies a Bulgarian Diyanet edition and Tsvetan Theophanov with incompatible ISBN 978-975-19-6814-2; do not infer Belarusian Diyanet authorization. The Islamland-hosted separate PDF names Kryvtsov and editor Davud Radkevich. The contents/body chapter headings of CPS show 114/114 twice; alternate has 114/114 once (65 lacks period). Exact verse completeness and reuse permission remain pending. The alternate is not represented as the publisher-authorized edition.",
+          "rights": "pending; conflicting colophon in CPS file",
+          "completeness": "chapter heading structure verified only",
+          "publish": false,
+          "pdf_evidence": [
+            {
+              "key": "cps-bel",
+              "url": "https://www.cpsglobal.org/sites/default/files/2025-02/The-Quran-Belarusian.pdf",
+              "final_url": "https://www.cpsglobal.org/sites/default/files/2025-02/The-Quran-Belarusian.pdf",
+              "http_status": 200,
+              "content_type": "application/pdf",
+              "bytes": 3640965,
+              "sha256": "9a7979db8797433de282e039c0838063c9f9c5ae53236bafbcb5678939b660f4",
+              "pages": 546,
+              "unique_chapter_headings": 114,
+              "heading_occurrences": 228,
+              "quarantine": true
+            },
+            {
+              "key": "islamland-bel",
+              "url": "https://www.islamland.com/uploads/books/pdf/2021/10/svyaty-karan-peraklad-krytsova-red-aproch-syfata-radkevicha-1.pdf",
+              "final_url": "https://www.islamland.com/uploads/books/pdf/2021/10/svyaty-karan-peraklad-krytsova-red-aproch-syfata-radkevicha-1.pdf",
+              "http_status": 200,
+              "content_type": "application/pdf",
+              "bytes": 2441945,
+              "sha256": "f5dde64bdf1445d2dfcc8159d8830c3039c2bde89eab76aae0d21f7e70f8726e",
+              "pages": 427,
+              "unique_chapter_headings": 114,
+              "heading_occurrences": 114
+            }
+          ]
+        }
+      ],
+      "next_action": "Hak sahibinden edisyon, 114 sûre kapsamı, kullanım izni ve bağımsız dil/ilmî inceleme teyidi.",
+      "priority": "quarantine_conflict"
+    },
+    {
+      "iso6393": "bre",
+      "name": "Breton",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "bre",
+          "name": "Bretonca",
+          "status": "historical_uncompleted_project",
+          "sources": [
+            "https://gloqur.de/quran-translation-of-the-week-173-the-quran-in-celtic-languages/"
+          ],
+          "facts": "2015 Brest Sunna Camii/Islamic Cultural Centre çeviri girişimi akademik kayıtta yer alıyor; tamamlanmış dosya doğrulanmadı.",
+          "next_step": "Güncel kurum teyidi, 114 sûre ve izin.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "Güncel kurum teyidi, 114 sûre ve izin.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "chv",
+      "name": "Chuvash",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "chv",
+          "name": "Çuvaşça",
+          "status": "official_partial_juz30",
+          "sources": [
+            "https://21islam.ru/",
+            "https://21islam.ru/images/koran-ch.pdf"
+          ],
+          "facts": "Çuvaşistan dinî idaresi kaynaklı 36 sayfa, Şupaşkar, Çĕнĕ Вăхăт, 2020; yalnız 30. cüz. Kolofon © Сайфутдинов Р.М., 2020.",
+          "next_step": "Tam 114 sûre için yetkili kurum ve ikinci edisyon; yeniden barındırma izni gerekir.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false,
+          "file_metadata": {
+            "url": "https://21islam.ru/images/koran-ch.pdf",
+            "method": "GET",
+            "status": 200,
+            "final_url": "https://21islam.ru/images/koran-ch.pdf",
+            "content_type": "application/pdf",
+            "content_length": "210704",
+            "bytes": 210704,
+            "sha256": "5704a3b2faac3e01e67b67a49513ba5482cd9d1c109960f6154e2fcce013fb1a",
+            "pdf_pages": 36,
+            "partial_juz": 30
+          }
+        }
+      ],
+      "next_action": "Tam 114 sûre için yetkili kurum ve ikinci edisyon; yeniden barındırma izni gerekir.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "cym",
+      "name": "Welsh",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "cym",
+          "name": "Galce",
+          "status": "partial_draft",
+          "sources": [
+            "https://quraninwelsh.com/",
+            "https://gloqur.de/quran-translation-of-the-week-173-the-quran-in-celtic-languages/"
+          ],
+          "facts": "Çeviri sitesi çalışmayı taslak olarak belirtmektedir; görülen bölüm 1 ve 2, üçüncü bölüm tespit edilmedi. 1988 seçilmiş ayetler başka edisyon/prestij projesi, tam çeviri değil. Akademik 2023 kaynak tam baskı bulunamadığını bildirir.",
+          "next_step": "Güncel çevirmen ve 114 sûre kapsamı; hak ve ilmî inceleme.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "Güncel çevirmen ve 114 sûre kapsamı; hak ve ilmî inceleme.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "est",
+      "name": "Estonian",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "est",
+          "name": "Estonca",
+          "status": "publisher_print_catalog_and_partial_library",
+          "sources": [
+            "https://www.avita.ee/shop/14574",
+            "https://www.digar.ee/arhiiv/en/raamatud/17687"
+          ],
+          "facts": "Avita, Koraan, Haljand Udam; Amar Annus editör, Jaan Lahe yorum. 2007/2023, 454 sayfa, ISBN 9789985213148. Tam kitap basılı katalog; dijital izin yok. Ulusal kütüphane Kätlin Hommik-Mrabte Fatiha + 30. cüz, ISBN 9789949215539, kısmi.",
+          "next_step": "Avita ve tercüme hak sahiplerinden orijinal dosya/izin; kısmi PDF tam meâl olarak sayılmasın.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "Avita ve tercüme hak sahiplerinden orijinal dosya/izin; kısmi PDF tam meâl olarak sayılmasın.",
+      "priority": "rights_and_edition"
+    },
+    {
+      "iso6393": "eus",
+      "name": "Basque",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso": "eus",
+          "language": "Basque",
+          "classification": "bibliographic_intermediary_translation",
+          "catalog": "https://catalogo.sanchoelsabio.eus/Record/245374/Similar?print=1",
+          "translator_interview": "https://idazleak.eus/eu/bazkideak/dionisio-amundarain-sarasola/bibliografia",
+          "publisher_program": "https://www.ikasbil.eus/en/dokutekako-fitxa?articleId=16504734",
+          "note": "Ibaizabal 2007, 475 pages ISBN 978-84-8394-089-1, Iñaki Ugalde and Dionisio Amundarain, coordinator Joxe Arregi. Interviews identify Spanish intermediary editions and reported concerns over initial translation; do not label as direct Arabic or independently approved. Full free authorized file unverified.",
+          "rights": "pending",
+          "publish": false
+        }
+      ],
+      "next_action": "Hak sahibinden edisyon, 114 sûre kapsamı, kullanım izni ve bağımsız dil/ilmî inceleme teyidi.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "gla",
+      "name": "Scottish Gaelic",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "gla",
+          "name": "İskoç Galcesi",
+          "status": "historical_uncompleted_project",
+          "sources": [
+            "https://gloqur.de/quran-translation-of-the-week-173-the-quran-in-celtic-languages/"
+          ],
+          "facts": "2008 Muslim Academic Trust projesi için yetkin çevirmen eksikliği akademik kayıtta bildirildi; tam baskı doğrulanmadı.",
+          "next_step": "Yeni proje ve yetkili çeviri araştırması.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "Yeni proje ve yetkili çeviri araştırması.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "gle",
+      "name": "Irish",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "gle",
+          "name": "İrlandaca",
+          "status": "partial_historical_and_project_lead",
+          "sources": [
+            "https://gloqur.de/quran-translation-of-the-week-173-the-quran-in-celtic-languages/"
+          ],
+          "facts": "1989 seçilmiş ayetler, İngilizce ara çeviri ve Ahmadiyya kökeni; 2003 Foras na Gaeilge/Islamic Cultural Centre projesi yarım kalmış olarak akademik kaynakta belirtiliyor.",
+          "next_step": "Doğrudan Arapçadan tam ve güncel edisyon; yerel kurum/çevirmen.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "Doğrudan Arapçadan tam ve güncel edisyon; yerel kurum/çevirmen.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "hye",
+      "name": "Armenian",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso": "hye",
+          "language": "Armenian",
+          "classification": "historical_edition_and_distinct_modern_translation_leads",
+          "catalog": "https://melikiancollection.com/artwork/quran-first-armenian-translation-to-be-printed-in-istanbul-5726/",
+          "historical_scan": "https://hy.wikisource.org/wiki/%D5%8A%D5%A1%D5%BF%D5%AF%D5%A5%D6%80%3AQur%27an_in_Armenian%2C_%D5%94%D5%B8%D6%82%D6%80%D5%A1%D5%B6_%281911%29.djvu",
+          "note": "Levon Larents 1911 Istanbul edition, French-mediated historical translation, distinct from 1909 and contemporary translations. Historical scan provenance/complete pages and modern edition rights not yet checked. Never conflate editions or claim approval.",
+          "rights": "pending exact scan and modern rights",
+          "publish": false
+        }
+      ],
+      "next_action": "Hak sahibinden edisyon, 114 sûre kapsamı, kullanım izni ve bağımsız dil/ilmî inceleme teyidi.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "isl",
+      "name": "Icelandic",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso": "isl",
+          "language": "Icelandic",
+          "classification": "university_reference_bibliography",
+          "catalog": "https://www.visindavefur.is/svar.php?id=4641",
+          "note": "University science portal lists Helgi Hálfdanarson translation 1993 and revised second edition, Mál og menning 2003. No authorized complete file or verified rights.",
+          "rights": "pending",
+          "publish": false
+        }
+      ],
+      "next_action": "Hak sahibinden edisyon, 114 sûre kapsamı, kullanım izni ve bağımsız dil/ilmî inceleme teyidi.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "jav",
+      "name": "Javanese",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "jav",
+          "name": "Cavaca (Banyumas)",
+          "status": "official_reader_option",
+          "sources": [
+            "https://kemenag.go.id/nasional/fitur-terjemah-bahasa-daerah-hadir-di-laman-utama-qur-an-kemenag-pQtaO"
+          ],
+          "facts": "5 Ocak 2025 resmî duyuruda 10 bölgesel çeviri arasında Jawa Banyumas vardır; daha önceki 6 çeviri duyurusu güncellendi. Bölgesel varyant standart Cava dilinin tamamı sayılmamalı.",
+          "next_step": "Edisyon varyantı ve tam dosya/izin.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "Edisyon varyantı ve tam dosya/izin.",
+      "priority": "rights_and_edition"
+    },
+    {
+      "iso6393": "lao",
+      "name": "Lao",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "lao",
+          "name": "Laoca",
+          "status": "negative_locale_shell_not_translation",
+          "sources": [
+            "https://islamic-invitation.com/Lao/quran",
+            "https://quranenc.com/lo/home/index",
+            "https://jurnal.asy-syukriyyah.ac.id/Asy-Syukriyyah/article/download/344/229"
+          ],
+          "facts": "Laoca menü 114 sûre veya İngilizce başlıklar ve tilavet erişimi gösteriyor, Laoca meal olduğuna kanıt yok. Yayın araştırmasındaki kitap anması birincil kaynak dosyası değildir.",
+          "next_step": "Laoca tam çeviri yayımcısı ve özgün edisyon doğrulaması.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "Laoca tam çeviri yayımcısı ve özgün edisyon doğrulaması.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "lav",
+      "name": "Latvian",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso": "lav",
+          "language": "Latvian",
+          "classification": "publisher_print_edition",
+          "catalog": "https://www.neputns.lv/en/products/korans",
+          "note": "Neputns 2011, 596 pages, Arabic-to-Latvian by Uldis Bērziņš, commentary Jānis Ešots. Publisher displays a truncated ISBN; do not repair it from inference. No verified free full file.",
+          "rights": "pending",
+          "publish": false
+        }
+      ],
+      "next_action": "Hak sahibinden edisyon, 114 sûre kapsamı, kullanım izni ve bağımsız dil/ilmî inceleme teyidi.",
+      "priority": "rights_and_edition"
+    },
+    {
+      "iso6393": "mad",
+      "name": "Madurese",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "mad",
+          "name": "Maduraca",
+          "status": "official_publication_catalog",
+          "sources": [
+            "https://kemenag.go.id/ar/nasional/kabalitbangdiklat-kemenag-sedang-lakukan-penerjemahan-alquran-ke-bahasa-sunda-dan-palembang-z8iclt",
+            "https://gloqur.de/quran-translation-of-the-week-203-script-changes-the-conversion-of-a-madurese-latin-script-quran-translation-into-carakan-script/"
+          ],
+          "facts": "2018 Kemenag ve IAIN Madura işbirliğinde yayımlama duyurusu; Carakan ve Latin edisyonlar ayrı incelenmeli.",
+          "next_step": "Tam doğrulanabilir dijital dosya, yazı sistemi/kimlik, izin.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "Tam doğrulanabilir dijital dosya, yazı sistemi/kimlik, izin.",
+      "priority": "rights_and_edition"
+    },
+    {
+      "iso6393": "min",
+      "name": "Minangkabau",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "min",
+          "name": "Minangkabau",
+          "status": "official_publication_and_library_catalog",
+          "sources": [
+            "https://kemenag.go.id/ar/nasional/kabalitbangdiklat-kemenag-sedang-lakukan-penerjemahan-alquran-ke-bahasa-sunda-dan-palembang-z8iclt",
+            "https://eperpus.kemenag.go.id/buku-isbn/54156",
+            "https://bimasislam.kemenag.go.id/artikel/al-quran-terjemahan-dan-tafsirnya-di-indonesia"
+          ],
+          "facts": "Kemenag resmî yayımlama ve 2013 validasyon raporu kataloğu, 348 sayfa (validasyon raporu tam meal değildir).",
+          "next_step": "Orijinal tam meal ayrı ISBN/dosya ve kullanım izni.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "Orijinal tam meal ayrı ISBN/dosya ve kullanım izni.",
+      "priority": "rights_and_edition"
+    },
+    {
+      "iso6393": "mlt",
+      "name": "Maltese",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso": "mlt",
+          "language": "Maltese",
+          "classification": "secondary_catalog_and_reader_lead_only",
+          "catalog": "https://tajweedah.com/translation/translation-of-the-meanings-of-the-noble-quran-into-maltese-martin-zammit-mohamed-al-saadi/",
+          "reader": "https://maltiquran.com/",
+          "note": "Secondary catalogue reports 2008 World Islamic Call Society edition, Martin Zammit and Mohamed Al-Saadi, 1304 pages; not verified from rights holder and no scan mirrored. Reader identity and complete text remain unverified.",
+          "rights": "pending",
+          "publish": false
+        }
+      ],
+      "next_action": "Hak sahibinden edisyon, 114 sûre kapsamı, kullanım izni ve bağımsız dil/ilmî inceleme teyidi.",
+      "priority": "source_and_completeness"
+    },
+    {
+      "iso6393": "slv",
+      "name": "Slovenian",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso": "slv",
+          "language": "Slovenian",
+          "classification": "publisher_print_edition",
+          "catalog": "https://www.beletrina.si/knjiga/koran",
+          "library": "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/siknm/274249216",
+          "note": "Beletrina lists 2023 hardback, 608 pages, ISBN 978-961-242-967-6; Mohsen Alhady/Margit P. Alhady, translated directly from Arabic. Commercial edition. No full authorized free file identified.",
+          "rights": "pending",
+          "publish": false
+        }
+      ],
+      "next_action": "Hak sahibinden edisyon, 114 sûre kapsamı, kullanım izni ve bağımsız dil/ilmî inceleme teyidi.",
+      "priority": "rights_and_edition"
+    },
+    {
+      "iso6393": "sun",
+      "name": "Sundanese",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "sun",
+          "name": "Sundaca",
+          "status": "official_reader_option",
+          "sources": [
+            "https://kemenag.go.id/nasional/fitur-terjemah-bahasa-daerah-hadir-di-laman-utama-qur-an-kemenag-pQtaO"
+          ],
+          "facts": "5 Ocak 2025 resmî duyuruda Sunda, resmi Qur’an Kemenag portalında listelendi; bağımsız dosya alınmadı.",
+          "next_step": "Edisyon ve 114 sûre/ayet dosyasının özgünlüğü, izin ve uzman onayı.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false
+        }
+      ],
+      "next_action": "Edisyon ve 114 sûre/ayet dosyasının özgünlüğü, izin ve uzman onayı.",
+      "priority": "rights_and_edition"
+    },
+    {
+      "iso6393": "tuk",
+      "name": "Turkmen",
+      "public_download_allowed": false,
+      "independent_review": false,
+      "rights_verified": false,
+      "candidate_evidence": [
+        {
+          "iso6393": "tuk",
+          "name": "Türkmence",
+          "status": "structured_catalog_permission_required",
+          "sources": [
+            "https://qul.tarteel.ai/resources/translation/tk-kurany",
+            "https://qul.tarteel.ai/changelog/5",
+            "https://gloqur.de/quran-translation-of-the-week-158-kurany-kerim-turkmen-dilinde-the-quran-in-turkmen/"
+          ],
+          "facts": "QUL katalog stable, ayet bazlı JSON/SQLite; yayınevi Türkmenistan Müftülüğü, 2006 baskısı akademik kaynakla destekli. JSON 337.5 KB, gösterilen MD5 e00f768d638b9323c7f2af9f50783bb4. İndirme hesap gerektiriyor; lisans açıkça Permission required. Dosya alınmadı. Yslamnury doğrudan istek 404.",
+          "next_step": "Yetkili QUL ve edisyon hak sahibinden izin, ücretsiz hesap gerekirse kullanıcı yetkisi, sonra ayet koordinatları.",
+          "permission": "not_verified",
+          "independent_review": false,
+          "local_public_file": false,
+          "catalog_reported_md5": "e00f768d638b9323c7f2af9f50783bb4",
+          "file_metadata": {
+            "url": "https://www.yslamnury.com/main/kuran.html",
+            "method": "GET",
+            "error": "HTTP Error 404: Not Found"
+          }
+        }
+      ],
+      "next_action": "Yetkili QUL ve edisyon hak sahibinden izin, ücretsiz hesap gerekirse kullanıcı yetkisi, sonra ayet koordinatları.",
+      "priority": "rights_and_edition"
+    }
+  ]
+}
