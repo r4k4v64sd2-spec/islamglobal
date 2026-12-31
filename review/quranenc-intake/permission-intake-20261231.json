@@ -1,0 +1,1381 @@
+{
+  "schema": 1,
+  "scope": "publisher catalogue evidence, not approval or downloaded Quran text",
+  "catalog_snapshot": "2026-12-30",
+  "text_editions": [
+    {
+      "iso6393": "aka",
+      "key": "asante_harun",
+      "version": "1.0.3",
+      "title": "Akan Translation (Asante) - Harun Ismail",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/asante_harun.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/asante_harun.epub",
+        "CSV": "https://quranenc.com/downloads/csv/asante_harun_v1.0.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/asante_harun_v1.0.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/asante_harun_v1.0.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/asante_harun.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "amh",
+      "key": "amharic_zain",
+      "version": "1.0.4",
+      "title": "Amharic Translation - Africa Academy",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/amharic_zain.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/amharic_zain.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/amharic_zain.epub",
+        "CSV": "https://quranenc.com/downloads/csv/amharic_zain_v1.0.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/amharic_zain_v1.0.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/amharic_zain_v1.0.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/amharic_zain.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "amh",
+      "key": "amharic_sadiq",
+      "version": "1.1.2",
+      "title": "Amharic Translation - Muhammad Sadiq",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/amharic_sadiq_v1.1.2-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/amharic_sadiq_v1.1.2-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/amharic_sadiq_v1.1.2-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/amharic_sadiq.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "asm",
+      "key": "assamese_rafeeq",
+      "version": "1.0.5",
+      "title": "Assamese Translation - Rafiqul Islam Habibur-Rahman",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/assamese_rafeeq.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/assamese_rafeeq.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/assamese_rafeeq.epub",
+        "CSV": "https://quranenc.com/downloads/csv/assamese_rafeeq_v1.0.5-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/assamese_rafeeq_v1.0.5-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/assamese_rafeeq_v1.0.5-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/assamese_rafeeq.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "aze",
+      "key": "azeri_musayev",
+      "version": "1.0.4",
+      "title": "Azerbaijani Translation - Ali Khan Musayev",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/azeri_musayev.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/azeri_musayev.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/azeri_musayev.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/azeri_musayev.epub",
+        "CSV": "https://quranenc.com/downloads/csv/azeri_musayev_v1.0.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/azeri_musayev_v1.0.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/azeri_musayev_v1.0.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/azeri_musayev.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "ben",
+      "key": "bengali_rwwad",
+      "version": "1.1.4",
+      "title": "Bengali Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/bengali_rwwad_v1.1.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/bengali_rwwad_v1.1.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/bengali_rwwad_v1.1.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/bengali_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "bos",
+      "key": "bosnian_rwwad",
+      "version": "2.0.4",
+      "title": "Bosnian Translation - Rowwad Translation Centre",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/bosnian_rwwad.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/bosnian_rwwad.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/bosnian_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/bosnian_rwwad_v2.0.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/bosnian_rwwad_v2.0.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/bosnian_rwwad_v2.0.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/bosnian_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "bos",
+      "key": "bosnian_mihanovich",
+      "version": "1.1.2",
+      "title": "Bosnian Translation - Muhammad Mahanovic",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/bosnian_mihanovich_v1.1.2-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/bosnian_mihanovich_v1.1.2-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/bosnian_mihanovich_v1.1.2-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/bosnian_mihanovich.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "cat",
+      "key": "catalan_garcia",
+      "version": "1.0.1",
+      "title": "Catalan Translation - Catalan Language Team",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/catalan_garcia_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/catalan_garcia_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/catalan_garcia_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/catalan_garcia.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "ceb",
+      "key": "bisayan_rwwad",
+      "version": "1.1.3",
+      "title": "Filipino Translation (Bisayan) - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/bisayan_rwwad.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/bisayan_rwwad.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/bisayan_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/bisayan_rwwad_v1.1.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/bisayan_rwwad_v1.1.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/bisayan_rwwad_v1.1.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/bisayan_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "ckb",
+      "key": "kurdish_bamoki",
+      "version": "1.1.1",
+      "title": "Kurdish Translation - Muhammad Salih Bamoki",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/kurdish_bamoki_v1.1.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/kurdish_bamoki_v1.1.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/kurdish_bamoki_v1.1.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/kurdish_bamoki.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "deu",
+      "key": "german_rwwad",
+      "version": "1.0.16",
+      "title": "German Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/german_rwwad.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/german_rwwad.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/german_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/german_rwwad_v1.0.16-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/german_rwwad_v1.0.16-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/german_rwwad_v1.0.16-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/german_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "deu",
+      "key": "german_bubenheim",
+      "version": "1.1.6",
+      "title": "German Translation - Frank Bubenheim",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/german_bubenheim_v1.1.6-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/german_bubenheim_v1.1.6-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/german_bubenheim_v1.1.6-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/german_bubenheim.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "eng",
+      "key": "english_rwwad",
+      "version": "1.0.22",
+      "title": "English Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/english_rwwad.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/english_rwwad.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/english_rwwad.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/english_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/english_rwwad_v1.0.22-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/english_rwwad_v1.0.22-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/english_rwwad_v1.0.22-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/english_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "eng",
+      "key": "english_saheeh",
+      "version": "1.1.2",
+      "title": "English Translation - Noor International Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/english_saheeh_v1.1.2-csv.1.csv",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/english_saheeh.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "eng",
+      "key": "english_hilali_khan",
+      "version": "1.1.3",
+      "title": "English Translation - Hilali and Khan",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/english_hilali_khan_v1.1.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/english_hilali_khan_v1.1.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/english_hilali_khan_v1.1.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/english_hilali_khan.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "spa",
+      "key": "spanish_garcia",
+      "version": "1.0.3",
+      "title": "Spanish Translation - Isa Garcia",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/spanish_garcia.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/spanish_garcia.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/spanish_garcia.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/spanish_garcia.epub",
+        "CSV": "https://quranenc.com/downloads/csv/spanish_garcia_v1.0.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/spanish_garcia_v1.0.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/spanish_garcia_v1.0.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/spanish_garcia.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "spa",
+      "key": "spanish_montada_eu",
+      "version": "1.0.1",
+      "title": "Spanish Translation - Noor International Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/spanish_montada_eu_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/spanish_montada_eu_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/spanish_montada_eu_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/spanish_montada_eu.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "spa",
+      "key": "spanish_montada_latin",
+      "version": "1.0.1",
+      "title": "Spanish Translation (Latin American) - issued by Noor International",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/spanish_montada_latin_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/spanish_montada_latin_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/spanish_montada_latin_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/spanish_montada_latin.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "fas",
+      "key": "persian_ih",
+      "version": "1.1.3",
+      "title": "Persian Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/persian_ih.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/persian_ih.epub",
+        "CSV": "https://quranenc.com/downloads/csv/persian_ih_v1.1.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/persian_ih_v1.1.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/persian_ih_v1.1.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/persian_ih.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "fil",
+      "key": "tagalog_rwwad",
+      "version": "1.1.4",
+      "title": "Filipino Translation (Tagalog) - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/tagalog_rwwad.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/tagalog_rwwad.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/tagalog_rwwad.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/tagalog_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/tagalog_rwwad_v1.1.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/tagalog_rwwad_v1.1.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/tagalog_rwwad_v1.1.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/tagalog_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "fra",
+      "key": "french_rashid",
+      "version": "1.0.6",
+      "title": "French Translation - Rachid Maach",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/french_rashid.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/french_rashid.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/french_rashid.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/french_rashid.epub",
+        "CSV": "https://quranenc.com/downloads/csv/french_rashid_v1.0.6-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/french_rashid_v1.0.6-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/french_rashid_v1.0.6-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/french_rashid.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "fra",
+      "key": "french_montada",
+      "version": "1.0.0",
+      "title": "French translation - Noor International Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/french_montada_v1.0.0-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/french_montada_v1.0.0-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/french_montada_v1.0.0-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/french_montada.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "guj",
+      "key": "gujarati_omari",
+      "version": "1.1.4",
+      "title": "Gujarati Translation - Rabella Al-Omari",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/gujarati_omari.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/gujarati_omari.epub",
+        "CSV": "https://quranenc.com/downloads/csv/gujarati_omari_v1.1.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/gujarati_omari_v1.1.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/gujarati_omari_v1.1.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/gujarati_omari.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "hau",
+      "key": "hausa_gummi",
+      "version": "1.2.3",
+      "title": "Hausa Translation - Abu Bakr Jumi",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/hausa_gummi_v1.2.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/hausa_gummi_v1.2.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/hausa_gummi_v1.2.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/hausa_gummi.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "hin",
+      "key": "hindi_omari",
+      "version": "1.1.5",
+      "title": "Hindi Translation - Azizul Haq Al-Omari",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/hindi_omari_v1.1.5-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/hindi_omari_v1.1.5-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/hindi_omari_v1.1.5-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/hindi_omari.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "hrv",
+      "key": "croatian_rwwad",
+      "version": "1.0.1",
+      "title": "Croatian Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/croatian_rwwad_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/croatian_rwwad_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/croatian_rwwad_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/croatian_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "ind",
+      "key": "indonesian_sabiq",
+      "version": "1.1.3",
+      "title": "Indonesian Translation - Sabiq Company",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/indonesian_sabiq_v1.1.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/indonesian_sabiq_v1.1.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/indonesian_sabiq_v1.1.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/indonesian_sabiq.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "ind",
+      "key": "indonesian_affairs",
+      "version": "1.0.1",
+      "title": "Indonesian Translation - Ministry of Religious Affairs",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/indonesian_affairs_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/indonesian_affairs_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/indonesian_affairs_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/indonesian_affairs.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "ind",
+      "key": "indonesian_complex",
+      "version": "1.0.1",
+      "title": "Indonesian Translation - The Complex",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/indonesian_complex_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/indonesian_complex_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/indonesian_complex_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/indonesian_complex.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "jpn",
+      "key": "japanese_saeedsato",
+      "version": "1.0.13",
+      "title": "Japanese Translation - Saeed Sato",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/japanese_saeedsato.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/japanese_saeedsato.epub",
+        "CSV": "https://quranenc.com/downloads/csv/japanese_saeedsato_v1.0.13-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/japanese_saeedsato_v1.0.13-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/japanese_saeedsato_v1.0.13-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/japanese_saeedsato.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "kat",
+      "key": "georgian_rwwad",
+      "version": "1.0.8",
+      "title": "Georgian Translation",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/georgian_rwwad_v1.0.8-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/georgian_rwwad_v1.0.8-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/georgian_rwwad_v1.0.8-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/georgian_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "khm",
+      "key": "khmer_rwwad",
+      "version": "1.0.4",
+      "title": "Khmer Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/khmer_rwwad.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/khmer_rwwad.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/khmer_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/khmer_rwwad_v1.0.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/khmer_rwwad_v1.0.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/khmer_rwwad_v1.0.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/khmer_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "khm",
+      "key": "khmer_cambodia",
+      "version": "1.0.2",
+      "title": "Khmer Translation - Islamic Community Development Association",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/khmer_cambodia_v1.0.2-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/khmer_cambodia_v1.0.2-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/khmer_cambodia_v1.0.2-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/khmer_cambodia.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "kan",
+      "key": "kannada_hamza",
+      "version": "1.0.3",
+      "title": "Kannada Translation - Hamza Butur",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/kannada_hamza.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/kannada_hamza.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/kannada_hamza.epub",
+        "CSV": "https://quranenc.com/downloads/csv/kannada_hamza_v1.0.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/kannada_hamza_v1.0.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/kannada_hamza_v1.0.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/kannada_hamza.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "kir",
+      "key": "kyrgyz_hakimov",
+      "version": "1.0.2",
+      "title": "Kyrgyz Translation - Shamsuddin Hakimov",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/kyrgyz_hakimov.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/kyrgyz_hakimov.epub",
+        "CSV": "https://quranenc.com/downloads/csv/kyrgyz_hakimov_v1.0.2-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/kyrgyz_hakimov_v1.0.2-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/kyrgyz_hakimov_v1.0.2-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/kyrgyz_hakimov.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "lit",
+      "key": "lithuanian_rwwad",
+      "version": "1.0.9",
+      "title": "Lithuanian Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/lithuanian_rwwad.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/lithuanian_rwwad.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/lithuanian_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/lithuanian_rwwad_v1.0.9-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/lithuanian_rwwad_v1.0.9-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/lithuanian_rwwad_v1.0.9-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/lithuanian_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "mkd",
+      "key": "macedonian_group",
+      "version": "1.0.1",
+      "title": "Macedonian Translation - a group of Macedonian scholars",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/macedonian_group.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/macedonian_group.epub",
+        "CSV": "https://quranenc.com/downloads/csv/macedonian_group_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/macedonian_group_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/macedonian_group_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/macedonian_group.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "mal",
+      "key": "malayalam_kunhi",
+      "version": "1.0.3",
+      "title": "Malayalam Translation - Abdul Hamid Haidar and Kunhi Muhammad",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/malayalam_kunhi_v1.0.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/malayalam_kunhi_v1.0.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/malayalam_kunhi_v1.0.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/malayalam_kunhi.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "nld",
+      "key": "dutch_center",
+      "version": "2.0.10",
+      "title": "Dutch Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/dutch_center.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/dutch_center.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/dutch_center.epub",
+        "CSV": "https://quranenc.com/downloads/csv/dutch_center_v2.0.10-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/dutch_center_v2.0.10-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/dutch_center_v2.0.10-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/dutch_center.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "nqo",
+      "key": "ankobambara_dayyan",
+      "version": "1.0.5",
+      "title": "N'ko Translation - Baba Mamadi",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/ankobambara_dayyan_v1.0.5-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/ankobambara_dayyan_v1.0.5-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/ankobambara_dayyan_v1.0.5-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/ankobambara_dayyan.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "orm",
+      "key": "oromo_rwwad",
+      "version": "1.0.1",
+      "title": "Oromo Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/oromo_rwwad.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/oromo_rwwad.mobile.pdf",
+        "CSV": "https://quranenc.com/downloads/csv/oromo_rwwad_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/oromo_rwwad_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/oromo_rwwad_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/oromo_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "orm",
+      "key": "oromo_ababor",
+      "version": "1.0.4",
+      "title": "Oromo Translation - Gali Ababor",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/oromo_ababor_v1.0.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/oromo_ababor_v1.0.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/oromo_ababor_v1.0.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/oromo_ababor.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "pan",
+      "key": "punjabi_arif",
+      "version": "1.0.1",
+      "title": "Punjabi Translation - Arif Haleem",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/punjabi_arif_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/punjabi_arif_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/punjabi_arif_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/punjabi_arif.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "pus",
+      "key": "pashto_rwwad",
+      "version": "1.0.1",
+      "title": "Pashto Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/pashto_rwwad_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/pashto_rwwad_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/pashto_rwwad_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/pashto_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "por",
+      "key": "portuguese_nasr",
+      "version": "1.4.1",
+      "title": "Portuguese Translation - Helmi Nasr",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/portuguese_nasr.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/portuguese_nasr.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/portuguese_nasr.epub",
+        "CSV": "https://quranenc.com/downloads/csv/portuguese_nasr_v1.4.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/portuguese_nasr_v1.4.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/portuguese_nasr_v1.4.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/portuguese_nasr.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "ron",
+      "key": "romanian_project",
+      "version": "1.0.5",
+      "title": "Romanian Translation - Islam4ro.com",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/romanian_project.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/romanian_project.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/romanian_project.epub",
+        "CSV": "https://quranenc.com/downloads/csv/romanian_project_v1.0.5-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/romanian_project_v1.0.5-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/romanian_project_v1.0.5-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/romanian_project.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "kin",
+      "key": "kinyarwanda_assoc",
+      "version": "1.0.5",
+      "title": "Kinyarwanda Translation - Rwanda Muslim Association",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/kinyarwanda_assoc.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/kinyarwanda_assoc.epub",
+        "CSV": "https://quranenc.com/downloads/csv/kinyarwanda_assoc_v1.0.5-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/kinyarwanda_assoc_v1.0.5-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/kinyarwanda_assoc_v1.0.5-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/kinyarwanda_assoc.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "sin",
+      "key": "sinhalese_mahir",
+      "version": "1.0.6",
+      "title": "Sinhalese Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/sinhalese_mahir.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/sinhalese_mahir.epub",
+        "CSV": "https://quranenc.com/downloads/csv/sinhalese_mahir_v1.0.6-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/sinhalese_mahir_v1.0.6-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/sinhalese_mahir_v1.0.6-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/sinhalese_mahir.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "som",
+      "key": "somali_yacob",
+      "version": "1.0.28",
+      "title": "Somali Translation - Abdullah Hasan Yaqoub",
+      "source": "QuranEnc.com",
+      "formats": {
+        "EPUB": "https://quranenc.com/downloads/epub/somali_yacob.epub",
+        "CSV": "https://quranenc.com/downloads/csv/somali_yacob_v1.0.28-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/somali_yacob_v1.0.28-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/somali_yacob_v1.0.28-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/somali_yacob.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "sqi",
+      "key": "albanian_rwwad",
+      "version": "1.0.5",
+      "title": "Albanian Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/albanian_rwwad_v1.0.5-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/albanian_rwwad_v1.0.5-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/albanian_rwwad_v1.0.5-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/albanian_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "sqi",
+      "key": "albanian_nahi",
+      "version": "1.1.0",
+      "title": "Albanian Translation - Hassan Nahi",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/albanian_nahi_v1.1.0-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/albanian_nahi_v1.1.0-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/albanian_nahi_v1.1.0-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/albanian_nahi.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "srp",
+      "key": "serbian_rwwad",
+      "version": "1.0.4",
+      "title": "Serbian Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/serbian_rwwad.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/serbian_rwwad.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/serbian_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/serbian_rwwad_v1.0.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/serbian_rwwad_v1.0.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/serbian_rwwad_v1.0.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/serbian_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "swe",
+      "key": "swedish_rwwad",
+      "version": "1.0.2",
+      "title": "Swedish Translation - Rowad Translation",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/swedish_rwwad_v1.0.2-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/swedish_rwwad_v1.0.2-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/swedish_rwwad_v1.0.2-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/swedish_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "swa",
+      "key": "swahili_rwwad",
+      "version": "1.0.6",
+      "title": "Swahili Translation - Rowad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/swahili_rwwad.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/swahili_rwwad.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/swahili_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/swahili_rwwad_v1.0.6-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/swahili_rwwad_v1.0.6-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/swahili_rwwad_v1.0.6-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/swahili_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "swa",
+      "key": "swahili_barawani",
+      "version": "1.0.1",
+      "title": "Swahili Translation - Ali Mohsin Al-Barwani",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/swahili_barawani_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/swahili_barawani_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/swahili_barawani_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/swahili_barawani.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "tam",
+      "key": "tamil_omar_brief",
+      "version": "1.0.2",
+      "title": "Tamil Translation - Omar Sharif - Abridged Version",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/tamil_omar_brief.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/tamil_omar_brief.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/tamil_omar_brief.epub",
+        "CSV": "https://quranenc.com/downloads/csv/tamil_omar_brief_v1.0.2-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/tamil_omar_brief_v1.0.2-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/tamil_omar_brief_v1.0.2-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/tamil_omar_brief.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "tam",
+      "key": "tamil_omar",
+      "version": "1.0.4",
+      "title": "Tamil Translation - Omar Sharif",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/tamil_omar.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/tamil_omar.epub",
+        "CSV": "https://quranenc.com/downloads/csv/tamil_omar_v1.0.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/tamil_omar_v1.0.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/tamil_omar_v1.0.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/tamil_omar.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "tam",
+      "key": "tamil_baqavi",
+      "version": "1.0.1",
+      "title": "Tamil Translation - Abdulhamid Baqawi",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/tamil_baqavi_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/tamil_baqavi_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/tamil_baqavi_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/tamil_baqavi.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "tel",
+      "key": "telugu_muhammad",
+      "version": "1.0.9",
+      "title": "Telugu Translation - Abdurrahim ibn Muhammad",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/telugu_muhammad.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/telugu_muhammad.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/telugu_muhammad.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/telugu_muhammad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/telugu_muhammad_v1.0.9-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/telugu_muhammad_v1.0.9-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/telugu_muhammad_v1.0.9-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/telugu_muhammad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "tgk",
+      "key": "tajik_arifi",
+      "version": "1.0.2",
+      "title": "Tajiki Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/tajik_arifi.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/tajik_arifi.epub",
+        "CSV": "https://quranenc.com/downloads/csv/tajik_arifi_v1.0.2-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/tajik_arifi_v1.0.2-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/tajik_arifi_v1.0.2-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/tajik_arifi.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "tha",
+      "key": "thai_rwwad",
+      "version": "1.0.1",
+      "title": "Thai Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/thai_rwwad_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/thai_rwwad_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/thai_rwwad_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/thai_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "tur",
+      "key": "turkish_rwwad",
+      "version": "1.0.4",
+      "title": "Turkish Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/turkish_rwwad.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/turkish_rwwad.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/turkish_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/turkish_rwwad_v1.0.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/turkish_rwwad_v1.0.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/turkish_rwwad_v1.0.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/turkish_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "tur",
+      "key": "turkish_shaban",
+      "version": "1.1.0",
+      "title": "Turkish Translation - Shaaban British",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/turkish_shaban_v1.1.0-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/turkish_shaban_v1.1.0-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/turkish_shaban_v1.1.0-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/turkish_shaban.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "tur",
+      "key": "turkish_shahin",
+      "version": "1.0.1",
+      "title": "Turkish Translation - Dr. Ali Ozek and others",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/turkish_shahin_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/turkish_shahin_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/turkish_shahin_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/turkish_shahin.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "uig",
+      "key": "uyghur_saleh",
+      "version": "1.0.3",
+      "title": "Uyghur Translation - Muhammad Saleh",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/uyghur_saleh_v1.0.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/uyghur_saleh_v1.0.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/uyghur_saleh_v1.0.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/uyghur_saleh.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "urd",
+      "key": "urdu_junagarhi",
+      "version": "1.1.3",
+      "title": "Urdu Translation - Muhammad Junagarhi",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/urdu_junagarhi_v1.1.3-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/urdu_junagarhi_v1.1.3-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/urdu_junagarhi_v1.1.3-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/urdu_junagarhi.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "uzb",
+      "key": "uzbek_rwwad",
+      "version": "1.0.5",
+      "title": "Uzbek Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/uzbek_rwwad.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/uzbek_rwwad.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/uzbek_rwwad.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/uzbek_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/uzbek_rwwad_v1.0.5-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/uzbek_rwwad_v1.0.5-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/uzbek_rwwad_v1.0.5-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/uzbek_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "uzb",
+      "key": "uzbek_mansour",
+      "version": "1.0.1",
+      "title": "Uzbek Translation - Alaauddin Mansour",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/uzbek_mansour_v1.0.1-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/uzbek_mansour_v1.0.1-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/uzbek_mansour_v1.0.1-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/uzbek_mansour.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "vie",
+      "key": "vietnamese_rwwad",
+      "version": "1.0.10",
+      "title": "Vietnamese Translation - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/vietnamese_rwwad.pure.pdf",
+        "PDF (telefon)": "https://quranenc.com/downloads/pdf/vietnamese_rwwad.mobile.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/vietnamese_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/vietnamese_rwwad_v1.0.10-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/vietnamese_rwwad_v1.0.10-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/vietnamese_rwwad_v1.0.10-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/vietnamese_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "yor",
+      "key": "yoruba_mikail",
+      "version": "1.0.11",
+      "title": "Yoruba Translation - Abu Rahimah Mikael",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/yoruba_mikail.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/yoruba_mikail.epub",
+        "CSV": "https://quranenc.com/downloads/csv/yoruba_mikail_v1.0.11-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/yoruba_mikail_v1.0.11-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/yoruba_mikail_v1.0.11-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/yoruba_mikail.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "zho",
+      "key": "chinese_suliman",
+      "version": "1.0.8",
+      "title": "Chinese Translation - Muhammad Suleiman",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/chinese_suliman.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/chinese_suliman.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/chinese_suliman.epub",
+        "CSV": "https://quranenc.com/downloads/csv/chinese_suliman_v1.0.8-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/chinese_suliman_v1.0.8-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/chinese_suliman_v1.0.8-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/chinese_suliman.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "zho",
+      "key": "chinese_makin",
+      "version": "1.0.2",
+      "title": "Chinese Translation - Muhammad Makeen",
+      "source": "QuranEnc.com",
+      "formats": {
+        "CSV": "https://quranenc.com/downloads/csv/chinese_makin_v1.0.2-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/chinese_makin_v1.0.2-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/chinese_makin_v1.0.2-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/chinese_makin.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "mdh",
+      "key": "maguindanao_rwwad",
+      "version": "1.0.4",
+      "title": "Filipino Translation (Maguindanaon) - Rowwad Translation Center",
+      "source": "QuranEnc.com",
+      "formats": {
+        "PDF": "https://quranenc.com/downloads/pdf/maguindanao_rwwad.pdf",
+        "PDF (yalnız meal)": "https://quranenc.com/downloads/pdf/maguindanao_rwwad.pure.pdf",
+        "EPUB": "https://quranenc.com/downloads/epub/maguindanao_rwwad.epub",
+        "CSV": "https://quranenc.com/downloads/csv/maguindanao_rwwad_v1.0.4-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/maguindanao_rwwad_v1.0.4-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/maguindanao_rwwad_v1.0.4-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/maguindanao_rwwad.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    },
+    {
+      "iso6393": "lin",
+      "key": "lingala_zakaria",
+      "version": "1.0.2",
+      "title": "Lingala Translation - Mohammed Balangogo",
+      "source": "QuranEnc.com",
+      "formats": {
+        "EPUB": "https://quranenc.com/downloads/epub/lingala_zakaria.epub",
+        "CSV": "https://quranenc.com/downloads/csv/lingala_zakaria_v1.0.2-csv.1.csv",
+        "XML": "https://quranenc.com/downloads/xml/lingala_zakaria_v1.0.2-xml.1.xml",
+        "Excel": "https://quranenc.com/downloads/excel/lingala_zakaria_v1.0.2-excel.1.xlsx",
+        "SQLite ZIP": "https://quranenc.com/downloads/sqlite/lingala_zakaria.zip"
+      },
+      "terms": "https://quranenc.com/en/home/about/conditions",
+      "status": "conditional_reuse; original bytes and review pending"
+    }
+  ],
+  "text_languages": 55,
+  "audio_editions": [
+    {
+      "iso6393": "asm",
+      "key": "assamese_rafeeq",
+      "title": "Rafiqul Islam Habibur-Rahman",
+      "manifest_sha256": "c95eed08cae97ab0e3d6769c3f490301363c95e06d608cc7b1c16fa3f8749ef8",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "aze",
+      "key": "azeri_musayev",
+      "title": "Ali Khan Musayev",
+      "manifest_sha256": "9b7d765e59275b2c2c91a5918fe481740b34fa56d61537d971c7ea4df1dc0de6",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "eng",
+      "key": "english_rwwad",
+      "title": "Rwwad Center",
+      "manifest_sha256": "57f8cc0a42d4741276e0ce77a2e780d62814c8069570fe79dd74185f8b593395",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "fas",
+      "key": "persian_ih",
+      "title": "Rwwad Center",
+      "manifest_sha256": "78ec8687be66f49b7e9307d683f7d05317b76cf1d6dc94f035d5e1f5b7996f1b",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "fil",
+      "key": "tagalog_rwwad",
+      "title": "Rwwad Center — Filipino (Tagalog)",
+      "manifest_sha256": "3b63af206cd354d04061de78d140c51842e00288e1306b2e43ba3f20987643ac",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "fra",
+      "key": "french_rashid",
+      "title": "Rashid Ma’ash",
+      "manifest_sha256": "3d28f3221e19e22ba0d8ca0528b42954967a50c58c1f7b133353b451db243cbd",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "nld",
+      "key": "dutch_center",
+      "title": "Rwwad Center",
+      "manifest_sha256": "d9ee3d77df2129943e9373ad0ea6ae79af0dde39c2b25de79fe8dcfc372c5561",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "por",
+      "key": "portuguese_nasr",
+      "title": "Hemli Nasr",
+      "manifest_sha256": "cfdacb2015cf0591b8d9e47e5b356322bc55c6cf34e36204a6bcc7c09b4a1072",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "sin",
+      "key": "sinhalese_mahir",
+      "title": "Rwwad Center",
+      "manifest_sha256": "0b4c6a77fd047c7b4c0f7a0c3b13d3dd1fc4e37d790a47e49f184c30e59c5d23",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "som",
+      "key": "somali_yacob",
+      "title": "Abdullah Hasan Yaqoub",
+      "manifest_sha256": "4669345d56d1ce92da0b9ccbe037363b29e82a1549332fc4460a950960af581a",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "tam",
+      "key": "tamil_omar_brief",
+      "title": "Omar Brief",
+      "manifest_sha256": "1ab7de46f43092b13c9362eb1ad452a2f4a0c43e53d91977b392ead5e6f58be2",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "vie",
+      "key": "vietnamese_rwwad",
+      "title": "Rwwad Center",
+      "manifest_sha256": "1fdc96a481e44a7fd3d0871b1a504bc23c3619b3e749ae9f3e0a9ef03ef0abe9",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    },
+    {
+      "iso6393": "zho",
+      "key": "chinese_suliman",
+      "title": "Muhammad Suleiman",
+      "manifest_sha256": "885bcbcf375be05dbe787ed9a98f55a0f903849d32e34ea2aa157ce58a6b27cc",
+      "listed_ayahs": 6236,
+      "rights": "conditional use of unmodified translated audio; raw files and independent review pending",
+      "local_redistribution": "not established"
+    }
+  ],
+  "text_local_files": 0,
+  "audio_local_files": 0,
+  "independent_approvals": 0,
+  "terms": "https://quranenc.com/en/home/about/conditions",
+  "acquisition_attempts": [
+    {
+      "source": "https://quranenc.com/downloads/csv/turkish_rwwad_v1.0.4-csv.1.csv",
+      "status": 403
+    },
+    {
+      "source": "https://quranenc.com/downloads/sqlite/turkish_rwwad.zip",
+      "status": 403
+    },
+    {
+      "source": "https://quranenc.com/api/v1/translations/list/tr/?localization=en",
+      "status": 403
+    },
+    {
+      "source": "https://quranenc.com/downloads/assets/Hafs_20.zip",
+      "status": 403
+    }
+  ],
+  "remaining": "Provider access must be resolved via authorized file transfer or official response; never treat HTML error as scripture."
+}

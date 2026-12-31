@@ -106,6 +106,7 @@ on:
       - 'portfolio/islamglobal-world-institution-audit.json'
       - 'scripts/check_world_institution_audit.mjs'
       - 'review/ummet/**'
+      - 'review/quranenc-intake/**'
       - 'scripts/check_ummet_browser.mjs'
       - 'review/pwa/**'
       - 'scripts/check_pwa_review.mjs'
@@ -207,6 +208,7 @@ jobs:
           node review/ummet/check-opus-evidence.mjs
           node review/ummet/check-opus-big-evidence.mjs
           node review/ummet/test-translation-quality-gate.mjs
+          node review/quranenc-intake/test.mjs
           python3 review/ummet/build_offline.py
           git diff --exit-code -- review/ummet/offline.html
       - run: node scripts/check_task_console.mjs
