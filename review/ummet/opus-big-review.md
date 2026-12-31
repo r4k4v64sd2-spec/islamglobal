@@ -1,0 +1,7 @@
+# Daha güçlü İngilizce→Türkçe model karşılaştırması — 31 Aralık 2026
+
+Aynı 12 sentetik sohbet metni, aynı CPU INT8, aynı beam=6 ve NFC/apostrof işlemi. Önceki çok dilli OPUS örneğine karşı Helsinki-NLP'nin daha büyük 2022-02-25 çift dilli modeli çalıştırıldı. Resmî [model kartı](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-tr) ve karttan bağlantılı özgün Marian arşivi: 872268914 bayt; SHA-256 eb6a9208329033463b5391d0363f9bb7b5b30a13f90da08ffec208b20b0daa35. Arşiv Apache-2.0 veya CC-BY-4.0 bildiriyor. Model ağırlıkları depoya konmadı; dış çeviri API'sine metin gönderilmedi. Tiedemann ve Thottingal (2020), [OPUS-MT](https://aclanthology.org/2020.eamt-1.61/); Tiedemann (2020), [Tatoeba Challenge](https://aclanthology.org/2020.wmt-1.139/).
+
+Ön inceleme: önceki üç ciddi hatanın tamamı bu 12 örnekte düzeldi. 04 rıza reddi, 11 moderatör, 12 yardım teklifi. Ayrıca 01 selam ve 07 belirsizlik daha doğru aktarılıyor. Bu özgün örneklerdeki gözlem, modelin tüm mesajlarda doğru olduğunu kanıtlamaz. Bağımsız dil uzmanı incelemesi: 0; üretime onaylı değil. Dinî metinlere uygulanmadı. Genel sohbet için daha güçlü aday; 181 dil için toplam kapsam/gerçek kalite ayrı değerlendirilmeli.
+
+Yerel gerçek çalıştırma: `run-opus-big-offline.py --archives <dizin>` (CTranslate2 4.6.0, SentencePiece 0.2.1). Arşiv hash'i kodda sabitlenmiş. 12 çıktı ve önceki karşılıkları kanıt JSON'unda; CI yalnız bağları kontrol eder, model indirmez.
