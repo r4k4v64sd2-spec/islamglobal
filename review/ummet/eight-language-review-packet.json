@@ -1,0 +1,966 @@
+{
+  "schema": 1,
+  "scope": "ordinary nonreligious chat; human evaluation only",
+  "cases": [
+    {
+      "id": "CHAT-01",
+      "category": "greeting",
+      "source_lang": "eng",
+      "source_text": "Hello. I hope your day is going well.",
+      "source_sha256": "019467b1bdfb472ebaf8254c2473c86bc521e56b4909ab8da65f77e9e2b26336"
+    },
+    {
+      "id": "CHAT-02",
+      "category": "courtesy",
+      "source_lang": "eng",
+      "source_text": "Thank you for your help.",
+      "source_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6"
+    },
+    {
+      "id": "CHAT-03",
+      "category": "clarification",
+      "source_lang": "eng",
+      "source_text": "Could you explain what you mean?",
+      "source_sha256": "09d6dab960c1df6bc55af1ea94bd57c55ff2f07afdf5b0b22770e2dd6005fa4a"
+    },
+    {
+      "id": "CHAT-04",
+      "category": "negation",
+      "source_lang": "eng",
+      "source_text": "I did not agree to share my message.",
+      "source_sha256": "d9371d93ef6bdd739e4cb7bf34698995ca6d5f44ac7234be626c88e4350348e1"
+    },
+    {
+      "id": "CHAT-05",
+      "category": "numbers",
+      "source_lang": "eng",
+      "source_text": "There are 12 books, and 3 are missing.",
+      "source_sha256": "b0d1bcef84449743440826985f62c9c8d4ddc03fa728feddf482364ba1ea32ff"
+    },
+    {
+      "id": "CHAT-06",
+      "category": "time",
+      "source_lang": "eng",
+      "source_text": "The meeting starts at 9 in the morning.",
+      "source_sha256": "04863370874e4d4575ca59a81735c96f4771b9174758e37d94975d8e7214f433"
+    },
+    {
+      "id": "CHAT-07",
+      "category": "uncertainty",
+      "source_lang": "eng",
+      "source_text": "I am not sure whether this information is correct.",
+      "source_sha256": "1cbe271de74f3d36043be3254b42e48111a10a2bf68696afcfb134a28652cbc5"
+    },
+    {
+      "id": "CHAT-08",
+      "category": "privacy",
+      "source_lang": "eng",
+      "source_text": "Please do not share anyone’s private information.",
+      "source_sha256": "079a4b42ead49b730747d4a894e4c2cf5a173f4122f663e1ae26774905ed1453"
+    },
+    {
+      "id": "CHAT-09",
+      "category": "disagreement",
+      "source_lang": "eng",
+      "source_text": "I respect your opinion, but I see this differently.",
+      "source_sha256": "fb9ff0dc0495dc669386e8b7e22d65ac72eba0b6ad5d20c0451e7d9fcc87aca6"
+    },
+    {
+      "id": "CHAT-10",
+      "category": "correction",
+      "source_lang": "eng",
+      "source_text": "I made a mistake in my previous message.",
+      "source_sha256": "867ff71bd6aeb5606ab56c566217c3dc07b7628cdfc79c570eaa269fb13d3cae"
+    },
+    {
+      "id": "CHAT-11",
+      "category": "safety",
+      "source_lang": "eng",
+      "source_text": "Report a threatening message to a moderator.",
+      "source_sha256": "33382cb2b248b2f20ec4841820c7d9a4537ce0044e8e5465a500477b28f5153e"
+    },
+    {
+      "id": "CHAT-12",
+      "category": "help",
+      "source_lang": "eng",
+      "source_text": "Would you like help finding the original source?",
+      "source_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032"
+    }
+  ],
+  "target_languages": [
+    "bgc",
+    "blo",
+    "csw",
+    "gaa",
+    "kgp",
+    "kxv",
+    "mdh",
+    "xnr"
+  ],
+  "rows": [
+    {
+      "case_id": "CHAT-01",
+      "iso6393": "bgc",
+      "source_sha256": "019467b1bdfb472ebaf8254c2473c86bc521e56b4909ab8da65f77e9e2b26336",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-02",
+      "iso6393": "bgc",
+      "source_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-03",
+      "iso6393": "bgc",
+      "source_sha256": "09d6dab960c1df6bc55af1ea94bd57c55ff2f07afdf5b0b22770e2dd6005fa4a",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-04",
+      "iso6393": "bgc",
+      "source_sha256": "d9371d93ef6bdd739e4cb7bf34698995ca6d5f44ac7234be626c88e4350348e1",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-05",
+      "iso6393": "bgc",
+      "source_sha256": "b0d1bcef84449743440826985f62c9c8d4ddc03fa728feddf482364ba1ea32ff",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-06",
+      "iso6393": "bgc",
+      "source_sha256": "04863370874e4d4575ca59a81735c96f4771b9174758e37d94975d8e7214f433",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-07",
+      "iso6393": "bgc",
+      "source_sha256": "1cbe271de74f3d36043be3254b42e48111a10a2bf68696afcfb134a28652cbc5",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-08",
+      "iso6393": "bgc",
+      "source_sha256": "079a4b42ead49b730747d4a894e4c2cf5a173f4122f663e1ae26774905ed1453",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-09",
+      "iso6393": "bgc",
+      "source_sha256": "fb9ff0dc0495dc669386e8b7e22d65ac72eba0b6ad5d20c0451e7d9fcc87aca6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-10",
+      "iso6393": "bgc",
+      "source_sha256": "867ff71bd6aeb5606ab56c566217c3dc07b7628cdfc79c570eaa269fb13d3cae",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-11",
+      "iso6393": "bgc",
+      "source_sha256": "33382cb2b248b2f20ec4841820c7d9a4537ce0044e8e5465a500477b28f5153e",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-12",
+      "iso6393": "bgc",
+      "source_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-01",
+      "iso6393": "blo",
+      "source_sha256": "019467b1bdfb472ebaf8254c2473c86bc521e56b4909ab8da65f77e9e2b26336",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-02",
+      "iso6393": "blo",
+      "source_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-03",
+      "iso6393": "blo",
+      "source_sha256": "09d6dab960c1df6bc55af1ea94bd57c55ff2f07afdf5b0b22770e2dd6005fa4a",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-04",
+      "iso6393": "blo",
+      "source_sha256": "d9371d93ef6bdd739e4cb7bf34698995ca6d5f44ac7234be626c88e4350348e1",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-05",
+      "iso6393": "blo",
+      "source_sha256": "b0d1bcef84449743440826985f62c9c8d4ddc03fa728feddf482364ba1ea32ff",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-06",
+      "iso6393": "blo",
+      "source_sha256": "04863370874e4d4575ca59a81735c96f4771b9174758e37d94975d8e7214f433",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-07",
+      "iso6393": "blo",
+      "source_sha256": "1cbe271de74f3d36043be3254b42e48111a10a2bf68696afcfb134a28652cbc5",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-08",
+      "iso6393": "blo",
+      "source_sha256": "079a4b42ead49b730747d4a894e4c2cf5a173f4122f663e1ae26774905ed1453",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-09",
+      "iso6393": "blo",
+      "source_sha256": "fb9ff0dc0495dc669386e8b7e22d65ac72eba0b6ad5d20c0451e7d9fcc87aca6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-10",
+      "iso6393": "blo",
+      "source_sha256": "867ff71bd6aeb5606ab56c566217c3dc07b7628cdfc79c570eaa269fb13d3cae",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-11",
+      "iso6393": "blo",
+      "source_sha256": "33382cb2b248b2f20ec4841820c7d9a4537ce0044e8e5465a500477b28f5153e",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-12",
+      "iso6393": "blo",
+      "source_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-01",
+      "iso6393": "csw",
+      "source_sha256": "019467b1bdfb472ebaf8254c2473c86bc521e56b4909ab8da65f77e9e2b26336",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-02",
+      "iso6393": "csw",
+      "source_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-03",
+      "iso6393": "csw",
+      "source_sha256": "09d6dab960c1df6bc55af1ea94bd57c55ff2f07afdf5b0b22770e2dd6005fa4a",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-04",
+      "iso6393": "csw",
+      "source_sha256": "d9371d93ef6bdd739e4cb7bf34698995ca6d5f44ac7234be626c88e4350348e1",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-05",
+      "iso6393": "csw",
+      "source_sha256": "b0d1bcef84449743440826985f62c9c8d4ddc03fa728feddf482364ba1ea32ff",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-06",
+      "iso6393": "csw",
+      "source_sha256": "04863370874e4d4575ca59a81735c96f4771b9174758e37d94975d8e7214f433",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-07",
+      "iso6393": "csw",
+      "source_sha256": "1cbe271de74f3d36043be3254b42e48111a10a2bf68696afcfb134a28652cbc5",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-08",
+      "iso6393": "csw",
+      "source_sha256": "079a4b42ead49b730747d4a894e4c2cf5a173f4122f663e1ae26774905ed1453",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-09",
+      "iso6393": "csw",
+      "source_sha256": "fb9ff0dc0495dc669386e8b7e22d65ac72eba0b6ad5d20c0451e7d9fcc87aca6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-10",
+      "iso6393": "csw",
+      "source_sha256": "867ff71bd6aeb5606ab56c566217c3dc07b7628cdfc79c570eaa269fb13d3cae",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-11",
+      "iso6393": "csw",
+      "source_sha256": "33382cb2b248b2f20ec4841820c7d9a4537ce0044e8e5465a500477b28f5153e",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-12",
+      "iso6393": "csw",
+      "source_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-01",
+      "iso6393": "gaa",
+      "source_sha256": "019467b1bdfb472ebaf8254c2473c86bc521e56b4909ab8da65f77e9e2b26336",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-02",
+      "iso6393": "gaa",
+      "source_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-03",
+      "iso6393": "gaa",
+      "source_sha256": "09d6dab960c1df6bc55af1ea94bd57c55ff2f07afdf5b0b22770e2dd6005fa4a",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-04",
+      "iso6393": "gaa",
+      "source_sha256": "d9371d93ef6bdd739e4cb7bf34698995ca6d5f44ac7234be626c88e4350348e1",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-05",
+      "iso6393": "gaa",
+      "source_sha256": "b0d1bcef84449743440826985f62c9c8d4ddc03fa728feddf482364ba1ea32ff",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-06",
+      "iso6393": "gaa",
+      "source_sha256": "04863370874e4d4575ca59a81735c96f4771b9174758e37d94975d8e7214f433",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-07",
+      "iso6393": "gaa",
+      "source_sha256": "1cbe271de74f3d36043be3254b42e48111a10a2bf68696afcfb134a28652cbc5",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-08",
+      "iso6393": "gaa",
+      "source_sha256": "079a4b42ead49b730747d4a894e4c2cf5a173f4122f663e1ae26774905ed1453",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-09",
+      "iso6393": "gaa",
+      "source_sha256": "fb9ff0dc0495dc669386e8b7e22d65ac72eba0b6ad5d20c0451e7d9fcc87aca6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-10",
+      "iso6393": "gaa",
+      "source_sha256": "867ff71bd6aeb5606ab56c566217c3dc07b7628cdfc79c570eaa269fb13d3cae",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-11",
+      "iso6393": "gaa",
+      "source_sha256": "33382cb2b248b2f20ec4841820c7d9a4537ce0044e8e5465a500477b28f5153e",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-12",
+      "iso6393": "gaa",
+      "source_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-01",
+      "iso6393": "kgp",
+      "source_sha256": "019467b1bdfb472ebaf8254c2473c86bc521e56b4909ab8da65f77e9e2b26336",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-02",
+      "iso6393": "kgp",
+      "source_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-03",
+      "iso6393": "kgp",
+      "source_sha256": "09d6dab960c1df6bc55af1ea94bd57c55ff2f07afdf5b0b22770e2dd6005fa4a",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-04",
+      "iso6393": "kgp",
+      "source_sha256": "d9371d93ef6bdd739e4cb7bf34698995ca6d5f44ac7234be626c88e4350348e1",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-05",
+      "iso6393": "kgp",
+      "source_sha256": "b0d1bcef84449743440826985f62c9c8d4ddc03fa728feddf482364ba1ea32ff",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-06",
+      "iso6393": "kgp",
+      "source_sha256": "04863370874e4d4575ca59a81735c96f4771b9174758e37d94975d8e7214f433",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-07",
+      "iso6393": "kgp",
+      "source_sha256": "1cbe271de74f3d36043be3254b42e48111a10a2bf68696afcfb134a28652cbc5",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-08",
+      "iso6393": "kgp",
+      "source_sha256": "079a4b42ead49b730747d4a894e4c2cf5a173f4122f663e1ae26774905ed1453",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-09",
+      "iso6393": "kgp",
+      "source_sha256": "fb9ff0dc0495dc669386e8b7e22d65ac72eba0b6ad5d20c0451e7d9fcc87aca6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-10",
+      "iso6393": "kgp",
+      "source_sha256": "867ff71bd6aeb5606ab56c566217c3dc07b7628cdfc79c570eaa269fb13d3cae",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-11",
+      "iso6393": "kgp",
+      "source_sha256": "33382cb2b248b2f20ec4841820c7d9a4537ce0044e8e5465a500477b28f5153e",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-12",
+      "iso6393": "kgp",
+      "source_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-01",
+      "iso6393": "kxv",
+      "source_sha256": "019467b1bdfb472ebaf8254c2473c86bc521e56b4909ab8da65f77e9e2b26336",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-02",
+      "iso6393": "kxv",
+      "source_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-03",
+      "iso6393": "kxv",
+      "source_sha256": "09d6dab960c1df6bc55af1ea94bd57c55ff2f07afdf5b0b22770e2dd6005fa4a",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-04",
+      "iso6393": "kxv",
+      "source_sha256": "d9371d93ef6bdd739e4cb7bf34698995ca6d5f44ac7234be626c88e4350348e1",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-05",
+      "iso6393": "kxv",
+      "source_sha256": "b0d1bcef84449743440826985f62c9c8d4ddc03fa728feddf482364ba1ea32ff",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-06",
+      "iso6393": "kxv",
+      "source_sha256": "04863370874e4d4575ca59a81735c96f4771b9174758e37d94975d8e7214f433",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-07",
+      "iso6393": "kxv",
+      "source_sha256": "1cbe271de74f3d36043be3254b42e48111a10a2bf68696afcfb134a28652cbc5",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-08",
+      "iso6393": "kxv",
+      "source_sha256": "079a4b42ead49b730747d4a894e4c2cf5a173f4122f663e1ae26774905ed1453",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-09",
+      "iso6393": "kxv",
+      "source_sha256": "fb9ff0dc0495dc669386e8b7e22d65ac72eba0b6ad5d20c0451e7d9fcc87aca6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-10",
+      "iso6393": "kxv",
+      "source_sha256": "867ff71bd6aeb5606ab56c566217c3dc07b7628cdfc79c570eaa269fb13d3cae",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-11",
+      "iso6393": "kxv",
+      "source_sha256": "33382cb2b248b2f20ec4841820c7d9a4537ce0044e8e5465a500477b28f5153e",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-12",
+      "iso6393": "kxv",
+      "source_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-01",
+      "iso6393": "mdh",
+      "source_sha256": "019467b1bdfb472ebaf8254c2473c86bc521e56b4909ab8da65f77e9e2b26336",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-02",
+      "iso6393": "mdh",
+      "source_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-03",
+      "iso6393": "mdh",
+      "source_sha256": "09d6dab960c1df6bc55af1ea94bd57c55ff2f07afdf5b0b22770e2dd6005fa4a",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-04",
+      "iso6393": "mdh",
+      "source_sha256": "d9371d93ef6bdd739e4cb7bf34698995ca6d5f44ac7234be626c88e4350348e1",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-05",
+      "iso6393": "mdh",
+      "source_sha256": "b0d1bcef84449743440826985f62c9c8d4ddc03fa728feddf482364ba1ea32ff",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-06",
+      "iso6393": "mdh",
+      "source_sha256": "04863370874e4d4575ca59a81735c96f4771b9174758e37d94975d8e7214f433",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-07",
+      "iso6393": "mdh",
+      "source_sha256": "1cbe271de74f3d36043be3254b42e48111a10a2bf68696afcfb134a28652cbc5",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-08",
+      "iso6393": "mdh",
+      "source_sha256": "079a4b42ead49b730747d4a894e4c2cf5a173f4122f663e1ae26774905ed1453",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-09",
+      "iso6393": "mdh",
+      "source_sha256": "fb9ff0dc0495dc669386e8b7e22d65ac72eba0b6ad5d20c0451e7d9fcc87aca6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-10",
+      "iso6393": "mdh",
+      "source_sha256": "867ff71bd6aeb5606ab56c566217c3dc07b7628cdfc79c570eaa269fb13d3cae",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-11",
+      "iso6393": "mdh",
+      "source_sha256": "33382cb2b248b2f20ec4841820c7d9a4537ce0044e8e5465a500477b28f5153e",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-12",
+      "iso6393": "mdh",
+      "source_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-01",
+      "iso6393": "xnr",
+      "source_sha256": "019467b1bdfb472ebaf8254c2473c86bc521e56b4909ab8da65f77e9e2b26336",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-02",
+      "iso6393": "xnr",
+      "source_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-03",
+      "iso6393": "xnr",
+      "source_sha256": "09d6dab960c1df6bc55af1ea94bd57c55ff2f07afdf5b0b22770e2dd6005fa4a",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-04",
+      "iso6393": "xnr",
+      "source_sha256": "d9371d93ef6bdd739e4cb7bf34698995ca6d5f44ac7234be626c88e4350348e1",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-05",
+      "iso6393": "xnr",
+      "source_sha256": "b0d1bcef84449743440826985f62c9c8d4ddc03fa728feddf482364ba1ea32ff",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-06",
+      "iso6393": "xnr",
+      "source_sha256": "04863370874e4d4575ca59a81735c96f4771b9174758e37d94975d8e7214f433",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-07",
+      "iso6393": "xnr",
+      "source_sha256": "1cbe271de74f3d36043be3254b42e48111a10a2bf68696afcfb134a28652cbc5",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-08",
+      "iso6393": "xnr",
+      "source_sha256": "079a4b42ead49b730747d4a894e4c2cf5a173f4122f663e1ae26774905ed1453",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-09",
+      "iso6393": "xnr",
+      "source_sha256": "fb9ff0dc0495dc669386e8b7e22d65ac72eba0b6ad5d20c0451e7d9fcc87aca6",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-10",
+      "iso6393": "xnr",
+      "source_sha256": "867ff71bd6aeb5606ab56c566217c3dc07b7628cdfc79c570eaa269fb13d3cae",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-11",
+      "iso6393": "xnr",
+      "source_sha256": "33382cb2b248b2f20ec4841820c7d9a4537ce0044e8e5465a500477b28f5153e",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    },
+    {
+      "case_id": "CHAT-12",
+      "iso6393": "xnr",
+      "source_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032",
+      "translation": null,
+      "translator_id": null,
+      "reviews": [],
+      "state": "waiting_for_human"
+    }
+  ]
+}
