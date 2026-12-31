@@ -1,1 +1,1 @@
-{"name":"islamglobal-ummet-db-review","version":"0.1.0","private":true,"type":"module","dependencies":{"@electric-sql/pglite":"0.6.4"}}
+{"name":"islamglobal-ummet-db-review","version":"0.1.0","private":true,"type":"module","dependencies":{"@electric-sql/pglite":"0.6.4","jose":"6.1.3"}}

@@ -1,0 +1,7 @@
+# Kimlik doğrulama ve özel moderasyon bağlantısı (inceleme)
+
+JOSE 6.1.3 sabit lockfile; sentetik ES256 imzalı JWT ile 16 gerçek test grubu, 5 JWT→parametreli SQL entegrasyon testi (PGlite 0.6.4/PostgreSQL 19 WASM). Gerçek Supabase projesi veya gerçek kullanıcı yok. Yerel testte oturum/oda/rate kayıtları sentetiktir; canlı adapter yoktur. [JWT doğrulaması](https://supabase.com/docs/guides/auth/jwts), [oturumlar](https://supabase.com/docs/guides/auth/sessions), [JOSE](https://github.com/panva/jose).
+
+Sunucuya sabitlenmiş Supabase issuer ve JWKS; ES256/RS256, imza, süresi, issuer/audience, session_id, role ve anonymous kontrolü. Oturum aktifliği bağımsız trusted server lookup ile doğrulanmadan geçmez. Moderatör kararları için AAL2, gerçek oda yetkisi ve hız sınırı; istemci actor/role/app_metadata/user_metadata yetki kaynağı değil. Doğrudan DB tablo erişimi yok; parametreli SQL; yalnız durum/revision döner, token veya iç hata ifşa edilmez. İstemci JSON 1024 byte sınırı ve kesin alan listesi; HTTP katmanında gerçek gövde ön sınırı zorunlu. Çerez tabanlı auth kullanılmaz; izinli origin sabit, native istemcide Origin olmayabilir.
+
+Üretimde ayrılmış gerçek ISLAMGLOBAL Supabase Auth, doğrulanmış id/session/oda kayıtları, rate limit, MFA enrollment, revocation, TLS ve gerçek PostgreSQL 17 çok bağlantılı yarış testleri gerekir. Bağlı mevcut farklı proje değiştirilmedi. Gerçek kimlik doğrulama sağlayıcısı, kullanıcılar, mesajlar, ödeme veya yayım yok.
