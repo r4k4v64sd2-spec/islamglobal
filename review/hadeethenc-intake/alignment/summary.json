@@ -1,0 +1,299 @@
+{
+  "arabic_version": "v1.9.0",
+  "arabic_sha256": "3a82c6015e27365865301d82d8c4a7fb37f8c6901f54de945663e978f4a16695",
+  "arabic_records": 3582,
+  "fields_compared": [
+    "title",
+    "hadith_text",
+    "explanation",
+    "benefits",
+    "grade",
+    "takhrij"
+  ],
+  "reports": [
+    {
+      "translation_records": 2150,
+      "all_six_fields_exact_records": 2149,
+      "different_records": 1,
+      "format_only_different_records": 0,
+      "missing_arabic_ids": [],
+      "field_counts": {
+        "title": {
+          "exact": 2150
+        },
+        "hadith_text": {
+          "exact": 2150
+        },
+        "explanation": {
+          "exact": 2150
+        },
+        "benefits": {
+          "exact": 2149,
+          "text_difference": 1
+        },
+        "grade": {
+          "exact": 2150
+        },
+        "takhrij": {
+          "exact": 2150
+        }
+      },
+      "publishable": false,
+      "provider_code": "tr",
+      "version": "v1.71.0",
+      "sha256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+      "intake_status": "structure_verified_review_only"
+    },
+    {
+      "translation_records": 2328,
+      "all_six_fields_exact_records": 2325,
+      "different_records": 3,
+      "format_only_different_records": 0,
+      "missing_arabic_ids": [],
+      "field_counts": {
+        "title": {
+          "exact": 2327,
+          "text_difference": 1
+        },
+        "hadith_text": {
+          "exact": 2326,
+          "text_difference": 2
+        },
+        "explanation": {
+          "exact": 2327,
+          "text_difference": 1
+        },
+        "benefits": {
+          "exact": 2326,
+          "text_difference": 2
+        },
+        "grade": {
+          "exact": 2327,
+          "text_difference": 1
+        },
+        "takhrij": {
+          "exact": 2328
+        }
+      },
+      "publishable": false,
+      "provider_code": "en",
+      "version": "v1.25.0",
+      "sha256": "a65e73317685f69cee26e56d2376516e375557b2e48a1d109a7eff5a6f07f48a",
+      "intake_status": "structure_verified_review_only"
+    },
+    {
+      "translation_records": 622,
+      "all_six_fields_exact_records": 622,
+      "different_records": 0,
+      "format_only_different_records": 0,
+      "missing_arabic_ids": [],
+      "field_counts": {
+        "title": {
+          "exact": 622
+        },
+        "hadith_text": {
+          "exact": 622
+        },
+        "explanation": {
+          "exact": 622
+        },
+        "benefits": {
+          "exact": 622
+        },
+        "grade": {
+          "exact": 622
+        },
+        "takhrij": {
+          "exact": 622
+        }
+      },
+      "publishable": false,
+      "provider_code": "de",
+      "version": "v1.58.0",
+      "sha256": "b52a7f18c5bad4abec98729ca4489ee393f4158a8e2f79019a6897790594f81a",
+      "intake_status": "structure_verified_review_only"
+    },
+    {
+      "translation_records": 1966,
+      "all_six_fields_exact_records": 1751,
+      "different_records": 215,
+      "format_only_different_records": 0,
+      "missing_arabic_ids": [],
+      "field_counts": {
+        "title": {
+          "text_difference": 200,
+          "exact": 1766
+        },
+        "hadith_text": {
+          "text_difference": 214,
+          "exact": 1752
+        },
+        "explanation": {
+          "text_difference": 215,
+          "exact": 1751
+        },
+        "benefits": {
+          "text_difference": 215,
+          "exact": 1751
+        },
+        "grade": {
+          "exact": 1956,
+          "text_difference": 10
+        },
+        "takhrij": {
+          "exact": 1923,
+          "text_difference": 41,
+          "whitespace_only": 2
+        }
+      },
+      "publishable": false,
+      "provider_code": "es",
+      "version": "v1.26.0",
+      "sha256": "48b4cb89d47e9b45fd1614eed98e6be05899621a6c75f976a9ad44405b74398d",
+      "intake_status": "quarantined_missing_explanation"
+    },
+    {
+      "translation_records": 1790,
+      "all_six_fields_exact_records": 1788,
+      "different_records": 2,
+      "format_only_different_records": 0,
+      "missing_arabic_ids": [],
+      "field_counts": {
+        "title": {
+          "exact": 1790
+        },
+        "hadith_text": {
+          "exact": 1789,
+          "text_difference": 1
+        },
+        "explanation": {
+          "exact": 1790
+        },
+        "benefits": {
+          "exact": 1789,
+          "text_difference": 1
+        },
+        "grade": {
+          "exact": 1790
+        },
+        "takhrij": {
+          "exact": 1790
+        }
+      },
+      "publishable": false,
+      "provider_code": "fr",
+      "version": "v1.17.0",
+      "sha256": "7f349d8c1080d116640a495f90e6f36694adca1b3f69d769288fa17a59629126",
+      "intake_status": "structure_verified_review_only"
+    },
+    {
+      "translation_records": 2260,
+      "all_six_fields_exact_records": 2258,
+      "different_records": 2,
+      "format_only_different_records": 0,
+      "missing_arabic_ids": [],
+      "field_counts": {
+        "title": {
+          "exact": 2260
+        },
+        "hadith_text": {
+          "exact": 2259,
+          "text_difference": 1
+        },
+        "explanation": {
+          "exact": 2260
+        },
+        "benefits": {
+          "exact": 2259,
+          "text_difference": 1
+        },
+        "grade": {
+          "exact": 2260
+        },
+        "takhrij": {
+          "exact": 2260
+        }
+      },
+      "publishable": false,
+      "provider_code": "id",
+      "version": "v1.22.0",
+      "sha256": "6049e4f92c6c1d40f06993a7c57e5808aafffb5b65da2b12f2f6ede4b056a2c8",
+      "intake_status": "quarantined_missing_explanation"
+    },
+    {
+      "translation_records": 1382,
+      "all_six_fields_exact_records": 1381,
+      "different_records": 1,
+      "format_only_different_records": 0,
+      "missing_arabic_ids": [],
+      "field_counts": {
+        "title": {
+          "exact": 1382
+        },
+        "hadith_text": {
+          "exact": 1382
+        },
+        "explanation": {
+          "exact": 1382
+        },
+        "benefits": {
+          "exact": 1381,
+          "text_difference": 1
+        },
+        "grade": {
+          "exact": 1382
+        },
+        "takhrij": {
+          "exact": 1382
+        }
+      },
+      "publishable": false,
+      "provider_code": "pt",
+      "version": "v1.29.0",
+      "sha256": "23cffa56466d02e6c341b5849e2f715e3bec78807c2d0431a843fbaae5d06fdf",
+      "intake_status": "structure_verified_review_only"
+    },
+    {
+      "translation_records": 2220,
+      "all_six_fields_exact_records": 2095,
+      "different_records": 125,
+      "format_only_different_records": 0,
+      "missing_arabic_ids": [],
+      "field_counts": {
+        "title": {
+          "exact": 2106,
+          "text_difference": 114
+        },
+        "hadith_text": {
+          "exact": 2097,
+          "text_difference": 123
+        },
+        "explanation": {
+          "exact": 2097,
+          "text_difference": 123
+        },
+        "benefits": {
+          "exact": 2096,
+          "text_difference": 124
+        },
+        "grade": {
+          "exact": 2214,
+          "text_difference": 6
+        },
+        "takhrij": {
+          "exact": 2192,
+          "text_difference": 27,
+          "whitespace_only": 1
+        }
+      },
+      "publishable": false,
+      "provider_code": "ur",
+      "version": "v1.36.0",
+      "sha256": "9c31cf57c4722a5147131fdcb29023b3ecf53b2a4e88f30ad84e7278f3a1be95",
+      "intake_status": "quarantined_missing_explanation"
+    }
+  ],
+  "independently_approved": 0,
+  "publishable": false,
+  "evidence_sha256": "28d53f5cbe32e583eba04ff20454f4f99670c8c2a31753363fd079d642468b84"
+}
