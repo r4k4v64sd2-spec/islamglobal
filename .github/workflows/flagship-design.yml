@@ -217,6 +217,7 @@ jobs:
           python3 review/hadeethenc-intake/check_manifest.py
           python3 review/hadeethenc-intake/alignment/test_align.py
           python3 review/hadeethenc-intake/alignment/check_summary.py
+          python3 review/hadeethenc-intake/batch3/check_batch.py
           node review/check-quran-additional-eight.mjs
           npm ci --prefix review/ummet-db --ignore-scripts --no-audit --no-fund
           node review/ummet-db/test.mjs
