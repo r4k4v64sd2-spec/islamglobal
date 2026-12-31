@@ -43,9 +43,9 @@ export function createModerationBoundary(config){
   if(['decide','resolve'].includes(cmd.action)&&p.aal!=='aal2')return denied(403,'strong_auth_required');
   // Rate and room access use trusted server state, not user_metadata/app_metadata or request role fields.
   try{
-   if(await consumeRateLimit({actorId:p.sub,action:cmd.action})!==true)return denied(429,'rate_limited');
-   if(await authorizeCase({actorId:p.sub,caseId:cmd.caseId,action:cmd.action})!==true)return denied(403,'case_denied');
-   const result=await transition({actorId:p.sub,...cmd});
+   if(await consumeRateLimit({actorId:p.sub,sessionId:p.session_id,action:cmd.action})!==true)return denied(429,'rate_limited');
+   if(await authorizeCase({actorId:p.sub,sessionId:p.session_id,caseId:cmd.caseId,action:cmd.action})!==true)return denied(403,'case_denied');
+   const result=await transition({actorId:p.sub,sessionId:p.session_id,...cmd});
    if(!result||!Number.isSafeInteger(result.revision)||result.revision!==cmd.expectedRevision+1||!['visible','hidden'].includes(result.visibility))return denied(503,'unavailable');
    return response(200,{revision:result.revision,visibility:result.visibility});
   }catch{return denied(409,'operation_not_completed')}
