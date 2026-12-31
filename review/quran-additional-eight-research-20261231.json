@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "date": "2026-12-31",
+  "scope": "Private source-discovery observations only, no religious text/audio, no publication approval",
+  "baseline": {
+    "targets": 181,
+    "publisher_options": 87,
+    "missing": 94
+  },
+  "count_change": 0,
+  "rows": [
+    {
+      "iso6393": "ewe",
+      "classification": "publisher_partial_pdf",
+      "sources": [
+        "https://www.alislam.org/articles/selected-verses-quran/",
+        "https://files.alislam.cloud/quran/selected-verses/Ewe.pdf",
+        "https://iucat.iu.edu/iub/4537244"
+      ],
+      "pages": 76,
+      "provenance": "Islam International Publications / Ahmadiyya. Indiana University catalog 1988, ISBN 1853720860; publisher PDF confirmed 76 pages.",
+      "next": "Seek full independent Arabic-to-Ewe edition; selected extracts cannot substitute.",
+      "full_translation_verified": false,
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "gaa",
+      "classification": "publisher_partial_pdf",
+      "sources": [
+        "https://www.alislam.org/articles/selected-verses-quran/",
+        "https://files.alislam.cloud/quran/selected-verses/Ga.pdf",
+        "https://amibookstore.us/products/selected-verses-of-holy-quran-in-ga-language"
+      ],
+      "pages": 74,
+      "provenance": "Ahmadiyya publisher selected verses, 74 pages; Ga Ghana language, not Irish ga.",
+      "next": "Find independently reviewed complete edition and rights.",
+      "full_translation_verified": false,
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "ibo",
+      "classification": "publisher_partial_pdf_and_distinct_print_lead",
+      "sources": [
+        "https://files.alislam.cloud/quran/selected-verses/Igbo.pdf",
+        "https://www.alislam.org/articles/selected-verses-quran/",
+        "https://www.radionigeriakaduna.gov.ng/2022/07/01/muslims-get-first-igbo-translated-version-of-holy-quran/",
+        "https://prnigeria.com/2022/07/02/fact-check-quran-igbo/",
+        "https://muslimnews.com.ng/2022/07/03/controversy-trails-launch-of-first-quran-translated-into-igbo/"
+      ],
+      "pages": 62,
+      "provenance": "Publisher selected verses (62 pp), not same edition as Nso Koran 2022. Earlier 1988/89 Igbo edition reported; 2022 translation source and quality disputed. No verified full downloadable primary file.",
+      "next": "Seek 2022 Igbo Muslim Da’awa Group original book, source-language evidence and independent review; keep editions separated.",
+      "full_translation_verified": false,
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "ton",
+      "classification": "publisher_partial_pdf",
+      "sources": [
+        "https://www.alislam.org/articles/selected-verses-quran/",
+        "https://files.alislam.cloud/quran/selected-verses/Tongan.pdf"
+      ],
+      "pages": 99,
+      "provenance": "Ahmadiyya publisher selected verses PDF, 99 pages. Not complete.",
+      "next": "Find authorized whole Tongan edition.",
+      "full_translation_verified": false,
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "ful",
+      "classification": "publisher_partial_wrong_script",
+      "sources": [
+        "https://www.alislam.org/articles/selected-verses-quran/",
+        "https://files.alislam.cloud/quran/selected-verses/Fulla.pdf"
+      ],
+      "pages": 111,
+      "observed_script": "Latin (page index 10 screenshot)",
+      "target_script": "Adlam",
+      "provenance": "Publisher title page says Islam International Publications Limited. Inspected sample translated portion is Latin, not Adlam. Both partial and script-mismatched.",
+      "next": "Locate reviewed Adlam edition; no automatic transliteration of religious content.",
+      "full_translation_verified": false,
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "tir",
+      "classification": "unverified_full_claim_and_partial_archive",
+      "sources": [
+        "https://qudusquran.com/",
+        "https://qudusquran.com/updates",
+        "https://archive.org/details/TranslationOfTheMeaningsOfTheNobleQuranInTheTigrinyapdf",
+        "https://archive.org/download/TranslationOfTheMeaningsOfTheNobleQuranInTheTigrinyapdf/TranslationOfTheMeaningsOfTheNobleQuranInTheTigrinya.pdf",
+        "https://www.maktabah.org/aa/item/1992-quran-translation-tigrinya",
+        "https://islamhouse.com/en/books/818554/"
+      ],
+      "pages": 62,
+      "provenance": "2026 promotional project claims full text and audio, but no named edition/complete track manifest/free source, conflicting counters and printing status; not independently verified and all rights reserved. Earlier user-uploaded 62-page archive aligns with Juz Amma catalogue; IslamHouse is last three juz commentary only.",
+      "next": "Verify publisher legal identity, scholars, full manuscript, audio track coverage and written permission; no sponsorship/purchase.",
+      "full_translation_verified": false,
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "bho",
+      "classification": "work_in_progress_report_only",
+      "sources": [
+        "https://www.biharbreaking.com/?p=39350",
+        "https://www.alamkikhabar.com/state-news/details/3372/bhara-ka-gaga-jamana-tahajab-ka-anakha-masal-28-sal-sa-raja-rakha-raha-sanatana-maral-manahara-aasatha-ka-kahana-kara-thaga-harana"
+      ],
+      "provenance": "Reported Murli Manohar Srivastava undertaking translation 2024 and still working in 2026. First article also makes incorrect original-language assertion; do not use as religious source. No complete publication proven.",
+      "next": "Seek actual publisher catalogue, edition and qualified Arabic-to-Bhojpuri review.",
+      "full_translation_verified": false,
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "syr",
+      "classification": "historical_quotation_not_meal",
+      "sources": [
+        "https://epapers.bham.ac.uk/id/eprint/87/",
+        "https://www.syri.ac/mingana-syriac-89",
+        "https://library.arce.org/portal/Search/Results?filter%5B%5D=language%3A%22Syriac%22&lookfor=%22Quran%22&type=AllFields"
+      ],
+      "provenance": "Mingana Syriac 89 catalog, Bar Salibi polemical treatise includes select Quran quotations; 1925 scholarly publication of passages. Not devotional translation, no 114-sura coverage. Birmingham full catalog page blocked on open.",
+      "next": "Find distinct faithful full Syriac edition. Historical excerpts remain private bibliographic evidence, not public lesson.",
+      "full_translation_verified": false,
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    }
+  ]
+}
