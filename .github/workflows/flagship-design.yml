@@ -218,6 +218,7 @@ jobs:
           node review/ummet-db/test-auth-boundary.mjs
           node review/ummet-db/test-auth-db-integration.mjs
           node review/ummet-db/test-room-scope.mjs
+          node review/ummet-db/test-rate-guard.mjs
           python3 review/ummet/build_offline.py
           git diff --exit-code -- review/ummet/offline.html
       - run: node scripts/check_task_console.mjs
