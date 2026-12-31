@@ -199,6 +199,7 @@ jobs:
       - name: Verify isolated Ummet review and exact offline build
         run: |
           node review/ummet/test.mjs
+          node review/ummet/test-device-translation.mjs
           python3 review/ummet/build_offline.py
           git diff --exit-code -- review/ummet/offline.html
       - run: node scripts/check_task_console.mjs

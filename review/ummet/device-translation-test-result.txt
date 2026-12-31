@@ -1,0 +1,13 @@
+PASS Registry exact subset, no false dialect equivalence
+PASS Absent browser API falls back
+PASS No consent: no API contact
+PASS No user activation: no API contact
+PASS Unsupported target id: no API contact
+PASS Quran/hadith and explicit scholarly classification protected
+PASS Sensitive input and forged approval rejected
+PASS Downloadable pair needs separate consent
+PASS Consented local draft preserves original and never asserts approval
+PASS Explicit model download consent is honored in simulation only
+PASS Quota and invalid model output preserve original
+PASS Provider exceptions preserve source and close session
+12 mock checks passed; real browser model: NOT RUN
