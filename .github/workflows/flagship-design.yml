@@ -105,6 +105,8 @@ on:
       - 'scripts/check_world_languages.mjs'
       - 'portfolio/islamglobal-world-institution-audit.json'
       - 'scripts/check_world_institution_audit.mjs'
+      - 'review/ummet/**'
+      - 'scripts/check_ummet_browser.mjs'
       - 'review/pwa/**'
       - 'scripts/check_pwa_review.mjs'
       - 'scripts/generate_pwa_review_icons.py'
@@ -194,6 +196,11 @@ jobs:
       - name: Test synthetic charitable restricted-fund ledger (no payment)
         working-directory: review/charity-ledger
         run: python3 -m unittest -v
+      - name: Verify isolated Ummet review and exact offline build
+        run: |
+          node review/ummet/test.mjs
+          python3 review/ummet/build_offline.py
+          git diff --exit-code -- review/ummet/offline.html
       - run: node scripts/check_task_console.mjs
       - run: python3 scripts/build_public_project_status.py --check
       - run: python3 scripts/build_global_institution_directory.py --check
@@ -260,6 +267,7 @@ jobs:
           node scripts/check_support_archive_browser.mjs
           node scripts/check_holding_devices_browser.mjs
           node scripts/check_daily_spiritual_browser.mjs
+          node scripts/check_ummet_browser.mjs
           node scripts/check_task_console_browser.mjs
           node scripts/check_progress_browser.mjs
           node scripts/check_pwa_review_browser.mjs
