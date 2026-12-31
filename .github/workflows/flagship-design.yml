@@ -206,6 +206,7 @@ jobs:
           node review/ummet/test-moderation-policy.mjs
           node review/ummet/check-opus-evidence.mjs
           node review/ummet/check-opus-big-evidence.mjs
+          node review/ummet/test-translation-quality-gate.mjs
           python3 review/ummet/build_offline.py
           git diff --exit-code -- review/ummet/offline.html
       - run: node scripts/check_task_console.mjs
