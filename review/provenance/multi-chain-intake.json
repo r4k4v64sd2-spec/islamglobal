@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "project": "ISLAMGLOBAL",
+  "scope": "same public historical archive commitment file; not final release",
+  "commitment_sha256": "7fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094",
+  "observed_date": "2027-01-01 Asia/Manila",
+  "project_spend_usd": 0,
+  "personal_data_submitted": false,
+  "ethereum": {
+    "provider": "OriginStamp free public demo",
+    "url": "https://originstamp.com/en/timestamp/resources/demo",
+    "selected_network": "Ethereum",
+    "submitted_hash": "7fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094",
+    "state": "provider_accepted_pending",
+    "provider_message": "Your proof is being created. This can take up to 12 hours. Please try again later.",
+    "transaction_hash": null,
+    "block_height": null,
+    "mainnet_verified": false
+  },
+  "gridcoin": {
+    "provider": "Gridcoin Stamp",
+    "receipt_url": "https://stamp.gridcoin.club/stamps/4317",
+    "receipt": {
+      "data": {
+        "id": "4317",
+        "type": "stamps",
+        "attributes": {
+          "protocol": "0.0.1",
+          "type": "sha256",
+          "hash": "7fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094",
+          "tx": null,
+          "rawTransaction": null,
+          "time": null,
+          "createdAt": "2026-12-31T23:33:55.782Z",
+          "updatedAt": "2026-12-31T23:33:55.782Z"
+        },
+        "links": {
+          "self": "/stamps/4317"
+        }
+      }
+    },
+    "latest": {
+      "data": {
+        "id": "4317",
+        "type": "stamps",
+        "attributes": {
+          "protocol": "0.0.1",
+          "type": "sha256",
+          "hash": "7fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094",
+          "tx": "cf7a737f87ff129bf6627d9cd0f0ebe9645b6a7411ec6c8f8c912686ce6f4feb",
+          "rawTransaction": null,
+          "time": null,
+          "createdAt": "2026-12-31T23:33:55.782Z",
+          "updatedAt": "2026-12-31T23:34:47.642Z"
+        },
+        "links": {
+          "self": "/stamps/4317"
+        }
+      }
+    },
+    "explorer_url": "https://explorer.gridcoin.club/api/transactions/cf7a737f87ff129bf6627d9cd0f0ebe9645b6a7411ec6c8f8c912686ce6f4feb",
+    "chain": {
+      "tx_id": "cf7a737f87ff129bf6627d9cd0f0ebe9645b6a7411ec6c8f8c912686ce6f4feb",
+      "block_height": 0,
+      "confirmations": 0,
+      "network": "mainnet",
+      "pending": "mempool",
+      "raw_hex": "0200000097e6366b0104edc59567e8153cebd4d94d1ca696e239c3ec459930f20c7e23d9326118d2ae000000006a4730440220097de820d9305529a1e4f027d7980fafde97285771ba2b9e77119a89f22fd169022054fd4b427578119f7460d5d3b7a35503e379726da10c366abfd04e10e106d7d9012102188854259c56b6199a12787fb065e48140d20f028f00e63329fbd1ac529a0b38ffffffff02226f1900000000001976a914a351bd5b5fd09c482cc61bcfa43c1eaa2579e66488ac0100000000000000286a265ea1ed0000017fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a00940000000000",
+      "op_return_hex": "6a265ea1ed0000017fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094"
+    },
+    "block_verified": false
+  },
+  "countries": [
+    {
+      "code": "TR",
+      "country": "Türkiye",
+      "source": "https://www.iletisim.gov.tr/turkce/duyurular/detay/baskanligimizin-yayinlari-blokzincir-altyapisina-tasindi",
+      "access": "Institution's own Ethereum/IPFS publications; written institutional permission required",
+      "official_integration": false
+    },
+    {
+      "code": "EE",
+      "country": "Estonia",
+      "source": "https://e-estonia.com/service/cyber-security/ksi-blockchain/",
+      "access": "Government integrity service; external KSI subscriber access, no free public issuance verified",
+      "official_integration": false
+    },
+    {
+      "code": "EU",
+      "country": "European Union",
+      "source": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EBSI/overview",
+      "access": "Accredited public-service ecosystem; no arbitrary archive write",
+      "official_integration": false
+    },
+    {
+      "code": "AE",
+      "country": "UAE",
+      "source": "https://u.ae/en/about-the-uae/digital-uae/digital-transformation/platforms-and-apps/uae-verify",
+      "access": "Participating document issuers only",
+      "official_integration": false
+    },
+    {
+      "code": "SG",
+      "country": "Singapore",
+      "source": "https://www.tech.gov.sg/products-and-services/for-businesses/trade-transactions/",
+      "access": "Trade document system; not general archive",
+      "official_integration": false
+    },
+    {
+      "code": "IN",
+      "country": "India",
+      "source": "https://www.blockchain.gov.in/Home/Services?service=baas",
+      "access": "Government BaaS; authorized participants",
+      "official_integration": false
+    },
+    {
+      "code": "BR",
+      "country": "Brazil",
+      "source": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/rbb-white-paper",
+      "access": "Institutional membership required",
+      "official_integration": false
+    },
+    {
+      "code": "GE",
+      "country": "Georgia",
+      "source": "https://napr.gov.ge/en/news/147",
+      "access": "Official registry, not arbitrary archive",
+      "official_integration": false
+    }
+  ],
+  "additional_candidates": [
+    {
+      "network": "Polygon",
+      "source": "https://secureauthor.com/en/online/",
+      "note": "free guest trial, verify actual batch hash and chain",
+      "submitted": false,
+      "anchored": false
+    },
+    {
+      "network": "Hedera HCS",
+      "source": "https://www.hashmywords.com/blockchain-timestamping",
+      "note": "free claim, verify mainnet topic and exact hash",
+      "submitted": false,
+      "anchored": false
+    },
+    {
+      "network": "Bitcoin SV",
+      "source": "https://timestamped.io/timestamp",
+      "note": "free limited onchain candidate; independently verify chain",
+      "submitted": false,
+      "anchored": false
+    },
+    {
+      "network": "bloxberg",
+      "source": "https://bloxberg.org/discover/",
+      "note": "research consortium, migration status requires validation",
+      "submitted": false,
+      "anchored": false
+    },
+    {
+      "network": "Base/Optimism/Arbitrum",
+      "source": "https://docs.attest.org/docs/quick--start/contracts",
+      "note": "fee payer required, no sponsor verified",
+      "submitted": false,
+      "anchored": false
+    },
+    {
+      "network": "Solana",
+      "source": "https://solana.com/developers/docs/payments/send-payments/payment-with-memo",
+      "note": "fee payer required",
+      "submitted": false,
+      "anchored": false
+    },
+    {
+      "network": "Cardano",
+      "source": "https://developers.cardano.org/docs/transaction-metadata/",
+      "note": "fee payer required",
+      "submitted": false,
+      "anchored": false
+    }
+  ],
+  "final_release_anchor": false,
+  "scholarly_or_rights_approval": false
+}
