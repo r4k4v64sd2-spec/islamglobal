@@ -22,5 +22,22 @@
     "6 gap negatives",
     "8 human review negatives"
   ],
-  "current_status": "staged_fix_not_yet_CI"
+  "current_status": "fixed_local_webkit_pass_exact_CI_pending",
+  "local_webkit": {
+    "version": "Playwright 1.62.1 / WPE WebKit 26.5 v2336",
+    "result": "4/4 passed",
+    "scenarios": [
+      "offline 390x844",
+      "offline 1440x900",
+      "modular 390x844",
+      "modular 1440x900"
+    ],
+    "scope": "Exact fixed harness with local package import and WebKit-only selection; all UI and network assertions retained. Browser dependencies detector warned of absent GTK4 and Graphene; headless WPE bundle actually launched and passed. Offline WebKit file navigation tested with HTTP(S) routing blocked, negative HTTP proof, not offline emulation.",
+    "screenshots": {
+      "mobile_sha256": "9278984dacfc2a59842385cb34714e66e3e9ee89b7ec9346706d56257ecd38ce",
+      "desktop_sha256": "dbbad77e393ee1362879ef5bdf81951a459c1c1458afd11931ef6585ca1110eb",
+      "modular_and_offline_equal": true
+    },
+    "chromium_retest": "NOT_RUN local browser CDN download rejected 403; previous CI four passed; exact fixed CI pending."
+  }
 }
