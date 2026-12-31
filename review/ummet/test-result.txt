@@ -1,0 +1,13 @@
+PASS 181 distinct ISO identity codes
+PASS All 181 sources retain input
+PASS All 181 targets fail closed on missing translation
+PASS Five exact sample phrases, every available source-target pair
+PASS No mixed-language or arbitrary text substitution
+PASS Source category always blocks dictionary
+PASS Religious reference detection adds source guard
+PASS Invalid languages and roles rejected
+PASS Empty and oversized messages rejected
+PASS Common sensitive patterns rejected
+PASS Literal markup never mutated
+PASS No automatic external provider or persistence in review UI
+12 checks passed

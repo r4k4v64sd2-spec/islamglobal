@@ -1,0 +1,1081 @@
+{
+  "schema": 1,
+  "target_count": 181,
+  "source": "existing ISLAMGLOBAL language-gaps.json",
+  "qwen_source_sha256": "2791db152df8bde20aa3f881fce891fbadbdb427a2b507af1ca1b7766b351812",
+  "phrase_status": "unreviewed_demo_only",
+  "languages": [
+    {
+      "id": "ace",
+      "name": "Achinese",
+      "native": "Acèh"
+    },
+    {
+      "id": "ady",
+      "name": "Adyghe",
+      "native": "Adyghe"
+    },
+    {
+      "id": "afr",
+      "name": "Afrikaans",
+      "native": "Afrikaans"
+    },
+    {
+      "id": "aka",
+      "name": "Akan",
+      "native": "Akan"
+    },
+    {
+      "id": "amh",
+      "name": "Amharic",
+      "native": "አማርኛ"
+    },
+    {
+      "id": "ara",
+      "name": "Arabic",
+      "native": "العربية"
+    },
+    {
+      "id": "asm",
+      "name": "Assamese",
+      "native": "অসমীয়া"
+    },
+    {
+      "id": "ast",
+      "name": "Asturian",
+      "native": "Asturianu"
+    },
+    {
+      "id": "aze",
+      "name": "Azerbaijani",
+      "native": "Azərbaycanca"
+    },
+    {
+      "id": "bak",
+      "name": "Bashkir",
+      "native": "Башҡортса"
+    },
+    {
+      "id": "bal",
+      "name": "Baluchi (Latin)",
+      "native": "Baluchi (Latin)"
+    },
+    {
+      "id": "bel",
+      "name": "Belarusian",
+      "native": "Беларуская"
+    },
+    {
+      "id": "ben",
+      "name": "Bangla",
+      "native": "বাংলা"
+    },
+    {
+      "id": "bgc",
+      "name": "Haryanvi",
+      "native": "Haryanvi"
+    },
+    {
+      "id": "bho",
+      "name": "Bhojpuri",
+      "native": "Bhojpuri"
+    },
+    {
+      "id": "blo",
+      "name": "Anii",
+      "native": "Anii"
+    },
+    {
+      "id": "bos",
+      "name": "Bosnian",
+      "native": "Bosanski"
+    },
+    {
+      "id": "bre",
+      "name": "Breton",
+      "native": "Brezhoneg"
+    },
+    {
+      "id": "brx",
+      "name": "Bodo",
+      "native": "Bodo"
+    },
+    {
+      "id": "bua",
+      "name": "Buriat",
+      "native": "Buriat"
+    },
+    {
+      "id": "bul",
+      "name": "Bulgarian",
+      "native": "Български"
+    },
+    {
+      "id": "cat",
+      "name": "Catalan",
+      "native": "Català"
+    },
+    {
+      "id": "ceb",
+      "name": "Cebuano",
+      "native": "Cebuano"
+    },
+    {
+      "id": "ces",
+      "name": "Czech",
+      "native": "Čeština"
+    },
+    {
+      "id": "chr",
+      "name": "Cherokee",
+      "native": "Cherokee"
+    },
+    {
+      "id": "chv",
+      "name": "Chuvash",
+      "native": "Чӑвашла"
+    },
+    {
+      "id": "ckb",
+      "name": "Central Kurdish",
+      "native": "کوردیی ناوەندی"
+    },
+    {
+      "id": "csw",
+      "name": "Swampy Cree",
+      "native": "Swampy Cree"
+    },
+    {
+      "id": "cym",
+      "name": "Welsh",
+      "native": "Cymraeg"
+    },
+    {
+      "id": "dan",
+      "name": "Danish",
+      "native": "Dansk"
+    },
+    {
+      "id": "deu",
+      "name": "German",
+      "native": "Deutsch"
+    },
+    {
+      "id": "div",
+      "name": "Dhivehi",
+      "native": "ދިވެހި"
+    },
+    {
+      "id": "doi",
+      "name": "Dogri",
+      "native": "Dogri"
+    },
+    {
+      "id": "dsb",
+      "name": "Lower Sorbian",
+      "native": "Dolnoserbšćina"
+    },
+    {
+      "id": "ell",
+      "name": "Greek",
+      "native": "Ελληνικά"
+    },
+    {
+      "id": "eng",
+      "name": "English",
+      "native": "English"
+    },
+    {
+      "id": "est",
+      "name": "Estonian",
+      "native": "Eesti"
+    },
+    {
+      "id": "eus",
+      "name": "Basque",
+      "native": "Euskara"
+    },
+    {
+      "id": "ewe",
+      "name": "Ewe",
+      "native": "Eʋegbe"
+    },
+    {
+      "id": "fao",
+      "name": "Faroese",
+      "native": "Føroyskt"
+    },
+    {
+      "id": "fas",
+      "name": "Persian",
+      "native": "فارسی"
+    },
+    {
+      "id": "fil",
+      "name": "Filipino",
+      "native": "Filipino"
+    },
+    {
+      "id": "fin",
+      "name": "Finnish",
+      "native": "Suomi"
+    },
+    {
+      "id": "fra",
+      "name": "French",
+      "native": "Français"
+    },
+    {
+      "id": "fry",
+      "name": "Western Frisian",
+      "native": "Frysk"
+    },
+    {
+      "id": "ful",
+      "name": "Fula (Adlam)",
+      "native": "Fulfulde"
+    },
+    {
+      "id": "gaa",
+      "name": "Ga",
+      "native": "Ga"
+    },
+    {
+      "id": "gla",
+      "name": "Scottish Gaelic",
+      "native": "Gàidhlig"
+    },
+    {
+      "id": "gle",
+      "name": "Irish",
+      "native": "Gaeilge"
+    },
+    {
+      "id": "glg",
+      "name": "Galician",
+      "native": "Galego"
+    },
+    {
+      "id": "guj",
+      "name": "Gujarati",
+      "native": "ગુજરાતી"
+    },
+    {
+      "id": "hat",
+      "name": "Haitian",
+      "native": "Kreyòl ayisyen"
+    },
+    {
+      "id": "hau",
+      "name": "Hausa",
+      "native": "Hausa"
+    },
+    {
+      "id": "heb",
+      "name": "Hebrew",
+      "native": "עברית"
+    },
+    {
+      "id": "hil",
+      "name": "Hiligaynon",
+      "native": "Hiligaynon"
+    },
+    {
+      "id": "hin",
+      "name": "Hindi",
+      "native": "हिन्दी"
+    },
+    {
+      "id": "hrv",
+      "name": "Croatian",
+      "native": "Hrvatski"
+    },
+    {
+      "id": "hsb",
+      "name": "Upper Sorbian",
+      "native": "Hornjoserbšćina"
+    },
+    {
+      "id": "hun",
+      "name": "Hungarian",
+      "native": "Magyar"
+    },
+    {
+      "id": "hye",
+      "name": "Armenian",
+      "native": "Հայերեն"
+    },
+    {
+      "id": "ibo",
+      "name": "Igbo",
+      "native": "Igbo"
+    },
+    {
+      "id": "iii",
+      "name": "Sichuan Yi",
+      "native": "Sichuan Yi"
+    },
+    {
+      "id": "ilo",
+      "name": "Iloko",
+      "native": "Ilokano"
+    },
+    {
+      "id": "ind",
+      "name": "Indonesian",
+      "native": "Bahasa Indonesia"
+    },
+    {
+      "id": "isl",
+      "name": "Icelandic",
+      "native": "Íslenska"
+    },
+    {
+      "id": "ita",
+      "name": "Italian",
+      "native": "Italiano"
+    },
+    {
+      "id": "jav",
+      "name": "Javanese",
+      "native": "Basa Jawa"
+    },
+    {
+      "id": "jpn",
+      "name": "Japanese",
+      "native": "日本語"
+    },
+    {
+      "id": "kan",
+      "name": "Kannada",
+      "native": "ಕನ್ನಡ"
+    },
+    {
+      "id": "kas",
+      "name": "Kashmiri",
+      "native": "کٲشُر"
+    },
+    {
+      "id": "kat",
+      "name": "Georgian",
+      "native": "ქართული"
+    },
+    {
+      "id": "kaz",
+      "name": "Kazakh",
+      "native": "Қазақша"
+    },
+    {
+      "id": "kbd",
+      "name": "Kabardian",
+      "native": "Kabardian"
+    },
+    {
+      "id": "kea",
+      "name": "Kabuverdianu",
+      "native": "Kabuverdianu"
+    },
+    {
+      "id": "kek",
+      "name": "Qʼeqchiʼ",
+      "native": "Qʼeqchiʼ"
+    },
+    {
+      "id": "kgp",
+      "name": "Kaingang",
+      "native": "Kaingang"
+    },
+    {
+      "id": "khm",
+      "name": "Khmer",
+      "native": "ខ្មែរ"
+    },
+    {
+      "id": "kik",
+      "name": "Kikuyu",
+      "native": "Kikuyu"
+    },
+    {
+      "id": "kin",
+      "name": "Kinyarwanda",
+      "native": "Kinyarwanda"
+    },
+    {
+      "id": "kir",
+      "name": "Kyrgyz",
+      "native": "Кыргызча"
+    },
+    {
+      "id": "kok",
+      "name": "Konkani",
+      "native": "Konkani"
+    },
+    {
+      "id": "kor",
+      "name": "Korean",
+      "native": "한국어"
+    },
+    {
+      "id": "ksh",
+      "name": "Colognian",
+      "native": "Colognian"
+    },
+    {
+      "id": "kur",
+      "name": "Kurdish",
+      "native": "Kurdî"
+    },
+    {
+      "id": "kxv",
+      "name": "Kuvi",
+      "native": "Kuvi"
+    },
+    {
+      "id": "lao",
+      "name": "Lao",
+      "native": "ລາວ"
+    },
+    {
+      "id": "lav",
+      "name": "Latvian",
+      "native": "Latviešu"
+    },
+    {
+      "id": "lij",
+      "name": "Ligurian",
+      "native": "Ligurian"
+    },
+    {
+      "id": "lin",
+      "name": "Lingala",
+      "native": "Lingála"
+    },
+    {
+      "id": "lit",
+      "name": "Lithuanian",
+      "native": "Lietuvių"
+    },
+    {
+      "id": "lld",
+      "name": "Ladin",
+      "native": "Ladin"
+    },
+    {
+      "id": "lmo",
+      "name": "Lombard",
+      "native": "Lombard"
+    },
+    {
+      "id": "ltz",
+      "name": "Luxembourgish",
+      "native": "Lëtzebuergesch"
+    },
+    {
+      "id": "mad",
+      "name": "Madurese",
+      "native": "Madurese"
+    },
+    {
+      "id": "mai",
+      "name": "Maithili",
+      "native": "Maithili"
+    },
+    {
+      "id": "mal",
+      "name": "Malayalam",
+      "native": "മലയാളം"
+    },
+    {
+      "id": "mar",
+      "name": "Marathi",
+      "native": "मराठी"
+    },
+    {
+      "id": "mdh",
+      "name": "Maguindanaon",
+      "native": "Maguindanaon"
+    },
+    {
+      "id": "min",
+      "name": "Minangkabau",
+      "native": "Minangkabau"
+    },
+    {
+      "id": "mkd",
+      "name": "Macedonian",
+      "native": "Македонски"
+    },
+    {
+      "id": "mlt",
+      "name": "Maltese",
+      "native": "Malti"
+    },
+    {
+      "id": "mni",
+      "name": "Manipuri",
+      "native": "Manipuri"
+    },
+    {
+      "id": "mon",
+      "name": "Mongolian",
+      "native": "Монгол"
+    },
+    {
+      "id": "mri",
+      "name": "Māori",
+      "native": "Te Reo Māori"
+    },
+    {
+      "id": "mrw",
+      "name": "Maranao",
+      "native": "Maranao"
+    },
+    {
+      "id": "msa",
+      "name": "Malay",
+      "native": "Bahasa Melayu"
+    },
+    {
+      "id": "mya",
+      "name": "Burmese",
+      "native": "မြန်မာ"
+    },
+    {
+      "id": "nds",
+      "name": "Low German",
+      "native": "Plattdüütsch"
+    },
+    {
+      "id": "nep",
+      "name": "Nepali",
+      "native": "नेपाली"
+    },
+    {
+      "id": "nld",
+      "name": "Dutch",
+      "native": "Nederlands"
+    },
+    {
+      "id": "nno",
+      "name": "Norwegian Nynorsk",
+      "native": "Norwegian Nynorsk"
+    },
+    {
+      "id": "nor",
+      "name": "Norwegian",
+      "native": "Norwegian"
+    },
+    {
+      "id": "nqo",
+      "name": "N’Ko",
+      "native": "ߒߞߏ"
+    },
+    {
+      "id": "nso",
+      "name": "Northern Sotho",
+      "native": "Northern Sotho"
+    },
+    {
+      "id": "nya",
+      "name": "Nyanja",
+      "native": "Chichewa"
+    },
+    {
+      "id": "oci",
+      "name": "Occitan",
+      "native": "Occitan"
+    },
+    {
+      "id": "ori",
+      "name": "Odia",
+      "native": "ଓଡ଼ିଆ"
+    },
+    {
+      "id": "orm",
+      "name": "Oromo",
+      "native": "Afaan Oromoo"
+    },
+    {
+      "id": "pam",
+      "name": "Pampanga",
+      "native": "Kapampangan"
+    },
+    {
+      "id": "pan",
+      "name": "Punjabi",
+      "native": "ਪੰਜਾਬੀ"
+    },
+    {
+      "id": "pcm",
+      "name": "Nigerian Pidgin",
+      "native": "Nigerian Pidgin"
+    },
+    {
+      "id": "pms",
+      "name": "Piedmontese",
+      "native": "Piedmontese"
+    },
+    {
+      "id": "pol",
+      "name": "Polish",
+      "native": "Polski"
+    },
+    {
+      "id": "por",
+      "name": "Portuguese",
+      "native": "Português"
+    },
+    {
+      "id": "prg",
+      "name": "Prussian",
+      "native": "Prussian"
+    },
+    {
+      "id": "pus",
+      "name": "Pashto",
+      "native": "پښتو"
+    },
+    {
+      "id": "quc",
+      "name": "Kʼicheʼ",
+      "native": "Kʼicheʼ"
+    },
+    {
+      "id": "que",
+      "name": "Quechua",
+      "native": "Runa Simi"
+    },
+    {
+      "id": "raj",
+      "name": "Rajasthani",
+      "native": "Rajasthani"
+    },
+    {
+      "id": "roh",
+      "name": "Romansh",
+      "native": "Romansh"
+    },
+    {
+      "id": "ron",
+      "name": "Romanian",
+      "native": "Română"
+    },
+    {
+      "id": "rus",
+      "name": "Russian",
+      "native": "Русский"
+    },
+    {
+      "id": "sah",
+      "name": "Yakut",
+      "native": "Саха тыла"
+    },
+    {
+      "id": "sat",
+      "name": "Santali",
+      "native": "Santali"
+    },
+    {
+      "id": "scn",
+      "name": "Sicilian",
+      "native": "Sicilian"
+    },
+    {
+      "id": "shn",
+      "name": "Shan",
+      "native": "Shan"
+    },
+    {
+      "id": "sin",
+      "name": "Sinhala",
+      "native": "සිංහල"
+    },
+    {
+      "id": "slk",
+      "name": "Slovak",
+      "native": "Slovenčina"
+    },
+    {
+      "id": "slv",
+      "name": "Slovenian",
+      "native": "Slovenščina"
+    },
+    {
+      "id": "snd",
+      "name": "Sindhi",
+      "native": "سنڌي"
+    },
+    {
+      "id": "som",
+      "name": "Somali",
+      "native": "Soomaali"
+    },
+    {
+      "id": "sot",
+      "name": "Southern Sotho",
+      "native": "Sesotho"
+    },
+    {
+      "id": "spa",
+      "name": "Spanish",
+      "native": "Español"
+    },
+    {
+      "id": "sqi",
+      "name": "Albanian",
+      "native": "Shqip"
+    },
+    {
+      "id": "srd",
+      "name": "Sardinian",
+      "native": "Sardu"
+    },
+    {
+      "id": "srp",
+      "name": "Serbian",
+      "native": "Српски"
+    },
+    {
+      "id": "sun",
+      "name": "Sundanese",
+      "native": "Basa Sunda"
+    },
+    {
+      "id": "suz",
+      "name": "Sunwar (Sunuwar)",
+      "native": "Sunwar (Sunuwar)"
+    },
+    {
+      "id": "swa",
+      "name": "Swahili",
+      "native": "Kiswahili"
+    },
+    {
+      "id": "swe",
+      "name": "Swedish",
+      "native": "Svenska"
+    },
+    {
+      "id": "syr",
+      "name": "Syriac",
+      "native": "Syriac"
+    },
+    {
+      "id": "szl",
+      "name": "Silesian",
+      "native": "Silesian"
+    },
+    {
+      "id": "tam",
+      "name": "Tamil",
+      "native": "தமிழ்"
+    },
+    {
+      "id": "tat",
+      "name": "Tatar",
+      "native": "Татарча"
+    },
+    {
+      "id": "tel",
+      "name": "Telugu",
+      "native": "తెలుగు"
+    },
+    {
+      "id": "tgk",
+      "name": "Tajik",
+      "native": "Тоҷикӣ"
+    },
+    {
+      "id": "tha",
+      "name": "Thai",
+      "native": "ไทย"
+    },
+    {
+      "id": "tir",
+      "name": "Tigrinya",
+      "native": "ትግርኛ"
+    },
+    {
+      "id": "ton",
+      "name": "Tongan",
+      "native": "Lea faka-Tonga"
+    },
+    {
+      "id": "tsg",
+      "name": "Tausug",
+      "native": "Tausug"
+    },
+    {
+      "id": "tsn",
+      "name": "Tswana",
+      "native": "Setswana"
+    },
+    {
+      "id": "tuk",
+      "name": "Turkmen",
+      "native": "Türkmençe"
+    },
+    {
+      "id": "tur",
+      "name": "Turkish",
+      "native": "Türkçe"
+    },
+    {
+      "id": "tyv",
+      "name": "Tuvinian",
+      "native": "Тыва дыл"
+    },
+    {
+      "id": "uig",
+      "name": "Uyghur",
+      "native": "ئۇيغۇرچە"
+    },
+    {
+      "id": "ukr",
+      "name": "Ukrainian",
+      "native": "Українська"
+    },
+    {
+      "id": "urd",
+      "name": "Urdu",
+      "native": "اردو"
+    },
+    {
+      "id": "uzb",
+      "name": "Uzbek",
+      "native": "Oʻzbekcha"
+    },
+    {
+      "id": "vec",
+      "name": "Venetian",
+      "native": "Vèneto"
+    },
+    {
+      "id": "vie",
+      "name": "Vietnamese",
+      "native": "Tiếng Việt"
+    },
+    {
+      "id": "vmw",
+      "name": "Makhuwa",
+      "native": "Makhuwa"
+    },
+    {
+      "id": "war",
+      "name": "Waray (Philippines)",
+      "native": "Winaray"
+    },
+    {
+      "id": "wol",
+      "name": "Wolof",
+      "native": "Wolof"
+    },
+    {
+      "id": "xho",
+      "name": "Xhosa",
+      "native": "isiXhosa"
+    },
+    {
+      "id": "xnr",
+      "name": "Kangri",
+      "native": "Kangri"
+    },
+    {
+      "id": "yor",
+      "name": "Yoruba",
+      "native": "Yorùbá"
+    },
+    {
+      "id": "yrl",
+      "name": "Nheengatu",
+      "native": "Nheengatu"
+    },
+    {
+      "id": "yue",
+      "name": "Cantonese",
+      "native": "粵語"
+    },
+    {
+      "id": "zha",
+      "name": "Zhuang",
+      "native": "Zhuang"
+    },
+    {
+      "id": "zho",
+      "name": "Chinese",
+      "native": "Chinese"
+    },
+    {
+      "id": "zul",
+      "name": "Zulu",
+      "native": "isiZulu"
+    }
+  ],
+  "phrases": {
+    "salam": {
+      "tur": "Selamünaleyküm",
+      "eng": "As-salamu alaykum",
+      "ara": "السلام عليكم",
+      "deu": "As-salamu alaikum",
+      "fra": "As-salamou alaykoum",
+      "spa": "As-salamu alaykum",
+      "por": "Assalamu alaikum",
+      "rus": "Ассаламу алейкум",
+      "ita": "As-salamu alaykum",
+      "nld": "As-salamoe alaikom",
+      "pol": "As-salamu alajkum",
+      "ukr": "Ас-саляму алейкум",
+      "fas": "السلام عليكم",
+      "urd": "السلام علیکم",
+      "heb": "א-סלאם עליכום",
+      "ind": "Assalamu alaikum",
+      "msa": "Assalamualaikum",
+      "swa": "As-salamu alaykum",
+      "hau": "Assalamu alaikum",
+      "ben": "আসসালামু আলাইকুম",
+      "hin": "अस्सलामु अलैकुम",
+      "tam": "அஸ்ஸலாமு அலைக்கும்",
+      "tel": "అస్సలాము అలైకుమ్",
+      "pan": "ਅੱਸਲਾਮੁ ਅਲੈਕੁਮ",
+      "vie": "Assalamu alaikum",
+      "tha": "อัสลามุอะลัยกุม",
+      "jpn": "アッサラーム・アライクム",
+      "kor": "앗살라무 알라이쿰",
+      "uzb": "Assalomu alaykum",
+      "amh": "አሰላም አለይኩም",
+      "som": "Assalaamu calaykum"
+    },
+    "walaikum": {
+      "tur": "Ve aleyküm selam",
+      "eng": "And upon you be peace",
+      "ara": "وعليكم السلام",
+      "deu": "Wa alaikum as-salam",
+      "fra": "Wa alaykoum as-salam",
+      "spa": "Wa alaykum as-salam",
+      "por": "Wa alaikum assalam",
+      "rus": "Ва алейкум ассалам",
+      "ita": "Wa alaykum as-salam",
+      "nld": "Wa alaikom as-salam",
+      "pol": "Wa alajkum as-salam",
+      "ukr": "Ва алейкум ас-салям",
+      "fas": "وعلیکم السلام",
+      "urd": "وعلیکم السلام",
+      "heb": "ועליכום א-סלאם",
+      "ind": "Waalaikumsalam",
+      "msa": "Waalaikumsalam",
+      "swa": "Wa alaykumu salam",
+      "hau": "Wa alaikumussalam",
+      "ben": "ওয়া আলাইকুমুস সালাম",
+      "hin": "वा अलैकुम अस-सलाम",
+      "tam": "வ அலைக்கும் ஸலாம்",
+      "tel": "వా అలైకుముస్ సలామ్",
+      "pan": "ਵ ਅਲੈਕੁਮੁਸ ਸਲਾਮ",
+      "vie": "Wa alaikum salam",
+      "tha": "วะอะลัยกุมุสสลาม",
+      "jpn": "ワ・アライクム・ッサラーム",
+      "kor": "와알라이쿠무 살람",
+      "uzb": "Vaalaykum assalom",
+      "amh": "ወአለይኩም አሰላም",
+      "som": "Wa calaykumu salaam"
+    },
+    "thanks": {
+      "tur": "Teşekkür ederim",
+      "eng": "Thank you",
+      "ara": "شكراً",
+      "deu": "Danke",
+      "fra": "Merci",
+      "spa": "Gracias",
+      "por": "Obrigado",
+      "rus": "Спасибо",
+      "ita": "Grazie",
+      "nld": "Dank je",
+      "pol": "Dziękuję",
+      "ukr": "Дякую",
+      "fas": "ممنونم",
+      "urd": "شکریہ",
+      "heb": "תודה",
+      "ind": "Terima kasih",
+      "msa": "Terima kasih",
+      "swa": "Asante",
+      "hau": "Na gode",
+      "ben": "ধন্যবাদ",
+      "hin": "धन्यवाद",
+      "tam": "நன்றி",
+      "tel": "ధన్యవాదాలు",
+      "pan": "ਧੰਨਵਾਦ",
+      "vie": "Cảm ơn",
+      "tha": "ขอบคุณ",
+      "jpn": "ありがとう",
+      "kor": "감사합니다",
+      "uzb": "Rahmat",
+      "amh": "አመሰግናለሁ",
+      "som": "Mahadsanid"
+    },
+    "alhamd": {
+      "tur": "Elhamdülillah",
+      "eng": "Praise be to Allah",
+      "ara": "الحمد لله",
+      "deu": "Alhamdulillah",
+      "fra": "Alhamdulillah",
+      "spa": "Alhamdulillah",
+      "por": "Alhamdulillah",
+      "rus": "Альхамдулиллях",
+      "ita": "Alhamdulillah",
+      "nld": "Alhamdulillah",
+      "pol": "Alhamdulillah",
+      "ukr": "Альхамдуліллях",
+      "fas": "الحمد لله",
+      "urd": "الحمد للہ",
+      "heb": "אלחמדוליללה",
+      "ind": "Alhamdulillah",
+      "msa": "Alhamdulillah",
+      "swa": "Alhamdulillah",
+      "hau": "Alhamdulillah",
+      "ben": "আলহামদুলিল্লাহ",
+      "hin": "अल्हम्दुलिल्लाह",
+      "tam": "அல்ஹம்துலில்லாஹ்",
+      "tel": "అల్హందులిల్లాహ్",
+      "pan": "ਅਲਹਮਦੁਲਿੱਲਾਹ",
+      "vie": "Alhamdulillah",
+      "tha": "อัลฮัมดุลิลลาห์",
+      "jpn": "アルハムドゥリッラー",
+      "kor": "알함두릴라",
+      "uzb": "Alhamdulillah",
+      "amh": "አልሐምዱሊላህ",
+      "som": "Alxamdulillaah"
+    },
+    "jazak": {
+      "tur": "Allah razı olsun",
+      "eng": "May Allah reward you",
+      "ara": "جزاك الله خيراً",
+      "deu": "Möge Allah dich belohnen",
+      "fra": "Qu'Allah vous récompense",
+      "spa": "Que Allah te recompense",
+      "por": "Que Allah te recompense",
+      "rus": "Да воздаст вам Аллах благом",
+      "ita": "Che Allah ti ricompensi",
+      "nld": "Moge Allah je belonen",
+      "pol": "Niech Allah ci wynagrodzi",
+      "ukr": "Нехай Аллах винагородить тебе",
+      "fas": "خدا به شما خیر دهد",
+      "urd": "جزاک اللہ خیراً",
+      "heb": "שאללה יגמול לך טובה",
+      "ind": "Semoga Allah membalasmu",
+      "msa": "Semoga Allah membalasimu",
+      "swa": "Mungu akulipe",
+      "hau": "Allah ya saka",
+      "ben": "আল্লাহ আপনাকে উত্তম প্রতিদান দিন",
+      "hin": "अल्लाह आपको अच्छा बदला दे",
+      "tam": "அல்லாஹ் உங்களுக்கு நற்கூலி வழங்குவானாக",
+      "tel": "అల్లాహ్ మీకు మంచి ప్రతిఫలం ఇచ్చుగాక",
+      "pan": "ਅੱਲਾਹ ਤੁਹਾਨੂੰ ਚੰਗਾ ਬਦਲਾ ਦੇਵੇ",
+      "vie": "Cầu Allah ban thưởng cho bạn",
+      "tha": "ขออัลลอฮฺตอบแทนท่าน",
+      "jpn": "アッラーがあなたに報いてくださいますように",
+      "kor": "알라께서 당신에게 갚아주시길",
+      "uzb": "Alloh sizni mukofotlasin",
+      "amh": "አላህ መልካም ይመንዳልህ",
+      "som": "Alle ha ku abaalmariyo"
+    }
+  }
+}
