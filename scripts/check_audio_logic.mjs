@@ -93,3 +93,31 @@ console.log('Two new QuranEnc documented editions accepted; original 11 preserve
  assert(next.disabled);assert(!audio.src);play.onclick();const end=audio.src;assert(end.endsWith('/114006.mp3'));next.onclick();assert.equal(audio.src,end);
  console.log('Turkish controls, slow response, pause/resume, offline boundary and final verse passed with simulated media.');
 }
+
+// Fail closed: the 13 verified edition IDs must never construct a DSP graph.
+assert(!/createMediaElementSource|createPanner|AudioContext|igAlternate/.test(js));
+for(const file of fs.readdirSync('site').filter(x=>/^dinle(?:-[\w-]+)?\.html$/.test(x))){
+ const source=fs.readFileSync('site/'+file,'utf8');
+ const audio=source.match(/<audio\b[^>]*>/)[0];
+ assert(!/\s(?:src|crossorigin)\s*=/.test(audio),file);
+ assert(!/id=["']ig-(?:space|bearing|center)["']/.test(source),file);
+}
+console.log('Original-audio policy check: 33 routes, no source before play and no DSP graph.');
+
+// Simulate manual playback with an available but forbidden DSP API; every edition must use the same native media element.
+{
+ const editions=['english_rwwad','french_rashid','portuguese_nasr','persian_ih','dutch_center','sinhalese_mahir','vietnamese_rwwad','somali_yacob','tagalog_rwwad','azeri_musayev','tamil_omar_brief','chinese_suliman','assamese_rafeeq'];
+ let graphAttempts=0,clones=0,plays=0;
+ const plain=()=>({textContent:'',setAttribute(k,v){this[k]=v}});
+ const a={...plain(),src:'',dataset:{},parentElement:{},paused:true,ended:false,error:null,readyState:4,currentTime:0,volume:1,playbackRate:1,
+  cloneNode(){clones++;throw Error('No cloning of original media allowed')},
+  get currentSrc(){return this.src},getAttribute(k){return k==='data-load'?'manual':this[k]||null},removeAttribute(k){this[k]=''},
+  addEventListener(){},load(){},pause(){this.paused=true},play(){this.paused=false;plays++;return Promise.resolve()}};
+ const controls={audio:a,edition:{value:editions[0],options:editions.map(value=>({value}))},surah:{value:'1'},ayah:{value:'1'},'audio-msg':plain(),'audio-source':{},play:plain(),next:plain()};
+ const d={documentElement:{lang:'en'},getElementById:id=>controls[id]??null,querySelectorAll:()=>[]};
+ const w={AudioContext:class {constructor(){graphAttempts++;throw Error('DSP forbidden')}},addEventListener(){}};
+ new Function('document','window','navigator',js.slice(0,js.indexOf('\n;(()=>')))(d,w,{onLine:true});
+ for(const edition of editions){controls.edition.value=edition;controls.edition.onchange();assert.equal(a.src,'');assert(a.dataset.selectedSrc.endsWith('/'+edition+'/001001.mp3'));controls.play.onclick();assert(a.src.endsWith('/'+edition+'/001001.mp3'));assert.equal(controls.audio,a);assert.equal(a.volume,1);assert.equal(a.playbackRate,1);assert.equal(a.crossOrigin,undefined);}
+ assert.equal(plays,13);assert.equal(graphAttempts,0);assert.equal(clones,0);
+ console.log('13/13 editions: native manual playback, no clone, no DSP, no cross-origin override (simulated).');
+}

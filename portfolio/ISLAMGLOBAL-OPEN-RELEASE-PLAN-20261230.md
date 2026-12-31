@@ -79,3 +79,8 @@ Mevcut proje, canonical halka açık hazırlık URL’si ve resmî kaynak deposu
 
 ## 15:05 Manila — akıllı saatler yalnız bildirim
 - Yeni kullanıcı kararı: saatler ve bileklikler yalnız bildirim; telefon/tablet/bilgisayar/TV tam öğrenme arayüzleri korunur. İnceleme dosyası review/devices/watch-notifications.html: onaylanmış saatleri kullanıcı girer; 150 olay, 90 gün, açık UTC farkı, RFC 5545 DISPLAY alarmı ve özel etiket varsayılanı. Yerel ICS dışa aktarımı gerçek, otomatik/native push ve fiziksel saat teslimi henüz yok. Kullanıcı takvime ekler ve çift cihaz teslimini test eder. 181 dil, model bazlı yansıtma, opt-in, iptal, saat dilimi/DST, cihaz/store ve ilmî vakit doğrulaması koşulları korunur. CI statik/JS test eklendi.
+
+### 31 Aralık 2026 — F5 bağış fonları ve kamu şeffaflığı
+- F5 kapsamında üç ayrı fon: zarar gören ehil kişiler için zekât; ihtiyaç sahibi ilim öğrencileri için zekât; cami/mescit için sadaka-i câriye. Acil ihtiyaçları doğrulanmış yetkili yardım kuruluşları, Filistin önceliği korunur. Zekâttan genel gider, yapı veya diğer fona aktarım yok; fon bazında makbuz ve mutabakat, temlik ve bağımsız fıkhî inceleme zorunlu.
+- Otomatik muhasebe ve kamu raporunda fon/para birimi ayrımı, belge hash ve doğrulama, kişisel veri içermeyen redakte belge; özel orijinal belge yalnız yetkili denetimde. İki bağımsız insan onayı olmadan ödeme olmaz. Açık kodun lisans incelemesi, hukukî izin, gerçek sağlayıcı, belge redaksiyon kontrolü ve canlı denetim açık kalır.
+- Eski 23 sentetik muhasebe testi korunur; `restricted_funds.py` ve `test_restricted_funds.py` ek üç fon simülasyonudur. Gerçek tahsilat, harcama ve kurumsal ortaklık 0. Yeni UI hazırlık ve aday kodudur; yayın/bağımsız onay değildir.

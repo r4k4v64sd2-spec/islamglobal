@@ -50,5 +50,52 @@
   "partnerships_confirmed": 0,
   "actual_donations": 0,
   "actual_payments": 0,
-  "recipient_model": "verified_humanitarian_charities_with_documented_urgent_needs"
+  "recipient_model": "verified_humanitarian_charities_with_documented_urgent_needs",
+  "restricted_funds_v2": {
+    "decision_date": "2026-12-31",
+    "scope": "planning_only_global_eligible_humanitarian_recipients_palestine_priority",
+    "funds": {
+      "zakat_relief": {
+        "intention": "zakat",
+        "purposes": [
+          "food",
+          "shelter",
+          "medical"
+        ],
+        "temlik_evidence_required": true
+      },
+      "zakat_students": {
+        "intention": "zakat",
+        "purposes": [
+          "education",
+          "shelter",
+          "subsistence"
+        ],
+        "temlik_evidence_required": true
+      },
+      "sadaqa_jariya_mosque": {
+        "intention": "sadaqa_jariya",
+        "purposes": [
+          "mosque_construction",
+          "permanent_structure"
+        ],
+        "temlik_evidence_required": false
+      }
+    },
+    "separate_fund_and_receipt": true,
+    "interfund_transfer": false,
+    "general_overhead_from_restricted_funds": false,
+    "fees_financed_separately": true,
+    "public_reports": "aggregate_by_fund_and_currency_with_redacted_approved_document_evidence_only",
+    "original_invoices": "private_authorized_audit_only",
+    "automatic_payout": false,
+    "additional_release_gates": [
+      "independent_fiqh_review_of_each_fund",
+      "actual_recipient_eligibility_and_temlik_evidence_for_zakat",
+      "document_redaction_and_disclosure_review",
+      "separate_fund_receipt_and_reconciliation",
+      "public_report_integrity_and_source_code_license_review"
+    ],
+    "no_live_money": true
+  }
 }

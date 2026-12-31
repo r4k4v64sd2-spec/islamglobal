@@ -43,3 +43,8 @@ Filistin ihtiyaç araştırması (kurumsal kaynak, ortaklık değildir):
 - UN OCHA 2027 Humanitarian Needs and Response Plan: https://www.ochaopt.org/sites/default/files/OPT_HNRP_2027.pdf
 - UNICEF State of Palestine Appeal: https://www.unicef.org/appeals/state-of-palestine
 - OCHA oPt Humanitarian Fund: https://www.ochaopt.org/page/opt-humanitarian-fund/monthly-update
+
+## 31 Aralık — üç ayrı fon (V2, sentetik)
+`restricted_funds.py` ek modüldür; eski defter ve test kanıtı korunur. İki ayrı zekât ve bir sadaka-i câriye fonu; hak sahipliği, fıkhî inceleme ve temlik delili, ayrı makbuz, çift insan onayı, mutabakat, değişikliğe duyarlı defter, fatura/teslim teyidi ve yalnız temizlenmiş belge alanlarının kamu projeksiyonu sınanır. Uygulama ödeme yapmaz. Fon bakiyeleri yalnız sentetik PHP centavo örnekleridir; üretimde para birimi başına ayrı muhasebe, geçerli izinler, kurumsal hesap, gerçek imzalı banka kanıtı, bağımsız uzman ve güvenli belge redaksiyonu gereklidir. Gerçek faturaların tamamı kamusal değil; yetkili denetimde saklanır. Kamuya yalnız mahremiyet denetiminden geçmiş belge kopyası ve tutar/amaç/kur bilgisi çıkar.
+
+Sentetik imzalı olmayan olay zincirinden yerel redakte demo JSON çıktısı: `python export_public_demo.py synthetic-journal.json public-demo.json`. Zincir bozulursa önceki çıktı korunur. Bu çıktı gerçek fatura değildir; gerçek redakte PDF/dijital makbuz dosyası ve finansal doğrulama üretim kapısına bağlıdır.

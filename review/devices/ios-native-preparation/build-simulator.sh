@@ -10,6 +10,9 @@ trap 'rm -rf "$OUT"' EXIT
 APP="$OUT/ISLAMGLOBALPreparation.app"
 mkdir -p "$APP"
 cp Info.plist "$APP/Info.plist"
+cp PrivacyInfo.xcprivacy "$APP/PrivacyInfo.xcprivacy"
+plutil -lint "$APP/PrivacyInfo.xcprivacy"
+cmp PrivacyInfo.xcprivacy "$APP/PrivacyInfo.xcprivacy"
 for lang in en tr ar; do cp -R "Resources/$lang.lproj" "$APP/"; plutil -lint "$APP/$lang.lproj/Localizable.strings"; done
 plutil -lint "$APP/Info.plist"
 xcrun --sdk iphonesimulator swiftc -sdk "$SDK" -target "$ARCH-apple-ios16.0-simulator" -parse-as-library Sources/PreparationApp.swift -o "$APP/ISLAMGLOBALPreparation"
