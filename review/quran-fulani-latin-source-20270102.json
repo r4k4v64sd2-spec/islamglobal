@@ -1,0 +1,63 @@
+{
+  "scope": "Private acquisition for structural review only. Publisher metadata and file-integrity evidence; no religious text in public review, no independent approval, no full release.",
+  "retrieved_utc": "2027-01-01T21:58:12.067918+00:00",
+  "iso6393": "ful",
+  "project_tag": "ff-Adlm",
+  "actual_script": "Latn",
+  "provider": {
+    "name": "QuranEnc / Rowwad Translation Center",
+    "key": "fulani_rwwad",
+    "version": "1.0.3",
+    "catalog_url": "https://quranenc.com/api/v1/translations/list/ff?localization=en",
+    "edition_url": "https://quranenc.com/ff/browse/fulani_rwwad",
+    "terms": "https://quranenc.com/en/home/api/terms",
+    "database_url": "https://quranenc.com/downloads/sqlite/fulani_rwwad.zip",
+    "database_uncompressed_url": "https://quranenc.com/downloads/sqlite/fulani_rwwad.sqlite",
+    "pdf_available": false,
+    "epub_available": false
+  },
+  "hashes": {
+    "catalog.json": {
+      "bytes": 1126,
+      "sha256": "a95a082f5c9ea4851f80952fdd00dd6c3ec872a0b3709c3a7a729ea791bbf2b7"
+    },
+    "fulani.zip": {
+      "bytes": 409944,
+      "sha256": "a46ba5920d2049f8079a64d67738e1f625ab62df6412c20bdc87dc205cf76ef9"
+    },
+    "fulani.sqlite": {
+      "bytes": 950272,
+      "sha256": "a6d5f968c00208bab2e5dbbf657889917e0c01a5f15e7a9f4562021121c4eeeb"
+    }
+  },
+  "validation": {
+    "sqlite_quick_check": "ok",
+    "coordinate_count": 6236,
+    "distinct_surahs": 114,
+    "null_or_empty": 0,
+    "project_verse_coordinate_exact_order": true,
+    "zip_member_equals_direct_sqlite": true,
+    "alphabetic_characters": {
+      "Latin": 571034,
+      "Adlam": 0
+    },
+    "independent_linguistic_or_scholarly_approval": false,
+    "adlam_translation_ready": false,
+    "actual_public_downloads_added": 0,
+    "publication": false
+  },
+  "rights": "Conditional publisher terms; preserve text/notes, credit publisher and QuranEnc, mention version, notify corrections, keep updated, no inappropriate ads. Existing QuranEnc institutional request open; do not duplicate. No audio or other edition rights inferred.",
+  "related_tausug": {
+    "status": "two distinct app developers; underlying edition authority unverified; existing Tausug Dev invite active, no duplicate outreach",
+    "sources": [
+      "https://apps.apple.com/ph/app/quran-tausug/id6451348309",
+      "https://apps.apple.com/ph/app/tausug-quran/id6744433355",
+      "https://play.google.com/store/apps/details?hl=en&id=com.tausug_tafseer"
+    ],
+    "privacy_conflict": "Developer privacy policy describes collection while store listing claims none; no app embedding or claims."
+  },
+  "other_leads": {
+    "bho": "2024 reported in-progress translation; no completed publisher edition verified. Not counted."
+  },
+  "count_change": 0
+}
