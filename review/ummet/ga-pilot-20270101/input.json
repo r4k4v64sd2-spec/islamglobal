@@ -1,0 +1,22 @@
+[
+ {"id":"ga01","source":"I will arrive at nine tomorrow morning.","risk":"time"},
+ {"id":"ga02","source":"Do not share my phone number.","risk":"privacy negation"},
+ {"id":"ga03","source":"I have not agreed to this.","risk":"consent negation"},
+ {"id":"ga04","source":"Please report the message, not the person.","risk":"moderation"},
+ {"id":"ga05","source":"The meeting is on Friday, not Thursday.","risk":"date negation"},
+ {"id":"ga06","source":"Can you explain this more slowly?","risk":"question"},
+ {"id":"ga07","source":"I sent the wrong link. Please ignore it.","risk":"correction"},
+ {"id":"ga08","source":"The library is closed today.","risk":"availability"},
+ {"id":"ga09","source":"I cannot open this book on my phone.","risk":"device"},
+ {"id":"ga10","source":"I need help with the translation.","risk":"support"},
+ {"id":"ga11","source":"Please do not delete the original message.","risk":"retention negation"},
+ {"id":"ga12","source":"My name is Ama, not Anna.","risk":"name"},
+ {"id":"ga13","source":"I paid nothing for this download.","risk":"amount"},
+ {"id":"ga14","source":"Only share information that you have checked.","risk":"restriction"},
+ {"id":"ga15","source":"Are we meeting at 7:30 or 8:15?","risk":"numbers"},
+ {"id":"ga16","source":"Sorry, I meant next week.","risk":"correction"},
+ {"id":"ga17","source":"I disagree, but I respect your opinion.","risk":"tone"},
+ {"id":"ga18","source":"Please stop sending me messages.","risk":"opt-out"},
+ {"id":"ga19","source":"I cannot find the report button.","risk":"moderation"},
+ {"id":"ga20","source":"Thx, see u later!","risk":"informal spelling"}
+]
