@@ -2147,8 +2147,24 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.equal(await tab.locator('#ig-contact-options + details').count(),1);
    assert.equal(await tab.locator('section[aria-labelledby="ig-contact-options"] details').count(),4);
    const partners=tab.locator('#ortaklarimiz');
-   assert.match(await partners.innerText(),/Henüz ilan edilmiş/);
-   assert.equal(await partners.locator('a,img,li,button,form').count(),0);
+   assert.equal(await partners.locator('h2').textContent(),'İşbirlikçi Yoldaşlarımız');
+   const partnerRegistry=JSON.parse(fs.readFileSync('portfolio/islamglobal-collaborators.json','utf8'));
+   const today=new Date().toISOString().slice(0,10);
+   const activePartners=partnerRegistry.records.filter(r=>r.contribution_confirmed===true&&r.public_naming_consent===true&&(!r.valid_through||r.valid_through>=today));
+   assert.equal(Number(await partners.getAttribute('data-confirmed-count')),activePartners.length);
+   assert.equal(await partners.locator('.ig-partner-record').count(),activePartners.length);
+   if(activePartners.length===0){assert.match(await partners.innerText(),/Henüz ilan edilmiş/);assert.equal(await partners.locator('a,img,li,button,form').count(),0);}
+   else for(const entry of activePartners){assert.equal(await partners.getByRole('heading',{name:entry.name,exact:true}).count(),1);}
+   assert.match(await partners.innerText(),/181 dil hedefi/);
+   assert.equal(await partners.locator('[lang=en] h3').last().textContent(),'Our collaborating companions');
+   assert.equal(await partners.locator('form,img,button').count(),0);
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await go(tab,'/destek.html');
+   const partnerLink=tab.locator('a[href="/iletisim#ortaklarimiz"]');
+   assert.equal(await partnerLink.count(),1);
+   await partnerLink.focus();await partnerLink.press('Enter');
+   await tab.waitForURL('**/iletisim#ortaklarimiz');
+   assert(await tab.locator('#ortaklarimiz').isVisible());
    const directory=tab.locator('#merkezler a[href="/dunya-kurumlari.html"]');
    assert.equal(await directory.count(),1);
    assert.equal(await tab.locator('#merkezler a[href^="https:"]').count(),0);

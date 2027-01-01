@@ -1,0 +1,12 @@
+# ISLAMGLOBAL — İşbirlikçi Yoldaşlarımız
+
+This policy governs the public contact section `/iletisim#ortaklarimiz`. It is not a scholarly approval or rights register.
+
+- A person or institution may be listed only when an independently checked, written mutual agreement or documented actual contribution explicitly identifies the scope, and there is separate written permission to publish the name in this section.
+- Invitations, acknowledgement of receipt, conditional copyright permissions, volunteer offers, unsigned proposals and unverified statements are **not** confirmed partnerships. Track these privately. Do not publish their names.
+- Verify the sender's authority and the specific agreed role (source, language, archival metadata, research, technical implementation, accessibility, etc.). No blanket endorsement, official affiliation, general scholarly approval, funding, or collection of personal information is implied.
+- Obtain explicit permission to publish a person's preferred public name or institution's public name and the exact scope. Logos, contact details, private correspondence and personal information are not included. Public URL is optional; use only a consented public HTTPS landing page.
+- `portfolio/islamglobal-collaborators.json` accepts confirmed entries only. Record the SHA-256 commitments to the independently reviewed written agreement/contribution confirmation and written public naming consent; do not include raw correspondence, personal details, private links or mailbox identifiers. Commitments do not prove consent by themselves; the authorized maintainer verifies both records, their scope and validity before entering anything.
+- Expiration automatically excludes the entry from generated HTML when rebuilt; remove the entry and regenerate promptly if consent is revoked or scope changes. The current date is checked during generation and CI. Do not treat CI as proof of consent.
+- Run `python3 scripts/build_collaborators_section.py`, update the existing asset hash in the editorial scope ledger, then run `python3 scripts/check_collaborators_section.py` and `python3 scripts/build_collaborators_section.py --check` together with normal CI. The independent release, rights and scholarly gates stay closed until separately satisfied.
+- The stable section has Turkish and English wording. The full 181-language target remains open; no automatic translation is declared reviewed. The existing public support page links here. The holding screen and live release are not changed by this candidate patch.

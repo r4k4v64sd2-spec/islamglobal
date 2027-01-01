@@ -173,3 +173,20 @@
 @media(max-width:600px){
  .ig-v4 .v4-navigation{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+
+/* Named collaboration: consent-gated, candidate-only section. */
+.ig-contact .ig-partners{background:radial-gradient(circle at 100% 0,#f9e3eb,transparent 54%),#f4faf5;border-color:#a9cbbb;padding:clamp(1rem,4vw,1.9rem)}
+.ig-partners-kicker{font-size:.73rem;font-weight:800;letter-spacing:.15em;color:#175c43;margin:0 0 .5rem}
+.ig-partners h2{font-size:clamp(1.6rem,4vw,2.25rem);line-height:1.2;margin:.15rem 0 .8rem}
+.ig-partner-empty,.ig-partner-record{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1rem;align-items:center;border:1px solid #a9cbbb;background:#fffefd;border-radius:14px;padding:clamp(.85rem,3vw,1.25rem);margin:1rem 0}
+.ig-partner-empty>strong{display:grid;place-items:center;background:#14533a;color:#fff;border-radius:50%;width:3.25rem;height:3.25rem;font-size:1.6rem}
+.ig-partner-empty p,.ig-partner-record p{margin:.25rem 0}
+.ig-partner-record{display:block}
+.ig-partner-record h3{margin:.3rem 0;font-size:1.2rem}
+.ig-partner-date{font-size:.9rem;color:#435d51}
+.ig-partner-steps,.ig-partner-english{padding:1rem 0;border-top:1px solid #b4cfc2;margin-top:1rem}
+.ig-partner-steps h3,.ig-partner-english h3{font-size:1.14rem;margin:0 0 .65rem}
+.ig-partner-steps p{margin:.6rem 0}
+.ig-partner-boundary{background:#f9e9ef;padding:.8rem .9rem;border-radius:10px;border:1px solid #dbb1c3;color:#243a2c}
+@media(max-width:380px){.ig-partner-empty{grid-template-columns:minmax(0,1fr);align-items:start;gap:.5rem}}

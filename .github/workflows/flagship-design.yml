@@ -16,6 +16,9 @@ on:
       - 'scripts/build_global_institution_directory.py'
       - 'scripts/check_global_scope.py'
       - 'scripts/check_editorial_scope.py'
+      - 'scripts/build_collaborators_section.py'
+      - 'scripts/check_collaborators_section.py'
+      - 'portfolio/islamglobal-collaborators.json'
       - 'portfolio/islamglobal-editorial-scope.json'
       - 'review/islamglobal-editorial-withdrawals.json'
       - 'portfolio/ISLAMGLOBAL-MISSION.md'
@@ -240,6 +243,8 @@ jobs:
       - run: python3 scripts/build_global_institution_directory.py --check
       - run: python3 scripts/check_global_scope.py
       - run: python3 scripts/check_editorial_scope.py
+      - run: python3 scripts/check_collaborators_section.py
+      - run: python3 scripts/build_collaborators_section.py --check
       - run: node scripts/check_progress.mjs
       - run: node scripts/check_discovery.mjs
       - run: node --check site/world-languages.js
