@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "date": "2027-01-01",
+  "base_revision": "f2f748936cd53700f254961ae95e0be777365c58de46652d3849fc72a823959a",
+  "scope": "P01 research-only. New target identities not in the four preceding lead files. No protected texts, contact data, assets, publication or endorsements.",
+  "catalog_baseline": {
+    "targets": 181,
+    "publisher_options": 87,
+    "missing": 94,
+    "approved_local_downloads": 0
+  },
+  "count_change": 0,
+  "rows": [
+    {
+      "iso6393": "tsg",
+      "status": "developer_app_listing_candidate",
+      "sources": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.tausug_tafseer",
+        "https://apps.apple.com/ph/app/tausug-quran/id6744433355",
+        "https://apps.apple.com/ph/app/quran-tausug/id6451348309"
+      ],
+      "facts": "Two storefronts advertise a Tausug translation. A separate iOS app is also listed. Store UI language metadata is English, not evidence of translation completeness. The translator, edition, verse coverage, file access and rights remain unverified.",
+      "next": "Request exact edition, translator, verse map, permission and independent reviewers via published developer channel; never extract app assets.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "ewe",
+      "status": "partial_verses_excluded",
+      "sources": [
+        "https://www.alislam.org/articles/selected-verses-quran/",
+        "https://amibookstore.us/collections/holy-quran-selected-verses"
+      ],
+      "facts": "Publisher lists only selected verses, not a full translation. This is from the Ahmadiyya Muslim Community; preserve provenance, do not approve or present as general scholarly authority.",
+      "next": "Find a complete publisher edition with independent expert assessment and explicit rights.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "gaa",
+      "status": "partial_verses_excluded",
+      "sources": [
+        "https://www.alislam.org/articles/selected-verses-quran/",
+        "https://amibookstore.us/products/selected-verses-of-holy-quran-in-ga-language"
+      ],
+      "facts": "Publisher explicitly describes selected verses in Ga, from the Ahmadiyya Muslim Community. Full 114 surah/6236 coordinate scope is not substantiated.",
+      "next": "Find a complete publisher edition and qualified Ga-language/Islamic reviewers.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "ton",
+      "status": "partial_verses_excluded",
+      "sources": [
+        "https://www.alislam.org/articles/selected-verses-quran/",
+        "https://amibookstore.us/collections/holy-quran-selected-verses"
+      ],
+      "facts": "Publisher labels the selected-verse work Tongan; storefront says Tonga (Tonga Islands), not another Tonga language. Publisher is Ahmadiyya Muslim Community. No full edition or scholarly approval evidenced.",
+      "next": "Find complete Tongan publication, secure rights and independent review.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "bho",
+      "status": "uncompleted_project_report_only",
+      "sources": [
+        "https://www.biharbreaking.com/?p=39350",
+        "https://www.sarthaksamay.com/a-hindu-is-on-fast-in-ramjan-since-20-years/"
+      ],
+      "facts": "2019 and 2024 news reports describe ongoing translation work by Murli Manohar Srivastava, not a verified completed edition. Secondary leads only.",
+      "next": "Locate verified author/publisher announcement, full edition and review; secondary news alone is not enough.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    }
+  ]
+}
