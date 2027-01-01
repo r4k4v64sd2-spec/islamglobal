@@ -1,7 +1,43 @@
 # ISLAMGLOBAL — Açık yayın kabul planı
 2026-12-30 · Asia/Manila · GW-040 ve ilişkili mevcut iş kayıtları
 
-Bu dosya **sadece açık kabul koşullarını** planlar. Üst iş sayısını değiştirmez.
+Bu dosya **sadece açık kabul koşullarını** planlar. Üst iş sayısını değiştirmez. En güncel üç set ve zincir tablosu hemen aşağıdadır.
+## 1 Ocak 2027 · 08:37 Manila — Son üç set / güncel kabul kapıları
+
+Bu güncel kontrol tablosu önceki tarihli gözlemlerin üstüne yazmaz; çelişkide güncel kanıt esas alınır. Önceki 257 iş ve 446 kanıt korunur; aşağıdaki alt kabuller yeni üst iş veya yeniden tamamlanan iş sayılmaz.
+
+| Set | Bağlantılı kabul alanları | Kapanış ölçütü | Güncel durum |
+|---|---|---|---|
+| 1 — Kaynak, içerik ve haklar | A3, B1–B4, C1–C4, D1–D5 | 181 ISO kimliği boyunca tam ve anlamca eşdeğer metin/ses/işlev; gerçek edisyon, izin, sha, bağımsız ilmî ve ana dil denetimi; 467 ders, 44 dal ve 45 inceleme paketinin konuya göre teslimi; hadis varyantları/eksik şerh karantinası; 365 günlük özgün öğretim ve 71 eser arşivi, tarihî kayıtların ayrı doğrulaması | Açık, uzman ve hak sahiplerinin yanıtları bekleniyor; katalog/API varlığı tam kabul değildir. |
+| 2 — Güvenli yayın adayı | A1–A2, E1–E6, F1–F3, F5 | Exact-head CI, korumalı önizleme, güvenlik/WAF, bağımsız denetim, rollback, güncel kaynak bağlantısı, 181 dil eşdeğerliği/RTL/erişilebilirlik, arama ve ibadet hesabı, gerçek cihaz ve mağaza incelemesi; Ümmet sohbeti için güvenli Auth/RLS, moderasyon, itiraz ve anlam doğrulaması; bağış için ayrı fıkhî/hukukî kapılar | 32125b revizyonunda 9/9 CI; 83ba250d revizyonunda 8/9 CI başarılı, iOS 53061904106 çalışıyor. Aday ve canlı yayın ayrı. Fiziksel cihaz/mağaza/üretim önizleme kabulü tamamlanmadı. |
+| 3 — Yayın, koruma ve sürdürülebilirlik | A3, F2–F5, D5 | Aynı revizyonlu bütün zorunlu kabul kapıları ve proje sahibinin nihai yazılı kararı; yayın SHA, DNS/TLS/HTTP içerik doğrulaması, uygulama mağazaları ve gerçek cihaz, geri dönüş, kaynak ve AI keşfi; yayın manifestinin bağımsız zaman damgaları; izinli katkıcı listesi; saatlik izleme ve günlük benzersiz iş raporu | Tam yayın beklemede; kamusal hazırlık ekranı canlı. Katkıcı listesi adayda mevcut, yazılı teyitli kayıt yok. |
+
+### F3 — Blokzincir ve kalıcı bütünlük izleme alt kabulü
+
+Blokzincir kanıtı yalnız belirtilmiş kamusal arşiv manifestinin bütünlüğünü ve zamanını destekler; dinî doğruluk, telif, devlet onayı veya tam yayım kanıtı değildir. Kişisel bilgiler, gizli kaynaklar ve lisanssız dosya gövdeleri zincire yazılmaz.
+
+| Hedef | Gözlenen kanıt | Açık iş |
+|---|---|---|
+| Bitcoin | Hazırlık ekranı ve tarihî arşiv için ayrı OTS kayıtları; arşiv taahhüdü 7fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094, 982265/982266/982268 blok doğrulaması. | Tam ve izinli yeni yayın manifesti için ayrı SHA ve bağımsız doğrulama; aynı arşivi tekrar damgalama. |
+| Gridcoin | Aynı arşiv özeti, mainnet blok 4177761, işlem cf7a737f87ff129bf6627d9cd0f0ebe9645b6a7411ec6c8f8c912686ce6f4feb; iki sağlayıcı ve Merkle eşleşmesi. | Nihai yayın için gerektiğinde yeni ayrı kanıt. |
+| Ethereum | OriginStamp ücretsiz kabul 07:35 Manila; aynı SHA, proof üretimi bekliyor. Henüz doğrulanmış mainnet işlem/blok yok. | 19:35 Manila ve sonrasında mevcut başvurunun proof, zincir kimliği ve bağımsız işlem/blok kanıtını doğrula; yeniden başvurma, ücret yok. |
+| İİT 57 üye ülke (öncelik) | oic-priority.json: 12 kısıtlı işletim, 26 pilot/politika, 2 finans odaklı kısıtlı, 17 doğrulanamadı. Haricî arşiv kayıt yetkisi ve devlet zincirine gerçek kayıt 0. | Türkiye, Malezya, Filistin ve COMSTECH resmî izin/işbirliği yanıtlarını takip et. Ülke başına geçerli yetkilendirme, ücretsiz erişim, SHA/işlem/blok ve geri doğrulama olmadan tamamlandı işaretleme. Sonra diğer ülkeler. |
+| İlave açık ağlar | Polygon, Hedera, BSV, bloxberg ve EAS benzeri adaylar; zincir ve sağlayıcı koşulları henüz doğrulanmadı. | Yalnız sıfır proje harcaması ve kamusal digest ile izinli hizmet; ücret, cüzdan veya kişisel veri gerektiriyorsa ayrı sahip onayı. Ağ/işlem/blok/bütünlük kanıtı yoksa beklemede. |
+
+Kanıt dosyaları: `review/provenance/oic-priority.json`, `review/provenance/gridcoin-confirmed.json`, `review/provenance/multi-chain-intake.json`, `review/provenance/work-archive-4076e25/ISLAMGLOBAL-work-archive-commitment.json`. Tam yayın adayı arşivlenince yeni imzalı manifesto oluşturulur; kaynak lisansları, sürüm, SHA, dağıtım, bağımsız inceleme ve geri dönüş kanıtlarının bağı korunur.
+
+### D5 — Kurumsal ve gönüllü katkılar
+
+- Küresel kapsam: 250 ülke/bölge hedefi ve 181 dil eşitliği; İİT 57 ülke önceliği yalnız planlama sırası, yerel kapsam dayatmaz.
+- Türkiye'de 15, küresel akademik/dijital grupta 22, dijital ekiplerde 13 yeni davet Gmail gönderim kaydıyla doğrulandı. Gönderim, teslim, otomatik yanıt, yazılı izin, somut iş birliği ve public isim izni birbirinden ayrı. Otomatik yanıt onay değildir; Türkiye İletişim Başkanlığı e-postası geri dönmüştür.
+- Aynı onaylı gönüllü ücretsiz iş birliği daveti, tek seferlik ve doğrulanmış kamuya açık mesleki/kurumsal adreslere; mükerrer veya istenmeyen iletişim yok. Yeni yükümlülük ve maliyet için ayrı onay. Yeni kaynak, yazılım veya kamuya açık isim ancak uygun lisans, karşılıklı mutabakat ve izin sonrasında.
+- `portfolio/islamglobal-collaborators.json` ve `portfolio/ISLAMGLOBAL-COLLABORATION-POLICY.md`: gerçek katkı ve açık isim yayın izni şart; 0 uygun kayıt, 181 dil hedefi. İletişim sayfasındaki İşbirlikçi Yoldaşlarımız bağlantısı destek sayfasına bağlı. Yeni kişi veya kurum adına endorsement üretilmez.
+
+### Saatlik takip ve kapanış disiplini
+
+Her saat önce son revizyon/CI, yeni gerçek kaynak veya izin, yeni doğrulanmış katkı, Bitcoin/Ethereum/diğer ağ kayıtları ve canlı hazırlık sağlık durumunu kontrol et. Aynı işi yeniden başlatma; kanıta dayalı farkı kaydet. Engelli işlerde bağımsız ilerletilebilir alt kabulü seç. Tam yayın ve mağaza durumları yalnız gerçek sürüm/URL/işlem kanıtıyla tamamlanır. Gün sonunda aynı işi bir kez say ve açık blokajları ayır. Üç setin tamamı için tek nihai yayın kararı; hiçbir gerçek bağış veya ödeme yetkisi tanımlanmaz.
+
+## 30 Aralık tarihli baz plan (tarihsel)
 Kanıt baz çizgisi: önceki 257 iş/446 kanıt korunur. 3739bcd6 adayında flagship 52675287561 ve macOS/Windows 52675287613 başarılı; f3dc060 güvenlik eklentisi 52677280326 başarılı; 644f8bca medya/kanıt adayı test ve readback ile kaydedildi, sonraki adayın exact CI sonucu ayrıca aranır.
 Kamusal hazırlık ekranı production 7585018f-0fa4-4c2e-870d-9444878801b1 (7443d653); tam sürüm değildir. Mevcut Cloudflare bağlantısı doğru hesabı göstermediğinden yeni aday bu ekrana dağıtılmadı. Tam sürüm incelemesi ve onay kapıları açık.
 
