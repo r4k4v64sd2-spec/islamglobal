@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "date": "2027-01-01",
+  "base_revision": "8f2c4e843f2dd4f520ea670b5338c0987542ac0fadf98d8dbf3c4c5637f8fd21",
+  "scope": "P01 research-only: publisher/edition metadata; no text or audio, no permission, no publish or count change. Prior Estonian permission request preserved.",
+  "count_change": 0,
+  "rows": [
+    {
+      "iso6393": "fin",
+      "status": "publisher_and_national_library_edition_confirmed",
+      "sources": [
+        "https://basambooks.fi/sivu/tuote/koraani/2052450",
+        "https://kansalliskirjasto.finna.fi/Record/vaari.3055984",
+        "https://eduskunnankirjasto.finna.fi/Record/ekk.994356532406250/Details?lng=en-gb"
+      ],
+      "facts": "Basam edition 2017 ISBN 978-952-7240-18-2 catalogued as Arabic-to-Finnish Jaakko Hämeen-Anttila translation. Distinct 2024 Islam International Publications ISBN 978-952-379-484-9 is English-mediated; not treated as equivalent. Publisher contact for Basam edition initiated; not an approval.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "lav",
+      "status": "publisher_edition_confirmed",
+      "sources": [
+        "https://www.neputns.lv/en/products/korans",
+        "https://www.neputns.lv/en/pages/par-neputnu"
+      ],
+      "facts": "Neputns reports Uldis Bērziņš Latvian edition, 596 pages ISBN 978-9984-807-5, historical commentary by Jānis Ešots. Publisher identifies edition; file/coverage/rights not independently verified. Focused permission enquiry initiated.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "est",
+      "status": "existing_publisher_request_preserved",
+      "sources": [
+        "https://www.avita.ee/shop/14574",
+        "https://eestimoslemid.ee/koraan/",
+        "https://www.digar.ee/arhiiv/en/raamatud/17687"
+      ],
+      "facts": "Avita Haljand Udam edition already subject of permission request; no new request. Separate Eesti Moslemite Ühendus translation project targets second half of 2027, not complete. DIGAR Fatiha + final juz excerpt is partial and access-restricted.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "bel",
+      "status": "recent_complete_edition_announcement_unverified_file",
+      "sources": [
+        "https://qmdi.ru/krymskaya-delegacziya-prinyala-uchastie-v-prazdnovanii-630-letiya-islama-v-belarusi/",
+        "https://nashaniva.com/en/409731",
+        "https://islamland.com/urd/books/svyaty-karan"
+      ],
+      "facts": "November 2026 event reports new Belarusian edition Arabic parallel text, translation/notes by Aleksei Ismail Krivtsov and Davud Radkevich. Earlier online publication lead distinct edition, not verified identical. Exact publisher, ISBN, full source artifact and rights require official confirmation. No new message until canonical institutional address verified.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    }
+  ]
+}
