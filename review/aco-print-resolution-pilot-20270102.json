@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-02",
+  "scope": "One original publisher high-resolution PDF acquisition, private review. Not a completed print edition or scholarly approval.",
+  "identifier": "columbia_aco001417",
+  "work": "Sahih Muslim bi sharh al-Nawawi, volumes 17-18",
+  "edition": "Cairo, Matbaat Hijazi, 1930",
+  "provider": "Columbia University Libraries / NYU Arabic Collections Online",
+  "item": "https://aco.dlib.nyu.edu/book/columbia_aco001417/1",
+  "source": "https://mc.dlib.nyu.edu/files/books/columbia_aco001417/columbia_aco001417_hi.pdf",
+  "rights_source": "https://aco.dlib.nyu.edu/about",
+  "rights_scope": "Provider believes materials are public domain; item and jurisdiction specific assessment still pending; no publication.",
+  "pdf": {
+    "bytes": 202391038,
+    "sha256": "64c03e8edcab6113255e30df838ad2dd5587b381fa2c7fee12429b39b396ebbd",
+    "pages": 392,
+    "image_pages": 392,
+    "min_effective_ppi": 200,
+    "max_effective_ppi": 200,
+    "encrypted": false,
+    "prior_low_ppi": 96,
+    "prior_low_sha256": "ab927a4e0e027e41542a3a390c92f01e6a7969eace049851e59188fc27f97efd",
+    "source_file_original": true
+  },
+  "print_gate": "FAIL_BELOW_300_PPI",
+  "master_standard_provider_reported_ppi": 400,
+  "master_access": "not established; viewer returned 503; existing ACO request still open, no duplicate follow-up",
+  "independent_scholarly_review": "pending",
+  "publication": false,
+  "full_catalogue_set_files": 19,
+  "new_independent_editions": 0,
+  "scope_note": "Do not acquire 18 more large high-resolution files solely for print before confirming 300/400 ppi availability. High PDF retained for private digital reading quality review."
+}
