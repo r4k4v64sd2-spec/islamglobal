@@ -1,0 +1,190 @@
+QWEN-Q1 RUN LOG — gerçek koşum kanıtı
+Tarih: 2027-01-01 · Ortam: Linux · Python 3.10.9
+cwd: review/qwen-q1 · Node: yok · Playwright: yok · Yerel repo checkout: yok · Ağ: kullanılmadı
+Not: FAIL satırları sentetik fixture'ların KASITLI kusurlarıdır; SELF-TEST bunların doğru sınıflandırıldığını doğrular.
+
+$ python3 q1_check.py --config fixtures/config.sample.json --out out/report.json --md out/report.md --self-test fixtures/expected-results.json
+qwen-q1 v1.0.0  target=synthetic-fixtures
+NOT RUN  approval.ara                           [HUMAN_APPROVAL]
+NOT RUN  approval.deu                           [HUMAN_APPROVAL]
+NOT RUN  approval.ful                           [HUMAN_APPROVAL]
+NOT RUN  approval.swa                           [HUMAN_APPROVAL]
+NOT RUN  approval.tur                           [HUMAN_APPROVAL]
+NOT RUN  approval.zho                           [HUMAN_APPROVAL]
+PASS     coverage.content.ara                   [TRANSLATED]
+FAIL     coverage.content.deu                   [MISSING]
+PASS     coverage.content.eng                   [TRANSLATED]
+FAIL     coverage.content.ful                   [FALLBACK]
+FAIL     coverage.content.swa                   [MISSING]
+PASS     coverage.content.tur                   [TRANSLATED]
+FAIL     coverage.content.zho                   [MISSING]
+FAIL     coverage.features.ara                  [INCONSISTENT]
+PASS     coverage.features.deu                  [PRESENT]
+PASS     coverage.features.eng                  [PRESENT]
+FAIL     coverage.features.ful                  [FALLBACK]
+FAIL     coverage.features.swa                  [MISSING]
+PASS     coverage.features.tur                  [PRESENT]
+PASS     coverage.features.zho                  [PRESENT]
+FAIL     coverage.ui.ara                        [INCONSISTENT]
+FAIL     coverage.ui.deu                        [MISSING]
+PASS     coverage.ui.eng                        [TRANSLATED]
+FAIL     coverage.ui.ful                        [FALLBACK]
+FAIL     coverage.ui.swa                        [MISSING]
+PASS     coverage.ui.tur                        [TRANSLATED]
+FAIL     coverage.ui.zho                        [MISSING]
+FAIL     downloads.accessible_alternative       [MISSING]
+PASS     downloads.file_type                    
+FAIL     downloads.offline_option               [MISSING]
+FAIL     downloads.secure_link                  [INCONSISTENT]
+FAIL     identity.duplicate_iso                 
+FAIL     identity.expected_count                
+FAIL     identity.invalid_iso                   
+FAIL     identity.invalid_locale_tags           
+BLOCKED  identity.iso_registry                  
+PASS     keys.ara                               
+FAIL     keys.deu                               [MISSING]
+BLOCKED  keys.ful                               [FALLBACK]
+BLOCKED  keys.swa                               [MISSING]
+PASS     keys.tur                               
+BLOCKED  keys.zho                               [MISSING]
+PASS     layout.expansion                       
+PASS     layout.overflow_policy                 
+NOT RUN  manual.device.listening                [HUMAN_REQUIRED]
+NOT RUN  manual.device.notifications_android    [HUMAN_REQUIRED]
+NOT RUN  manual.device.notifications_ios        [HUMAN_REQUIRED]
+NOT RUN  manual.device.offline_airplane         [HUMAN_REQUIRED]
+NOT RUN  manual.longword.visual                 [HUMAN_REQUIRED]
+NOT RUN  manual.pwa.install_update              [HUMAN_REQUIRED]
+NOT RUN  manual.sr.nvda_firefox                 [HUMAN_REQUIRED]
+NOT RUN  manual.sr.talkback_android             [HUMAN_REQUIRED]
+NOT RUN  manual.sr.voiceover_ios                [HUMAN_REQUIRED]
+NOT RUN  manual.tv.1080p_focus_distance         [HUMAN_REQUIRED]
+NOT RUN  manual.tv.4k_scaling                   [HUMAN_REQUIRED]
+NOT RUN  manual.tv.720p_overscan                [HUMAN_REQUIRED]
+NOT RUN  manual.tv.remote_back                  [HUMAN_REQUIRED]
+FAIL     placeholders.ara                       [INCONSISTENT]
+PASS     placeholders.deu                       
+BLOCKED  placeholders.ful                       [FALLBACK]
+BLOCKED  placeholders.swa                       [MISSING]
+PASS     placeholders.tur                       
+BLOCKED  placeholders.zho                       [MISSING]
+PASS     rtl.bidi_controls                      
+PASS     rtl.dir.ara                            
+PASS     schema.content                         
+PASS     schema.features                        
+PASS     schema.ui                              
+FAIL     unicode.nfc                            [INCONSISTENT]
+SUMMARY PASS=21  FAIL=22  NOT RUN=19  BLOCKED=7
+CATEGORIES {"FALLBACK": 5, "HUMAN_APPROVAL": 6, "HUMAN_REQUIRED": 13, "INCONSISTENT": 5, "MISSING": 14, "PRESENT": 4, "TRANSLATED": 5}
+ADVISORY expansion > x3.0 (layout review): ['deu:nav.reader x9.7']
+report: out/report.json
+SELF-TEST: PASS (69 checks vs expectations)
+exit=0
+
+$ python3 q1_time.py --out out/report.time.json
+qwen-q1-time v1.0.0 (reference policy, clock-only)
+PASS     time.consent.optin_required            rejected without opt-in
+PASS     time.consent.schedule_after_optin      pending=2
+PASS     time.consent.cancel_removes            cancel removes only the targeted notification
+PASS     time.consent.optout_cancels_all        opt-out clears pending and consent
+PASS     time.utc.daily                         next=2026-06-02T05:00:00+00:00 kind=normal
+PASS     time.fixed.istanbul_no_dst             winter=2026-01-16T02:00:00+00:00 summer=2026-07-16T02:00:00+00:00 (constant +03 since 2016)
+PASS     time.dst.berlin_spring_gap             2026-03-29 02:30 does not exist; shift_forward fires 03:30 local = 2026-03-29T01:30:00+00:00 (kind=gap_shifted)
+PASS     time.dst.berlin_fall_overlap           2026-10-25 02:30 occurs twice; earliest fires once at 2026-10-25T00:30:00+00:00 (kind=overlap_first)
+PASS     time.dst.newyork_spring_gap            2026-03-08 gap -> 2026-03-08T07:30:00+00:00 (kind=gap_shifted)
+PASS     time.dst.sydney_fall_overlap           2026-04-05 southern-hemisphere fall-back -> 2026-04-04T15:30:00+00:00 (kind=overlap_first)
+PASS     time.repeat.monotonic_365              365 daily repeats strictly increasing across both DST transitions
+PASS     time.repeat.one_per_local_day          unique local days=365 gap_days=1 overlap_days=1 (no double fire)
+NOT RUN  time.device.android_exact_alarm        HUMAN+PHYSICAL DEVICE required; simulator is not a physical device; Android 12+ exact-alarm permission and OEM battery policy on a real phone
+NOT RUN  time.device.ios_permission             HUMAN+PHYSICAL DEVICE required; simulator is not a physical device; iOS notification permission prompt, delivery and cancel on a real device
+NOT RUN  time.device.reboot_persistence         HUMAN+PHYSICAL DEVICE required; simulator is not a physical device; pending notifications survive reboot on real hardware
+NOT RUN  time.device.timezone_change            HUMAN+PHYSICAL DEVICE required; simulator is not a physical device; user changes timezone/DST while a notification is pending, real device
+NOT RUN  time.device.watch_mirror               HUMAN+PHYSICAL DEVICE required; simulator is not a physical device; watch mirroring (E4): phone schedules, watch reflects; real watch needed
+SUMMARY PASS=12  FAIL=0  NOT RUN=5  BLOCKED=0
+report: out/report.time.json
+exit=0
+
+$ python3 q1_adapter.py --self-test --out-dir out/adapter
+adapter self-test: SYNTHETIC structural replicas (not repo data)
+wrote out/adapter/adapter-ui.json (6 identities)
+wrote out/adapter/adapter-content.json (6 identities)
+wrote out/adapter/adapter-features.json (6 identities)
+identities=6 declared_count=6 language_target=6
+coverage evidence is not_recorded -> checker reports BLOCKED (UNKNOWN); human approval stays NOT RUN
+exit=0
+
+$ python3 q1_check.py --config fixtures/config.adapter-sample.json --out out/report.adapter.json
+qwen-q1 v1.0.0  target=synthetic-replica-of-repo-inventory
+NOT RUN  approval.ace                           [HUMAN_APPROVAL]
+NOT RUN  approval.ara                           [HUMAN_APPROVAL]
+NOT RUN  approval.bal                           [HUMAN_APPROVAL]
+NOT RUN  approval.eng                           [HUMAN_APPROVAL]
+NOT RUN  approval.zho                           [HUMAN_APPROVAL]
+BLOCKED  coverage.content.ace                   [UNKNOWN]
+BLOCKED  coverage.content.ara                   [UNKNOWN]
+BLOCKED  coverage.content.bal                   [UNKNOWN]
+BLOCKED  coverage.content.eng                   [UNKNOWN]
+BLOCKED  coverage.content.tur                   [UNKNOWN]
+BLOCKED  coverage.content.zho                   [UNKNOWN]
+BLOCKED  coverage.features.ace                  [UNKNOWN]
+BLOCKED  coverage.features.ara                  [UNKNOWN]
+BLOCKED  coverage.features.bal                  [UNKNOWN]
+BLOCKED  coverage.features.eng                  [UNKNOWN]
+BLOCKED  coverage.features.tur                  [UNKNOWN]
+BLOCKED  coverage.features.zho                  [UNKNOWN]
+BLOCKED  coverage.ui.ace                        [UNKNOWN]
+BLOCKED  coverage.ui.ara                        [UNKNOWN]
+BLOCKED  coverage.ui.bal                        [UNKNOWN]
+BLOCKED  coverage.ui.eng                        [UNKNOWN]
+BLOCKED  coverage.ui.tur                        [UNKNOWN]
+BLOCKED  coverage.ui.zho                        [UNKNOWN]
+BLOCKED  downloads.all                          
+PASS     identity.duplicate_iso                 
+PASS     identity.expected_count                
+PASS     identity.invalid_iso                   
+PASS     identity.invalid_locale_tags           
+BLOCKED  identity.iso_registry                  
+BLOCKED  keys.ace                               [UNKNOWN]
+BLOCKED  keys.ara                               [UNKNOWN]
+BLOCKED  keys.bal                               [UNKNOWN]
+BLOCKED  keys.eng                               [UNKNOWN]
+BLOCKED  keys.tur                               [UNKNOWN]
+BLOCKED  keys.zho                               [UNKNOWN]
+BLOCKED  layout.expansion                       [UNKNOWN]
+BLOCKED  layout.overflow_policy                 [UNKNOWN]
+NOT RUN  manual.device.listening                [HUMAN_REQUIRED]
+NOT RUN  manual.device.notifications_android    [HUMAN_REQUIRED]
+NOT RUN  manual.device.notifications_ios        [HUMAN_REQUIRED]
+NOT RUN  manual.device.offline_airplane         [HUMAN_REQUIRED]
+NOT RUN  manual.longword.visual                 [HUMAN_REQUIRED]
+NOT RUN  manual.pwa.install_update              [HUMAN_REQUIRED]
+NOT RUN  manual.sr.nvda_firefox                 [HUMAN_REQUIRED]
+NOT RUN  manual.sr.talkback_android             [HUMAN_REQUIRED]
+NOT RUN  manual.sr.voiceover_ios                [HUMAN_REQUIRED]
+NOT RUN  manual.tv.1080p_focus_distance         [HUMAN_REQUIRED]
+NOT RUN  manual.tv.4k_scaling                   [HUMAN_REQUIRED]
+NOT RUN  manual.tv.720p_overscan                [HUMAN_REQUIRED]
+NOT RUN  manual.tv.remote_back                  [HUMAN_REQUIRED]
+BLOCKED  placeholders.ace                       [UNKNOWN]
+BLOCKED  placeholders.ara                       [UNKNOWN]
+BLOCKED  placeholders.bal                       [UNKNOWN]
+BLOCKED  placeholders.eng                       [UNKNOWN]
+BLOCKED  placeholders.tur                       [UNKNOWN]
+BLOCKED  placeholders.zho                       [UNKNOWN]
+PASS     rtl.bidi_controls                      
+PASS     schema.content                         
+PASS     schema.features                        
+PASS     schema.ui                              
+PASS     unicode.nfc                            
+SUMMARY PASS=9  FAIL=0  NOT RUN=18  BLOCKED=34
+CATEGORIES {"HUMAN_APPROVAL": 5, "HUMAN_REQUIRED": 13, "UNKNOWN": 32}
+report: out/report.adapter.json
+exit=0
+
+$ node browser/q1-browser.mjs browser/config.sample.json
+NOT RUN — bu ortamda Node/Playwright yok; baz revizyonda Playwright yapılandırması bulunamadı.
+Mevcut Playwright olan bir ortamda opsiyonel koşulur; yoksa betik BLOCKED raporu yazar ve çıkar (0).
+
+MANUEL SENARYOLAR: 13/13 NOT RUN (insan + gerçek cihaz/TV/ekran okuyucu gerekli; simülatör fiziksel cihaz değildir).
+GERÇEK ENVANTİR KOŞUMU: NOT RUN (yerel checkout yok). Komut: python3 q1_adapter.py --repo-root /yol/islamglobal
+Üretim erişimi, yayın, mağaza onayı, ilmî onay ve %100 doğruluk iddiası yoktur.

@@ -1,0 +1,12 @@
+{
+  "target_label": "synthetic-fixtures",
+  "expected_language_count": 181,
+  "reference_locale": "en",
+  "ui_manifest": "manifests/ui.sample.json",
+  "content_manifest": "manifests/content.sample.json",
+  "features_manifest": "manifests/features.sample.json",
+  "locale_file_pattern": "locales/{tag}.sample.json",
+  "max_expansion_ratio": 10.0,
+  "expansion_advisory_ratio": 3.0,
+  "iso_registry_file": null
+}

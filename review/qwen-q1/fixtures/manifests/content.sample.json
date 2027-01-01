@@ -1,0 +1,15 @@
+{
+  "manifest_type": "content",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "reference_locale": "en",
+  "languages": [
+    {"iso6393": "eng", "content_ids": ["c001", "c002", "c003"], "human_approval": true, "evidence_status": "recorded"},
+    {"iso6393": "tur", "content_ids": ["c001", "c002", "c003"], "human_approval": true, "evidence_status": "recorded"},
+    {"iso6393": "ara", "content_ids": ["c001", "c002", "c003"], "human_approval": true, "evidence_status": "recorded"},
+    {"iso6393": "deu", "content_ids": ["c001", "c002"], "human_approval": false, "evidence_status": "recorded"},
+    {"iso6393": "ful", "content_ids": [], "fallback": "eng", "human_approval": false, "evidence_status": "recorded"},
+    {"iso6393": "swa", "content_ids": [], "human_approval": false, "evidence_status": "recorded"},
+    {"iso6393": "zho", "content_ids": [], "human_approval": false, "evidence_status": "recorded"}
+  ]
+}

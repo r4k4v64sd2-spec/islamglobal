@@ -1,0 +1,14 @@
+{
+  "app.title": "IslamGlobal",
+  "nav.home": "Home",
+  "nav.reader": "Reader",
+  "nav.settings": "Settings",
+  "action.save": "Save",
+  "action.cancel": "Cancel",
+  "msg.welcome": "Welcome, {name}!",
+  "msg.items_count": "You have {count} items",
+  "status.loading": "Loading\u2026",
+  "status.offline": "You are offline. Saved content is still available.",
+  "error.network": "Network error. Please try again.",
+  "settings.notifications_opt_in": "Enable clock notifications"
+}

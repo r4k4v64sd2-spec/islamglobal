@@ -1,0 +1,25 @@
+{
+  "manifest_type": "ui",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "reference_locale": "en",
+  "expected_language_count": 181,
+  "languages": [
+    {"iso6393": "eng", "locales": ["en"], "dir": "ltr", "human_approval": true, "locale_file": "locales/en.sample.json", "evidence_status": "recorded"},
+    {"iso6393": "tur", "locales": ["tr", "tr-TR"], "dir": "ltr", "human_approval": true, "locale_file": "locales/tr.sample.json", "evidence_status": "recorded"},
+    {"iso6393": "tur", "locales": ["tr-Latn-TR"], "dir": "ltr", "human_approval": true, "evidence_status": "recorded"},
+    {"iso6393": "ara", "locales": ["ar"], "dir": "rtl", "human_approval": true, "locale_file": "locales/ar.sample.json", "evidence_status": "recorded"},
+    {"iso6393": "deu", "locales": ["de"], "dir": "ltr", "human_approval": false, "locale_file": "locales/de.sample.json", "evidence_status": "recorded"},
+    {"iso6393": "ful", "locales": ["ff"], "dir": "ltr", "human_approval": false, "fallback": "eng", "evidence_status": "recorded"},
+    {"iso6393": "swa", "locales": ["sw"], "dir": "ltr", "human_approval": false, "evidence_status": "recorded"},
+    {"iso6393": "zho", "locales": ["zh-Hans", "zh-Hant"], "dir": "ltr", "human_approval": false, "evidence_status": "recorded"},
+    {"iso6393": "xx", "locales": ["english"], "dir": "ltr", "human_approval": false, "evidence_status": "recorded"}
+  ],
+  "layout": {
+    "constrained_components": [
+      {"id": "nav.tabs", "overflow_policy": "ellipsis"},
+      {"id": "reader.body", "overflow_policy": "wrap"}
+    ]
+  },
+  "aliases": []
+}
