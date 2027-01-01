@@ -1,0 +1,178 @@
+{
+  "kit": "qwen-q1",
+  "version": "1.0.0",
+  "note": "Bu senaryolar insan + gerçek cihaz gerektirir. Simülatör fiziksel cihaz değildir. Otomatik rapor bunları daima NOT RUN olarak listeler; PASS/FAIL yalnız insan koşumundan sonra elle işlenir.",
+  "scenarios": [
+    {
+      "id": "tv.720p_overscan",
+      "title": "TV 720p overscan/güvenli alan",
+      "requires": "human+physical_tv",
+      "status": "NOT RUN",
+      "steps": [
+        "Gerçek 720p TV/Android TV cihazında uygulamayı aç",
+        "Overscan açıkken kenar öğelerin kesilmediğini doğrula",
+        "Odak halkasının kenarda kırpılmadığını doğrula"
+      ],
+      "expected": "Tüm etkileşimli öğeler güvenli alan içinde; kesilme yok",
+      "note": "Simülatör overscan davranışını temsil etmez."
+    },
+    {
+      "id": "tv.1080p_focus_distance",
+      "title": "TV 1080p uzaktan okunabilirlik ve odak",
+      "requires": "human+physical_tv",
+      "status": "NOT RUN",
+      "steps": [
+        "1080p TV'de 2-3 m mesafeden metin okunabilirliğini değerlendir",
+        "D-pad ile tüm gezinmeyi dolaş",
+        "Odak halkası kontrastını değerlendir"
+      ],
+      "expected": "Odak her adımda görünür; metin okunaklı",
+      "note": "Emülatör klavyesi gerçek kumanda değildir."
+    },
+    {
+      "id": "tv.4k_scaling",
+      "title": "TV 4K ölçekleme",
+      "requires": "human+physical_tv",
+      "status": "NOT RUN",
+      "steps": [
+        "4K panelde 1080p→4K ölçeklemede bulanıklık/keskinlik kontrolü",
+        "Küçük puntoların okunaklılığını doğrula"
+      ],
+      "expected": "Ölçekleme sonrası okunaklılık korunur",
+      "note": "Panel ölçekleyicisi yalnız gerçek donanımda test edilir."
+    },
+    {
+      "id": "tv.remote_back",
+      "title": "TV kumanda Back/çıkış davranışı",
+      "requires": "human+physical_tv",
+      "status": "NOT RUN",
+      "steps": [
+        "Gerçek kumanda Back tuşuyla geri gezinme",
+        "Ana ekrandan çıkış onayı akışı",
+        "tvOS Menu / Tizen-webOS Return tuşları"
+      ],
+      "expected": "Beklenen geri yığını; beklenmedik çıkış yok",
+      "note": "Platform tuş eşlemeleri farklıdır."
+    },
+    {
+      "id": "sr.nvda_firefox",
+      "title": "Ekran okuyucu: NVDA + Firefox (Windows)",
+      "requires": "human+screen_reader",
+      "status": "NOT RUN",
+      "steps": [
+        "NVDA ile ana sayfa, okuyucu, ayarlar gezinmesi",
+        "Dil değişince okuyucu dilinin değiştiğini doğrula",
+        "Yükleme/çevrimdışı durumlarının canlı bölgeyle duyurulduğunu doğrula"
+      ],
+      "expected": "Doğru dil telaffuzu; durumlar duyurulur; odak tuzağı yok",
+      "note": "ARIA denetimleri vekildir, ekran okuyucu testi değildir."
+    },
+    {
+      "id": "sr.voiceover_ios",
+      "title": "Ekran okuyucu: VoiceOver + Safari (iPhone/iPad)",
+      "requires": "human+physical_device",
+      "status": "NOT RUN",
+      "steps": [
+        "VoiceOver rotor ile başlık/bağlantı gezinmesi",
+        "RTL dilde kaydırma yönü ve telaffuz",
+        "PWA ana ekran kısayolundan açılış"
+      ],
+      "expected": "Rotor anlamlı; RTL jestleri doğru",
+      "note": "Simülatör VoiceOver davranışı gerçek cihazla birebir değildir."
+    },
+    {
+      "id": "sr.talkback_android",
+      "title": "Ekran okuyucu: TalkBack + Chrome (Android)",
+      "requires": "human+physical_device",
+      "status": "NOT RUN",
+      "steps": [
+        "TalkBack ile gezinme ve etkinleştirme jestleri",
+        "Uzun kelime/diakritik telaffuzu",
+        "Bildirim opt-in akışının erişilebilirliği"
+      ],
+      "expected": "Tüm kontroller etiketli ve etkinleştirilebilir",
+      "note": "OEM farklılıkları gerçek cihaz ister."
+    },
+    {
+      "id": "device.notifications_android",
+      "title": "Saat bildirimi: gerçek Android (opt-in/iptal/tekrar/DST)",
+      "requires": "human+physical_device",
+      "status": "NOT RUN",
+      "steps": [
+        "Opt-in olmadan planlama olmadığını doğrula",
+        "Opt-in sonrası günlük HH:MM bildirimi",
+        "İptal sonrası teslimat yok",
+        "Uçak modu/yeniden başlatma sonrası davranış",
+        "DST geçişli bölgede tekrar"
+      ],
+      "expected": "Referans politika ile uyumlu; çift tetikleme yok",
+      "note": "Emülatör Doze/OEM pil politikasını temsil etmez; Android 12+ exact-alarm izni ayrıca doğrulanır."
+    },
+    {
+      "id": "device.notifications_ios",
+      "title": "Saat bildirimi: gerçek iPhone (izin/iptal/tekrar)",
+      "requires": "human+physical_device",
+      "status": "NOT RUN",
+      "steps": [
+        "İzin istemi ve reddetme akışı",
+        "Günlük tekrarın günlerce doğrulanması",
+        "İptal ve yeniden opt-in"
+      ],
+      "expected": "İzin durumuna saygı; iptal kesin",
+      "note": "Simülatör bildirim teslimatı gerçek APNs davranışı değildir."
+    },
+    {
+      "id": "device.listening",
+      "title": "C4: cihaz üstünde dinleme/indirme",
+      "requires": "human+physical_device",
+      "status": "NOT RUN",
+      "steps": [
+        "Gerçek telefonda indirme dosya tipi ve bütünlüğü",
+        "Çevrimdışı oynatma",
+        "Kesinti sonrası sürdürme",
+        "Ekran okuyucu ile oynatma kontrolleri"
+      ],
+      "expected": "Doğru dosya tipi; offline oynatma; erişilebilir kontroller",
+      "note": "Masaüstü tarayıcı testi cihaz dinlemeyi kanıtlamaz."
+    },
+    {
+      "id": "device.offline_airplane",
+      "title": "PWA çevrimdışı/yeniden bağlanma (uçak modu)",
+      "requires": "human+physical_device",
+      "status": "NOT RUN",
+      "steps": [
+        "Uçak modunda kayıtlı içeriğin açılması",
+        "Hata durumunun anlaşılır mesajı",
+        "Yeniden bağlanmada durumun düzelmesi"
+      ],
+      "expected": "Kayıtlı içerik erişilir; hata/yükleme durumları görünür",
+      "note": "DevTools offline taklidi servis çalışanı yaşam döngüsünü tam temsil etmez."
+    },
+    {
+      "id": "pwa.install_update",
+      "title": "PWA kurulum/güncelleme akışı",
+      "requires": "human+physical_device",
+      "status": "NOT RUN",
+      "steps": [
+        "Ana ekrana ekle",
+        "Yeni sürüm yayınlandığında güncelleme istemi",
+        "Güncelleme sonrası önbellek tutarlılığı"
+      ],
+      "expected": "Kurulum ve güncelleme kullanıcı onayıyla; veri kaybı yok",
+      "note": "Mağaza onayı iddiası yoktur."
+    },
+    {
+      "id": "longword.visual",
+      "title": "Uzun kelime/diakritik görsel taşma kontrolü",
+      "requires": "human",
+      "status": "NOT RUN",
+      "steps": [
+        "320 px genişlikte Almanca bileşik kelime ve Türkçe uzun kelime ile etiketleri kontrol et",
+        "RTL dilde birleşik işaretlerin kırılmadığını doğrula",
+        "200% metin yakınlaştırmada kırpılma olmadığını doğrula"
+      ],
+      "expected": "Taşma politikası (ellipsis/wrap) uygulanır; diakritikler korunur",
+      "note": "Otomatik ölçüm vekildir; görsel yargı insana aittir."
+    }
+  ]
+}

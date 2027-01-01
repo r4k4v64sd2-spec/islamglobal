@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "note": "Synthetic structural replica of the observed public format; not repo data.",
+  "counts": {"target_iso_identities": 6},
+  "rows": [
+    {"iso6393": "ace", "language_name": "Achinese", "full_translation_status": "not_established_by_this_ledger", "independent_review_status": "not_established_by_this_ledger"},
+    {"iso6393": "ara", "language_name": "Arabic", "full_translation_status": "not_established_by_this_ledger", "independent_review_status": "not_established_by_this_ledger"},
+    {"iso6393": "bal", "language_name": "Baluchi", "full_translation_status": "not_established_by_this_ledger", "independent_review_status": "not_established_by_this_ledger"},
+    {"iso6393": "eng", "language_name": "English", "full_translation_status": "not_established_by_this_ledger", "independent_review_status": "not_established_by_this_ledger"},
+    {"iso6393": "tur", "language_name": "Turkish", "full_translation_status": "not_established_by_this_ledger", "independent_review_status": "not_established_by_this_ledger"},
+    {"iso6393": "zho", "language_name": "Chinese", "full_translation_status": "not_established_by_this_ledger", "independent_review_status": "not_established_by_this_ledger"}
+  ]
+}

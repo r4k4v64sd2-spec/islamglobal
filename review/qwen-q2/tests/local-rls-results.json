@@ -1,0 +1,126 @@
+{
+  "scope": "isolated PGlite synthetic fixtures, not live Supabase",
+  "cases": [
+    {
+      "name": "authenticated profile private column",
+      "original": {
+        "ok": true,
+        "rows": [
+          {
+            "contact_private": {
+              "private": "synthetic"
+            }
+          }
+        ]
+      },
+      "reviewed": {
+        "ok": false,
+        "code": "42501",
+        "message": "permission denied for table ummet_profiles"
+      }
+    },
+    {
+      "name": "authenticated held/deleted message",
+      "original": {
+        "ok": true,
+        "rows": [
+          {
+            "original_body": "private test body"
+          }
+        ]
+      },
+      "reviewed": {
+        "ok": false,
+        "code": "42501",
+        "message": "permission denied for table ummet_messages"
+      }
+    },
+    {
+      "name": "anon held/deleted message",
+      "original": {
+        "ok": true,
+        "rows": []
+      },
+      "reviewed": {
+        "ok": false,
+        "code": "42501",
+        "message": "permission denied for table ummet_messages"
+      }
+    },
+    {
+      "name": "private room self-join",
+      "original": {
+        "ok": false,
+        "code": "42501",
+        "message": "new row violates row-level security policy for table \"ummet_members\""
+      },
+      "reviewed": {
+        "ok": false,
+        "code": "42501",
+        "message": "permission denied for table ummet_members"
+      }
+    },
+    {
+      "name": "anonymous room read",
+      "original": {
+        "ok": true,
+        "rows": [
+          {
+            "id": "00000000-0000-4000-8000-000000000010"
+          }
+        ]
+      },
+      "reviewed": {
+        "ok": false,
+        "code": "42501",
+        "message": "permission denied for table ummet_rooms"
+      }
+    },
+    {
+      "name": "client update profile",
+      "original": {
+        "ok": true,
+        "rows": [
+          {
+            "id": "00000000-0000-4000-8000-000000000001"
+          }
+        ]
+      },
+      "reviewed": {
+        "ok": false,
+        "code": "42501",
+        "message": "permission denied for table ummet_profiles"
+      }
+    },
+    {
+      "name": "client report",
+      "original": {
+        "ok": true,
+        "rows": [
+          {
+            "id": "cb849b35-921d-443c-b3da-68c8237a4a0a"
+          }
+        ]
+      },
+      "reviewed": {
+        "ok": false,
+        "code": "42501",
+        "message": "permission denied for table ummet_reports"
+      }
+    },
+    {
+      "name": "client translation",
+      "original": {
+        "ok": true,
+        "rows": []
+      },
+      "reviewed": {
+        "ok": false,
+        "code": "42501",
+        "message": "permission denied for table ummet_translations"
+      }
+    }
+  ],
+  "reviewedDenied": 8,
+  "productionReady": false
+}

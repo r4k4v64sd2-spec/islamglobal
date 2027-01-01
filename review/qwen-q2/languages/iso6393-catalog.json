@@ -1,0 +1,1837 @@
+{
+  "catalog": "ISLAMGLOBAL-pinned-181",
+  "version": "1.0.1-review",
+  "identity_count": 181,
+  "rtl_count": 12,
+  "source_commit": "242cd2c5ce621ac68fa6d1bf951eedaf57efc05f204d652ca96d129f6776e3dd",
+  "sources": [
+    "site/locales/current-languages.json",
+    "site/locales/language-goal-extension.json"
+  ],
+  "languages": [
+    {
+      "iso6393": "ady",
+      "name": "Adyghe",
+      "tags": [
+        "ady"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "afr",
+      "name": "Afrikaans",
+      "tags": [
+        "af"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "aka",
+      "name": "Akan",
+      "tags": [
+        "ak"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "amh",
+      "name": "Amharic",
+      "tags": [
+        "am"
+      ],
+      "script": "Ethi",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ara",
+      "name": "Arabic",
+      "tags": [
+        "ar"
+      ],
+      "script": "Arab",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "asm",
+      "name": "Assamese",
+      "tags": [
+        "as"
+      ],
+      "script": "Beng",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ast",
+      "name": "Asturian",
+      "tags": [
+        "ast"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "aze",
+      "name": "Azerbaijani",
+      "tags": [
+        "az"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "bak",
+      "name": "Bashkir",
+      "tags": [
+        "ba"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "bal",
+      "name": "Baluchi (Latin)",
+      "tags": [
+        "bal-Latn"
+      ],
+      "script": "Arab",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "bel",
+      "name": "Belarusian",
+      "tags": [
+        "be"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "bul",
+      "name": "Bulgarian",
+      "tags": [
+        "bg"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "bgc",
+      "name": "Haryanvi",
+      "tags": [
+        "bgc"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "bho",
+      "name": "Bhojpuri",
+      "tags": [
+        "bho"
+      ],
+      "script": "Deva",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "blo",
+      "name": "Anii",
+      "tags": [
+        "blo"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ben",
+      "name": "Bangla",
+      "tags": [
+        "bn"
+      ],
+      "script": "Beng",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "bre",
+      "name": "Breton",
+      "tags": [
+        "br"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "brx",
+      "name": "Bodo",
+      "tags": [
+        "brx"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "bos",
+      "name": "Bosnian",
+      "tags": [
+        "bs",
+        "bs-Cyrl"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "bua",
+      "name": "Buriat",
+      "tags": [
+        "bua"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "cat",
+      "name": "Catalan",
+      "tags": [
+        "ca"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ceb",
+      "name": "Cebuano",
+      "tags": [
+        "ceb"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "chr",
+      "name": "Cherokee",
+      "tags": [
+        "chr"
+      ],
+      "script": "Cher",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ckb",
+      "name": "Central Kurdish",
+      "tags": [
+        "ckb"
+      ],
+      "script": "Arab",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ces",
+      "name": "Czech",
+      "tags": [
+        "cs"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "csw",
+      "name": "Swampy Cree",
+      "tags": [
+        "csw"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "chv",
+      "name": "Chuvash",
+      "tags": [
+        "cv"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "cym",
+      "name": "Welsh",
+      "tags": [
+        "cy"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "dan",
+      "name": "Danish",
+      "tags": [
+        "da"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "deu",
+      "name": "German",
+      "tags": [
+        "de"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "doi",
+      "name": "Dogri",
+      "tags": [
+        "doi"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "dsb",
+      "name": "Lower Sorbian",
+      "tags": [
+        "dsb"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ewe",
+      "name": "Ewe",
+      "tags": [
+        "ee"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ell",
+      "name": "Greek",
+      "tags": [
+        "el"
+      ],
+      "script": "Grek",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "eng",
+      "name": "English",
+      "tags": [
+        "en"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "spa",
+      "name": "Spanish",
+      "tags": [
+        "es"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "est",
+      "name": "Estonian",
+      "tags": [
+        "et"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "eus",
+      "name": "Basque",
+      "tags": [
+        "eu"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "fas",
+      "name": "Persian",
+      "tags": [
+        "fa"
+      ],
+      "script": "Arab",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ful",
+      "name": "Fula (Adlam)",
+      "tags": [
+        "ff-Adlm"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "fin",
+      "name": "Finnish",
+      "tags": [
+        "fi"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "fil",
+      "name": "Filipino",
+      "tags": [
+        "fil"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "fao",
+      "name": "Faroese",
+      "tags": [
+        "fo"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "fra",
+      "name": "French",
+      "tags": [
+        "fr"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "fry",
+      "name": "Western Frisian",
+      "tags": [
+        "fy"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "gle",
+      "name": "Irish",
+      "tags": [
+        "ga"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "gaa",
+      "name": "Ga",
+      "tags": [
+        "gaa"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "gla",
+      "name": "Scottish Gaelic",
+      "tags": [
+        "gd"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "glg",
+      "name": "Galician",
+      "tags": [
+        "gl"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "guj",
+      "name": "Gujarati",
+      "tags": [
+        "gu"
+      ],
+      "script": "Gujr",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "hau",
+      "name": "Hausa",
+      "tags": [
+        "ha"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "heb",
+      "name": "Hebrew",
+      "tags": [
+        "he"
+      ],
+      "script": "Hebr",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "hin",
+      "name": "Hindi",
+      "tags": [
+        "hi",
+        "hi-Latn"
+      ],
+      "script": "Deva",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "hrv",
+      "name": "Croatian",
+      "tags": [
+        "hr"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "hsb",
+      "name": "Upper Sorbian",
+      "tags": [
+        "hsb"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "hun",
+      "name": "Hungarian",
+      "tags": [
+        "hu"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "hye",
+      "name": "Armenian",
+      "tags": [
+        "hy"
+      ],
+      "script": "Armn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ind",
+      "name": "Indonesian",
+      "tags": [
+        "id"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ibo",
+      "name": "Igbo",
+      "tags": [
+        "ig"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "iii",
+      "name": "Sichuan Yi",
+      "tags": [
+        "ii"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "isl",
+      "name": "Icelandic",
+      "tags": [
+        "is"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ita",
+      "name": "Italian",
+      "tags": [
+        "it"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "jpn",
+      "name": "Japanese",
+      "tags": [
+        "ja"
+      ],
+      "script": "Jpan",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "jav",
+      "name": "Javanese",
+      "tags": [
+        "jv"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kat",
+      "name": "Georgian",
+      "tags": [
+        "ka"
+      ],
+      "script": "Geor",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kbd",
+      "name": "Kabardian",
+      "tags": [
+        "kbd"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kea",
+      "name": "Kabuverdianu",
+      "tags": [
+        "kea"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kek",
+      "name": "Qʼeqchiʼ",
+      "tags": [
+        "kek"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kgp",
+      "name": "Kaingang",
+      "tags": [
+        "kgp"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kik",
+      "name": "Kikuyu",
+      "tags": [
+        "ki"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kaz",
+      "name": "Kazakh",
+      "tags": [
+        "kk",
+        "kk-Arab"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "khm",
+      "name": "Khmer",
+      "tags": [
+        "km"
+      ],
+      "script": "Khmr",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kan",
+      "name": "Kannada",
+      "tags": [
+        "kn"
+      ],
+      "script": "Knda",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kor",
+      "name": "Korean",
+      "tags": [
+        "ko"
+      ],
+      "script": "Kore",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kok",
+      "name": "Konkani",
+      "tags": [
+        "kok",
+        "kok-Latn"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kas",
+      "name": "Kashmiri",
+      "tags": [
+        "ks",
+        "ks-Deva"
+      ],
+      "script": "Arab",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ksh",
+      "name": "Colognian",
+      "tags": [
+        "ksh"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kur",
+      "name": "Kurdish",
+      "tags": [
+        "ku"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kxv",
+      "name": "Kuvi",
+      "tags": [
+        "kxv",
+        "kxv-Deva",
+        "kxv-Orya",
+        "kxv-Telu"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kir",
+      "name": "Kyrgyz",
+      "tags": [
+        "ky"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ltz",
+      "name": "Luxembourgish",
+      "tags": [
+        "lb"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "lij",
+      "name": "Ligurian",
+      "tags": [
+        "lij"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "lld",
+      "name": "Ladin",
+      "tags": [
+        "lld"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "lmo",
+      "name": "Lombard",
+      "tags": [
+        "lmo"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "lao",
+      "name": "Lao",
+      "tags": [
+        "lo"
+      ],
+      "script": "Laoo",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "lit",
+      "name": "Lithuanian",
+      "tags": [
+        "lt"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "lav",
+      "name": "Latvian",
+      "tags": [
+        "lv"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mai",
+      "name": "Maithili",
+      "tags": [
+        "mai"
+      ],
+      "script": "Deva",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mri",
+      "name": "Māori",
+      "tags": [
+        "mi"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mkd",
+      "name": "Macedonian",
+      "tags": [
+        "mk"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mal",
+      "name": "Malayalam",
+      "tags": [
+        "ml"
+      ],
+      "script": "Mlym",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mon",
+      "name": "Mongolian",
+      "tags": [
+        "mn"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mni",
+      "name": "Manipuri",
+      "tags": [
+        "mni"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mar",
+      "name": "Marathi",
+      "tags": [
+        "mr"
+      ],
+      "script": "Deva",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "msa",
+      "name": "Malay",
+      "tags": [
+        "ms"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mlt",
+      "name": "Maltese",
+      "tags": [
+        "mt"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mya",
+      "name": "Burmese",
+      "tags": [
+        "my"
+      ],
+      "script": "Mymr",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "nds",
+      "name": "Low German",
+      "tags": [
+        "nds"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "nep",
+      "name": "Nepali",
+      "tags": [
+        "ne"
+      ],
+      "script": "Deva",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "nld",
+      "name": "Dutch",
+      "tags": [
+        "nl"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "nno",
+      "name": "Norwegian Nynorsk",
+      "tags": [
+        "nn"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "nor",
+      "name": "Norwegian",
+      "tags": [
+        "no"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "nqo",
+      "name": "N’Ko",
+      "tags": [
+        "nqo"
+      ],
+      "script": "Nkoo",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "nso",
+      "name": "Northern Sotho",
+      "tags": [
+        "nso"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "oci",
+      "name": "Occitan",
+      "tags": [
+        "oc"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "orm",
+      "name": "Oromo",
+      "tags": [
+        "om"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ori",
+      "name": "Odia",
+      "tags": [
+        "or"
+      ],
+      "script": "Orya",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "pan",
+      "name": "Punjabi",
+      "tags": [
+        "pa"
+      ],
+      "script": "Guru",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "pcm",
+      "name": "Nigerian Pidgin",
+      "tags": [
+        "pcm"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "pol",
+      "name": "Polish",
+      "tags": [
+        "pl"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "pms",
+      "name": "Piedmontese",
+      "tags": [
+        "pms"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "prg",
+      "name": "Prussian",
+      "tags": [
+        "prg"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "pus",
+      "name": "Pashto",
+      "tags": [
+        "ps"
+      ],
+      "script": "Arab",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "por",
+      "name": "Portuguese",
+      "tags": [
+        "pt"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "que",
+      "name": "Quechua",
+      "tags": [
+        "qu"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "quc",
+      "name": "Kʼicheʼ",
+      "tags": [
+        "quc"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "raj",
+      "name": "Rajasthani",
+      "tags": [
+        "raj"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "roh",
+      "name": "Romansh",
+      "tags": [
+        "rm"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ron",
+      "name": "Romanian",
+      "tags": [
+        "ro"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "rus",
+      "name": "Russian",
+      "tags": [
+        "ru"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "kin",
+      "name": "Kinyarwanda",
+      "tags": [
+        "rw"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "sah",
+      "name": "Yakut",
+      "tags": [
+        "sah"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "sat",
+      "name": "Santali",
+      "tags": [
+        "sat"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "srd",
+      "name": "Sardinian",
+      "tags": [
+        "sc"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "scn",
+      "name": "Sicilian",
+      "tags": [
+        "scn"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "snd",
+      "name": "Sindhi",
+      "tags": [
+        "sd",
+        "sd-Deva"
+      ],
+      "script": "Arab",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "shn",
+      "name": "Shan",
+      "tags": [
+        "shn"
+      ],
+      "script": "Mymr",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "sin",
+      "name": "Sinhala",
+      "tags": [
+        "si"
+      ],
+      "script": "Sinh",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "slk",
+      "name": "Slovak",
+      "tags": [
+        "sk"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "slv",
+      "name": "Slovenian",
+      "tags": [
+        "sl"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "som",
+      "name": "Somali",
+      "tags": [
+        "so"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "sqi",
+      "name": "Albanian",
+      "tags": [
+        "sq"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "srp",
+      "name": "Serbian",
+      "tags": [
+        "sr",
+        "sr-Latn"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "sot",
+      "name": "Southern Sotho",
+      "tags": [
+        "st"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "sun",
+      "name": "Sundanese",
+      "tags": [
+        "su"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "suz",
+      "name": "Sunwar (Sunuwar)",
+      "tags": [
+        "suz-Sunu"
+      ],
+      "script": "Sunu",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "swe",
+      "name": "Swedish",
+      "tags": [
+        "sv"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "swa",
+      "name": "Swahili",
+      "tags": [
+        "sw"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "syr",
+      "name": "Syriac",
+      "tags": [
+        "syr"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "szl",
+      "name": "Silesian",
+      "tags": [
+        "szl"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tam",
+      "name": "Tamil",
+      "tags": [
+        "ta"
+      ],
+      "script": "Taml",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tel",
+      "name": "Telugu",
+      "tags": [
+        "te"
+      ],
+      "script": "Telu",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tgk",
+      "name": "Tajik",
+      "tags": [
+        "tg"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tha",
+      "name": "Thai",
+      "tags": [
+        "th"
+      ],
+      "script": "Thai",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tir",
+      "name": "Tigrinya",
+      "tags": [
+        "ti"
+      ],
+      "script": "Ethi",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tuk",
+      "name": "Turkmen",
+      "tags": [
+        "tk"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tsn",
+      "name": "Tswana",
+      "tags": [
+        "tn"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ton",
+      "name": "Tongan",
+      "tags": [
+        "to"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tur",
+      "name": "Turkish",
+      "tags": [
+        "tr"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tat",
+      "name": "Tatar",
+      "tags": [
+        "tt"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tyv",
+      "name": "Tuvinian",
+      "tags": [
+        "tyv"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "uig",
+      "name": "Uyghur",
+      "tags": [
+        "ug"
+      ],
+      "script": "Arab",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ukr",
+      "name": "Ukrainian",
+      "tags": [
+        "uk"
+      ],
+      "script": "Cyrl",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "urd",
+      "name": "Urdu",
+      "tags": [
+        "ur"
+      ],
+      "script": "Arab",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "uzb",
+      "name": "Uzbek",
+      "tags": [
+        "uz",
+        "uz-Cyrl"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "vec",
+      "name": "Venetian",
+      "tags": [
+        "vec"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "vie",
+      "name": "Vietnamese",
+      "tags": [
+        "vi"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "vmw",
+      "name": "Makhuwa",
+      "tags": [
+        "vmw"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "wol",
+      "name": "Wolof",
+      "tags": [
+        "wo"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "xho",
+      "name": "Xhosa",
+      "tags": [
+        "xh"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "xnr",
+      "name": "Kangri",
+      "tags": [
+        "xnr"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "yor",
+      "name": "Yoruba",
+      "tags": [
+        "yo"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "yrl",
+      "name": "Nheengatu",
+      "tags": [
+        "yrl"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "yue",
+      "name": "Cantonese",
+      "tags": [
+        "yue",
+        "yue-Hans"
+      ],
+      "script": "Hans",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "zha",
+      "name": "Zhuang",
+      "tags": [
+        "za"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "zho",
+      "name": "Chinese",
+      "tags": [
+        "zh",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "script": "Hani",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "zul",
+      "name": "Zulu",
+      "tags": [
+        "zu"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ilo",
+      "name": "Iloko",
+      "tags": [
+        "ilo"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "hil",
+      "name": "Hiligaynon",
+      "tags": [
+        "hil"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "war",
+      "name": "Waray (Philippines)",
+      "tags": [
+        "war"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "pam",
+      "name": "Pampanga",
+      "tags": [
+        "pam"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mdh",
+      "name": "Maguindanaon",
+      "tags": [
+        "mdh"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mrw",
+      "name": "Maranao",
+      "tags": [
+        "mrw"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "tsg",
+      "name": "Tausug",
+      "tags": [
+        "tsg"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "div",
+      "name": "Dhivehi",
+      "tags": [
+        "dv"
+      ],
+      "script": "Thaa",
+      "dir": "rtl",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "ace",
+      "name": "Achinese",
+      "tags": [
+        "ace"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "min",
+      "name": "Minangkabau",
+      "tags": [
+        "min"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "mad",
+      "name": "Madurese",
+      "tags": [
+        "mad"
+      ],
+      "script": null,
+      "dir": "auto",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "lin",
+      "name": "Lingala",
+      "tags": [
+        "ln"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "hat",
+      "name": "Haitian",
+      "tags": [
+        "ht"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    },
+    {
+      "iso6393": "nya",
+      "name": "Nyanja",
+      "tags": [
+        "ny"
+      ],
+      "script": "Latn",
+      "dir": "ltr",
+      "translationStatus": "not_verified"
+    }
+  ]
+}

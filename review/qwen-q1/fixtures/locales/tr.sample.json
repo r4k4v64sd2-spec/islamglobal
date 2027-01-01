@@ -1,0 +1,14 @@
+{
+  "app.title": "IslamGlobal",
+  "nav.home": "Ana Sayfa",
+  "nav.reader": "Okuyucu",
+  "nav.settings": "Ayarlar",
+  "action.save": "Kaydet",
+  "action.cancel": "Vazge\u00e7",
+  "msg.welcome": "Ho\u015f geldin, {name}!",
+  "msg.items_count": "{count} \u00f6\u011fen var",
+  "status.loading": "Y\u00fckleniyor\u2026",
+  "status.offline": "\u00c7evrimd\u0131\u015f\u0131s\u0131n. Kaydedilen i\u00e7erik kullan\u0131labilir.",
+  "error.network": "A\u011f hatas\u0131. L\u00fctfen tekrar dene.",
+  "settings.notifications_opt_in": "Saat bildirimlerini etkinle\u015ftir"
+}

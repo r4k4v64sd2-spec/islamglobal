@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "project": "islamglobal-replica-SYNTHETIC",
+  "note": "Synthetic structural replica of the observed public format; not repo data.",
+  "language_target": 6,
+  "baseline_locale_codes": ["tr", "en", "ar", "de", "zh-Hans", "zh-Hant"],
+  "baseline_locale_count": 6,
+  "counting_policy": "distinct ISO 639-3 identities; script/region variants never add to the goal; fallback is not translation"
+}
