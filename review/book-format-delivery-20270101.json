@@ -1,0 +1,1733 @@
+{
+  "schema": 1,
+  "date": "2027-01-01",
+  "base_revision": "242cd2c5ce621ac68fa6d1bf951eedaf57efc05f204d652ca96d129f6776e3dd",
+  "scope": "Review-only delivery requirements for all existing catalogue entries. Directories and research leads are not complete book editions. No publication, rights grants or scholarly approval inferred.",
+  "language_target": 181,
+  "mode_requirements": {
+    "read": [
+      "rights_for_digital_read",
+      "edition_exact",
+      "source_binding",
+      "reader_verified",
+      "accessibility_verified",
+      "rtl_if_applicable",
+      "offline_behavior_verified"
+    ],
+    "download": [
+      "rights_for_download",
+      "edition_exact",
+      "source_binding",
+      "exact_sha256",
+      "file_opened",
+      "complete_volume_check"
+    ],
+    "print": [
+      "rights_for_print",
+      "edition_exact",
+      "source_binding",
+      "exact_sha256",
+      "complete_volume_check",
+      "print_preview_passed",
+      "resolution_and_layout_verified",
+      "fonts_or_original_scan_verified"
+    ]
+  },
+  "records": [
+    {
+      "id": "catalogue-001",
+      "title": "Sahîh-i Buhârî",
+      "source": "https://sunnah.com/bukhari",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-002",
+      "title": "Sahîh-i Müslim",
+      "source": "https://sunnah.com/muslim",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-003",
+      "title": "Sünen-i Ebû Dâvûd",
+      "source": "https://sunnah.com/abudawud",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-004",
+      "title": "Câmiu’t-Tirmizî",
+      "source": "https://sunnah.com/tirmidhi",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-005",
+      "title": "Sünen-i Nesâî",
+      "source": "https://sunnah.com/nasai",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-006",
+      "title": "Sünen-i İbn Mâce",
+      "source": "https://sunnah.com/ibnmajah",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-007",
+      "title": "el-Muvatta",
+      "source": "https://sunnah.com/malik",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-008",
+      "title": "el-Müsned",
+      "source": "https://sunnah.com/ahmad",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-009",
+      "title": "Sünen-i Dârimî",
+      "source": "https://sunnah.com/darimi",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-010",
+      "title": "el-Musannef — Abdürrezzâk es-San‘ânî",
+      "source": "https://sunnah.com/abdurrazzaq",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-011",
+      "title": "el-Musannef — İbn Ebû Şeybe",
+      "source": "https://sunnah.com/ibnabishayba",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-012",
+      "title": "Sahîh-i İbn Huzeyme",
+      "source": "https://sunnah.com/ibnkhuzayma",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-013",
+      "title": "Sahîh-i İbn Hibbân",
+      "source": "https://sunnah.com/ibnhibban",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-014",
+      "title": "el-Müstedrek",
+      "source": "https://sunnah.com/hakim",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-015",
+      "title": "Sünen-i Dârekutnî",
+      "source": "https://sunnah.com/daraqutni",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-016",
+      "title": "es-Sünenü’l-kübrâ — Beyhakî",
+      "source": "https://sunnah.com/bayhaqi",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-017",
+      "title": "es-Sünenü’l-kübrâ — Nesâî",
+      "source": "https://sunnah.com/nasaikubra",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-018",
+      "title": "el-Edebü’l-müfred",
+      "source": "https://sunnah.com/adab",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-019",
+      "title": "eş-Şemâilü’l-Muhammediyye",
+      "source": "https://sunnah.com/shamail",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-020",
+      "title": "Riyâzü’s-sâlihîn",
+      "source": "https://sunnah.com/riyadussalihin",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-021",
+      "title": "Bulûğu’l-merâm",
+      "source": "https://sunnah.com/bulugh",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-022",
+      "title": "el-Erbaûn",
+      "source": "https://sunnah.com/nawawi40",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-023",
+      "title": "Sahîfetü Hemmâm",
+      "source": "https://islamansiklopedisi.org.tr/hemmam-b-munebbih",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-024",
+      "title": "Câmiu’l-beyân",
+      "source": "https://islamansiklopedisi.org.tr/camiul-beyan-an-tevili-ayil-kuran",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-025",
+      "title": "Fethu’l-bârî",
+      "source": "https://islamansiklopedisi.org.tr/fethul-bari",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-026",
+      "title": "el-Esmâ ve’s-sıfât",
+      "source": "https://islamansiklopedisi.org.tr/el-esma-ves-sifat--beyhaki",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-027",
+      "title": "el-İsâbe",
+      "source": "https://islamansiklopedisi.org.tr/el-isabe",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-028",
+      "title": "et-Tabakâtü’l-kübrâ",
+      "source": "https://islamansiklopedisi.org.tr/et-tabakatul-kubra--ibn-sad",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-029",
+      "title": "es-Sîretü’n-nebeviyye",
+      "source": "https://islamansiklopedisi.org.tr/ibn-hisam",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-030",
+      "title": "el-Hidâye",
+      "source": "https://islamansiklopedisi.org.tr/el-hidaye",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-031",
+      "title": "el-Müdevvenetü’l-kübrâ",
+      "source": "https://islamansiklopedisi.org.tr/el-mudevvenetul-kubra",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-032",
+      "title": "el-Muğnî",
+      "source": "https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-033",
+      "title": "Hadislerle İslâm",
+      "source": "https://hadislerleislam.diyanet.gov.tr/",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-034",
+      "title": "Kur’an-ı Kerim",
+      "source": "https://tanzil.net/",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-035",
+      "title": "Kur’an Yolu tefsiri",
+      "source": "https://kuran.diyanet.gov.tr/",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-036",
+      "title": "Türkiye Yazma Eserler Kurumu kataloğu",
+      "source": "https://portal.yek.gov.tr/works/advancedsearch/full",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-037",
+      "title": "Al-Furqan yazma eserler kataloğu",
+      "source": "https://al-furqan.com/about-the-digital-library/",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-038",
+      "title": "OpenITI metin külliyatı",
+      "source": "https://openiti.org/documentation/",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-039",
+      "title": "Nebevi Hadisler Ansiklopedisi",
+      "source": "https://hadeethenc.com/tr/home",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-040",
+      "title": "Hadis araştırması",
+      "source": "https://dorar.net/hadith",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-041",
+      "title": "Çağdaş fıkıh kararları",
+      "source": "https://iifa-aifi.org/en/resolutions",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-042",
+      "title": "Tefsîrü’l-Kur’âni’l-Azîm",
+      "source": "https://islamansiklopedisi.org.tr/tefsirul-kuranil-azim",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-043",
+      "title": "İhyâü ulûmi’d-dîn",
+      "source": "https://islamansiklopedisi.org.tr/ihyau-ulumid-din",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-044",
+      "title": "Şerhu’l-akāid",
+      "source": "https://islamansiklopedisi.org.tr/serhul-akaid",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-045",
+      "title": "Mefâtîhu’l-gayb",
+      "source": "https://islamansiklopedisi.org.tr/mefatihul-gayb--razi",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-046",
+      "title": "el-Muvâfakāt",
+      "source": "https://islamansiklopedisi.org.tr/el-muvafakat",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-047",
+      "title": "el-Müfredât",
+      "source": "https://islamansiklopedisi.org.tr/el-mufredat--ragib",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-048",
+      "title": "Kitâbü’t-Tevhîd",
+      "source": "https://islamansiklopedisi.org.tr/kitabut-tevhid--maturidi",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-049",
+      "title": "el-İtkān",
+      "source": "https://islamansiklopedisi.org.tr/el-itkan",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-050",
+      "title": "el-Ezkâr",
+      "source": "https://islamansiklopedisi.org.tr/el-ezkar",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-051",
+      "title": "Minhâcü’t-tâlibîn",
+      "source": "https://islamansiklopedisi.org.tr/minhacut-talibin",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-052",
+      "title": "el-Minhâc (Sahîh-i Müslim şerhi)",
+      "source": "https://islamansiklopedisi.org.tr/el-minhac",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-053",
+      "title": "Menâzilü’s-sâirîn",
+      "source": "https://islamansiklopedisi.org.tr/menazilus-sairin",
+      "kind": "work_candidate",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-054",
+      "title": "el-Üm ve er-Risâle — eser araştırması",
+      "source": "https://islamansiklopedisi.org.tr/safii",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-055",
+      "title": "Medâricü’s-sâlikîn ve diğer eserler — eser araştırması",
+      "source": "https://islamansiklopedisi.org.tr/ibn-kayyim-el-cevziyye",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-056",
+      "title": "Sahîh-i Buhârî — tarihî dördüncü cilt",
+      "source": "https://www.loc.gov/item/2021667384/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-057",
+      "title": "Sahîh-i Buhârî — muhtasar tarihî nüsha",
+      "source": "https://www.loc.gov/item/2021667288/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-058",
+      "title": "el-İtkān — tarihî yazma",
+      "source": "https://www.loc.gov/item/2015377135/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-059",
+      "title": "el-İhtiyâr li-ta‘lîli’l-Muhtâr — tarihî yazma",
+      "source": "https://www.loc.gov/item/2014371007/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-060",
+      "title": "Ünsü’l-munkatıîn — tarihî yazma",
+      "source": "https://www.loc.gov/item/2016496618/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-061",
+      "title": "OpenITI — özgün dilde metin külliyatı",
+      "source": "https://openiti.org/projects/OpenITI%20Corpus.html",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-062",
+      "title": "Din İşleri Yüksek Kurulu — fetvalar ve kararlar",
+      "source": "https://kurul.diyanet.gov.tr/",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-063",
+      "title": "Diyanet Namaz Vakti API — teknik belgeler",
+      "source": "https://awqatsalah.diyanet.gov.tr/",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-064",
+      "title": "Diyanet Namaz Vakitleri ve Kıble Yönü",
+      "source": "https://namazvakitleri.diyanet.gov.tr/",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-065",
+      "title": "Diyanet Dijital — kitap, dergi ve sesli yayınlar",
+      "source": "https://dijital.diyanet.gov.tr/",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-066",
+      "title": "Diyanet İşleri Başkanlığı Kütüphanesi",
+      "source": "https://ekutuphane.diyanet.gov.tr/",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-067",
+      "title": "TDV İslâm Ansiklopedisi",
+      "source": "https://islamansiklopedisi.org.tr/",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-068",
+      "title": "İSAM — ilmî veri tabanları",
+      "source": "https://www.isam.org.tr/kutuphane/veri-tabanlari-hakkinda",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-069",
+      "title": "İSAM — araştırma veri tabanları",
+      "source": "https://www.isamveri.org/tanitim.php",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-070",
+      "title": "Diyanet Kur’an Platformu — kütüphane",
+      "source": "https://kuran.diyanet.gov.tr/Kutuphane",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "catalogue-071",
+      "title": "Diyanet Kur’an Platformu — dijital içerikler",
+      "source": "https://kuran.diyanet.gov.tr/dijital",
+      "kind": "directory_or_research",
+      "formats": null,
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "loc-2018371612",
+      "title": "Tefsīr al-Bayḍāwī (Beyzâvî Tefsiri)",
+      "source": "https://www.loc.gov/item/2018371612/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "loc-2017481098",
+      "title": "Meṣâbîḥu’s-sünne (Mesâbîhu’s-Sünne)",
+      "source": "https://www.loc.gov/item/2017481098/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "loc-2022418917",
+      "title": "Kitāb al-farāʾiḍ: mawārīth (Kitâbü’l-Ferâiz)",
+      "source": "https://www.loc.gov/item/2022418917/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "loc-2018371611",
+      "title": "Şerhu’l-Mevâkıf",
+      "source": "https://www.loc.gov/item/2018371611/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "loc-2017481031",
+      "title": "et-Ta‘rîfât",
+      "source": "https://www.loc.gov/item/2017481031/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "loc-2016496933",
+      "title": "el-Cevâhir ve’d-Dürer",
+      "source": "https://www.loc.gov/item/2016496933/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "loc-2017481175",
+      "title": "Şevâkilü’l-hûr fî şerhi Heyâkili’n-nûr",
+      "source": "https://www.loc.gov/item/2017481175/",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "qdl-14758",
+      "title": "el-Muhtasar fî ahbâri’l-beşer",
+      "source": "https://www.qdl.qa/en/archive/qnlhc/14758",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "qdl-bl-or1524",
+      "title": "Kitāb ʿajāʾib al-aqālīm al-sabʿah (katalog başlığı)",
+      "source": "https://www.qdl.qa/en/archive/81055/vdc_100081349737.0x000001",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "qdl-12955",
+      "title": "Muʿīn al-ḥukkām (Muînü’l-hükkâm)",
+      "source": "https://www.qdl.qa/en/archive/qnlhc/12955",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "qdl-12954",
+      "title": "Târîhu’l-hulefâ ve Âsârü’l-üvel",
+      "source": "https://www.qdl.qa/en/archive/qnlhc/12954",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "qdl-12981",
+      "title": "el-Bed’ ve’t-târîh",
+      "source": "https://www.qdl.qa/en/archive/qnlhc/12981",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "nyu_aco001239",
+      "title": "Kitāb khulāṣat al-Dhahab al-masbūk",
+      "source": "https://aco.dlib.nyu.edu/book/nyu_aco001239/1",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "private_intake_sha256": "93176f69902bc16b5310632e139c40c62d377338fc4a19dba83388bf0742a7bf",
+      "rights": "pending",
+      "scholarly_review": "pending"
+    },
+    {
+      "id": "columbia_aco000493",
+      "title": "al-Muqaddimah",
+      "source": "https://aco.dlib.nyu.edu/book/columbia_aco000493/1",
+      "kind": "historical_witness",
+      "formats": {
+        "read": {
+          "status": "pending"
+        },
+        "download": {
+          "status": "pending"
+        },
+        "print": {
+          "status": "pending"
+        }
+      },
+      "private_intake_sha256": "72e0b6c0cebe73f2918f26a59c7b84b4ab2f65e7a3b08f5ca681a22846a860aa",
+      "rights": "pending",
+      "scholarly_review": "pending"
+    }
+  ],
+  "additional_related_leads": [
+    {
+      "title": "et-Tabakātü’l-kübrâ",
+      "source": "https://islamansiklopedisi.org.tr/ibn-sad",
+      "status": "edition_research_only"
+    },
+    {
+      "title": "el-İstîâb",
+      "source": "https://islamansiklopedisi.org.tr/el-istiab",
+      "status": "edition_research_only"
+    },
+    {
+      "title": "Üsdü’l-gābe",
+      "source": "https://islamansiklopedisi.org.tr/ricalul-hadis",
+      "status": "edition_research_only"
+    },
+    {
+      "title": "el-İsâbe",
+      "source": "https://islamansiklopedisi.org.tr/ricalul-hadis",
+      "status": "edition_research_only"
+    },
+    {
+      "title": "Tezkiretü’l-huffâz",
+      "source": "https://islamansiklopedisi.org.tr/ricalul-hadis",
+      "status": "edition_research_only"
+    },
+    {
+      "title": "er-Risâle",
+      "source": "https://islamansiklopedisi.org.tr/er-risale--kuseyri",
+      "status": "edition_research_only"
+    },
+    {
+      "title": "Keşfü’l-mahcûb",
+      "source": "https://islamansiklopedisi.org.tr/hucviri",
+      "status": "edition_research_only"
+    },
+    {
+      "title": "İhyâü ulûmi’d-dîn",
+      "source": "https://islamansiklopedisi.org.tr/gazzali",
+      "status": "edition_research_only"
+    },
+    {
+      "title": "Riyâzü’s-sâlihîn",
+      "source": "https://sunnah.com/riyadussalihin",
+      "status": "edition_research_only"
+    }
+  ],
+  "source_series": [
+    {
+      "title": "Irshad al-Sari — al-Qastallani",
+      "source": "https://aco.dlib.nyu.edu/search?author=Nawawi%CC%84,+1233-1277&scope=matches",
+      "publisher": "al-Matba'ah al-Kubra al-Amiriyah, Bulaq",
+      "date": "1886/87–1888",
+      "provider": "Columbia University Libraries / ACO",
+      "content": "Commentary on Sahih al-Bukhari with Sahih Muslim and Nawawi commentary in margins per LoC: https://www.loc.gov/item/2021666299/. Do not treat commentary as a bare matn edition.",
+      "volumes": [
+        {
+          "volume": 1,
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001791/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": 2,
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001792/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": 3,
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001793/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": 4,
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001794/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": 5,
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001795/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": 6,
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001796/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": 7,
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001797/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": 8,
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001798/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": 9,
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001799/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": 10,
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001800/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        }
+      ]
+    },
+    {
+      "title": "Sahih Muslim with al-Nawawi commentary",
+      "source": "https://aco.dlib.nyu.edu/search?author=Nawawi%CC%84,+1233-1277&page=3&scope=matches",
+      "date": "1349 AH / 1930",
+      "provider": "Columbia University Libraries / ACO",
+      "content": "18 numbered parts in nine paired catalogue volumes; content and completeness not yet inspected.",
+      "volumes": [
+        {
+          "volume": "1-2",
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001409/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": "3-4",
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001410/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": "5-6",
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001411/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": "7-8",
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001412/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": "9-10",
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001413/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": "11-12",
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001414/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": "13-14",
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001415/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": "15-16",
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001416/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        },
+        {
+          "volume": "17-18",
+          "url": "https://aco.dlib.nyu.edu/book/columbia_aco001417/1",
+          "format_options": [
+            "low_resolution_pdf",
+            "high_resolution_pdf"
+          ],
+          "download_file_verified": false,
+          "print_quality_verified": false
+        }
+      ]
+    }
+  ],
+  "rights_source": "https://aco.dlib.nyu.edu/about",
+  "classification_note": "Sahihayn are two collections. Other four Kutub-i Sitta and further collections require individual narration grading. Historical partial manuscripts are not complete editions.",
+  "scholarly_source": "https://islamansiklopedisi.org.tr/sahihayn",
+  "counts": {
+    "catalogue_entries": 71,
+    "historic_records": 12,
+    "new_private_scans": 2,
+    "release_ready_books": 0,
+    "series_file_options": 19
+  }
+}
