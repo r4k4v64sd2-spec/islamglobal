@@ -1,0 +1,122 @@
+{
+  "review_date": "2027-01-02 Asia/Manila",
+  "delivery": "Qwen BOOK Q4 HTML console; not independently complete Python package",
+  "source_sha256": "04f697cc859a2d6636f625e85151aaaa9799ebbe15831486e64916f0b41c43a2",
+  "source_bytes": 217135,
+  "source_code_files": [
+    {
+      "path": "README.md",
+      "bytes": 2040,
+      "sha256": "5edffdf74ecdb8af3c8b819d380d15d900e544f497e1ac33933602a003883189"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1367,
+      "sha256": "f6c32ab9128a1b81aa4a01bcd77fbbcc9e8294dea951a7f81b3fb1336f52e9dd"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 411,
+      "sha256": "ac213fa9c1ec03790e7d100999e044b585fc874062b22fe2283d306535e8af34"
+    },
+    {
+      "path": "igbook/__init__.py",
+      "bytes": 188,
+      "sha256": "c7f65415558208046fd52a09363005d100f35fef97284151667670027b8321c1"
+    },
+    {
+      "path": "igbook/status.py",
+      "bytes": 1251,
+      "sha256": "2d6314da6e9646b4635d3d7925948faaa960006e4695952956a88494fc3f2ee5"
+    },
+    {
+      "path": "igbook/hashing.py",
+      "bytes": 411,
+      "sha256": "7b41f8e5c55b1ffeff23b1d5ff215b199cf767c00ac8b63cbdc4300ca596a401"
+    },
+    {
+      "path": "igbook/safepath.py",
+      "bytes": 2135,
+      "sha256": "67c3dd05a0d01de49934c13d0db1143d9106a1ca2e6321100d9a7c9086e23eed"
+    },
+    {
+      "path": "igbook/languages.py",
+      "bytes": 2687,
+      "sha256": "6b40ccb610a89f323b8e92bb664ff9c009118bfecae541d7735dc64116e1b4fa"
+    },
+    {
+      "path": "igbook/rights.py",
+      "bytes": 1884,
+      "sha256": "13c3346be098c344e2620fd6b44b236eabc83370b12499d59b1e41fe35a98151"
+    },
+    {
+      "path": "igbook/coverage.py",
+      "bytes": 2743,
+      "sha256": "b387b950d45ebbf81371b04d00241736ec600121b22d9e5e9527f85266241dc9"
+    },
+    {
+      "path": "igbook/matrix_adapter.py",
+      "bytes": 2843,
+      "sha256": "37316f91aa6e082adb5927d974c3c638a0a888f2ac65b26f863c62132696cf95"
+    },
+    {
+      "path": "igbook/cli.py",
+      "bytes": 2352,
+      "sha256": "2c0e40c4a8d1a40941035d8a00ac37a45780bdba344a25931adaa3d6dea4e459"
+    },
+    {
+      "path": "run_tests.py",
+      "bytes": 2304,
+      "sha256": "8c8c299b9fcf8a84db79e852df64a95814fb1b690b934b93f0e9ef5d483ce806"
+    },
+    {
+      "path": "reports/executed.md",
+      "bytes": 2173,
+      "sha256": "de95febcf40f64247079bace5783bda50d9cf7c1bae11d0387f01da0714904e3"
+    }
+  ],
+  "source_transport": "direct user-supplied document; full text runs preserved; terminal HTML intact; standalone completion marker absent; export function contains marker but not actual exported package",
+  "js_syntax": "PASS",
+  "isolated_core_subset": {
+    "PASS": 17,
+    "FAIL": 1,
+    "NOT RUN": 48,
+    "total": 66,
+    "detail": "21 case subset attempted in restricted VM; 3 require DOMParser, 45 not attempted; V41 returns registry count mismatch instead of empty archive for default fixture configuration. No browser runtime; installed chromium wrapper binary missing."
+  },
+  "python_compile": "PASS (delivered Python files only)",
+  "python_suite": "BLOCKED: test directory missing; zero tests executed",
+  "python_cli": "BLOCKED: jsonschema_lite missing; other imports also absent",
+  "missing": [
+    "igbook/jsonschema_lite.py",
+    "igbook/schemas.py",
+    "igbook/pipeline.py",
+    "igbook/report.py",
+    "tools/fixtures.py",
+    "tests/ (complete tree)",
+    "vectors/ingest_vectors.json (exported as runtime generated, not supplied as standalone file)",
+    "actual standalone manifest and exports"
+  ],
+  "confirmed_integration_defects": [
+    "Registry validates unique tags and project IDs but accepts duplicate ISO 639-3 identity.",
+    "Matrix merge marks synthetic records completed and a single mode can count as work-language coverage.",
+    "Source rights checks accept locally asserted granted metadata; never import as external approvals.",
+    "Default registry has 3 fixture languages but expected 181, so empty archive test V41 reports LANGUAGE_REGISTRY_COUNT_MISMATCH rather than EMPTY_ARCHIVE_NO_PASS.",
+    "README advertises coverage/quarantine/matrix CLI commands absent from parser.",
+    "HTML references third-party fonts via CDN, contrary to offline/no-remote request; no production integration."
+  ],
+  "independent_gate": {
+    "tests_pass": 24,
+    "test_kind": "synthetic decisions, actual project identity registry snapshot",
+    "target_iso_identity_count": 181,
+    "tags": 195,
+    "registry_files": {
+      "current-languages.json": "1f48467f8a3c5949348da05f8ae9e1c46a3ac7665f51fa318b6de4985ffe1f8f",
+      "language-goal-extension.json": "92b46a25f1f0347c7a6b4ff20042361439d37c40be7db81d52100aeacb0899f4"
+    },
+    "notes": "Only review boundary; separate trusted decision registry required. Structural review-ready, never rights proof or public release. No real decisions supplied. All existing records untouched."
+  },
+  "actual_approved_books_added": 0,
+  "actual_approved_audio_added": 0,
+  "publication": false
+}
