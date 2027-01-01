@@ -1525,8 +1525,27 @@
             "low_resolution_pdf",
             "high_resolution_pdf"
           ],
-          "download_file_verified": false,
-          "print_quality_verified": false
+          "download_file_verified": true,
+          "print_quality_verified": false,
+          "private_intake": {
+            "source_pdf": "https://mc.dlib.nyu.edu/files/books/columbia_aco001791/columbia_aco001791_lo.pdf",
+            "sha256": "03c33a17dfa7077a5cbcaeae95a952544a2e18b6d9773a6ba84b892444f9ae98",
+            "pages": 540,
+            "bytes": 103898540,
+            "sample_render_pages": [
+              1,
+              4,
+              5,
+              6,
+              271,
+              538
+            ],
+            "all_page_dimensions_positive": true,
+            "encrypted": false,
+            "source_pdf_version": "1.2",
+            "scope": "Low-resolution original scan; retrieved, parsed and sampled; not full scholarly content validation, print or public redistribution."
+          },
+          "public_download_approved": false
         },
         {
           "volume": 2,
@@ -1634,8 +1653,35 @@
             "low_resolution_pdf",
             "high_resolution_pdf"
           ],
-          "download_file_verified": false,
-          "print_quality_verified": false
+          "download_file_verified": true,
+          "print_quality_verified": false,
+          "private_intake": {
+            "source_pdf": "https://mc.dlib.nyu.edu/files/books/columbia_aco001409/columbia_aco001409_lo.pdf",
+            "sha256": "b400131f282e35899e7d0a202cfbfc822b18feec5d57e3f1f5de4ac59eda3842",
+            "pages": 514,
+            "bytes": 45206238,
+            "sample_render_pages": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              258,
+              512
+            ],
+            "all_page_dimensions_positive": true,
+            "encrypted": false,
+            "source_pdf_version": "1.2",
+            "scope": "Low-resolution original scan; retrieved, parsed and sampled; not full scholarly content validation, print or public redistribution."
+          },
+          "public_download_approved": false
         },
         {
           "volume": "3-4",
@@ -1728,6 +1774,9 @@
     "historic_records": 12,
     "new_private_scans": 2,
     "release_ready_books": 0,
-    "series_file_options": 19
+    "series_file_options": 19,
+    "private_hadith_source_files": 2,
+    "private_hadith_source_pages": 1054,
+    "remaining_series_source_files": 17
   }
 }

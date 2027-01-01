@@ -20,6 +20,9 @@ export function validateManifest(m) {
     if(r.kind==="directory_or_research" ? r.formats!==null : !["read","download","print"].every(k=>r.formats?.[k]?.status==="pending")) errors.push(r.id+" mode");
     if(r.rights!=="pending"||r.scholarly_review!=="pending") errors.push(r.id+" false approval");
   }
-  for(const s of m.source_series) if(s.volumes.some(v=>v.download_file_verified||v.print_quality_verified)) errors.push("false volume status");
+  for(const s of m.source_series) for(const v of s.volumes) {
+    if(v.public_download_approved || v.print_quality_verified) errors.push("false volume approval");
+    if(v.download_file_verified && (!v.private_intake || !/^[a-f0-9]{64}$/.test(v.private_intake.sha256 || "") || !Number.isInteger(v.private_intake.pages) || v.private_intake.pages <= 0 || v.private_intake.all_page_dimensions_positive !== true)) errors.push("unverified private volume");
+  }
   return errors;
 }
