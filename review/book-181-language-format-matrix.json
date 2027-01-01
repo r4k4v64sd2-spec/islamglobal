@@ -1,0 +1,3310 @@
+{
+  "schema": 1,
+  "date": "2027-01-01",
+  "scope": "Review-only matrix, each candidate/witness is a planning row, not a unique work or verified translation. Directories excluded. 181 target identities, no variant inflation; master work mapping pending.",
+  "base_book_format_manifest": "review/book-format-delivery-20270101.json",
+  "target_languages": [
+    {
+      "iso6393": "ady",
+      "tags": [
+        "ady"
+      ],
+      "name": "Adyghe"
+    },
+    {
+      "iso6393": "afr",
+      "tags": [
+        "af"
+      ],
+      "name": "Afrikaans"
+    },
+    {
+      "iso6393": "aka",
+      "tags": [
+        "ak"
+      ],
+      "name": "Akan"
+    },
+    {
+      "iso6393": "amh",
+      "tags": [
+        "am"
+      ],
+      "name": "Amharic"
+    },
+    {
+      "iso6393": "ara",
+      "tags": [
+        "ar"
+      ],
+      "name": "Arabic"
+    },
+    {
+      "iso6393": "asm",
+      "tags": [
+        "as"
+      ],
+      "name": "Assamese"
+    },
+    {
+      "iso6393": "ast",
+      "tags": [
+        "ast"
+      ],
+      "name": "Asturian"
+    },
+    {
+      "iso6393": "aze",
+      "tags": [
+        "az"
+      ],
+      "name": "Azerbaijani"
+    },
+    {
+      "iso6393": "bak",
+      "tags": [
+        "ba"
+      ],
+      "name": "Bashkir"
+    },
+    {
+      "iso6393": "bal",
+      "tags": [
+        "bal-Latn"
+      ],
+      "name": "Baluchi (Latin)"
+    },
+    {
+      "iso6393": "bel",
+      "tags": [
+        "be"
+      ],
+      "name": "Belarusian"
+    },
+    {
+      "iso6393": "bul",
+      "tags": [
+        "bg"
+      ],
+      "name": "Bulgarian"
+    },
+    {
+      "iso6393": "bgc",
+      "tags": [
+        "bgc"
+      ],
+      "name": "Haryanvi"
+    },
+    {
+      "iso6393": "bho",
+      "tags": [
+        "bho"
+      ],
+      "name": "Bhojpuri"
+    },
+    {
+      "iso6393": "blo",
+      "tags": [
+        "blo"
+      ],
+      "name": "Anii"
+    },
+    {
+      "iso6393": "ben",
+      "tags": [
+        "bn"
+      ],
+      "name": "Bangla"
+    },
+    {
+      "iso6393": "bre",
+      "tags": [
+        "br"
+      ],
+      "name": "Breton"
+    },
+    {
+      "iso6393": "brx",
+      "tags": [
+        "brx"
+      ],
+      "name": "Bodo"
+    },
+    {
+      "iso6393": "bos",
+      "tags": [
+        "bs",
+        "bs-Cyrl"
+      ],
+      "name": "Bosnian"
+    },
+    {
+      "iso6393": "bua",
+      "tags": [
+        "bua"
+      ],
+      "name": "Buriat"
+    },
+    {
+      "iso6393": "cat",
+      "tags": [
+        "ca"
+      ],
+      "name": "Catalan"
+    },
+    {
+      "iso6393": "ceb",
+      "tags": [
+        "ceb"
+      ],
+      "name": "Cebuano"
+    },
+    {
+      "iso6393": "chr",
+      "tags": [
+        "chr"
+      ],
+      "name": "Cherokee"
+    },
+    {
+      "iso6393": "ckb",
+      "tags": [
+        "ckb"
+      ],
+      "name": "Central Kurdish"
+    },
+    {
+      "iso6393": "ces",
+      "tags": [
+        "cs"
+      ],
+      "name": "Czech"
+    },
+    {
+      "iso6393": "csw",
+      "tags": [
+        "csw"
+      ],
+      "name": "Swampy Cree"
+    },
+    {
+      "iso6393": "chv",
+      "tags": [
+        "cv"
+      ],
+      "name": "Chuvash"
+    },
+    {
+      "iso6393": "cym",
+      "tags": [
+        "cy"
+      ],
+      "name": "Welsh"
+    },
+    {
+      "iso6393": "dan",
+      "tags": [
+        "da"
+      ],
+      "name": "Danish"
+    },
+    {
+      "iso6393": "deu",
+      "tags": [
+        "de"
+      ],
+      "name": "German"
+    },
+    {
+      "iso6393": "doi",
+      "tags": [
+        "doi"
+      ],
+      "name": "Dogri"
+    },
+    {
+      "iso6393": "dsb",
+      "tags": [
+        "dsb"
+      ],
+      "name": "Lower Sorbian"
+    },
+    {
+      "iso6393": "ewe",
+      "tags": [
+        "ee"
+      ],
+      "name": "Ewe"
+    },
+    {
+      "iso6393": "ell",
+      "tags": [
+        "el"
+      ],
+      "name": "Greek"
+    },
+    {
+      "iso6393": "eng",
+      "tags": [
+        "en"
+      ],
+      "name": "English"
+    },
+    {
+      "iso6393": "spa",
+      "tags": [
+        "es"
+      ],
+      "name": "Spanish"
+    },
+    {
+      "iso6393": "est",
+      "tags": [
+        "et"
+      ],
+      "name": "Estonian"
+    },
+    {
+      "iso6393": "eus",
+      "tags": [
+        "eu"
+      ],
+      "name": "Basque"
+    },
+    {
+      "iso6393": "fas",
+      "tags": [
+        "fa"
+      ],
+      "name": "Persian"
+    },
+    {
+      "iso6393": "ful",
+      "tags": [
+        "ff-Adlm"
+      ],
+      "name": "Fula (Adlam)"
+    },
+    {
+      "iso6393": "fin",
+      "tags": [
+        "fi"
+      ],
+      "name": "Finnish"
+    },
+    {
+      "iso6393": "fil",
+      "tags": [
+        "fil"
+      ],
+      "name": "Filipino"
+    },
+    {
+      "iso6393": "fao",
+      "tags": [
+        "fo"
+      ],
+      "name": "Faroese"
+    },
+    {
+      "iso6393": "fra",
+      "tags": [
+        "fr"
+      ],
+      "name": "French"
+    },
+    {
+      "iso6393": "fry",
+      "tags": [
+        "fy"
+      ],
+      "name": "Western Frisian"
+    },
+    {
+      "iso6393": "gle",
+      "tags": [
+        "ga"
+      ],
+      "name": "Irish"
+    },
+    {
+      "iso6393": "gaa",
+      "tags": [
+        "gaa"
+      ],
+      "name": "Ga"
+    },
+    {
+      "iso6393": "gla",
+      "tags": [
+        "gd"
+      ],
+      "name": "Scottish Gaelic"
+    },
+    {
+      "iso6393": "glg",
+      "tags": [
+        "gl"
+      ],
+      "name": "Galician"
+    },
+    {
+      "iso6393": "guj",
+      "tags": [
+        "gu"
+      ],
+      "name": "Gujarati"
+    },
+    {
+      "iso6393": "hau",
+      "tags": [
+        "ha"
+      ],
+      "name": "Hausa"
+    },
+    {
+      "iso6393": "heb",
+      "tags": [
+        "he"
+      ],
+      "name": "Hebrew"
+    },
+    {
+      "iso6393": "hin",
+      "tags": [
+        "hi",
+        "hi-Latn"
+      ],
+      "name": "Hindi"
+    },
+    {
+      "iso6393": "hrv",
+      "tags": [
+        "hr"
+      ],
+      "name": "Croatian"
+    },
+    {
+      "iso6393": "hsb",
+      "tags": [
+        "hsb"
+      ],
+      "name": "Upper Sorbian"
+    },
+    {
+      "iso6393": "hun",
+      "tags": [
+        "hu"
+      ],
+      "name": "Hungarian"
+    },
+    {
+      "iso6393": "hye",
+      "tags": [
+        "hy"
+      ],
+      "name": "Armenian"
+    },
+    {
+      "iso6393": "ind",
+      "tags": [
+        "id"
+      ],
+      "name": "Indonesian"
+    },
+    {
+      "iso6393": "ibo",
+      "tags": [
+        "ig"
+      ],
+      "name": "Igbo"
+    },
+    {
+      "iso6393": "iii",
+      "tags": [
+        "ii"
+      ],
+      "name": "Sichuan Yi"
+    },
+    {
+      "iso6393": "isl",
+      "tags": [
+        "is"
+      ],
+      "name": "Icelandic"
+    },
+    {
+      "iso6393": "ita",
+      "tags": [
+        "it"
+      ],
+      "name": "Italian"
+    },
+    {
+      "iso6393": "jpn",
+      "tags": [
+        "ja"
+      ],
+      "name": "Japanese"
+    },
+    {
+      "iso6393": "jav",
+      "tags": [
+        "jv"
+      ],
+      "name": "Javanese"
+    },
+    {
+      "iso6393": "kat",
+      "tags": [
+        "ka"
+      ],
+      "name": "Georgian"
+    },
+    {
+      "iso6393": "kbd",
+      "tags": [
+        "kbd"
+      ],
+      "name": "Kabardian"
+    },
+    {
+      "iso6393": "kea",
+      "tags": [
+        "kea"
+      ],
+      "name": "Kabuverdianu"
+    },
+    {
+      "iso6393": "kek",
+      "tags": [
+        "kek"
+      ],
+      "name": "Qʼeqchiʼ"
+    },
+    {
+      "iso6393": "kgp",
+      "tags": [
+        "kgp"
+      ],
+      "name": "Kaingang"
+    },
+    {
+      "iso6393": "kik",
+      "tags": [
+        "ki"
+      ],
+      "name": "Kikuyu"
+    },
+    {
+      "iso6393": "kaz",
+      "tags": [
+        "kk",
+        "kk-Arab"
+      ],
+      "name": "Kazakh"
+    },
+    {
+      "iso6393": "khm",
+      "tags": [
+        "km"
+      ],
+      "name": "Khmer"
+    },
+    {
+      "iso6393": "kan",
+      "tags": [
+        "kn"
+      ],
+      "name": "Kannada"
+    },
+    {
+      "iso6393": "kor",
+      "tags": [
+        "ko"
+      ],
+      "name": "Korean"
+    },
+    {
+      "iso6393": "kok",
+      "tags": [
+        "kok",
+        "kok-Latn"
+      ],
+      "name": "Konkani"
+    },
+    {
+      "iso6393": "kas",
+      "tags": [
+        "ks",
+        "ks-Deva"
+      ],
+      "name": "Kashmiri"
+    },
+    {
+      "iso6393": "ksh",
+      "tags": [
+        "ksh"
+      ],
+      "name": "Colognian"
+    },
+    {
+      "iso6393": "kur",
+      "tags": [
+        "ku"
+      ],
+      "name": "Kurdish"
+    },
+    {
+      "iso6393": "kxv",
+      "tags": [
+        "kxv",
+        "kxv-Deva",
+        "kxv-Orya",
+        "kxv-Telu"
+      ],
+      "name": "Kuvi"
+    },
+    {
+      "iso6393": "kir",
+      "tags": [
+        "ky"
+      ],
+      "name": "Kyrgyz"
+    },
+    {
+      "iso6393": "ltz",
+      "tags": [
+        "lb"
+      ],
+      "name": "Luxembourgish"
+    },
+    {
+      "iso6393": "lij",
+      "tags": [
+        "lij"
+      ],
+      "name": "Ligurian"
+    },
+    {
+      "iso6393": "lld",
+      "tags": [
+        "lld"
+      ],
+      "name": "Ladin"
+    },
+    {
+      "iso6393": "lmo",
+      "tags": [
+        "lmo"
+      ],
+      "name": "Lombard"
+    },
+    {
+      "iso6393": "lao",
+      "tags": [
+        "lo"
+      ],
+      "name": "Lao"
+    },
+    {
+      "iso6393": "lit",
+      "tags": [
+        "lt"
+      ],
+      "name": "Lithuanian"
+    },
+    {
+      "iso6393": "lav",
+      "tags": [
+        "lv"
+      ],
+      "name": "Latvian"
+    },
+    {
+      "iso6393": "mai",
+      "tags": [
+        "mai"
+      ],
+      "name": "Maithili"
+    },
+    {
+      "iso6393": "mri",
+      "tags": [
+        "mi"
+      ],
+      "name": "Māori"
+    },
+    {
+      "iso6393": "mkd",
+      "tags": [
+        "mk"
+      ],
+      "name": "Macedonian"
+    },
+    {
+      "iso6393": "mal",
+      "tags": [
+        "ml"
+      ],
+      "name": "Malayalam"
+    },
+    {
+      "iso6393": "mon",
+      "tags": [
+        "mn"
+      ],
+      "name": "Mongolian"
+    },
+    {
+      "iso6393": "mni",
+      "tags": [
+        "mni"
+      ],
+      "name": "Manipuri"
+    },
+    {
+      "iso6393": "mar",
+      "tags": [
+        "mr"
+      ],
+      "name": "Marathi"
+    },
+    {
+      "iso6393": "msa",
+      "tags": [
+        "ms"
+      ],
+      "name": "Malay"
+    },
+    {
+      "iso6393": "mlt",
+      "tags": [
+        "mt"
+      ],
+      "name": "Maltese"
+    },
+    {
+      "iso6393": "mya",
+      "tags": [
+        "my"
+      ],
+      "name": "Burmese"
+    },
+    {
+      "iso6393": "nds",
+      "tags": [
+        "nds"
+      ],
+      "name": "Low German"
+    },
+    {
+      "iso6393": "nep",
+      "tags": [
+        "ne"
+      ],
+      "name": "Nepali"
+    },
+    {
+      "iso6393": "nld",
+      "tags": [
+        "nl"
+      ],
+      "name": "Dutch"
+    },
+    {
+      "iso6393": "nno",
+      "tags": [
+        "nn"
+      ],
+      "name": "Norwegian Nynorsk"
+    },
+    {
+      "iso6393": "nor",
+      "tags": [
+        "no"
+      ],
+      "name": "Norwegian"
+    },
+    {
+      "iso6393": "nqo",
+      "tags": [
+        "nqo"
+      ],
+      "name": "N’Ko"
+    },
+    {
+      "iso6393": "nso",
+      "tags": [
+        "nso"
+      ],
+      "name": "Northern Sotho"
+    },
+    {
+      "iso6393": "oci",
+      "tags": [
+        "oc"
+      ],
+      "name": "Occitan"
+    },
+    {
+      "iso6393": "orm",
+      "tags": [
+        "om"
+      ],
+      "name": "Oromo"
+    },
+    {
+      "iso6393": "ori",
+      "tags": [
+        "or"
+      ],
+      "name": "Odia"
+    },
+    {
+      "iso6393": "pan",
+      "tags": [
+        "pa"
+      ],
+      "name": "Punjabi"
+    },
+    {
+      "iso6393": "pcm",
+      "tags": [
+        "pcm"
+      ],
+      "name": "Nigerian Pidgin"
+    },
+    {
+      "iso6393": "pol",
+      "tags": [
+        "pl"
+      ],
+      "name": "Polish"
+    },
+    {
+      "iso6393": "pms",
+      "tags": [
+        "pms"
+      ],
+      "name": "Piedmontese"
+    },
+    {
+      "iso6393": "prg",
+      "tags": [
+        "prg"
+      ],
+      "name": "Prussian"
+    },
+    {
+      "iso6393": "pus",
+      "tags": [
+        "ps"
+      ],
+      "name": "Pashto"
+    },
+    {
+      "iso6393": "por",
+      "tags": [
+        "pt"
+      ],
+      "name": "Portuguese"
+    },
+    {
+      "iso6393": "que",
+      "tags": [
+        "qu"
+      ],
+      "name": "Quechua"
+    },
+    {
+      "iso6393": "quc",
+      "tags": [
+        "quc"
+      ],
+      "name": "Kʼicheʼ"
+    },
+    {
+      "iso6393": "raj",
+      "tags": [
+        "raj"
+      ],
+      "name": "Rajasthani"
+    },
+    {
+      "iso6393": "roh",
+      "tags": [
+        "rm"
+      ],
+      "name": "Romansh"
+    },
+    {
+      "iso6393": "ron",
+      "tags": [
+        "ro"
+      ],
+      "name": "Romanian"
+    },
+    {
+      "iso6393": "rus",
+      "tags": [
+        "ru"
+      ],
+      "name": "Russian"
+    },
+    {
+      "iso6393": "kin",
+      "tags": [
+        "rw"
+      ],
+      "name": "Kinyarwanda"
+    },
+    {
+      "iso6393": "sah",
+      "tags": [
+        "sah"
+      ],
+      "name": "Yakut"
+    },
+    {
+      "iso6393": "sat",
+      "tags": [
+        "sat"
+      ],
+      "name": "Santali"
+    },
+    {
+      "iso6393": "srd",
+      "tags": [
+        "sc"
+      ],
+      "name": "Sardinian"
+    },
+    {
+      "iso6393": "scn",
+      "tags": [
+        "scn"
+      ],
+      "name": "Sicilian"
+    },
+    {
+      "iso6393": "snd",
+      "tags": [
+        "sd",
+        "sd-Deva"
+      ],
+      "name": "Sindhi"
+    },
+    {
+      "iso6393": "shn",
+      "tags": [
+        "shn"
+      ],
+      "name": "Shan"
+    },
+    {
+      "iso6393": "sin",
+      "tags": [
+        "si"
+      ],
+      "name": "Sinhala"
+    },
+    {
+      "iso6393": "slk",
+      "tags": [
+        "sk"
+      ],
+      "name": "Slovak"
+    },
+    {
+      "iso6393": "slv",
+      "tags": [
+        "sl"
+      ],
+      "name": "Slovenian"
+    },
+    {
+      "iso6393": "som",
+      "tags": [
+        "so"
+      ],
+      "name": "Somali"
+    },
+    {
+      "iso6393": "sqi",
+      "tags": [
+        "sq"
+      ],
+      "name": "Albanian"
+    },
+    {
+      "iso6393": "srp",
+      "tags": [
+        "sr",
+        "sr-Latn"
+      ],
+      "name": "Serbian"
+    },
+    {
+      "iso6393": "sot",
+      "tags": [
+        "st"
+      ],
+      "name": "Southern Sotho"
+    },
+    {
+      "iso6393": "sun",
+      "tags": [
+        "su"
+      ],
+      "name": "Sundanese"
+    },
+    {
+      "iso6393": "suz",
+      "tags": [
+        "suz-Sunu"
+      ],
+      "name": "Sunwar (Sunuwar)"
+    },
+    {
+      "iso6393": "swe",
+      "tags": [
+        "sv"
+      ],
+      "name": "Swedish"
+    },
+    {
+      "iso6393": "swa",
+      "tags": [
+        "sw"
+      ],
+      "name": "Swahili"
+    },
+    {
+      "iso6393": "syr",
+      "tags": [
+        "syr"
+      ],
+      "name": "Syriac"
+    },
+    {
+      "iso6393": "szl",
+      "tags": [
+        "szl"
+      ],
+      "name": "Silesian"
+    },
+    {
+      "iso6393": "tam",
+      "tags": [
+        "ta"
+      ],
+      "name": "Tamil"
+    },
+    {
+      "iso6393": "tel",
+      "tags": [
+        "te"
+      ],
+      "name": "Telugu"
+    },
+    {
+      "iso6393": "tgk",
+      "tags": [
+        "tg"
+      ],
+      "name": "Tajik"
+    },
+    {
+      "iso6393": "tha",
+      "tags": [
+        "th"
+      ],
+      "name": "Thai"
+    },
+    {
+      "iso6393": "tir",
+      "tags": [
+        "ti"
+      ],
+      "name": "Tigrinya"
+    },
+    {
+      "iso6393": "tuk",
+      "tags": [
+        "tk"
+      ],
+      "name": "Turkmen"
+    },
+    {
+      "iso6393": "tsn",
+      "tags": [
+        "tn"
+      ],
+      "name": "Tswana"
+    },
+    {
+      "iso6393": "ton",
+      "tags": [
+        "to"
+      ],
+      "name": "Tongan"
+    },
+    {
+      "iso6393": "tur",
+      "tags": [
+        "tr"
+      ],
+      "name": "Turkish"
+    },
+    {
+      "iso6393": "tat",
+      "tags": [
+        "tt"
+      ],
+      "name": "Tatar"
+    },
+    {
+      "iso6393": "tyv",
+      "tags": [
+        "tyv"
+      ],
+      "name": "Tuvinian"
+    },
+    {
+      "iso6393": "uig",
+      "tags": [
+        "ug"
+      ],
+      "name": "Uyghur"
+    },
+    {
+      "iso6393": "ukr",
+      "tags": [
+        "uk"
+      ],
+      "name": "Ukrainian"
+    },
+    {
+      "iso6393": "urd",
+      "tags": [
+        "ur"
+      ],
+      "name": "Urdu"
+    },
+    {
+      "iso6393": "uzb",
+      "tags": [
+        "uz",
+        "uz-Cyrl"
+      ],
+      "name": "Uzbek"
+    },
+    {
+      "iso6393": "vec",
+      "tags": [
+        "vec"
+      ],
+      "name": "Venetian"
+    },
+    {
+      "iso6393": "vie",
+      "tags": [
+        "vi"
+      ],
+      "name": "Vietnamese"
+    },
+    {
+      "iso6393": "vmw",
+      "tags": [
+        "vmw"
+      ],
+      "name": "Makhuwa"
+    },
+    {
+      "iso6393": "wol",
+      "tags": [
+        "wo"
+      ],
+      "name": "Wolof"
+    },
+    {
+      "iso6393": "xho",
+      "tags": [
+        "xh"
+      ],
+      "name": "Xhosa"
+    },
+    {
+      "iso6393": "xnr",
+      "tags": [
+        "xnr"
+      ],
+      "name": "Kangri"
+    },
+    {
+      "iso6393": "yor",
+      "tags": [
+        "yo"
+      ],
+      "name": "Yoruba"
+    },
+    {
+      "iso6393": "yrl",
+      "tags": [
+        "yrl"
+      ],
+      "name": "Nheengatu"
+    },
+    {
+      "iso6393": "yue",
+      "tags": [
+        "yue",
+        "yue-Hans"
+      ],
+      "name": "Cantonese"
+    },
+    {
+      "iso6393": "zha",
+      "tags": [
+        "za"
+      ],
+      "name": "Zhuang"
+    },
+    {
+      "iso6393": "zho",
+      "tags": [
+        "zh",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "name": "Chinese"
+    },
+    {
+      "iso6393": "zul",
+      "tags": [
+        "zu"
+      ],
+      "name": "Zulu"
+    },
+    {
+      "iso6393": "ilo",
+      "tags": [
+        "ilo"
+      ],
+      "name": "Iloko"
+    },
+    {
+      "iso6393": "hil",
+      "tags": [
+        "hil"
+      ],
+      "name": "Hiligaynon"
+    },
+    {
+      "iso6393": "war",
+      "tags": [
+        "war"
+      ],
+      "name": "Waray (Philippines)"
+    },
+    {
+      "iso6393": "pam",
+      "tags": [
+        "pam"
+      ],
+      "name": "Pampanga"
+    },
+    {
+      "iso6393": "mdh",
+      "tags": [
+        "mdh"
+      ],
+      "name": "Maguindanaon"
+    },
+    {
+      "iso6393": "mrw",
+      "tags": [
+        "mrw"
+      ],
+      "name": "Maranao"
+    },
+    {
+      "iso6393": "tsg",
+      "tags": [
+        "tsg"
+      ],
+      "name": "Tausug"
+    },
+    {
+      "iso6393": "div",
+      "tags": [
+        "dv"
+      ],
+      "name": "Dhivehi"
+    },
+    {
+      "iso6393": "ace",
+      "tags": [
+        "ace"
+      ],
+      "name": "Achinese"
+    },
+    {
+      "iso6393": "min",
+      "tags": [
+        "min"
+      ],
+      "name": "Minangkabau"
+    },
+    {
+      "iso6393": "mad",
+      "tags": [
+        "mad"
+      ],
+      "name": "Madurese"
+    },
+    {
+      "iso6393": "lin",
+      "tags": [
+        "ln"
+      ],
+      "name": "Lingala"
+    },
+    {
+      "iso6393": "hat",
+      "tags": [
+        "ht"
+      ],
+      "name": "Haitian"
+    },
+    {
+      "iso6393": "nya",
+      "tags": [
+        "ny"
+      ],
+      "name": "Nyanja"
+    }
+  ],
+  "record_candidates": [
+    {
+      "id": "catalogue-001",
+      "title": "Sahîh-i Buhârî",
+      "source": "https://sunnah.com/bukhari",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-002",
+      "title": "Sahîh-i Müslim",
+      "source": "https://sunnah.com/muslim",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-003",
+      "title": "Sünen-i Ebû Dâvûd",
+      "source": "https://sunnah.com/abudawud",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-004",
+      "title": "Câmiu’t-Tirmizî",
+      "source": "https://sunnah.com/tirmidhi",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-005",
+      "title": "Sünen-i Nesâî",
+      "source": "https://sunnah.com/nasai",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-006",
+      "title": "Sünen-i İbn Mâce",
+      "source": "https://sunnah.com/ibnmajah",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-007",
+      "title": "el-Muvatta",
+      "source": "https://sunnah.com/malik",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-008",
+      "title": "el-Müsned",
+      "source": "https://sunnah.com/ahmad",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-009",
+      "title": "Sünen-i Dârimî",
+      "source": "https://sunnah.com/darimi",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-010",
+      "title": "el-Musannef — Abdürrezzâk es-San‘ânî",
+      "source": "https://sunnah.com/abdurrazzaq",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-011",
+      "title": "el-Musannef — İbn Ebû Şeybe",
+      "source": "https://sunnah.com/ibnabishayba",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-012",
+      "title": "Sahîh-i İbn Huzeyme",
+      "source": "https://sunnah.com/ibnkhuzayma",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-013",
+      "title": "Sahîh-i İbn Hibbân",
+      "source": "https://sunnah.com/ibnhibban",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-014",
+      "title": "el-Müstedrek",
+      "source": "https://sunnah.com/hakim",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-015",
+      "title": "Sünen-i Dârekutnî",
+      "source": "https://sunnah.com/daraqutni",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-016",
+      "title": "es-Sünenü’l-kübrâ — Beyhakî",
+      "source": "https://sunnah.com/bayhaqi",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-017",
+      "title": "es-Sünenü’l-kübrâ — Nesâî",
+      "source": "https://sunnah.com/nasaikubra",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-018",
+      "title": "el-Edebü’l-müfred",
+      "source": "https://sunnah.com/adab",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-019",
+      "title": "eş-Şemâilü’l-Muhammediyye",
+      "source": "https://sunnah.com/shamail",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-020",
+      "title": "Riyâzü’s-sâlihîn",
+      "source": "https://sunnah.com/riyadussalihin",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-021",
+      "title": "Bulûğu’l-merâm",
+      "source": "https://sunnah.com/bulugh",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-022",
+      "title": "el-Erbaûn",
+      "source": "https://sunnah.com/nawawi40",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-023",
+      "title": "Sahîfetü Hemmâm",
+      "source": "https://islamansiklopedisi.org.tr/hemmam-b-munebbih",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-024",
+      "title": "Câmiu’l-beyân",
+      "source": "https://islamansiklopedisi.org.tr/camiul-beyan-an-tevili-ayil-kuran",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-025",
+      "title": "Fethu’l-bârî",
+      "source": "https://islamansiklopedisi.org.tr/fethul-bari",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-026",
+      "title": "el-Esmâ ve’s-sıfât",
+      "source": "https://islamansiklopedisi.org.tr/el-esma-ves-sifat--beyhaki",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-027",
+      "title": "el-İsâbe",
+      "source": "https://islamansiklopedisi.org.tr/el-isabe",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-028",
+      "title": "et-Tabakâtü’l-kübrâ",
+      "source": "https://islamansiklopedisi.org.tr/et-tabakatul-kubra--ibn-sad",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-029",
+      "title": "es-Sîretü’n-nebeviyye",
+      "source": "https://islamansiklopedisi.org.tr/ibn-hisam",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-030",
+      "title": "el-Hidâye",
+      "source": "https://islamansiklopedisi.org.tr/el-hidaye",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-031",
+      "title": "el-Müdevvenetü’l-kübrâ",
+      "source": "https://islamansiklopedisi.org.tr/el-mudevvenetul-kubra",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-032",
+      "title": "el-Muğnî",
+      "source": "https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-033",
+      "title": "Hadislerle İslâm",
+      "source": "https://hadislerleislam.diyanet.gov.tr/",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-034",
+      "title": "Kur’an-ı Kerim",
+      "source": "https://tanzil.net/",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-035",
+      "title": "Kur’an Yolu tefsiri",
+      "source": "https://kuran.diyanet.gov.tr/",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-042",
+      "title": "Tefsîrü’l-Kur’âni’l-Azîm",
+      "source": "https://islamansiklopedisi.org.tr/tefsirul-kuranil-azim",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-043",
+      "title": "İhyâü ulûmi’d-dîn",
+      "source": "https://islamansiklopedisi.org.tr/ihyau-ulumid-din",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-044",
+      "title": "Şerhu’l-akāid",
+      "source": "https://islamansiklopedisi.org.tr/serhul-akaid",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-045",
+      "title": "Mefâtîhu’l-gayb",
+      "source": "https://islamansiklopedisi.org.tr/mefatihul-gayb--razi",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-046",
+      "title": "el-Muvâfakāt",
+      "source": "https://islamansiklopedisi.org.tr/el-muvafakat",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-047",
+      "title": "el-Müfredât",
+      "source": "https://islamansiklopedisi.org.tr/el-mufredat--ragib",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-048",
+      "title": "Kitâbü’t-Tevhîd",
+      "source": "https://islamansiklopedisi.org.tr/kitabut-tevhid--maturidi",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-049",
+      "title": "el-İtkān",
+      "source": "https://islamansiklopedisi.org.tr/el-itkan",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-050",
+      "title": "el-Ezkâr",
+      "source": "https://islamansiklopedisi.org.tr/el-ezkar",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-051",
+      "title": "Minhâcü’t-tâlibîn",
+      "source": "https://islamansiklopedisi.org.tr/minhacut-talibin",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-052",
+      "title": "el-Minhâc (Sahîh-i Müslim şerhi)",
+      "source": "https://islamansiklopedisi.org.tr/el-minhac",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-053",
+      "title": "Menâzilü’s-sâirîn",
+      "source": "https://islamansiklopedisi.org.tr/menazilus-sairin",
+      "kind": "work_candidate",
+      "work_identity_resolution": "candidate_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-056",
+      "title": "Sahîh-i Buhârî — tarihî dördüncü cilt",
+      "source": "https://www.loc.gov/item/2021667384/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-057",
+      "title": "Sahîh-i Buhârî — muhtasar tarihî nüsha",
+      "source": "https://www.loc.gov/item/2021667288/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-058",
+      "title": "el-İtkān — tarihî yazma",
+      "source": "https://www.loc.gov/item/2015377135/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-059",
+      "title": "el-İhtiyâr li-ta‘lîli’l-Muhtâr — tarihî yazma",
+      "source": "https://www.loc.gov/item/2014371007/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "catalogue-060",
+      "title": "Ünsü’l-munkatıîn — tarihî yazma",
+      "source": "https://www.loc.gov/item/2016496618/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "loc-2018371612",
+      "title": "Tefsīr al-Bayḍāwī (Beyzâvî Tefsiri)",
+      "source": "https://www.loc.gov/item/2018371612/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "loc-2017481098",
+      "title": "Meṣâbîḥu’s-sünne (Mesâbîhu’s-Sünne)",
+      "source": "https://www.loc.gov/item/2017481098/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "loc-2022418917",
+      "title": "Kitāb al-farāʾiḍ: mawārīth (Kitâbü’l-Ferâiz)",
+      "source": "https://www.loc.gov/item/2022418917/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "loc-2018371611",
+      "title": "Şerhu’l-Mevâkıf",
+      "source": "https://www.loc.gov/item/2018371611/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "loc-2017481031",
+      "title": "et-Ta‘rîfât",
+      "source": "https://www.loc.gov/item/2017481031/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "loc-2016496933",
+      "title": "el-Cevâhir ve’d-Dürer",
+      "source": "https://www.loc.gov/item/2016496933/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "loc-2017481175",
+      "title": "Şevâkilü’l-hûr fî şerhi Heyâkili’n-nûr",
+      "source": "https://www.loc.gov/item/2017481175/",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "qdl-14758",
+      "title": "el-Muhtasar fî ahbâri’l-beşer",
+      "source": "https://www.qdl.qa/en/archive/qnlhc/14758",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "qdl-bl-or1524",
+      "title": "Kitāb ʿajāʾib al-aqālīm al-sabʿah (katalog başlığı)",
+      "source": "https://www.qdl.qa/en/archive/81055/vdc_100081349737.0x000001",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "qdl-12955",
+      "title": "Muʿīn al-ḥukkām (Muînü’l-hükkâm)",
+      "source": "https://www.qdl.qa/en/archive/qnlhc/12955",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "qdl-12954",
+      "title": "Târîhu’l-hulefâ ve Âsârü’l-üvel",
+      "source": "https://www.qdl.qa/en/archive/qnlhc/12954",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "qdl-12981",
+      "title": "el-Bed’ ve’t-târîh",
+      "source": "https://www.qdl.qa/en/archive/qnlhc/12981",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "nyu_aco001239",
+      "title": "Kitāb khulāṣat al-Dhahab al-masbūk",
+      "source": "https://aco.dlib.nyu.edu/book/nyu_aco001239/1",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    },
+    {
+      "id": "columbia_aco000493",
+      "title": "al-Muqaddimah",
+      "source": "https://aco.dlib.nyu.edu/book/columbia_aco000493/1",
+      "kind": "historical_witness",
+      "work_identity_resolution": "witness_to_work_pending",
+      "default_language_state": "open"
+    }
+  ],
+  "modes": [
+    "read",
+    "download",
+    "print",
+    "audio"
+  ],
+  "translation_requirement": "Approved source-edition mapping and target language must match all format proofs; preserve original unchanged. Quran translation follows separate approved meal workflow; TTS not Arabic Quran recitation.",
+  "default_cells_state": "open",
+  "overrides": [],
+  "counts": {
+    "record_candidates": 66,
+    "language_identities": 181,
+    "planning_rows": 11946,
+    "planning_cells": 47784,
+    "approved_cells": 0
+  },
+  "tts_model_list": {
+    "provider": "Meta MMS TTS",
+    "source": "https://dl.fbaipublicfiles.com/mms/tts/all-tts-languages.html",
+    "source_sha256": "41d1aeafa67315bf7c0a1a34196384faf6523ce36e974557ba8b40dfd16f039e",
+    "license_source": "https://github.com/facebookresearch/fairseq/blob/main/examples/mms/README.md",
+    "license": "CC BY-NC 4.0 code and weights; dataset/voice/output rights and religious pronunciation require independent validation",
+    "model_rows": 1143,
+    "distinct_base_iso": 1107,
+    "exact_listed": 85,
+    "not_exact_or_variant": 91,
+    "public_audio_approved": 0,
+    "rows": [
+      {
+        "iso6393": "ady",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "afr",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "aka",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "aka"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "amh",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "amh"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ara",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ara"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "asm",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "asm"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ast",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "aze",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "bak",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "bak"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "bal",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "bel",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "bul",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "bul"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "bgc",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "bgc"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "bho",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "blo",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ben",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ben"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "bre",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "brx",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "bos",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "bua",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "cat",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "cat"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ceb",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ceb"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "chr",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ckb",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ces",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "csw",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "chv",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "chv"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "cym",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "cym"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "dan",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "deu",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "deu"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "doi",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "dsb",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ewe",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ewe"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ell",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ell"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "eng",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "eng"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "spa",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "spa"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "est",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "eus",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "eus"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "fas",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "fas"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ful",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ful"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "fin",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "fin"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "fil",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "fao",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "fao"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "fra",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "fra"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "fry",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "gle",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "gaa",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "gla",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "glg",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "guj",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "guj"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "hau",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "hau"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "heb",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "heb"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "hin",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "hin"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "hrv",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "hsb",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "hun",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "hun"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "hye",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ind",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ind"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ibo",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "iii",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "isl",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "isl"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ita",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "jpn",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "jav",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "jav"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kat",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kbd",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kea",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kek",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "kek"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kgp",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kik",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "kik"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kaz",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "kaz"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "khm",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "khm"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kan",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "kan"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kor",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "kor"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kok",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kas",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ksh",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kur",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kxv",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "kxv"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kir",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "kir"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ltz",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "lij",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "lld",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "lmo",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "lao",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "lao"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "lit",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "lav",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "lav"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mai",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "mai"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mri",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mkd",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mal",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "mal"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mon",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "mon"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mni",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mar",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "mar"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "msa",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mlt",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mya",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "mya"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "nds",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "nep",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "nld",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "nld"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "nno",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "nor",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "nqo",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "nso",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "oci",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "orm",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "orm"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ori",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "pan",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "pan"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "pcm",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "pcm"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "pol",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "pol"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "pms",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "prg",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "pus",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "por",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "por"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "que",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "quc",
+        "status": "script_or_dialect_candidate",
+        "model_ids": [
+          "quc-dialect_north",
+          "quc-dialect_east",
+          "quc-dialect_central"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "raj",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "roh",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ron",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ron"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "rus",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "rus"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "kin",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "kin"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "sah",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "sah"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "sat",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "srd",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "scn",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "snd",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "shn",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "shn"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "sin",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "slk",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "slv",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "som",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "som"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "sqi",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "sqi"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "srp",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "sot",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "sun",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "sun"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "suz",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "suz"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "swe",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "swe"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "swa",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "syr",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "szl",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tam",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "tam"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tel",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "tel"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tgk",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "tgk"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tha",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "tha"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tir",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "tir"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tuk",
+        "status": "script_or_dialect_candidate",
+        "model_ids": [
+          "tuk-script_latin",
+          "tuk-script_arabic"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tsn",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ton",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tur",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "tur"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tat",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "tat"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tyv",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "uig",
+        "status": "script_or_dialect_candidate",
+        "model_ids": [
+          "uig-script_arabic",
+          "uig-script_cyrillic"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ukr",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ukr"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "urd",
+        "status": "script_or_dialect_candidate",
+        "model_ids": [
+          "urd-script_devanagari",
+          "urd-script_arabic",
+          "urd-script_latin"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "uzb",
+        "status": "script_or_dialect_candidate",
+        "model_ids": [
+          "uzb-script_cyrillic"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "vec",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "vie",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "vie"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "vmw",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "vmw"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "wol",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "xho",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "xnr",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "xnr"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "yor",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "yor"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "yrl",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "yue",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "zha",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "zho",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "zul",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ilo",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ilo"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "hil",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "hil"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "war",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "war"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "pam",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "pam"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mdh",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mrw",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "mrw"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "tsg",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "div",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "div"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "ace",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "ace"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "min",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "min"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "mad",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "mad"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "lin",
+        "status": "not_listed_as_exact_identity",
+        "model_ids": [],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "hat",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "hat"
+        ],
+        "review_pending": true,
+        "approved": false
+      },
+      {
+        "iso6393": "nya",
+        "status": "exact_iso_listed",
+        "model_ids": [
+          "nya"
+        ],
+        "review_pending": true,
+        "approved": false
+      }
+    ],
+    "variant_candidate_only": 5
+  },
+  "rules": {
+    "human_review_required": true,
+    "no_synthetic_quran_recitation": true,
+    "no_unlicensed_voice_cloning": true,
+    "no_publication_without_rights_and_scholarship": true,
+    "no_fallback_counting": true
+  }
+}
