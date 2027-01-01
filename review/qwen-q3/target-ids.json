@@ -1,0 +1,746 @@
+{
+  "source_revision": "7f6865f357f903a94afc57698995cd4c9516309e5926b39e95cfdc8b807fcc46",
+  "target_iso6393": [
+    "ace",
+    "ady",
+    "afr",
+    "aka",
+    "amh",
+    "ara",
+    "asm",
+    "ast",
+    "aze",
+    "bak",
+    "bal",
+    "bel",
+    "ben",
+    "bgc",
+    "bho",
+    "blo",
+    "bos",
+    "bre",
+    "brx",
+    "bua",
+    "bul",
+    "cat",
+    "ceb",
+    "ces",
+    "chr",
+    "chv",
+    "ckb",
+    "csw",
+    "cym",
+    "dan",
+    "deu",
+    "div",
+    "doi",
+    "dsb",
+    "ell",
+    "eng",
+    "est",
+    "eus",
+    "ewe",
+    "fao",
+    "fas",
+    "fil",
+    "fin",
+    "fra",
+    "fry",
+    "ful",
+    "gaa",
+    "gla",
+    "gle",
+    "glg",
+    "guj",
+    "hat",
+    "hau",
+    "heb",
+    "hil",
+    "hin",
+    "hrv",
+    "hsb",
+    "hun",
+    "hye",
+    "ibo",
+    "iii",
+    "ilo",
+    "ind",
+    "isl",
+    "ita",
+    "jav",
+    "jpn",
+    "kan",
+    "kas",
+    "kat",
+    "kaz",
+    "kbd",
+    "kea",
+    "kek",
+    "kgp",
+    "khm",
+    "kik",
+    "kin",
+    "kir",
+    "kok",
+    "kor",
+    "ksh",
+    "kur",
+    "kxv",
+    "lao",
+    "lav",
+    "lij",
+    "lin",
+    "lit",
+    "lld",
+    "lmo",
+    "ltz",
+    "mad",
+    "mai",
+    "mal",
+    "mar",
+    "mdh",
+    "min",
+    "mkd",
+    "mlt",
+    "mni",
+    "mon",
+    "mri",
+    "mrw",
+    "msa",
+    "mya",
+    "nds",
+    "nep",
+    "nld",
+    "nno",
+    "nor",
+    "nqo",
+    "nso",
+    "nya",
+    "oci",
+    "ori",
+    "orm",
+    "pam",
+    "pan",
+    "pcm",
+    "pms",
+    "pol",
+    "por",
+    "prg",
+    "pus",
+    "quc",
+    "que",
+    "raj",
+    "roh",
+    "ron",
+    "rus",
+    "sah",
+    "sat",
+    "scn",
+    "shn",
+    "sin",
+    "slk",
+    "slv",
+    "snd",
+    "som",
+    "sot",
+    "spa",
+    "sqi",
+    "srd",
+    "srp",
+    "sun",
+    "suz",
+    "swa",
+    "swe",
+    "syr",
+    "szl",
+    "tam",
+    "tat",
+    "tel",
+    "tgk",
+    "tha",
+    "tir",
+    "ton",
+    "tsg",
+    "tsn",
+    "tuk",
+    "tur",
+    "tyv",
+    "uig",
+    "ukr",
+    "urd",
+    "uzb",
+    "vec",
+    "vie",
+    "vmw",
+    "war",
+    "wol",
+    "xho",
+    "xnr",
+    "yor",
+    "yrl",
+    "yue",
+    "zha",
+    "zho",
+    "zul"
+  ],
+  "allowedTags": {
+    "ady": [
+      "ady"
+    ],
+    "afr": [
+      "af"
+    ],
+    "aka": [
+      "ak"
+    ],
+    "amh": [
+      "am"
+    ],
+    "ara": [
+      "ar"
+    ],
+    "asm": [
+      "as"
+    ],
+    "ast": [
+      "ast"
+    ],
+    "aze": [
+      "az"
+    ],
+    "bak": [
+      "ba"
+    ],
+    "bal": [
+      "bal-Latn"
+    ],
+    "bel": [
+      "be"
+    ],
+    "bul": [
+      "bg"
+    ],
+    "bgc": [
+      "bgc"
+    ],
+    "bho": [
+      "bho"
+    ],
+    "blo": [
+      "blo"
+    ],
+    "ben": [
+      "bn"
+    ],
+    "bre": [
+      "br"
+    ],
+    "brx": [
+      "brx"
+    ],
+    "bos": [
+      "bs",
+      "bs-Cyrl"
+    ],
+    "bua": [
+      "bua"
+    ],
+    "cat": [
+      "ca"
+    ],
+    "ceb": [
+      "ceb"
+    ],
+    "chr": [
+      "chr"
+    ],
+    "ckb": [
+      "ckb"
+    ],
+    "ces": [
+      "cs"
+    ],
+    "csw": [
+      "csw"
+    ],
+    "chv": [
+      "cv"
+    ],
+    "cym": [
+      "cy"
+    ],
+    "dan": [
+      "da"
+    ],
+    "deu": [
+      "de"
+    ],
+    "doi": [
+      "doi"
+    ],
+    "dsb": [
+      "dsb"
+    ],
+    "ewe": [
+      "ee"
+    ],
+    "ell": [
+      "el"
+    ],
+    "eng": [
+      "en"
+    ],
+    "spa": [
+      "es"
+    ],
+    "est": [
+      "et"
+    ],
+    "eus": [
+      "eu"
+    ],
+    "fas": [
+      "fa"
+    ],
+    "ful": [
+      "ff-Adlm"
+    ],
+    "fin": [
+      "fi"
+    ],
+    "fil": [
+      "fil"
+    ],
+    "fao": [
+      "fo"
+    ],
+    "fra": [
+      "fr"
+    ],
+    "fry": [
+      "fy"
+    ],
+    "gle": [
+      "ga"
+    ],
+    "gaa": [
+      "gaa"
+    ],
+    "gla": [
+      "gd"
+    ],
+    "glg": [
+      "gl"
+    ],
+    "guj": [
+      "gu"
+    ],
+    "hau": [
+      "ha"
+    ],
+    "heb": [
+      "he"
+    ],
+    "hin": [
+      "hi",
+      "hi-Latn"
+    ],
+    "hrv": [
+      "hr"
+    ],
+    "hsb": [
+      "hsb"
+    ],
+    "hun": [
+      "hu"
+    ],
+    "hye": [
+      "hy"
+    ],
+    "ind": [
+      "id"
+    ],
+    "ibo": [
+      "ig"
+    ],
+    "iii": [
+      "ii"
+    ],
+    "isl": [
+      "is"
+    ],
+    "ita": [
+      "it"
+    ],
+    "jpn": [
+      "ja"
+    ],
+    "jav": [
+      "jv"
+    ],
+    "kat": [
+      "ka"
+    ],
+    "kbd": [
+      "kbd"
+    ],
+    "kea": [
+      "kea"
+    ],
+    "kek": [
+      "kek"
+    ],
+    "kgp": [
+      "kgp"
+    ],
+    "kik": [
+      "ki"
+    ],
+    "kaz": [
+      "kk",
+      "kk-Arab"
+    ],
+    "khm": [
+      "km"
+    ],
+    "kan": [
+      "kn"
+    ],
+    "kor": [
+      "ko"
+    ],
+    "kok": [
+      "kok",
+      "kok-Latn"
+    ],
+    "kas": [
+      "ks",
+      "ks-Deva"
+    ],
+    "ksh": [
+      "ksh"
+    ],
+    "kur": [
+      "ku"
+    ],
+    "kxv": [
+      "kxv",
+      "kxv-Deva",
+      "kxv-Orya",
+      "kxv-Telu"
+    ],
+    "kir": [
+      "ky"
+    ],
+    "ltz": [
+      "lb"
+    ],
+    "lij": [
+      "lij"
+    ],
+    "lld": [
+      "lld"
+    ],
+    "lmo": [
+      "lmo"
+    ],
+    "lao": [
+      "lo"
+    ],
+    "lit": [
+      "lt"
+    ],
+    "lav": [
+      "lv"
+    ],
+    "mai": [
+      "mai"
+    ],
+    "mri": [
+      "mi"
+    ],
+    "mkd": [
+      "mk"
+    ],
+    "mal": [
+      "ml"
+    ],
+    "mon": [
+      "mn"
+    ],
+    "mni": [
+      "mni"
+    ],
+    "mar": [
+      "mr"
+    ],
+    "msa": [
+      "ms"
+    ],
+    "mlt": [
+      "mt"
+    ],
+    "mya": [
+      "my"
+    ],
+    "nds": [
+      "nds"
+    ],
+    "nep": [
+      "ne"
+    ],
+    "nld": [
+      "nl"
+    ],
+    "nno": [
+      "nn"
+    ],
+    "nor": [
+      "no"
+    ],
+    "nqo": [
+      "nqo"
+    ],
+    "nso": [
+      "nso"
+    ],
+    "oci": [
+      "oc"
+    ],
+    "orm": [
+      "om"
+    ],
+    "ori": [
+      "or"
+    ],
+    "pan": [
+      "pa"
+    ],
+    "pcm": [
+      "pcm"
+    ],
+    "pol": [
+      "pl"
+    ],
+    "pms": [
+      "pms"
+    ],
+    "prg": [
+      "prg"
+    ],
+    "pus": [
+      "ps"
+    ],
+    "por": [
+      "pt"
+    ],
+    "que": [
+      "qu"
+    ],
+    "quc": [
+      "quc"
+    ],
+    "raj": [
+      "raj"
+    ],
+    "roh": [
+      "rm"
+    ],
+    "ron": [
+      "ro"
+    ],
+    "rus": [
+      "ru"
+    ],
+    "kin": [
+      "rw"
+    ],
+    "sah": [
+      "sah"
+    ],
+    "sat": [
+      "sat"
+    ],
+    "srd": [
+      "sc"
+    ],
+    "scn": [
+      "scn"
+    ],
+    "snd": [
+      "sd",
+      "sd-Deva"
+    ],
+    "shn": [
+      "shn"
+    ],
+    "sin": [
+      "si"
+    ],
+    "slk": [
+      "sk"
+    ],
+    "slv": [
+      "sl"
+    ],
+    "som": [
+      "so"
+    ],
+    "sqi": [
+      "sq"
+    ],
+    "srp": [
+      "sr",
+      "sr-Latn"
+    ],
+    "sot": [
+      "st"
+    ],
+    "sun": [
+      "su"
+    ],
+    "suz": [
+      "suz-Sunu"
+    ],
+    "swe": [
+      "sv"
+    ],
+    "swa": [
+      "sw"
+    ],
+    "syr": [
+      "syr"
+    ],
+    "szl": [
+      "szl"
+    ],
+    "tam": [
+      "ta"
+    ],
+    "tel": [
+      "te"
+    ],
+    "tgk": [
+      "tg"
+    ],
+    "tha": [
+      "th"
+    ],
+    "tir": [
+      "ti"
+    ],
+    "tuk": [
+      "tk"
+    ],
+    "tsn": [
+      "tn"
+    ],
+    "ton": [
+      "to"
+    ],
+    "tur": [
+      "tr"
+    ],
+    "tat": [
+      "tt"
+    ],
+    "tyv": [
+      "tyv"
+    ],
+    "uig": [
+      "ug"
+    ],
+    "ukr": [
+      "uk"
+    ],
+    "urd": [
+      "ur"
+    ],
+    "uzb": [
+      "uz",
+      "uz-Cyrl"
+    ],
+    "vec": [
+      "vec"
+    ],
+    "vie": [
+      "vi"
+    ],
+    "vmw": [
+      "vmw"
+    ],
+    "wol": [
+      "wo"
+    ],
+    "xho": [
+      "xh"
+    ],
+    "xnr": [
+      "xnr"
+    ],
+    "yor": [
+      "yo"
+    ],
+    "yrl": [
+      "yrl"
+    ],
+    "yue": [
+      "yue",
+      "yue-Hans"
+    ],
+    "zha": [
+      "za"
+    ],
+    "zho": [
+      "zh",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "zul": [
+      "zu"
+    ],
+    "ilo": [
+      "ilo"
+    ],
+    "hil": [
+      "hil"
+    ],
+    "war": [
+      "war"
+    ],
+    "pam": [
+      "pam"
+    ],
+    "mdh": [
+      "mdh"
+    ],
+    "mrw": [
+      "mrw"
+    ],
+    "tsg": [
+      "tsg"
+    ],
+    "div": [
+      "dv"
+    ],
+    "ace": [
+      "ace"
+    ],
+    "min": [
+      "min"
+    ],
+    "mad": [
+      "mad"
+    ],
+    "lin": [
+      "ln"
+    ],
+    "hat": [
+      "ht"
+    ],
+    "nya": [
+      "ny"
+    ]
+  },
+  "translation_status": "not_verified"
+}
