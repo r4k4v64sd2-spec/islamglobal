@@ -125,6 +125,7 @@ body.ig-v4[data-ig-reduce-motion="true"],body.ig-v4[data-ig-reduce-motion="true"
     --ig-depth-forest:#103c2c;
     --ig-depth-shadow:0 2px 0 #123d2e08,0 9px 20px -12px #123d2e38,0 24px 56px -38px #123d2e5c;
   }
+  .ig-v4:not([data-ig-contrast="true"]) {--diamond-detail:#374c42}
   .ig-v4:not([data-ig-contrast="true"]) .v4-welcome {
     background:
       repeating-radial-gradient(ellipse at 104% -36%,transparent 0 41px,#bc879c12 42px 43px,transparent 44px 59px),
@@ -149,7 +150,8 @@ body.ig-v4[data-ig-reduce-motion="true"],body.ig-v4[data-ig-reduce-motion="true"
   .ig-v4:not([data-ig-contrast="true"]) .v4-reading .v4-secondary {border-color:#b1d0bf;color:#fff}
   .ig-v4:not([data-ig-contrast="true"]) .v4-reading a:focus-visible {outline:3px solid #fff;outline-offset:4px}
   .ig-v4:not([data-ig-contrast="true"]) :is(.v4-card,.ig-home-shahada,.ig-home-access,.v4-learning-return,.v4-principles) {
-    background:linear-gradient(145deg,var(--home-paper),var(--home-matte));
+    background-color:var(--home-paper);
+    background-image:linear-gradient(145deg,var(--home-paper),var(--home-matte));
     box-shadow:inset 0 1px #ffffffa0,var(--ig-depth-shadow);
     border-color:var(--ig-depth-edge);
   }
@@ -176,7 +178,7 @@ body.ig-v4[data-ig-reduce-motion="true"],body.ig-v4[data-ig-reduce-motion="true"
     box-shadow:inset 0 1px #fff,var(--ig-depth-shadow);
   }
   :is(.ig-home-en,.ig-localized) :is(article,.card){box-shadow:var(--ig-depth-shadow)}
-  .dark .ig-v4:not([data-ig-contrast="true"]) {--ig-depth-edge:#577961;--ig-depth-pink:#583545;--home-matte:#10281e;--ig-depth-shadow:0 2px 0 #0002,0 16px 30px -18px #0008}
+  .dark .ig-v4:not([data-ig-contrast="true"]) {--ig-depth-edge:#577961;--ig-depth-pink:#48313c;--diamond-detail:#c8d8cb;--home-matte:#10281e;--ig-depth-shadow:0 2px 0 #0002,0 16px 30px -18px #0008}
   .dark .ig-v4:not([data-ig-contrast="true"]) .v4-welcome {background:repeating-radial-gradient(ellipse at 110% -36%,transparent 0 41px,#f8cddd14 42px 43px,transparent 44px 59px),radial-gradient(ellipse at 100% 0,#52313e,transparent 55%),linear-gradient(145deg,#142c20,#193b2c)}
   .dark .ig-v4:not([data-ig-contrast="true"]) :is(.v4-card,.ig-home-shahada,.ig-home-access,.v4-learning-return,.v4-principles){box-shadow:inset 0 1px #ffffff15,var(--ig-depth-shadow)}
 }
