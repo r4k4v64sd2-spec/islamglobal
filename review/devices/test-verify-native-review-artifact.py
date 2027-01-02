@@ -58,4 +58,33 @@ class TestVerifier(unittest.TestCase):
     def test_nested_payload_is_opaque(self):
         d=self.make('ios',payload=b'arbitrary synthetic bytes')
         self.assertEqual(m.verify(self.file,d,'ios')['payload_bytes'],25)
+    def test_nul_filename_truncation(self):
+        self.make(extras=[('safeXignored',b'x')])
+        self.file.write_bytes(self.file.read_bytes().replace(b'safeXignored',b'safe\0ignored'))
+        with self.assertRaisesRegex(ValueError,'ambiguous original'):m.verify(self.file,sha(self.file.read_bytes()),'android')
+    def test_file_directory_collision(self):
+        for items in [[('folder',b'x'),('folder/inner',b'y')],[('FOLDER/inner',b'x'),('folder',b'y')]]:
+            d=self.make(extras=items)
+            with self.assertRaisesRegex(ValueError,'file-directory'):m.verify(self.file,d,'android')
+    def test_manifest_ambiguity_casefold(self):
+        d=self.make(extras=[('other/sha256sums',b'fake')])
+        with self.assertRaisesRegex(ValueError,'exactly one'):m.verify(self.file,d,'android')
+    def test_payload_ambiguity_casefold(self):
+        d=self.make(extras=[('other/'+m.PAYLOADS['android'].upper(),b'fake')])
+        with self.assertRaisesRegex(ValueError,'duplicate payload'):m.verify(self.file,d,'android')
+    def test_non_zip_prefix(self):
+        self.make()
+        self.file.write_bytes(b'MZFAKE'+self.file.read_bytes())
+        with self.assertRaisesRegex(ValueError,'plain ZIP'):m.verify(self.file,sha(self.file.read_bytes()),'android')
+    def test_windows_aliases(self):
+        for p in ['note.txt.','note.txt ', ' AUX.txt','NUL.data','COM1.exe','LPT9', 'x?y.txt']:
+            d=self.make(extras=[(p,b'x')])
+            with self.assertRaisesRegex(ValueError,'nonportable'):m.verify(self.file,d,'android')
+    def test_unicode_canonical_duplicate(self):
+        d=self.make(extras=[('é.txt',b'x'),('e\u0301.txt',b'y')])
+        with self.assertRaisesRegex(ValueError,'duplicate'):m.verify(self.file,d,'android')
+    def test_regular_directory_mode_mismatch(self):
+        z=zipfile.ZipInfo('folder/');z.create_system=3;z.external_attr=(stat.S_IFREG|0o644)<<16
+        d=self.make(extras=[(z,b'')])
+        with self.assertRaisesRegex(ValueError,'directory mode'):m.verify(self.file,d,'android')
 if __name__=='__main__':unittest.main()
