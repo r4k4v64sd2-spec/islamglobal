@@ -147,7 +147,8 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    await menu.focus();await tab.keyboard.press('Enter');
    const panel=tab.locator('.v4-top .ig-language .ig-panel');
    assert.equal(await panel.locator('a[lang]').count(),33);
-   assert.match(await menu.textContent(),/181 hedef/);
+   assert.match(await menu.textContent(),/Dünya dilleri/);
+   assert.match(await panel.innerText(),/181 dil kimliği ilk dalgadır/);
    assert.equal(await panel.locator('a[href="/world-languages"]').count(),1);
    const bounds=await panel.boundingBox();assert(bounds&&bounds.x>=0&&bounds.x+bounds.width<=width+1,JSON.stringify(bounds));
    const cards=await tab.locator('.v4-card').evaluateAll(nodes=>nodes.map(n=>({body:parseFloat(getComputedStyle(n.querySelector('p')).fontSize),height:n.getBoundingClientRect().height,width:n.getBoundingClientRect().width})));
@@ -156,6 +157,50 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.equal(await panel.isVisible(),false);
    assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    return {languageChoices:33,cardCount:cards.length,viewport:width};
+  }finally{await ctx.close()}
+ });
+
+
+ await check(engine+' accessible shahada, all-languages link and local-only voice guide',async()=>{
+  const ctx=await browser.newContext(contextOptions),external=[],errors=[];
+  try {
+   await ctx.route('**/*',route=>{const u=new URL(route.request().url());if(u.origin===new URL(base).origin)return route.continue();external.push(u.hostname);return route.abort()});
+   const tab=await ctx.newPage();tab.on('pageerror',e=>errors.push(e.message));
+   await tab.addInitScript(()=>{
+    const remote={lang:'tr-TR',localService:false},local={lang:'en-US',localService:true};
+    window.guideCalls=[];window.guideCancels=0;
+    Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{
+     getVoices:()=>[remote,local],addEventListener(){},
+     speak(u){window.guideCalls.push({text:u.text,lang:u.lang,local:u.voice.localService});window.guideCurrent=u},
+     cancel(){window.guideCancels++}
+    }});
+    Object.defineProperty(window,'SpeechSynthesisUtterance',{configurable:true,value:function(text){this.text=text}});
+   });
+   await go(tab,'/');
+   const shahada=tab.locator('.ig-home-shahada'),lang=tab.locator('#home-voice-lang'),start=tab.locator('#home-voice-start'),stop=tab.locator('#home-voice-stop'),status=tab.locator('#home-voice-status'),world=tab.locator('.ig-world-direct');
+   await tab.waitForFunction(()=>!document.getElementById('home-voice-lang').disabled);
+   assert.equal(await shahada.locator('[lang=ar]').getAttribute('dir'),'rtl');
+   assert.match(await shahada.innerText(),/Kur’ân âyeti değildir/);
+   assert.equal(await world.getAttribute('href'),'/world-languages');
+   assert(await world.isVisible());
+   await world.focus();assert(await world.evaluate(n=>document.activeElement===n));
+   assert(await start.isDisabled());
+   assert.match(await status.textContent(),/No local voice/);
+   assert.deepEqual(await tab.evaluate(()=>window.guideCalls),[]);
+   await lang.selectOption('en');assert(!(await start.isDisabled()));
+   await start.focus();await start.press('Enter');
+   assert.deepEqual(await tab.evaluate(()=>window.guideCalls),[{text:'Open the world languages link to choose a language. Use the reading and learning menus to explore the website.',lang:'en-US',local:true}]);
+   assert(await start.isDisabled());assert(!(await stop.isDisabled()));
+   await stop.click();assert.equal(await tab.evaluate(()=>window.guideCancels),1);
+   assert.match(await status.textContent(),/Guide stopped/);
+   const bounds=await tab.locator('.ig-world-direct, .ig-voice-controls button, .ig-voice-controls select').evaluateAll(nodes=>nodes.map(n=>{const r=n.getBoundingClientRect();return {x:r.x,right:r.right,h:r.height,w:r.width}}));
+   assert(bounds.every(r=>r.x>=0&&r.right<=width+1&&r.h>=44&&r.w>=44),JSON.stringify(bounds));
+   assert(await tab.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   assert.deepEqual(external,[]);assert.deepEqual(errors,[]);
+   await world.click();await tab.waitForURL('**/world-languages');
+   const nojs=await browser.newContext({...contextOptions,javaScriptEnabled:false});
+   try{const p=await nojs.newPage();await go(p,'/');assert(await p.locator('.ig-world-direct').isVisible());assert(await p.locator('#home-voice-text').isVisible());assert(await p.locator('#home-voice-text-en').isVisible());assert(await p.locator('#home-voice-start').isDisabled());}finally{await nojs.close()}
+   return {localVoiceOnly:true,autoplay:false,remoteVoiceBlocked:true,noExternalRequests:true,keyboard:true,textFallback:true,viewport:width};
   }finally{await ctx.close()}
  });
 

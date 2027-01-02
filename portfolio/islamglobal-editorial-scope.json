@@ -4325,11 +4325,18 @@
       "sha256": "1938b53d12218d55612927a80aed7f96f36a2525ec6ce5d481b289377a4ff73c"
     },
     {
+      "path": "site/home-accessibility.js",
+      "purpose": "presentation_assets",
+      "reason": "ISLAMGLOBAL erişilebilir, yerel cihaz sesiyle isteğe bağlı menü rehberi; dinî metin seslendirmez.",
+      "review": "scope_recorded_not_content_approval",
+      "sha256": "b60b2356b38cb935f00c5fdb2c16308ee7c180b6ab4eb3e191c5ad806a02d10c"
+    },
+    {
       "path": "site/home-rose.css",
       "purpose": "presentation_assets",
       "reason": "ISLAMGLOBAL erişilebilir arayüz, güvenlik veya okuma/arama ve ibadet işlevi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "1768d223de2ba942597ef59b0b4ed29e3064ed338ecf5011eae9173ce306d0c7"
+      "sha256": "2476118fa036995c72b9b97a07fd0ae8079ccb83d974878896210c67bd0d62cb"
     },
     {
       "path": "site/home-v4.css",
@@ -4378,7 +4385,7 @@
       "purpose": "support_or_tools",
       "reason": "Bu platformda gerekli öğrenme, ibadet, dil, erişilebilirlik veya kaynak erişimi işlevi; içerik hakkı ve inceleme ayrı.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "f5e7aee55e426c07ed4a0bcbe3303a615f702174f2833dc9d08b6fc81e38a5a4"
+      "sha256": "b12452f2a5693adba7c014fd668ef95f17cbd2244ca405f550ac5f703188d3f1"
     },
     {
       "path": "site/istatistik.html",
