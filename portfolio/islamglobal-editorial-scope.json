@@ -4168,14 +4168,14 @@
       "purpose": "reference_and_governance",
       "reason": "İslâmî kaynak keşfi, izin/inceleme, kapsam belgesi ve şeffaf ISLAMGLOBAL geliştirme bilgisi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "7d468da0a75cab79180a48ecc55226af09da72ed2ad2be90fe9cc990f7a955e3"
+      "sha256": "a1e94d8ca669b51c95eb334057c57f1664d1a406cfc149d63a67b60cef5a825a"
     },
     {
       "path": "site/discovery.json",
       "purpose": "reference_and_governance",
       "reason": "İslâmî kaynak keşfi, izin/inceleme, kapsam belgesi ve şeffaf ISLAMGLOBAL geliştirme bilgisi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "017b104dff052063a8c4daf720154b6cc771562a93cd5845af0b92d6885fbb2b"
+      "sha256": "e7cac7dd36ee8a9a7caca36e70d6668c01581c7e29512daaee6b688a24933aca"
     },
     {
       "path": "site/doga-dersleri.html",
@@ -4763,7 +4763,7 @@
       "purpose": "reference_and_governance",
       "reason": "İslâmî kaynak keşfi, izin/inceleme, kapsam belgesi ve şeffaf ISLAMGLOBAL geliştirme bilgisi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "61f387808067f8cf63a07700578a7d7da10f4c963f7f475b8653c1fa1c83fb3c"
+      "sha256": "5fedeb8e829cf230ef1ef608509ca5973553e97f5ca93f1ab108aec5e42d3705"
     },
     {
       "path": "site/locale.html",

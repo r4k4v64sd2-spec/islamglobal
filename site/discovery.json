@@ -17,7 +17,12 @@
     "supplementalDistinctIso6393Identities": 14,
     "fullLessonsVerified": false,
     "fullTranslationsVerified": false,
-    "independentScholarlyReviewComplete": false
+    "independentScholarlyReviewComplete": false,
+    "ultimateLanguageScope": "all_world_languages",
+    "fixedLanguageLimit": null,
+    "initialDeliveryWaveNotFinalLimit": true,
+    "worldCatalogueIsSnapshotNotCeiling": true,
+    "worldCatalogueCompletedTranslations": false
   },
   "indexingPolicy": {
     "productionEligibleUrl": "https://islamglobal.pages.dev/discover",
@@ -68,7 +73,7 @@
     },
     {
       "url": "https://islamglobal.pages.dev/world-languages",
-      "label": "Localization target plan",
+      "label": "Worldwide language inventory and initial delivery wave",
       "status": "planned language identities; not completed translations"
     },
     {
@@ -85,6 +90,11 @@
       "url": "https://islamglobal.pages.dev/llms.txt",
       "label": "Citation guide",
       "status": "project scope and limitations"
+    },
+    {
+      "url": "https://islamglobal.pages.dev/locales/world-language-scope.json",
+      "label": "Worldwide language scope and evidence policy",
+      "status": "open-ended worldwide target, catalog snapshot only; not verified translations, rights or publication"
     }
   ],
   "originalReferenceDirectories": [
@@ -127,6 +137,7 @@
     "supplementalInventory": "https://islamglobal.pages.dev/locales/language-goal-extension.json",
     "citationGuide": "https://islamglobal.pages.dev/llms.txt",
     "sourceRepository": "https://github.com/r4k4v64sd2-spec/islamglobal",
-    "status": "review candidate; live deployment and indexing require separate verification"
+    "status": "review candidate; live deployment and indexing require separate verification",
+    "worldLanguageScope": "https://islamglobal.pages.dev/locales/world-language-scope.json"
   }
 }

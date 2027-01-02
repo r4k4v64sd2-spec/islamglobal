@@ -83,6 +83,7 @@ const manifest=r('discovery.json');
 const curriculum=JSON.parse(r('curriculum.json'));
 const cldr=JSON.parse(r('locales/current-languages.json'));
 const extension=JSON.parse(r('locales/language-goal-extension.json'));
+const worldwide=JSON.parse(r('locales/world-language-scope.json'));
 const isoBase=new Set(cldr.rows.map(row=>row.iso6393));
 const isoSupplement=new Set(extension.rows.map(row=>row.iso6393));
 const distinctIso=new Set([...isoBase,...isoSupplement]);
@@ -97,10 +98,17 @@ function validateDiscoveryInventory(value){
  assert.equal(value.project.name,'ISLAMGLOBAL');
  assert.equal(value.project.canonicalDiscoveryUrl,base+'/discover');
  assert.equal(value.project.isAccessibleForFree,true);
- assert.deepEqual(Object.keys(value.scope).sort(),['cldrDistinctIso6393Identities','cldrLocaleEntries','curriculumAreas','fullLessonsVerified','fullTranslationsVerified','independentScholarlyReviewComplete','plannedDistinctIso6393Identities','supplementalDistinctIso6393Identities','topicHeadings','topicHeadingsAreCompletedLessons'].sort());
+ assert.deepEqual(Object.keys(value.scope).sort(),['cldrDistinctIso6393Identities','cldrLocaleEntries','curriculumAreas','fullLessonsVerified','fullTranslationsVerified','independentScholarlyReviewComplete','plannedDistinctIso6393Identities','supplementalDistinctIso6393Identities','topicHeadings','topicHeadingsAreCompletedLessons','ultimateLanguageScope','fixedLanguageLimit','initialDeliveryWaveNotFinalLimit','worldCatalogueIsSnapshotNotCeiling','worldCatalogueCompletedTranslations'].sort());
  assert.equal(value.scope.curriculumAreas,curriculum.areas.length);
  assert.equal(value.scope.topicHeadings,curriculum.areas.flatMap(area=>area.topics).length);
  assert.equal(value.scope.plannedDistinctIso6393Identities,distinctIso.size);
+ assert.equal(value.scope.ultimateLanguageScope,worldwide.ultimate_scope);
+ assert.equal(value.scope.fixedLanguageLimit,worldwide.fixed_target_limit);
+ assert.equal(value.scope.initialDeliveryWaveNotFinalLimit,true);
+ assert.equal(value.scope.worldCatalogueIsSnapshotNotCeiling,worldwide.catalog_is_snapshot_not_ceiling);
+ assert.equal(value.scope.worldCatalogueCompletedTranslations,false);
+ assert.equal(value.provenance.worldLanguageScope,base+'/locales/world-language-scope.json');
+ assert.equal(value.navigation.filter(item=>item.url===value.provenance.worldLanguageScope).length,1);
  assert.equal(value.scope.cldrLocaleEntries,cldr.rows.length);
  assert.equal(value.scope.cldrDistinctIso6393Identities,isoBase.size);
  assert.equal(value.scope.supplementalDistinctIso6393Identities,isoSupplement.size);
@@ -126,6 +134,12 @@ function validateDiscoveryInventory(value){
 const parsedInventory=JSON.parse(manifest);
 validateDiscoveryInventory(parsedInventory);
 for(const mutate of [
+ d=>d.scope.ultimateLanguageScope='initial_wave_only',
+ d=>d.scope.fixedLanguageLimit=181,
+ d=>d.scope.initialDeliveryWaveNotFinalLimit=false,
+ d=>d.scope.worldCatalogueIsSnapshotNotCeiling=false,
+ d=>d.scope.worldCatalogueCompletedTranslations=true,
+ d=>d.provenance.worldLanguageScope=base+'/other',
  d=>d.scope.plannedDistinctIso6393Identities=167,
  d=>d.scope.cldrDistinctIso6393Identities=181,
  d=>d.scope.supplementalDistinctIso6393Identities=0,
@@ -140,6 +154,8 @@ for(const mutate of [
 ]){
  const copy=structuredClone(parsedInventory);mutate(copy);assert.throws(()=>validateDiscoveryInventory(copy));
 }
+assert.ok(page.includes('All world languages are the ultimate target, without a fixed numerical limit.'));
+assert.ok(guide.includes('All world languages are the ultimate target, without a fixed numerical limit.'));
 assert.ok(page.includes('181 distinct ISO 639-3 language identities'));
 assert.ok(guide.includes('181 distinct ISO 639-3 language identities'));
 assert.ok(page.includes('href="/discovery.json"'));
@@ -167,4 +183,4 @@ assert.deepEqual(directives('*'),['Allow: /']);
 assert.deepEqual(directives('GPTBot'),['Disallow: /']);
 for(const name of ['OAI-SearchBot','ChatGPT-User','Claude-SearchBot','Claude-User','PerplexityBot','Perplexity-User'])assert.deepEqual(directives(name),['Allow: /'],name);
 assert.equal([...robots.matchAll(/^User-agent:\s*(.*)$/gm)].length,8,'no unexpected explicit crawler group');
-console.log('Discovery inventory: canonical WebPage JSON-LD, 181 distinct planned identities, 11 false-claim negative regressions, explicit search/retrieval groups and unchanged wildcard/GPTBot policy passed.');
+console.log('Discovery inventory: canonical WebPage JSON-LD, all-world scope + 181 initial identities, 17 false-claim negative regressions, explicit search/retrieval groups and unchanged wildcard/GPTBot policy passed.');

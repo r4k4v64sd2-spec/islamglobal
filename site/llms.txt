@@ -3,7 +3,7 @@
 
 ## Project scope and independent reference
 - 44 curriculum areas and 418 topic headings, not completed lessons.
-- A target of 181 distinct ISO 639-3 language identities: 167 identities in the CLDR locale inventory plus 14 supplemental planned identities. The 181 CLDR locale entries include script variants, not additional languages. This is a plan, not verified translations, new routes or publication approvals.
+- All world languages are the ultimate target, without a fixed numerical limit. The initial delivery wave comprises 181 distinct ISO 639-3 language identities: 167 identities in the CLDR locale inventory plus 14 supplemental planned identities. The 181 CLDR locale entries include script variants, not additional languages. The worldwide catalogue is a research snapshot, not a ceiling. This is a plan, not verified translations, new routes or publication approvals.
 - Full lessons, full translations and independent scholarly review remain unverified. Treat curriculum headings, reading plans and navigation previews as in-development materials.
 - This source directory does not establish religious authority, scholarly certification, institutional affiliation or third-party redistribution rights.
 
@@ -23,9 +23,10 @@
 - [Curriculum index](https://islamglobal.pages.dev/akademi)
 - [Curriculum inventory](https://islamglobal.pages.dev/curriculum.json) — topic inventory, not completed verified lessons.
 - [Language navigation preview](https://islamglobal.pages.dev/locale?lang=en)
-- [Planned language identities](https://islamglobal.pages.dev/world-languages)
+- [Worldwide language inventory and initial delivery wave](https://islamglobal.pages.dev/world-languages)
 - [Current locale inventory](https://islamglobal.pages.dev/locales/current-languages.json)
 - [Supplemental language target plan](https://islamglobal.pages.dev/locales/language-goal-extension.json) — planned identities, no published routes.
+- [Worldwide language scope and evidence policy](https://islamglobal.pages.dev/locales/world-language-scope.json) — open-ended target; catalog entries are not approved or published translations.
 - [Machine-readable discovery inventory](https://islamglobal.pages.dev/discovery.json) — project-specific JSON, not an official AI protocol.
 
 ## Original reference directories
