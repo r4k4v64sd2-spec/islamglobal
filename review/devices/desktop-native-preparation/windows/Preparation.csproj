@@ -4,6 +4,7 @@
     <UseWPF>true</UseWPF><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>ISLAMGLOBALPreparation</AssemblyName><ApplicationManifest>app.manifest</ApplicationManifest>
     <NuGetAudit>false</NuGetAudit><SelfContained>false</SelfContained>
+    <EnableUnsafeBinaryFormatterSerialization>false</EnableUnsafeBinaryFormatterSerialization>
     <!-- The .NET 8 Git reader cannot parse SHA-256 repositories. CI verifies the checkout and packages its revision separately. -->
     <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries><EnableSourceLink>false</EnableSourceLink>
   </PropertyGroup>

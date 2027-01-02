@@ -11,6 +11,8 @@ $revision = (git rev-parse HEAD).Trim()
 if ($LASTEXITCODE -ne 0 -or $revision -notmatch '^(?:[a-f0-9]{40}|[a-f0-9]{64})$') { throw 'Exact Git revision unavailable' }
 dotnet publish Preparation.csproj -c Release --no-restore --no-self-contained "-p:SourceRevisionId=$revision" -o build/app
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+$runtime = Get-Content build/app/ISLAMGLOBALPreparation.runtimeconfig.json -Raw | ConvertFrom-Json
+if ($runtime.runtimeOptions.configProperties.'System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization' -ne $false) { throw 'Unsafe BinaryFormatter serialization must be explicitly disabled' }
 $exe = Join-Path $PSScriptRoot 'build/app/ISLAMGLOBALPreparation.exe'
 if (-not (Test-Path $exe)) { throw 'Missing native Windows apphost EXE' }
 $bytes = [IO.File]::ReadAllBytes($exe)

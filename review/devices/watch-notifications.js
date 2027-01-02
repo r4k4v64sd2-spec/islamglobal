@@ -27,13 +27,18 @@
   }
   return events.sort((a,b)=>a.at-b.at||a.kind.localeCompare(b.kind));
  }
+ function opaqueUid(){
+  if(!root.crypto || typeof root.crypto.getRandomValues!=='function')throw Error('Güvenli benzersiz kimlik üretilemiyor.');
+  const bytes=root.crypto.getRandomValues(new Uint8Array(16));
+  return Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('')+'@islamglobal.pages.dev';
+ }
  function calendar(text,{confirmed=false,privateLabel=true,language='tr',now=Date.now()}={}){
   if(confirmed!==true)throw Error('Kullanıcı onayı zorunlu.');
   if(!['tr','en'].includes(language)||typeof privateLabel!=='boolean')throw Error('Dil veya görünürlük geçersiz.');
   const entries=parse(text,now),tr=language==='tr',str=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ISLAMGLOBAL//Opt-in reminders review//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'];
   for(const e of entries){
    const title=privateLabel?(tr?'ISLAMGLOBAL hatırlatma':'ISLAMGLOBAL reminder'):'ISLAMGLOBAL · '+labels[e.kind][tr?0:1];
-   str.push('BEGIN:VEVENT','UID:'+e.id+'@islamglobal.pages.dev','DTSTAMP:'+utc(now),'DTSTART:'+utc(e.at),'DTEND:'+utc(e.at+60000),'SUMMARY:'+title,'CLASS:PRIVATE','TRANSP:TRANSPARENT','BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:PT0M','DESCRIPTION:'+title,'END:VALARM','END:VEVENT');
+   str.push('BEGIN:VEVENT','UID:'+opaqueUid(),'DTSTAMP:'+utc(now),'DTSTART:'+utc(e.at),'DTEND:'+utc(e.at+60000),'SUMMARY:'+title,'CLASS:PRIVATE','TRANSP:TRANSPARENT','BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:PT0M','DESCRIPTION:'+title,'END:VALARM','END:VEVENT');
   }
   str.push('END:VCALENDAR');return str.join('\r\n')+'\r\n';
  }
@@ -42,7 +47,7 @@
  const $=id=>document.getElementById(id);const form=$('reminder-form'),input=$('times'),info=$('reminder-status');
  form.addEventListener('submit',e=>{e.preventDefault();try{
   const data=calendar(input.value,{confirmed:$('confirm-times').checked,privateLabel:$('private-label').checked,language:$('language').value});
-  const count=parse(input.value).length;const url=URL.createObjectURL(new Blob([data],{type:'text/calendar;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='ISLAMGLOBAL-hatirlatmalar.ics';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);info.textContent=count+' hatırlatma dosyada. Telefon takvimine kendiniz ekleyin ve saat bildirimini sınayın; cihazda teslim henüz doğrulanmadı.';
+  const count=parse(input.value).length;const url=URL.createObjectURL(new Blob([data],{type:'text/calendar;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='ISLAMGLOBAL-hatirlatmalar.ics';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);info.textContent=count+' hatırlatma dosyada. Telefon takvimine kendiniz ekleyin ve saat bildirimini sınayın. Yeniden içe aktarmadan önce eski kayıtları silin; cihazda teslim henüz doğrulanmadı.';
  }catch(err){info.textContent=err.message}});
  input.addEventListener('input',()=>{$('confirm-times').checked=false;info.textContent='Saatler değişti; yeniden kontrol edin.'});
 })(globalThis);

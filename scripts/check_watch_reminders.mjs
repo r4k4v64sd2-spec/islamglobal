@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import {webcrypto} from 'node:crypto';
 const root=new URL('../review/devices/',import.meta.url);
 const code=fs.readFileSync(new URL('watch-notifications.js',root),'utf8'),html=fs.readFileSync(new URL('watch-notifications.html',root),'utf8');
-const context=vm.createContext({});vm.runInContext(code,context);
+const context=vm.createContext({crypto:webcrypto});vm.runInContext(code,context);
 const api=context.IGWatchReminder,now=Date.parse('2026-12-30T00:00Z'),good='2027-01-01T05:30+08:00 | fajr\n2027-01-01T13:00Z | quran';
 assert.equal(api.parseTime('2027-01-01T05:30+08:00'),Date.parse('2026-12-31T21:30Z'));
 assert.equal(api.parseTime('2027-03-14T01:30-05:00'),Date.parse('2027-03-14T06:30Z'));
@@ -21,4 +22,11 @@ assert.ok(api.calendar(good,{confirmed:true,privateLabel:false,language:'tr',now
 assert.ok(html.includes("connect-src 'none'")&&html.includes('noindex,nofollow'));
 assert.ok(!/\b(?:fetch|sendBeacon|XMLHttpRequest|localStorage|sessionStorage)\s*\(|Notification\.requestPermission|navigator\.geolocation/.test(code));
 assert.ok(html.includes('gerçek donanım')&&html.includes('181 dil hedefi'));
+const ids=s=>s.split('\r\n').filter(l=>l.startsWith('UID:'));
+assert.equal(new Set(ids(ics)).size,2);
+assert.ok(ids(ics).every(l=>/^UID:[a-f0-9]{32}@islamglobal\.pages\.dev$/.test(l)));
+assert.ok(ids(ics).every(l=>!ids(api.calendar(good,{confirmed:true,now})).includes(l)));
+assert.ok(!/fajr|quran|Sabah|Kur’an okuma/i.test(ics));
+const absent=vm.createContext({});vm.runInContext(code,absent);
+assert.throws(()=>absent.IGWatchReminder.calendar(good,{confirmed:true,now}));
 console.log('Wearable reminder calendar: UTC/DST, date validation, user consent, privacy, no network and exact event structure PASS; physical delivery NOT RUN.');
