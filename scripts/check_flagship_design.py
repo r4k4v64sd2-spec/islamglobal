@@ -425,8 +425,8 @@ print('2027: separate Hayalhanem video and Elfabex Sounds music routes; external
 
 # The card retains the verse and two independent controls; no new logo is rendered.
 assert '/dua-hands.svg' not in home and '/dua-hands.svg' not in contact
-assert 'id="contact-dua-disclosure"><summary>🤲🏻 DUA ET</summary>' in contact
-assert 'id="contact-dua-like"' in contact and '<span>BEĞEN</span>' in contact
+assert 'id="contact-dua-disclosure"><summary>Allah rızası için hayır duası 📿</summary>' in contact
+assert 'id="contact-dua-like"' not in contact and 'dua-appreciation' not in contact and '<span>BEĞEN</span>' not in contact
 assert 'id="contact-dua-privacy"' in contact and 'sunucuya gönderilmez' in contact
 home_css=(site/'home-v4.css').read_text(encoding='utf-8')
 assert all(c not in home_css.lower() for c in ('#634276','#ead6ff','#cbb6da','#6d397d','#50335e','#e9b8d8','#f4d9ee','#d5a7d7','#fdf1f8','#9b6bab','#f4e5f5','#482453','#603873','#9e326f'))

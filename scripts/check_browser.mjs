@@ -2270,20 +2270,17 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
    assert.equal(await card.locator('.dua-name').textContent(),'KÂNİ MERT HÜRSEV');
    assert.equal(await card.locator('.dua-action').textContent(),'RABBİM İLMİMİ ARTIR');
    assert.equal(await card.locator('.dua-kicker').textContent(),'TAHA:20:114');
-   assert.match(await summary.textContent(),/DUA ET/);
-   assert.equal(await card.locator('#contact-dua-like').isVisible(),true);
-   assert.match(await card.locator('.dua-appreciation').textContent(),/BEĞEN/);
+   assert.equal(await summary.textContent(),'Allah rızası için hayır duası 📿');
+   assert.equal(await card.locator('input,button,.dua-appreciation,#contact-dua-like').count(),0);
+   assert.equal(await card.locator('summary').count(),1);
    await summary.focus();await tab.keyboard.press('Enter');
    assert.equal(await tab.locator('#contact-dua-disclosure').evaluate(n=>n.open),true);
    assert.equal(await tab.locator('#contact-dua a').getAttribute('href'),'https://quran.com/20/114');
-   const like=tab.locator('#contact-dua-like');
-   assert.equal(await like.isChecked(),false);
-   await like.focus();await tab.keyboard.press('Space');assert.equal(await like.isChecked(),true);
-   await tab.keyboard.press('Space');assert.equal(await like.isChecked(),false);
+   await summary.focus();await tab.keyboard.press('Space');
+   assert.equal(await tab.locator('#contact-dua-disclosure').evaluate(n=>n.open),false);
    assert.equal(await tab.locator('#contact-dua form').count(),0);
    assert.match(await tab.locator('#contact-dua-privacy').textContent(),/sunucuya gönderilmez/);
-   assert.equal(await like.getAttribute('autocomplete'),'off');
-   assert((await tab.locator('.dua-appreciation').boundingBox()).height>=44);
+   assert((await summary.boundingBox()).height>=44);
 
    assert.equal(await tab.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);
    assert.equal(requests.length,0,'prayer controls must not send requests');
