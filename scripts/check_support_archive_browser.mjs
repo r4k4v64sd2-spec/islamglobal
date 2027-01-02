@@ -18,6 +18,7 @@ for(const engine of [chromium,webkit]){
    assert.equal(await page.locator('#bagis .developer-grid>article').count(),4);
    assert.ok(await page.getByRole('heading',{name:'4 · Dünya çapında bedelsiz kitap basımı ve dağıtımı'}).isVisible());
    assert.ok(await page.getByText('Henüz kitap talebi, gerçek bağış, basım ve sevkiyat kabul edilmiyor.',{exact:true}).isVisible());
+   assert.ok(await page.getByText(/belgelenmiş acil ihtiyaçları, bağışçının seçtiği her fonun kendi amacı içinde önceliklendirilir/).isVisible());
    assert.equal(await page.locator('#bagis form,#bagis input,#bagis textarea,#bagis button,[data-payment]').count(),0);
    assert.equal(await page.locator('#bagis a[href]').count(),1);
    assert.ok((await page.locator('#bagis a').getAttribute('href')).includes('/review/charity-ledger'));

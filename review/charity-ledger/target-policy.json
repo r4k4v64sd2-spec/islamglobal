@@ -138,5 +138,26 @@
       "owner_release_approval"
     ],
     "public_reports": "fund_currency_aggregate_and_redacted_approved_document_only_no_request_country_language_or_recipient_identifiers"
+  },
+  "need_priority_v4": {
+    "decision_date": "2027-01-02",
+    "status": "planning_only_no_real_queue",
+    "four_restricted_funds_preserved": true,
+    "donor_intention_preserved": true,
+    "rank_within_chosen_fund_only": true,
+    "interfund_transfer": false,
+    "allow_general_overhead": false,
+    "automatic_recipient_selection": false,
+    "automatic_payout": false,
+    "priority_criteria": [
+      "documented_urgent_need",
+      "eligible_purpose_and_recipient",
+      "verified_organization_and_local_access",
+      "available_restricted_budget",
+      "safe_and_lawful_delivery",
+      "independent_two_human_review"
+    ],
+    "publication": "redacted_aggregate_no_recipient_identity_or_financial_hardship_detail",
+    "actual_decisions": 0
   }
 }

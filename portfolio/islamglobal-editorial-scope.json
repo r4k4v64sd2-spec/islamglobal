@@ -3361,9 +3361,9 @@
     {
       "path": "deploy/holding-20261230/app/index.html",
       "purpose": "public_preparation",
-      "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; ayrı gönüllü kitap fonu, talep, dağıtım ve onay kapıları (gerçek tahsilat/teslimat yok).",
+      "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; dört kısıtlı amaç, kitap fonu, seçilen fon içinde ihtiyaç önceliği ve onay kapıları.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "1062dcd3d57520813a1a8319a754457cce0ae57748f11413db5341bdf70cdbc4"
+      "sha256": "6bfe84a0d7f258804d6ddd58579f85a79c7dfcb2b87facc28a5003bc15ad55dd"
     },
     {
       "path": "deploy/holding-20261230/app/install.js",
@@ -3375,9 +3375,9 @@
     {
       "path": "deploy/holding-20261230/app/islamglobal-hazirlik.zip",
       "purpose": "public_preparation",
-      "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; ayrı gönüllü kitap fonu, talep, dağıtım ve onay kapıları (gerçek tahsilat/teslimat yok).",
+      "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; dört kısıtlı amaç, kitap fonu, seçilen fon içinde ihtiyaç önceliği ve onay kapıları.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "1ba25566793ccc56b9db26518ad305c43bedf8003ad9df7c81f1772b079a45c2"
+      "sha256": "ea333c0f92cb5f7c0a7137630da348869c53e18dd803b35d2190bb6521f85377"
     },
     {
       "path": "deploy/holding-20261230/app/manifest.webmanifest",
@@ -3389,9 +3389,9 @@
     {
       "path": "deploy/holding-20261230/app/sw.js",
       "purpose": "public_preparation",
-      "reason": "ISLAMGLOBAL hazırlık uygulamasında ayrı kitap fonu açıklamasını içeren çevrimdışı sürümün güvenli önbellek yenilemesi.",
+      "reason": "ISLAMGLOBAL hazırlık uygulamasında dört kısıtlı fon ve ihtiyaç önceliği açıklamasını içeren çevrimdışı sürümün güvenli önbellek yenilemesi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "2eea2902c7b1627112e041818ac2aa9c21fbe3977e457b790b446bfca0cfd7ed"
+      "sha256": "b963f8a5742ec7c4923c08a3de497e618eb8cb8f3ca8f1fdbec8bfb3d4de719d"
     },
     {
       "path": "deploy/holding-20261230/app/tv.html",
@@ -3417,9 +3417,9 @@
     {
       "path": "deploy/holding-20261230/index.html",
       "purpose": "public_preparation",
-      "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; ayrı gönüllü kitap fonu, talep, dağıtım ve onay kapıları (gerçek tahsilat/teslimat yok).",
+      "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; dört kısıtlı amaç, kitap fonu, seçilen fon içinde ihtiyaç önceliği ve onay kapıları.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "773027ff42f2519df0384d00a5272125cb323b566c7fb295fde284045168a22e"
+      "sha256": "c21fb090e0f4218e5b5e9e5446ce52106acf6f81154bf97bf3f26d1a4dc05440"
     },
     {
       "path": "deploy/holding-20261230/language-gaps.css",
@@ -3928,9 +3928,9 @@
     {
       "path": "site/destek.html",
       "purpose": "reference_and_governance",
-      "reason": "İslâmî kaynak ve şeffaf geliştirme bilgisi; onay bekleyen ayrı gönüllü kitap basım/dağıtım fonunun kapsamı ve mahremiyet koşulları.",
+      "reason": "İslâmî kaynak ve şeffaf geliştirme bilgisi; dört ayrı fon, ihtiyacı seçilen fon içinde değerlendirme ve hak/mahremiyet koşulları (onay ve gerçek tahsilat yok).",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "3245e6bc17ef478bd6fef62f6610f9387e30dddd174550227380eb3a6077ee7b"
+      "sha256": "9902fd8ca755edc8b61908dab23158b14848a15f3051e79e72bb327730471928"
     },
     {
       "path": "site/dinle-am.html",
@@ -4362,9 +4362,9 @@
     {
       "path": "site/iletisim.html",
       "purpose": "support_or_tools",
-      "reason": "Bu platformda gerekli öğrenme, ibadet, dil, erişilebilirlik veya kaynak erişimi işlevi; içerik hakkı ve inceleme ayrı.",
+      "reason": "İslâmî kaynak ve şeffaf geliştirme bilgisi; dört ayrı fon, ihtiyacı seçilen fon içinde değerlendirme ve hak/mahremiyet koşulları (onay ve gerçek tahsilat yok).",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "880387dc5ee7c5461ce058b3b828537ea7117955caffbe60204bacd94da84877"
+      "sha256": "4238d56b3b3689c8e319d88b4d8bfcad7912d090e98ccb38218dc76313d2d0e9"
     },
     {
       "path": "site/ilim-irfan.html",

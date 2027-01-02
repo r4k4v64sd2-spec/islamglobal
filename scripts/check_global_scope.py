@@ -32,7 +32,12 @@ def main():
     assert 'id="region-PH"' in country and 'id="region-XK"' in country
     assert (ROOT/'site/language-gaps.html').read_text().count('<th scope="row"')==181
     assert 'Cebuano' in (ROOT/'site/language-gaps.html').read_text()
-    assert 'Filistin’deki' in (ROOT/'site/iletisim.html').read_text()
+    contact=(ROOT/'site/iletisim.html').read_text()
+    donation=re.search(r'<details><summary>Destek ilkeleri</summary>(.*?)</details>',contact,re.S)
+    assert donation and all(x in donation[1] for x in ('dört ayrı kısıtlı fon','savaş ve afet mağdurları','ihtiyaç sahibi ilim öğrencileri','cami ve mescit yapımı','gönüllü kitap fonu','Filistin öncelikli','dünyanın diğer bölgelerindeki','fonlar karıştırılmaz','iki bağımsız insan onayı'))
+    for path in ('site/destek.html','deploy/holding-20261230/index.html','deploy/holding-20261230/app/index.html'):
+        page=(ROOT/path).read_text(); section=page.split('id="bagis"',1)[1].split('</section>',1)[0]
+        assert all(x in section for x in ('1 · Savaş ve afet mağdurları','2 · İhtiyaç sahibi ilim öğrencileri','3 · Cami ve mescit yapımı','4 · Dünya çapında bedelsiz kitap basımı ve dağıtımı','bağışçının seçtiği her fonun kendi amacı içinde önceliklendirilir','bağış kabulü ve ödeme kapalı')),path
     for bad in ('Dumaguete', 'Mindanao', 'Vaulta', 'https://raw.githubusercontent.com/test'):
         try:check('fixture',bad)
         except AssertionError:pass

@@ -104,3 +104,11 @@ class BookPolicyTests(unittest.TestCase):
   for field in ('accept_donations','accept_book_requests','execute_payments','automatic_payout','interfund_transfer'):self.assertIs(b[field],False)
   for field in ('recipient_charge','actual_book_requests','actual_books_printed_or_delivered','confirmed_partners'):self.assertEqual(b[field],0)
   self.assertTrue(b['requires_verified_local_charity_and_documented_need']);self.assertIn('written_print_and_distribution_rights',b['required_gates']);self.assertIn('two_independent_human_approvals',b['required_gates']);self.assertIn('privacy_and_redaction_review',b['required_gates']);self.assertIn('owner_release_approval',b['required_gates'])
+
+class FundPriorityPolicyTests(unittest.TestCase):
+ def test_priority_only_within_four_restricted_funds(self):
+  from pathlib import Path
+  p=json.loads(Path(__file__).with_name('target-policy.json').read_text());v=p['need_priority_v4']
+  self.assertTrue(v['four_restricted_funds_preserved']);self.assertTrue(v['donor_intention_preserved']);self.assertTrue(v['rank_within_chosen_fund_only']);self.assertEqual(v['actual_decisions'],0)
+  for k in ('interfund_transfer','allow_general_overhead','automatic_recipient_selection','automatic_payout'):self.assertIs(v[k],False)
+  self.assertEqual(set(v['priority_criteria']),{'documented_urgent_need','eligible_purpose_and_recipient','verified_organization_and_local_access','available_restricted_budget','safe_and_lawful_delivery','independent_two_human_review'})
