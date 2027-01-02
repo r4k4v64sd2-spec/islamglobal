@@ -23,6 +23,11 @@
     const data={format:'islamglobal-local-learning-v1',readingDays:days,librarySources:sources};
     const goal=readGoal(storage);
     if(goal!==null)data.dailyGoalMinutes=goal;
+    const journalRaw=storage.getItem('islamglobal-book-journal-v1');
+    if(journalRaw!==null){
+      if(!globalThis.IGReaderJournal)throw Error('Book journal unavailable');
+      data.bookJournal=globalThis.IGReaderJournal.snapshot(storage);
+    }
     return data;
   }
   button.addEventListener('click',()=>{
@@ -76,9 +81,9 @@
   }
   const erase=document.getElementById('learning-erase'),eraseStatus=document.getElementById('learning-erase-status');
   if(erase&&eraseStatus){
-    const keys=['islamglobal-quran365-v1','islamglobal-library-saved-v1',goalKey];
+    const keys=['islamglobal-quran365-v1','islamglobal-library-saved-v1','islamglobal-book-journal-v1',goalKey];
     erase.addEventListener('click',()=>{
-      if(!window.confirm('Bu cihazdaki okuma işaretleri, kütüphane listesi ve günlük hedef silinsin mi? Bu işlem geri alınamaz.')){
+      if(!window.confirm('Bu cihazdaki okuma işaretleri, kütüphane listesi, kitap defteri ve günlük hedef silinsin mi? Bu işlem geri alınamaz.')){
         eraseStatus.textContent='İşlem iptal edildi; kayıtlar değiştirilmedi.';return;
       }
       let failures=0;

@@ -4749,7 +4749,7 @@
       "purpose": "presentation_assets",
       "reason": "ISLAMGLOBAL erişilebilir arayüz, güvenlik veya okuma/arama ve ibadet işlevi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "55c2a05e050ac48c0e2908dfdc5e545301b2dedd16a0089b61f23f5abbf23532"
+      "sha256": "91cb254226917b4db82a7411980d2cdf487601a158d23c9801ae2114ba68bd46"
     },
     {
       "path": "site/library-search.js",
@@ -4763,7 +4763,7 @@
       "purpose": "reference_and_governance",
       "reason": "İslâmî kaynak keşfi, izin/inceleme, kapsam belgesi ve şeffaf ISLAMGLOBAL geliştirme bilgisi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "c503266778acb9d0fcca722b9269212594249dd08a21925d3d582f87deb171e4"
+      "sha256": "28f05408f1f0257f6bacde8544b14c0d8b34f7f9c50d5d951317ba9bfbeec4fe"
     },
     {
       "path": "site/llms.txt",
@@ -4938,7 +4938,7 @@
       "purpose": "reference_and_governance",
       "reason": "İslâmî kaynak keşfi, izin/inceleme, kapsam belgesi ve şeffaf ISLAMGLOBAL geliştirme bilgisi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "170e38d4422b407ce663a37fb57dea02a00c6c9524f689a103e14446eca51373"
+      "sha256": "9ca45d2c30b21d1b50fb71f5d13de9af12f30b40824efe1548bbe9bdd610144a"
     },
     {
       "path": "site/progress.html",
@@ -5002,6 +5002,20 @@
       "reason": "ISLAMGLOBAL erişilebilir arayüz, güvenlik veya okuma/arama ve ibadet işlevi.",
       "review": "scope_recorded_not_content_approval",
       "sha256": "ada6fe8f6dc8631619a7a73cac1b839ab161065af34ba6b585a8feb7b4c0ec5c"
+    },
+    {
+      "path": "site/reader-journal.css",
+      "purpose": "presentation_assets",
+      "reason": "İslâmî kaynak okuma ve dinleme konumlarının isteğe bağlı, mahrem ve yerel yönetimi; yayın onayı değildir.",
+      "review": "scope_recorded_not_content_approval",
+      "sha256": "e53c3c9ffba3e3e57191570b518c1394388c17e2ebea714d1d4f6edf66eb8b31"
+    },
+    {
+      "path": "site/reader-journal.js",
+      "purpose": "presentation_assets",
+      "reason": "İslâmî kaynak okuma ve dinleme konumlarının isteğe bağlı, mahrem ve yerel yönetimi; yayın onayı değildir.",
+      "review": "scope_recorded_not_content_approval",
+      "sha256": "9a894e5bdf3511dc5bfdb27646444abfa4d6b33cd5cad6d05ef8b71254d81f3e"
     },
     {
       "path": "site/release.json",

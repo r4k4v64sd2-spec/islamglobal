@@ -1,0 +1,17 @@
+/* Local journal on the existing library entry; no external assets. */
+#reader-journal{margin-block:1.25rem;padding:clamp(.85rem,3vw,1.5rem);border:1px solid #a8c5b3;border-inline-start:.35rem solid #d197af;border-radius:1rem;max-width:100%;background:#f8fbf8;color:#123d2e}
+#reader-journal :is(fieldset,select,input,textarea,button){max-width:100%;min-inline-size:0;font:inherit}
+#reader-journal fieldset{padding:.8rem;border:1px solid #a8c5b3;border-radius:.65rem;min-inline-size:0}
+#reader-journal legend{font-weight:700;white-space:normal}
+#reader-journal label{display:block;font-weight:650;margin-block-start:.7rem}
+#reader-journal :is(input:not([type=checkbox]),select,textarea){display:block;width:100%;padding:.55rem;min-height:44px;border:1px solid #527d64;background:#fffefd;color:#123d2e;border-radius:.5rem}
+#reader-journal textarea{resize:vertical}
+#reader-journal button{min-height:44px;min-width:44px;padding:.55rem .8rem;color:#123d2e;background:#f9e5ee;border:1px solid #98617b;border-radius:.6rem;white-space:normal;cursor:pointer}
+#reader-journal :focus-visible{outline:3px solid #196747;outline-offset:3px}
+#reader-journal .journal-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-block:.8rem}
+#reader-journal .journal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+#reader-journal :is(p,li,span){overflow-wrap:anywhere}
+#reader-journal [aria-live]{min-height:1.5em}
+@media(max-width:520px){#reader-journal .journal-grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){#reader-journal *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(forced-colors:active){#reader-journal{border-color:CanvasText}#reader-journal :focus-visible{outline-color:Highlight}}
