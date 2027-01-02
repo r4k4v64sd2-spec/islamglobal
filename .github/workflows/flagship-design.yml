@@ -114,6 +114,10 @@ on:
       - 'review/hadeethenc-intake/**'
       - 'review/islamhouse-intake/**'
       - 'review/qwen-book-q4-intake/**'
+      - 'review/qwen-book-q8/**'
+      - 'review/book-181-language-format-matrix.json'
+      - 'review/book-format-delivery-20270101.json'
+      - 'review/hadith-archive-aco-remaining-20270101.json'
       - 'review/quran-additional-eight-*'
       - 'review/check-quran-additional-eight.mjs'
       - 'scripts/check_ummet_browser.mjs'
@@ -203,6 +207,12 @@ jobs:
       - run: python3 scripts/check_equal_language_coverage.py
       - name: Verify independent book intake boundary (review only)
         run: node review/qwen-book-q4-intake/q4-intake-gate.test.cjs site/locales
+      - name: Validate Q8 project catalogue and independent intake boundary (no real acceptance)
+        working-directory: review/qwen-book-q8
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/verify_files.py --check
+          PYTHONDONTWRITEBYTECODE=1 python3 run_tests.py --no-report
+          PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 project/check_integration.py ../..
       - run: python3 -m unittest discover -s scripts -p test_equal_language_route_hashes.py
       - run: python3 scripts/check_project_identity.py
       - name: Test synthetic charitable restricted-fund ledger (no payment)

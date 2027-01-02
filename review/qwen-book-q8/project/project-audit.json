@@ -1,0 +1,1453 @@
+{
+  "schema": 1,
+  "base_revision": "298afc70f7f0b587c5b321a7ac844e7f10f5c22cd77c48d35b8ee675c5628a7a",
+  "source_sha256": {
+    "current-languages.json": "1f48467f8a3c5949348da05f8ae9e1c46a3ac7665f51fa318b6de4985ffe1f8f",
+    "language-goal-extension.json": "92b46a25f1f0347c7a6b4ff20042361439d37c40be7db81d52100aeacb0899f4",
+    "book-181-language-format-matrix.json": "cbac9667a5aa23eec6b32826fc260fffaed66d70dac5e35db382c896617462be",
+    "book-format-delivery-20270101.json": "df93a12782a975405b1d0869c63a3df7d87fb2d4bf702d412415a869ba871c81",
+    "hadith-archive-aco-remaining-20270101.json": "d4eec270e724bec6f33a946600d0fe79546f4566e92b9669bfda7bc5fbb2a234"
+  },
+  "project_language_identities": 181,
+  "project_tags": 195,
+  "language_registry": [
+    {
+      "iso6393": "ace",
+      "tags": [
+        "ace"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ady",
+      "tags": [
+        "ady"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "afr",
+      "tags": [
+        "af"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "aka",
+      "tags": [
+        "ak"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "amh",
+      "tags": [
+        "am"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ara",
+      "tags": [
+        "ar"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "asm",
+      "tags": [
+        "as"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ast",
+      "tags": [
+        "ast"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "aze",
+      "tags": [
+        "az"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "bak",
+      "tags": [
+        "ba"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "bal",
+      "tags": [
+        "bal-Latn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "bel",
+      "tags": [
+        "be"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ben",
+      "tags": [
+        "bn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "bgc",
+      "tags": [
+        "bgc"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "bho",
+      "tags": [
+        "bho"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "blo",
+      "tags": [
+        "blo"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "bos",
+      "tags": [
+        "bs",
+        "bs-Cyrl"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "bre",
+      "tags": [
+        "br"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "brx",
+      "tags": [
+        "brx"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "bua",
+      "tags": [
+        "bua"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "bul",
+      "tags": [
+        "bg"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "cat",
+      "tags": [
+        "ca"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ceb",
+      "tags": [
+        "ceb"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ces",
+      "tags": [
+        "cs"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "chr",
+      "tags": [
+        "chr"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "chv",
+      "tags": [
+        "cv"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ckb",
+      "tags": [
+        "ckb"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "csw",
+      "tags": [
+        "csw"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "cym",
+      "tags": [
+        "cy"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "dan",
+      "tags": [
+        "da"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "deu",
+      "tags": [
+        "de"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "div",
+      "tags": [
+        "dv"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "doi",
+      "tags": [
+        "doi"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "dsb",
+      "tags": [
+        "dsb"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ell",
+      "tags": [
+        "el"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "eng",
+      "tags": [
+        "en"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "est",
+      "tags": [
+        "et"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "eus",
+      "tags": [
+        "eu"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ewe",
+      "tags": [
+        "ee"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "fao",
+      "tags": [
+        "fo"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "fas",
+      "tags": [
+        "fa"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "fil",
+      "tags": [
+        "fil"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "fin",
+      "tags": [
+        "fi"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "fra",
+      "tags": [
+        "fr"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "fry",
+      "tags": [
+        "fy"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ful",
+      "tags": [
+        "ff-Adlm"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "gaa",
+      "tags": [
+        "gaa"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "gla",
+      "tags": [
+        "gd"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "gle",
+      "tags": [
+        "ga"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "glg",
+      "tags": [
+        "gl"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "guj",
+      "tags": [
+        "gu"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "hat",
+      "tags": [
+        "ht"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "hau",
+      "tags": [
+        "ha"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "heb",
+      "tags": [
+        "he"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "hil",
+      "tags": [
+        "hil"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "hin",
+      "tags": [
+        "hi",
+        "hi-Latn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "hrv",
+      "tags": [
+        "hr"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "hsb",
+      "tags": [
+        "hsb"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "hun",
+      "tags": [
+        "hu"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "hye",
+      "tags": [
+        "hy"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ibo",
+      "tags": [
+        "ig"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "iii",
+      "tags": [
+        "ii"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ilo",
+      "tags": [
+        "ilo"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ind",
+      "tags": [
+        "id"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "isl",
+      "tags": [
+        "is"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ita",
+      "tags": [
+        "it"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "jav",
+      "tags": [
+        "jv"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "jpn",
+      "tags": [
+        "ja"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kan",
+      "tags": [
+        "kn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kas",
+      "tags": [
+        "ks",
+        "ks-Deva"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kat",
+      "tags": [
+        "ka"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kaz",
+      "tags": [
+        "kk",
+        "kk-Arab"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kbd",
+      "tags": [
+        "kbd"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kea",
+      "tags": [
+        "kea"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kek",
+      "tags": [
+        "kek"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kgp",
+      "tags": [
+        "kgp"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "khm",
+      "tags": [
+        "km"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kik",
+      "tags": [
+        "ki"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kin",
+      "tags": [
+        "rw"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kir",
+      "tags": [
+        "ky"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kok",
+      "tags": [
+        "kok",
+        "kok-Latn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kor",
+      "tags": [
+        "ko"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ksh",
+      "tags": [
+        "ksh"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kur",
+      "tags": [
+        "ku"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "kxv",
+      "tags": [
+        "kxv",
+        "kxv-Deva",
+        "kxv-Orya",
+        "kxv-Telu"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "lao",
+      "tags": [
+        "lo"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "lav",
+      "tags": [
+        "lv"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "lij",
+      "tags": [
+        "lij"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "lin",
+      "tags": [
+        "ln"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "lit",
+      "tags": [
+        "lt"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "lld",
+      "tags": [
+        "lld"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "lmo",
+      "tags": [
+        "lmo"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ltz",
+      "tags": [
+        "lb"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mad",
+      "tags": [
+        "mad"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mai",
+      "tags": [
+        "mai"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mal",
+      "tags": [
+        "ml"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mar",
+      "tags": [
+        "mr"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mdh",
+      "tags": [
+        "mdh"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "min",
+      "tags": [
+        "min"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mkd",
+      "tags": [
+        "mk"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mlt",
+      "tags": [
+        "mt"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mni",
+      "tags": [
+        "mni"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mon",
+      "tags": [
+        "mn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mri",
+      "tags": [
+        "mi"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mrw",
+      "tags": [
+        "mrw"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "msa",
+      "tags": [
+        "ms"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "mya",
+      "tags": [
+        "my"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "nds",
+      "tags": [
+        "nds"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "nep",
+      "tags": [
+        "ne"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "nld",
+      "tags": [
+        "nl"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "nno",
+      "tags": [
+        "nn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "nor",
+      "tags": [
+        "no"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "nqo",
+      "tags": [
+        "nqo"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "nso",
+      "tags": [
+        "nso"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "nya",
+      "tags": [
+        "ny"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "oci",
+      "tags": [
+        "oc"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ori",
+      "tags": [
+        "or"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "orm",
+      "tags": [
+        "om"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "pam",
+      "tags": [
+        "pam"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "pan",
+      "tags": [
+        "pa"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "pcm",
+      "tags": [
+        "pcm"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "pms",
+      "tags": [
+        "pms"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "pol",
+      "tags": [
+        "pl"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "por",
+      "tags": [
+        "pt"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "prg",
+      "tags": [
+        "prg"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "pus",
+      "tags": [
+        "ps"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "quc",
+      "tags": [
+        "quc"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "que",
+      "tags": [
+        "qu"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "raj",
+      "tags": [
+        "raj"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "roh",
+      "tags": [
+        "rm"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ron",
+      "tags": [
+        "ro"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "rus",
+      "tags": [
+        "ru"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "sah",
+      "tags": [
+        "sah"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "sat",
+      "tags": [
+        "sat"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "scn",
+      "tags": [
+        "scn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "shn",
+      "tags": [
+        "shn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "sin",
+      "tags": [
+        "si"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "slk",
+      "tags": [
+        "sk"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "slv",
+      "tags": [
+        "sl"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "snd",
+      "tags": [
+        "sd",
+        "sd-Deva"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "som",
+      "tags": [
+        "so"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "sot",
+      "tags": [
+        "st"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "spa",
+      "tags": [
+        "es"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "sqi",
+      "tags": [
+        "sq"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "srd",
+      "tags": [
+        "sc"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "srp",
+      "tags": [
+        "sr",
+        "sr-Latn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "sun",
+      "tags": [
+        "su"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "suz",
+      "tags": [
+        "suz-Sunu"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "swa",
+      "tags": [
+        "sw"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "swe",
+      "tags": [
+        "sv"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "syr",
+      "tags": [
+        "syr"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "szl",
+      "tags": [
+        "szl"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tam",
+      "tags": [
+        "ta"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tat",
+      "tags": [
+        "tt"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tel",
+      "tags": [
+        "te"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tgk",
+      "tags": [
+        "tg"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tha",
+      "tags": [
+        "th"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tir",
+      "tags": [
+        "ti"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ton",
+      "tags": [
+        "to"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tsg",
+      "tags": [
+        "tsg"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tsn",
+      "tags": [
+        "tn"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tuk",
+      "tags": [
+        "tk"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tur",
+      "tags": [
+        "tr"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "tyv",
+      "tags": [
+        "tyv"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "uig",
+      "tags": [
+        "ug"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "ukr",
+      "tags": [
+        "uk"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "urd",
+      "tags": [
+        "ur"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "uzb",
+      "tags": [
+        "uz",
+        "uz-Cyrl"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "vec",
+      "tags": [
+        "vec"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "vie",
+      "tags": [
+        "vi"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "vmw",
+      "tags": [
+        "vmw"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "war",
+      "tags": [
+        "war"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "wol",
+      "tags": [
+        "wo"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "xho",
+      "tags": [
+        "xh"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "xnr",
+      "tags": [
+        "xnr"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "yor",
+      "tags": [
+        "yo"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "yrl",
+      "tags": [
+        "yrl"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "yue",
+      "tags": [
+        "yue",
+        "yue-Hans"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "zha",
+      "tags": [
+        "za"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "zho",
+      "tags": [
+        "zh",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "content_approval": "PENDING"
+    },
+    {
+      "iso6393": "zul",
+      "tags": [
+        "zu"
+      ],
+      "content_approval": "PENDING"
+    }
+  ],
+  "record_candidates": 66,
+  "planning_rows": 11946,
+  "planning_cells": 47784,
+  "approved_cells": 0,
+  "counts_by_mode": {
+    "read": {
+      "open": 11946,
+      "approved": 0
+    },
+    "download": {
+      "open": 11946,
+      "approved": 0
+    },
+    "print": {
+      "open": 11946,
+      "approved": 0
+    },
+    "audio": {
+      "open": 11946,
+      "approved": 0
+    }
+  },
+  "witnesses": {
+    "columbia_aco001410": {
+      "volumes": "3-4",
+      "pages": 486,
+      "bytes": 43917439,
+      "sha256": "189b05b05badbc1de398280caf4a64bbd74b31af4ada0e829e0b9cb9ab3f50a2"
+    },
+    "columbia_aco001411": {
+      "volumes": "5-6",
+      "pages": 490,
+      "bytes": 44407740,
+      "sha256": "d5a18d8660a60dfd41ceec202a21565591788183e47bc16996b2ce67a72b66c7"
+    },
+    "columbia_aco001412": {
+      "volumes": "7-8",
+      "pages": 488,
+      "bytes": 43793512,
+      "sha256": "985f5052f9d6c7bc07aafdcc9cb019d6b465c557fabba75e9cc0b5a44f0ac037"
+    },
+    "columbia_aco001413": {
+      "volumes": "9-10",
+      "pages": 494,
+      "bytes": 45326094,
+      "sha256": "53f5fc7a0cc2b43cc26036c59ee15f9ef2352b313e1cead6327e04c909aa866d"
+    },
+    "columbia_aco001414": {
+      "volumes": "11-12",
+      "pages": 484,
+      "bytes": 45159309,
+      "sha256": "e35d5324eccb657d7bf98019de17d0f3fe4547de3d96717faaada3c2f1bfefe6"
+    },
+    "columbia_aco001415": {
+      "volumes": "13-14",
+      "pages": 484,
+      "bytes": 44016696,
+      "sha256": "52e778da626ff1c0f6b997a47608cf9eb66fc2d3fac722c85739e24e28098dfe"
+    },
+    "columbia_aco001416": {
+      "volumes": "15-16",
+      "pages": 464,
+      "bytes": 42107179,
+      "sha256": "f77375f2ffe2ca747245692a8fc319cf30e0bc28bb2e641c0e6cd7a9d67f74ee"
+    },
+    "columbia_aco001417": {
+      "volumes": "17-18",
+      "pages": 392,
+      "bytes": 34704150,
+      "sha256": "ab927a4e0e027e41542a3a390c92f01e6a7969eace049851e59188fc27f97efd"
+    },
+    "columbia_aco001792": {
+      "volumes": "2",
+      "pages": 498,
+      "bytes": 96391316,
+      "sha256": "3c0260ef3275632e429f91e8be3f826fa70696d10e2d03eac7facbc5606e53bf"
+    },
+    "columbia_aco001793": {
+      "volumes": "3",
+      "pages": 466,
+      "bytes": 89984009,
+      "sha256": "a83d7fd2804bf7d9283518f9219307c66113a689d0fe1359df2713160ab615a6"
+    },
+    "columbia_aco001794": {
+      "volumes": "4",
+      "pages": 474,
+      "bytes": 89911673,
+      "sha256": "a776b077fa2264e6ec380e5ee41e4f4713cbd78119bb72139681fc417fbbe5c1"
+    },
+    "columbia_aco001795": {
+      "volumes": "5",
+      "pages": 464,
+      "bytes": 89701549,
+      "sha256": "124e969e0ea4ad3bf5c8e57a7466c0d1f72b4a2324b458601c73199406f5d075"
+    },
+    "columbia_aco001796": {
+      "volumes": "6",
+      "pages": 484,
+      "bytes": 94260246,
+      "sha256": "2998983c3d12300e4d18978d9cfcfe6c690641c1c35d60726ee511cc2db32991"
+    },
+    "columbia_aco001797": {
+      "volumes": "7",
+      "pages": 508,
+      "bytes": 97486794,
+      "sha256": "864c61a78e75eb0accbcaa1932454daa521db7774aa4e7a2faaba0f0b8332636"
+    },
+    "columbia_aco001798": {
+      "volumes": "8",
+      "pages": 514,
+      "bytes": 98195582,
+      "sha256": "5022e09ae533b850fcb8dff5ffdbe3dc68e5f035982147b72696bfa43b31aabe"
+    },
+    "columbia_aco001799": {
+      "volumes": "9",
+      "pages": 484,
+      "bytes": 91224111,
+      "sha256": "5a5aeb66d1df0a9c3da177d61911e384c94e69362e4c462795e26a17b1740a13"
+    },
+    "columbia_aco001800": {
+      "volumes": "10",
+      "pages": 512,
+      "bytes": 98619090,
+      "sha256": "c959bb6e022ca3718e5a24c617ca28e21c9e0338ea9f8c26d45baf9170f4a6ce"
+    },
+    "columbia_aco001791": {
+      "volumes": "1",
+      "pages": 540,
+      "bytes": 103898540,
+      "sha256": "03c33a17dfa7077a5cbcaeae95a952544a2e18b6d9773a6ba84b892444f9ae98"
+    },
+    "columbia_aco001409": {
+      "volumes": "1-2",
+      "pages": 514,
+      "bytes": 45206238,
+      "sha256": "b400131f282e35899e7d0a202cfbfc822b18feec5d57e3f1f5de4ac59eda3842"
+    }
+  },
+  "series": {
+    "muslim_commentary": {
+      "files": 9,
+      "numbered_volumes": 18,
+      "pages": 4296,
+      "status": "CATALOGUE_FILE_SEQUENCE_MATCH_ONLY",
+      "edition_work_mapping": "PENDING"
+    },
+    "bukhari_commentary": {
+      "files": 10,
+      "numbered_volumes": 10,
+      "pages": 4944,
+      "status": "CATALOGUE_FILE_SEQUENCE_MATCH_ONLY",
+      "edition_work_mapping": "PENDING"
+    }
+  },
+  "trusted_decisions": 0,
+  "publication": false,
+  "matrix_modified": false
+}

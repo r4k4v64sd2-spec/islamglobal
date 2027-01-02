@@ -1,5 +1,5 @@
 {
-  "manifest_version": "ig-book-files-q8-review-1.0.0",
+  "manifest_version": "ig-book-files-q8-project-review-1.1.0",
   "hash_algorithm": "sha256",
   "generated_by": "independent review",
   "files": [
@@ -19,8 +19,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2864,
-      "sha256": "ae9b3eef5265a9922985dcd12f8cab7347f06412caf1b47a70323419f3b0a5ab",
+      "bytes": 4039,
+      "sha256": "93408e0f30b988b3333c83c1184b8a9540c526ad945f4febbd22cc78f4d29b3c",
       "hash_status": "PASS",
       "reason": ""
     },
@@ -95,6 +95,13 @@
       "reason": ""
     },
     {
+      "path": "igbook/project_intake.py",
+      "bytes": 12079,
+      "sha256": "3ba5c5896adf5f7f80caf4d75ee978ce5b293a4783a0b6d9d13658a61d1ffac5",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
       "path": "igbook/report.py",
       "bytes": 3618,
       "sha256": "80d2443dda9aae882bca8be11168fbed9ef5d127b85fcd9524271270c93878ad",
@@ -133,6 +140,34 @@
       "path": "matrix.json",
       "bytes": 446,
       "sha256": "f53393f715dba57a1571bbca03c1d08c2e498e618d0020a6939effc5775e6827",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "project/check_integration.py",
+      "bytes": 1654,
+      "sha256": "77884dd84bcc12677dc2ff213797168e379091ae7508c31ec40548667051bfa6",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "project/check_private_pilot.py",
+      "bytes": 2246,
+      "sha256": "9a5bd50bca4599ff619ca83530e60f485f07cd1d3b74cbaf3520d8a1d6cd2ce3",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "project/pilot-audit.json",
+      "bytes": 2843,
+      "sha256": "fcfce355e4cccfc688056ce37831edad56d56d54c106fab86ddd37d6b92e34b6",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "project/project-audit.json",
+      "bytes": 25639,
+      "sha256": "e601e947df19a16cc9ae2cf7e46b44944d4e6568b6a15ac81455c7ea1c6e5af6",
       "hash_status": "PASS",
       "reason": ""
     },
@@ -256,6 +291,13 @@
       "reason": ""
     },
     {
+      "path": "tests/test_project_intake.py",
+      "bytes": 5552,
+      "sha256": "d352d2d5b78686f15d76656cc2619e49145579d89a2bd297a09fd9456e404fce",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
       "path": "tests/test_review_security.py",
       "bytes": 4491,
       "sha256": "ce1b2ad69975a1859ea0b9b0dd6b407921fce1687df40a68c4a9c96496a4c0b3",
@@ -295,7 +337,7 @@
       "bytes": null,
       "sha256": null,
       "hash_status": "BLOCKED",
-      "reason": "Kanonik 181 dil kaydi ve bagimsiz kanit kaydi gerekiyor."
+      "reason": "Legacy fixture pipeline remains locked; real identity/alias registry is project/project-audit.json; authenticated approvals remain absent."
     }
   ]
 }

@@ -39,3 +39,18 @@ bağımsız olarak doğrulanacağı bir kaynak doğrulayıcı tamamlanana kadar 
 Matris çıktıları yalnız test içindir; mevcut gerçek matris üzerine yazılmaz.
 Manifest paket köküne göredir, doğrulama: python3 tools/verify_files.py --check.
 --write devre dışıdır. 181 gerçek dil kaydı ve gerçek ilmî/telif/ses onayları yoktur.
+
+### Gerçek proje eşleştirmesi (Q8, ikinci inceleme)
+`python3 -m igbook.project_intake --source-root ../..` komutu depo kökünden beş
+SHA-256 sabit kaynak dosyasını okur. 181 ISO kimliği ve 195 BCP 47 etiketi, mevcut
+66 aday/katalog satırı ve dört modla birebir eşleştirilir. 47.784 plan hücresi
+açıktır; kütüphane matrisine yazılmaz. 19 arşiv kaydının sıra ve sayfa sayıları
+iki tarihî şerh serisinde doğrulanır; gerçek edisyon/kitap kimliği ilmî onay değildir.
+`PYTHONPATH=. python3 project/check_integration.py ../..` doğrular.
+`project/pilot-audit.json` özel PDF'nin SHA, 392 sayfa, 200 PPI sonucu ve dört ayrı
+kabul kararıdır. PDF dosyası redistribüsyon izni olmadan depoya eklenmemiştir.
+Hak kayıtları yalnız bağımsız denetlenmiş ve kodda sabitlenmiş karar belgesinden
+kabul edilir. Güvenilen karar listesi boştur; öz-beyan ve teknik geçiş yeterli
+değildir. Özgün metin/çeviri/yorum ve dil/edisyon/cilt/SHA/mod ayrı tutulur.
+Tam edisyon değerlendirmesi için bağımsız doğrulanmış gereken cilt dizisi şarttır.
+Bu modül halka yayın, gerçek matriste otomatik kapanış veya yeni ilmî karar vermez.

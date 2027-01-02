@@ -1,0 +1,99 @@
+{
+  "archive_id": "columbia_aco001417",
+  "candidate_record": "catalogue-052",
+  "candidate_mapping": "PENDING_INDEPENDENT_REVIEW",
+  "edition": "Cairo, Matbaat Hijazi, 1930",
+  "volumes": "17-18",
+  "bytes": 202391038,
+  "sha256": "64c03e8edcab6113255e30df838ad2dd5587b381fa2c7fee12429b39b396ebbd",
+  "pages": 392,
+  "min_effective_ppi": 200,
+  "public_release": false,
+  "modes": {
+    "read": {
+      "status": "BLOCKED",
+      "reasons": [
+        "MISSING_AUTHENTICATED_EDITION_IDENTITY",
+        "MISSING_AUTHENTICATED_FORMAT_QUALITY",
+        "MISSING_AUTHENTICATED_LANGUAGE_IDENTITY",
+        "MISSING_AUTHENTICATED_REDISTRIBUTION",
+        "MISSING_AUTHENTICATED_SCHOLARLY",
+        "TECHNICAL_GATE_NOT_RUN"
+      ],
+      "required_claims": [
+        "edition_identity",
+        "format_quality",
+        "language_identity",
+        "redistribution",
+        "scholarly"
+      ],
+      "matched_claims": [],
+      "production_eligible": false,
+      "public_release": false
+    },
+    "download": {
+      "status": "BLOCKED",
+      "reasons": [
+        "MISSING_AUTHENTICATED_EDITION_IDENTITY",
+        "MISSING_AUTHENTICATED_FORMAT_QUALITY",
+        "MISSING_AUTHENTICATED_LANGUAGE_IDENTITY",
+        "MISSING_AUTHENTICATED_REDISTRIBUTION",
+        "MISSING_AUTHENTICATED_SCHOLARLY"
+      ],
+      "required_claims": [
+        "edition_identity",
+        "format_quality",
+        "language_identity",
+        "redistribution",
+        "scholarly"
+      ],
+      "matched_claims": [],
+      "production_eligible": false,
+      "public_release": false
+    },
+    "print": {
+      "status": "FAIL",
+      "reasons": [
+        "MISSING_AUTHENTICATED_EDITION_IDENTITY",
+        "MISSING_AUTHENTICATED_FORMAT_QUALITY",
+        "MISSING_AUTHENTICATED_LANGUAGE_IDENTITY",
+        "MISSING_AUTHENTICATED_REDISTRIBUTION",
+        "MISSING_AUTHENTICATED_SCHOLARLY",
+        "TECHNICAL_GATE_FAIL"
+      ],
+      "required_claims": [
+        "edition_identity",
+        "format_quality",
+        "language_identity",
+        "redistribution",
+        "scholarly"
+      ],
+      "matched_claims": [],
+      "production_eligible": false,
+      "public_release": false
+    },
+    "audio": {
+      "status": "BLOCKED",
+      "reasons": [
+        "MISSING_AUTHENTICATED_AUDIO",
+        "MISSING_AUTHENTICATED_EDITION_IDENTITY",
+        "MISSING_AUTHENTICATED_FORMAT_QUALITY",
+        "MISSING_AUTHENTICATED_LANGUAGE_IDENTITY",
+        "MISSING_AUTHENTICATED_REDISTRIBUTION",
+        "MISSING_AUTHENTICATED_SCHOLARLY",
+        "TECHNICAL_GATE_NOT_RUN"
+      ],
+      "required_claims": [
+        "audio",
+        "edition_identity",
+        "format_quality",
+        "language_identity",
+        "redistribution",
+        "scholarly"
+      ],
+      "matched_claims": [],
+      "production_eligible": false,
+      "public_release": false
+    }
+  }
+}
