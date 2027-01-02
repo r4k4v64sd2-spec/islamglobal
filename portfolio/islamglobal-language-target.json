@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "islamglobal",
-  "decision_date": "2026-12-29",
+  "decision_date": "2027-01-02",
   "language_target": 181,
   "baseline_locale_codes": [
     "tr",
@@ -43,7 +43,7 @@
   "inventory_status": "supplemental_target_scope_defined_review_only",
   "verified_complete_language_count": null,
   "verified_published_language_count": null,
-  "counting_policy": "181 distinct ISO 639-3 target identities; script/region variants never add to the language goal. Preserve existing BCP 47 access. Fallback is not translation; target selection is not completion.",
+  "counting_policy": "The existing 181 distinct ISO identities and all 195 locale tags are the initial delivery wave, not a fixed global language ceiling. Individual languages, macrolanguage groups and script/region variants are counted separately. Historical and constructed languages remain discovery/research targets; language modality and independent review are mandatory. No fallback or inventory row is a completed translation.",
   "required_evidence": [
     "bcp47_locale",
     "language_identity",
@@ -73,5 +73,9 @@
     "verified_complete_language_count": null,
     "verified_published_language_count": null,
     "scope": "Planning inventory only; not deployment or reviewed translations."
-  }
+  },
+  "language_target_role": "initial_delivery_wave_not_final_limit",
+  "ultimate_language_scope": "all_world_languages",
+  "fixed_language_limit": null,
+  "world_scope_registry": "site/locales/world-language-scope.json"
 }

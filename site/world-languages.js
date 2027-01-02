@@ -54,7 +54,7 @@ function showLanguageGoal(targets){
   $('world-goal-extra').textContent=String(goal.extra);
   list.replaceChildren();
   for(const r of goal.rows){const li=node('li',r.name+' · ISO '+r.iso6393+' · '+r.proposedTag+' · Taslak bekliyor / Draft pending');list.append(li);}
-  status.textContent='181 hedef dil kimliği planlandı; çeviri ve yayın henüz doğrulanmadı. / 181 target language IDs planned; translation and publication not verified.';
+  status.textContent='İlk dalgada 181 ISO kimliği; bütün dünya dilleri nihai kapsamdır. Çeviri ve yayın doğrulanmadı. / Initial wave: 181 ISO IDs; global scope has no fixed ceiling. Translation and publication not verified.';
  }).catch(()=>{status.textContent='Dil hedefi doğrulanamadı. / Language goal could not be verified.';});
 }
 

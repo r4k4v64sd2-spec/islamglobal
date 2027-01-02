@@ -1,4 +1,4 @@
-"""181 distinct language identities; planning coverage, never translation certification."""
+"""World language planning, preserving initial 181 ISO identities; never certification."""
 import argparse, hashlib, json, pathlib, re
 from collections import Counter
 ROOT=pathlib.Path(__file__).resolve().parents[1]
@@ -73,10 +73,22 @@ def main():
         else:raise AssertionError('bad language set accepted')
     assert row(units[0],next(iter(languages)))['expert_review'] is None
     summary={'unique_iso_languages':len(languages),'source_html_routes':sum(map(len,groups.values())),'source_units_by_kind':counts,'planned_unit_language_pairs':len(units)*len(languages),'certified_complete_languages':None,'production_verified_languages':None,'status':'planning_inventory_no_translation_approval','note':'Different kinds overlap semantically; these pairs are review obligations, not new independent projects or completed content.'}
+    from build_world_language_scope import inventory as world_inventory
+    world=read('site/locales/world-catalog.json')
+    _, initial, _, individuals, macros, specials=world_inventory(world,read('site/locales/current-languages.json'),read('site/locales/language-goal-extension.json'))
+    eligible=individuals|initial
+    summary['ultimate_scope']='all_world_languages'
+    summary['fixed_target_limit']=None
+    summary['initial_delivery_wave_iso_identities']=len(languages)
+    summary['catalog_individual_languages']=len(individuals)
+    summary['catalog_macro_groups']=len(macros)
+    summary['catalog_special_codes_not_languages']=len(specials)
+    summary['planned_individual_unit_language_pairs']=len(units)*len(individuals)
+    summary['retained_initial_macro_unit_pairs']=len(units)*len(initial&macros)
     print(json.dumps(summary,ensure_ascii=False))
     if args.output:
-        if args.language not in languages:ap.error('valid target ISO language required')
+        if args.language not in eligible:ap.error('valid individual ISO language or existing initial-wave macro required')
         with args.output.open('x',encoding='utf-8') as f:
             for unit in units:f.write(json.dumps(row(unit,args.language),ensure_ascii=False)+'\n')
-    if args.require_complete:raise SystemExit('Equal-language release gate OPEN: registered independent evidence is absent; cannot certify 181/181.')
+    if args.require_complete:raise SystemExit('Equal-language release gate OPEN: registered independent evidence is absent; cannot certify all world languages.')
 if __name__=='__main__':main()
