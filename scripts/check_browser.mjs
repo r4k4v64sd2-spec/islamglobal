@@ -233,7 +233,7 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
     const blocked=await browser.newContext(contextOptions);
     try{const p=await blocked.newPage();await p.addInitScript(()=>Object.defineProperty(window,'localStorage',{configurable:true,get(){throw new Error('storage blocked')}}));await go(p,'/');await p.locator('#home-access-settings summary').click();assert(await p.locator('#home-access-remember').isDisabled());await p.locator('#home-access-large').check();assert.equal(await p.locator('body').getAttribute('data-ig-large'),'true');}finally{await blocked.close()}
     const nojs=await browser.newContext({...contextOptions,javaScriptEnabled:false});
-    try{const p=await nojs.newPage();await go(p,'/');await p.locator('#home-simple-nav summary').click();assert(await p.locator('#home-simple-nav nav a').first().isVisible());assert(await p.locator('#home-access-options').isDisabled());}finally{await nojs.close()}
+    try{const p=await nojs.newPage();await go(p,'/');await p.locator('#home-simple-nav summary').click();assert(await p.locator('#home-simple-nav nav a').first().isVisible());assert.notEqual(await p.locator('#home-access-options').getAttribute('disabled'),null);assert(await p.locator('#home-access-large').isDisabled());}finally{await nojs.close()}
     return {largeText:true,highContrast:true,reducedMotion:true,optInStorage:true,reset:true,storageBlockedFallback:true,noJSMenu:true,viewport:width,physicalAT:'not tested'};
    }finally{await ctx.close()}
  });
