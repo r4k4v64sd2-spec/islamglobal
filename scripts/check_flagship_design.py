@@ -81,7 +81,15 @@ assert '<a href="/muzik.html">Music (TR)</a>' in (site/'en.html').read_text(enco
 assert len(re.findall(r'class="v4-card"',home))==6
 assert 'id="theme"' in h.ids or 'theme' in h.ids
 assert 'tabindex="-1"' in home
-assert 'Dil · 181 hedef' in home
+assert 'Dünya dilleri / World languages' in home and '181 dil kimliği ilk dalgadır' in home
+assert 'class="ig-world-direct" href="/world-languages"' in home
+assert 'id="home-shahada-title"' in home and 'id="home-voice-text"' in home and 'id="home-voice-text-en"' in home
+assert 'Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden abdühû ve resûlüh.' in home and 'Kur’ân âyeti değildir' in home
+assert 'src="/home-accessibility.js" defer' in home
+voice=(site/'home-accessibility.js').read_text(encoding='utf-8')
+assert 'v.localService === true' in voice and "start.addEventListener('click'" in voice
+assert not re.search(r'\b(fetch|XMLHttpRequest|WebSocket|SpeechRecognition|getUserMedia|sendBeacon)\b',voice)
+assert 'home-voice-stop' in home and 'id="home-voice-status" role="status"' in home
 assert 'href="/world-languages"' in home
 contact=(site/'iletisim.html').read_text(encoding='utf-8')
 c=Page(contact)
