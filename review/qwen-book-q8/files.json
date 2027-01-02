@@ -1,0 +1,343 @@
+{
+  "manifest_version": "ig-book-files-q8-project-review-1.1.0",
+  "hash_algorithm": "sha256",
+  "generated_by": "independent review",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1520,
+      "sha256": "33e2bf8388b616d9a54bf1ee7fa3b347e8745b9d00008ac7b035d1c5fe323cfa",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "Makefile",
+      "bytes": 1088,
+      "sha256": "71ebf2ec3c84fc1e0577d6e159ba2464517c6143abbeff2ff0f496e5ea655716",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "README.md",
+      "bytes": 4039,
+      "sha256": "93408e0f30b988b3333c83c1184b8a9540c526ad945f4febbd22cc78f4d29b3c",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/__init__.py",
+      "bytes": 189,
+      "sha256": "16646cd88f70d5e817550544c1c8ccfc7ac3613039e3913e59c74e1a3ef06b77",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/cli.py",
+      "bytes": 5417,
+      "sha256": "1963630dc3cf47a584e79c4cbaa9804f36764a74d671b587eecdbb243ea8ada7",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/coverage.py",
+      "bytes": 3117,
+      "sha256": "b4deca2f9e75e83a28823c3d024805ebccad147e45ad2cc720d25d2c1105ce67",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/hashing.py",
+      "bytes": 412,
+      "sha256": "dfcd253785c7d66f2b60e0b5b85df26662bc4a3096ecb5e2a77f96fdd8a78287",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/jsonschema_lite.py",
+      "bytes": 4017,
+      "sha256": "4488db57a9987dd456bf447ef0d632a2e51f041d9ec37695c5aa434b2f0797b0",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/languages.py",
+      "bytes": 3399,
+      "sha256": "d733af985d5508c3d3c06e4aa35ce8e9b8d4734547f9741f211e135bb3206f2a",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/matrix_adapter.py",
+      "bytes": 4108,
+      "sha256": "5efdf0e47e90b8a7f98fe0b8d6581e45673f1f457d3c383b4100bf7c98e7108e",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/modes.py",
+      "bytes": 13548,
+      "sha256": "45a72c411b2a41aa0c852f2513a9d4eedc9ae16f582ee0dcaa1a32fce50a418c",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/pipeline.py",
+      "bytes": 9432,
+      "sha256": "0adea2f20ccc718afe687db982207e285250f82448d83b51a7153e1a9bc68b8a",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/probes.py",
+      "bytes": 17009,
+      "sha256": "b69f0ee272129d830fb97613780e5e91cffd283ecebaf824baa678845ec7392f",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/project_intake.py",
+      "bytes": 12079,
+      "sha256": "3ba5c5896adf5f7f80caf4d75ee978ce5b293a4783a0b6d9d13658a61d1ffac5",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/report.py",
+      "bytes": 3618,
+      "sha256": "80d2443dda9aae882bca8be11168fbed9ef5d127b85fcd9524271270c93878ad",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/rights.py",
+      "bytes": 2571,
+      "sha256": "37805b10f6548b159f426547d2c6ce257f906a733751917488a2232d35339eeb",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/safepath.py",
+      "bytes": 2328,
+      "sha256": "087919858d1cfdc3e5cacab18edf7a7f074b281937f8c8fb1b48141e49878e9c",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/schemas.py",
+      "bytes": 17345,
+      "sha256": "455b7f326a44547175215fa63ea7b047fd7369fb543f4a2ed12be2a7ac0b77d1",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "igbook/status.py",
+      "bytes": 1244,
+      "sha256": "373e422c4a69cbbc35c928a2c797873973ed53a45122d8446e0c23ae1469f70a",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "matrix.json",
+      "bytes": 446,
+      "sha256": "f53393f715dba57a1571bbca03c1d08c2e498e618d0020a6939effc5775e6827",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "project/check_integration.py",
+      "bytes": 1654,
+      "sha256": "77884dd84bcc12677dc2ff213797168e379091ae7508c31ec40548667051bfa6",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "project/check_private_pilot.py",
+      "bytes": 2246,
+      "sha256": "9a5bd50bca4599ff619ca83530e60f485f07cd1d3b74cbaf3520d8a1d6cd2ce3",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "project/pilot-audit.json",
+      "bytes": 2843,
+      "sha256": "fcfce355e4cccfc688056ce37831edad56d56d54c106fab86ddd37d6b92e34b6",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "project/project-audit.json",
+      "bytes": 25639,
+      "sha256": "e601e947df19a16cc9ae2cf7e46b44944d4e6568b6a15ac81455c7ea1c6e5af6",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "reports/executed.md",
+      "bytes": 2256,
+      "sha256": "f48dc7dba1ecccf68ffb76d760ff499efaf7b3681f96a906ca603809dd2c74e2",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "reports/independent-review.md",
+      "bytes": 1395,
+      "sha256": "f1d8d4ba4eda348a54c19862c4647b35d1500403d486144128178d6696d16f44",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 386,
+      "sha256": "24df772427e3ed706a3b413edb0f8cef4fac4c6b3044d9e2cf7a0897aab422d5",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "run_tests.py",
+      "bytes": 4299,
+      "sha256": "ebd1cf5d6b0ba75176dbd69ba37d60a5d92ba2c6d56f83120ebbeda801b2ff5b",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/asset.schema.json",
+      "bytes": 7165,
+      "sha256": "a62cc2a4d9b8af0d61652f24d46a2599b95727a6a6a60cec6cb760e7cff5cced",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/audio_spec.schema.json",
+      "bytes": 1858,
+      "sha256": "7bf06714c00d547fb1d5ce02e79d542d5173612eeca585732b72a0d3210249b4",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/bundle.schema.json",
+      "bytes": 28822,
+      "sha256": "5b261130e23b4ec43b860be0b27db342c8b795faf9d3c607eec3082a2389f17a",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/chapter.schema.json",
+      "bytes": 964,
+      "sha256": "7e98f15f916fb9a39ec61288ccc284f19ded46647c083829a054a6f5cd891475",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/edition.schema.json",
+      "bytes": 12451,
+      "sha256": "347c3bd6402bd9ad5b384854a0a8de3b637f25a6a07f8f555e15acc544aa552f",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/language.schema.json",
+      "bytes": 656,
+      "sha256": "fccd264f4c715f9025639112b62e71edf2790be10b88dc279aa93a7140e92d5a",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/language_registry.schema.json",
+      "bytes": 1433,
+      "sha256": "e9015d28779c9ed9e1851acbd2c746252663935ea92485d5a277c4fe62f54f0d",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/matrix.schema.json",
+      "bytes": 1402,
+      "sha256": "e51c3e3e026e79812251067f92a7de8ffd500bfca7ba02fef894793981ddac32",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/print_spec.schema.json",
+      "bytes": 1084,
+      "sha256": "bf00f7c26a8c36b22d72c91ec0e15a58990766605aa6e5fbc2b1a2baf4ce22cd",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/rights.schema.json",
+      "bytes": 6309,
+      "sha256": "c5d7a95d2e8f9ab17410775372812a1fbc432c4d0ef5cb7d19ea21a126b921ed",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "schema/work.schema.json",
+      "bytes": 2957,
+      "sha256": "4439e773aa17ef9f36d03f5ec27fe46f1e94b1edfdde70d92dad7b70ba088e7d",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "tests/test_book_q4.py",
+      "bytes": 14623,
+      "sha256": "ec6d1b32e562c5deb5f47ff773978c5056ed65d4265b01b2ba28b64c76a3e3d2",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "tests/test_project_intake.py",
+      "bytes": 5552,
+      "sha256": "d352d2d5b78686f15d76656cc2619e49145579d89a2bd297a09fd9456e404fce",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "tests/test_review_security.py",
+      "bytes": 4491,
+      "sha256": "ce1b2ad69975a1859ea0b9b0dd6b407921fce1687df40a68c4a9c96496a4c0b3",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "tools/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "tools/fixtures.py",
+      "bytes": 22509,
+      "sha256": "f13fcb657f6e9299dc0c19ed130076d3edea0119e0427d6c3a9c35f777bf479d",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "tools/verify_files.py",
+      "bytes": 1507,
+      "sha256": "2b7a3cff7728998b706c8fae2840c91cdd3ef93d8e31515473e4ad82d3878edd",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "vectors/ingest_vectors.json",
+      "bytes": 12391,
+      "sha256": "02a4873e25709f01037bdb13d82308cf6b36ed1b0bfabc9cd8f1d5f764ee4c08",
+      "hash_status": "PASS",
+      "reason": ""
+    },
+    {
+      "path": "data/language_registry.json",
+      "bytes": null,
+      "sha256": null,
+      "hash_status": "BLOCKED",
+      "reason": "Legacy fixture pipeline remains locked; real identity/alias registry is project/project-audit.json; authenticated approvals remain absent."
+    }
+  ]
+}

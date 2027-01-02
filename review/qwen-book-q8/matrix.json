@@ -1,0 +1,16 @@
+{
+  "matrix_version": "ig-matrix-1.0.0",
+  "note": "Ornek mevcut kitap matrisi. completed girdiler korunur; eski kanit silinmez.",
+  "entries": [
+    {
+      "work_id": "W-RISALA",
+      "edition_id": "E-RISALA-TR",
+      "language_bcp47": "tr-latn",
+      "state": "completed",
+      "modes": ["digital"],
+      "evidence": [
+        {"kind": "legacy", "note": "Onceki kabul kaniti - silinmez", "evaluated_at": "2026-08-14"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Oda üyeliği ve yetki sınırı — özel inceleme
+
+Gerçek PGlite PostgreSQL/WASM üzerinde iki sentetik oda ve imzalı ES256 oturumlarla 13 gerçek SQL/JWT test grubu geçti. Üç ek özel tablo, toplam yedi zorunlu RLS tablosu. Üyelik, aktif oda, global aktör ve oda moderatör yetkisi aynı işlem içinde kontrol edilir. Oda/üyelik/aktör satırları kilitlenir; stale revision ve bağımsız itiraz kuralları önceki modülce korunur. Genel moderasyon rolü başka odada yetki vermez. Üyelik iptali veya oda kapanınca geçerli JWT bile işlem yapamaz. Eski oda-kapsamsız SQL işlevlerine backend GRANT kaldırılır, yalnız oda-kapsamlı fonksiyonlar kullanılabilir. Oda üyeliği ve özel tablo verileri doğrudan istemciye açılmaz.
+
+Yalnız test ortamı; gerçek Supabase Auth, rate limiter ve oturum kayıtları, oda oluşturma/davet/yönetim politikası, saklama-silme, gerçek Postgres17 çok bağlantılı yarış ve güvenlik denetimi bekleniyor. Mesaj içeriği veya gerçek kullanıcı verisi eklenmedi. Üretime uygulanmaz. Yerel test: `npm ci --ignore-scripts --no-audit --no-fund && node test-room-scope.mjs`.

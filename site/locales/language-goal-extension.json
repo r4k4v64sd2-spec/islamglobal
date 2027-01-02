@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "targetDistinctIsoLanguageIds": 181,
+  "baseCatalog": "/locales/current-languages.json",
+  "baseIsoIds": 167,
+  "isoSource": "https://iso639-3.sil.org/code_tables/download_tables",
+  "isoUpstreamBlob": "c39c8ce0855d7f51c1ceed06fdc5ec75c219eda2",
+  "decisionDate": "2026-12-29",
+  "scope": "Supplemental planning targets; preserve the pinned CLDR catalogue and existing routes. ISO identities are a counting convention, not proof of separate translations. No new route, translation or approval is asserted.",
+  "selectionNote": "Seven Philippine languages, four South/Southeast Asian languages, two African languages and one Caribbean language, selected from the existing pinned living individual ISO catalogue.",
+  "rows": [
+    {
+      "iso6393": "ilo",
+      "name": "Iloko",
+      "proposedTag": "ilo",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "hil",
+      "name": "Hiligaynon",
+      "proposedTag": "hil",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "war",
+      "name": "Waray (Philippines)",
+      "proposedTag": "war",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "pam",
+      "name": "Pampanga",
+      "proposedTag": "pam",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "mdh",
+      "name": "Maguindanaon",
+      "proposedTag": "mdh",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "mrw",
+      "name": "Maranao",
+      "proposedTag": "mrw",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "tsg",
+      "name": "Tausug",
+      "proposedTag": "tsg",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "div",
+      "name": "Dhivehi",
+      "proposedTag": "dv",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "ace",
+      "name": "Achinese",
+      "proposedTag": "ace",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "min",
+      "name": "Minangkabau",
+      "proposedTag": "min",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "mad",
+      "name": "Madurese",
+      "proposedTag": "mad",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "lin",
+      "name": "Lingala",
+      "proposedTag": "ln",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "hat",
+      "name": "Haitian",
+      "proposedTag": "ht",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    },
+    {
+      "iso6393": "nya",
+      "name": "Nyanja",
+      "proposedTag": "ny",
+      "uiStatus": "not_started",
+      "contentStatus": "not_started",
+      "reviewStatus": "pending",
+      "rightsStatus": "unverified",
+      "routeStatus": "not_published"
+    }
+  ]
+}

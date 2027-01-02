@@ -1,0 +1,126 @@
+{
+  "files": [
+    {
+      "bytes": 998,
+      "path": "404.html",
+      "sha256": "48f4414f6ff60c4566795a914603a853450f0ff071241ef5102cb04770eae7b5"
+    },
+    {
+      "bytes": 725,
+      "path": "_headers",
+      "sha256": "92c2a88a07f1decb3bbd8bfceaad58bbf8d07003b3f62107cffcc2851e549ef3"
+    },
+    {
+      "bytes": 1579,
+      "path": "app/compact.html",
+      "sha256": "16044ec9e5391c335c674c5ceda7e1f80459359e681670043327f2f7ab0f5dd5"
+    },
+    {
+      "bytes": 946,
+      "path": "app/device-nav.js",
+      "sha256": "2ec98def7f573323d4d3c98ae01ed5d55bdc17a52a378faa73e019b974f6d3cf"
+    },
+    {
+      "bytes": 3354,
+      "path": "app/device-view.css",
+      "sha256": "5c14abe7073b0ef3aa8a7ecfa7c536af46c9726e6821b2284778fb4f6cf796bb"
+    },
+    {
+      "bytes": 11953,
+      "path": "app/holding.css",
+      "sha256": "fa96698ba4ecf3fad1a4f6f6d5c872b5b3b3379d8ace91ee217057c7a99bedbd"
+    },
+    {
+      "bytes": 1896,
+      "path": "app/icon-192.png",
+      "sha256": "302878822fbdcea5097732deb71deddd4d5e8a278a0fdd694123af237af75c73"
+    },
+    {
+      "bytes": 5354,
+      "path": "app/icon-512.png",
+      "sha256": "cbb6aa45eefcb7ec200ccdb888c7ec80ed689a7e6dd4cc0450345aee799736ff"
+    },
+    {
+      "bytes": 17663,
+      "path": "app/index.html",
+      "sha256": "0fe252ba4b1fe82468b9bbd0a139b98fc63d6e5c43e56c1778aa25881bc76092"
+    },
+    {
+      "bytes": 1287,
+      "path": "app/install.js",
+      "sha256": "37e16170c2710456b68ae382ee1938d5d1fda741a76839f9ff51046ebd55fc4a"
+    },
+    {
+      "bytes": 23283,
+      "path": "app/islamglobal-hazirlik.zip",
+      "sha256": "9ab8d20d22ae5c917d103a55d99d25182aede26c565c0ec49407410d670f4e6d"
+    },
+    {
+      "bytes": 499,
+      "path": "app/manifest.webmanifest",
+      "sha256": "55a5a3f544e4d3904c890093688cb1a6491593bd06b7cc83d3342ceb0caee972"
+    },
+    {
+      "bytes": 1174,
+      "path": "app/sw.js",
+      "sha256": "4638bccedae849914782177c30e3939d9d7acec45ac7314443b2f48f588c94b9"
+    },
+    {
+      "bytes": 1565,
+      "path": "app/tv.html",
+      "sha256": "0775cc5c2309faf2a21d8255f09ab39a744f6a77b1fdbab4e59e427795dcd619"
+    },
+    {
+      "bytes": 11865,
+      "path": "holding.css",
+      "sha256": "359221797786fcde170a3c1c8165d6cd3f54a83bea84ecd50692662a733ee8a9"
+    },
+    {
+      "bytes": 335,
+      "path": "ig-holding.svg",
+      "sha256": "f1d9d9e86fbc5ec10cb7a68bcbfcef8d0b381ebaa4627b001916c5c80e403258"
+    },
+    {
+      "bytes": 15081,
+      "path": "index.html",
+      "sha256": "f821d462d153f8311efb590f3612d265c50929d2183d7d2ade4e8af99748fd4f"
+    },
+    {
+      "bytes": 1026,
+      "path": "language-gaps.css",
+      "sha256": "63ed059287985d0e2515764e4edba49d5aeb54bb4bfa548e83b2eaf576cb04c2"
+    },
+    {
+      "bytes": 22941,
+      "path": "language-gaps.csv",
+      "sha256": "910e74f4f6c649fdf84a4fd2d6a3c9db8eff484d7c22341837befbea408083b6"
+    },
+    {
+      "bytes": 53621,
+      "path": "language-gaps.html",
+      "sha256": "1c95183f069135702b3ab95124bd66584a0506af363ea647942b2db5fd946077"
+    },
+    {
+      "bytes": 69984,
+      "path": "language-gaps.json",
+      "sha256": "083e63b6d6c75f9f17243b9963d8141f0053b2f3b4eb4553f382ae5cf0f9f552"
+    },
+    {
+      "bytes": 55,
+      "path": "robots.txt",
+      "sha256": "713497ad1c658a9e17721f7d47e0a9e121aa1cb388afb46f2b9a3a2da86b5e7b"
+    }
+  ],
+  "receipt": {
+    "anchor_status": "NOT_ANCHORED",
+    "commitment": {
+      "file_count": 22,
+      "manifest_sha256": "06f8effd32dba04421cb9af1b22b1189c22b2cda4c141eab766990d9416d1e45",
+      "merkle_root": "3f087de1b78c269453ca7938cf80fc3a3189b2b4ac1b33f8a66f79ee689cc5fa",
+      "revision": "7443d6537ef93471419a98ab88f464f5c15e19d2fb31f18333f82ac766b5d0a7",
+      "schema": "ISLAMGLOBAL-release-merkle-sha256-v1",
+      "scope": "holding-preparation"
+    },
+    "commitment_sha256": "356e38db145f36eca8c9cd06d0e97be5cdbe9e4e5265a3e7191d80a708991b0a"
+  }
+}

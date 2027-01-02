@@ -1,0 +1,16 @@
+# Ümmet Merkezi — ücretsiz çeviri yolu, 31 Aralık 2026
+
+**Sonuç:** 181 ISO hedefinin 38'i Chrome'un güncel kamu dokümantasyonundaki dil kimlikleriyle eşleşiyor. Bu 38 dilin tüm çiftleri, cihazları veya çeviri kalitesi doğrulanmış değildir. 143 hedef için bu yöntem henüz belgeli aday değildir. Gerçek cihazda başarılı çeviri: 0. Dışa yayın veya ücretli hizmet etkin değil.
+
+| Seçenek | Kanıt | Karar |
+|---|---|---|
+| [Chrome Translator API](https://developer.chrome.com/docs/ai/translator-api) (2 Aralık 2026) | Cihaz içi modeller; özellik ve dil çifti uygunluğu çalışma anında sorgulanır. Masaüstünde ve desteklenen Android cihazlarda, platform koşullu. Model paketi gerekebilir. | İlk sıfır sunucu maliyetli pilot adayı. Açık kullanıcı eylemi ve ayrıca model indirme rızası gerekli. iOS/Safari veya tüm cihazlar için çözüm olduğu söylenemez. |
+| [MADLAD-400 3B-MT](https://huggingface.co/google/madlad400-3b-mt) | Apache-2.0; genel alan çok dilli model. Model kartı kapsamın geniş olduğunu, ancak değerlendirilmemiş diller ve alanlara özgü kalite riskleri bulunduğunu belirtiyor. | Ücretsiz lisans, ücretsiz üretim altyapısı demek değildir. Yerel 32 GB bilgisayarda pilot performans ölçümü ve tam 181 eşleme/uzman incelemesi önkoşul. Henüz model indirilmedi. |
+| [NLLB 200 distilled 600M](https://huggingface.co/facebook/nllb-200-distilled-600M) | CC BY-NC; üretim dağıtımı için yayımlanmadığı model kartında belirtiliyor. | Üretime bağlanmayacak. Araştırma karşılaştırması ancak lisans ve sınırlar korunarak. |
+| [Argos Translate](https://github.com/argosopentech/argos-translate) / [paket dizini](https://github.com/argosopentech/argospm-index) | Yerel paketlere bağlı model çevirisi; ara dilden çeviri kalite kaybı yaratabilir. | Elde mevcut paketlerin dil çifti/ayrı lisansı ve cihaz performansı doğrulanmadan kapsam eklenmeyecek. |
+
+## Teknik deneme
+chrome-map.json: yalnızca belgelenmiş, mevcut hedef envanteriyle eşleşen kimlikler. Mandarin/Çince ve Kantonca, Norveççe ve Nynorsk birbirinin yerine geçmez. Çince yazım varyantını ikinci dil saymayız. device-translation.mjs: ağ API'si açmaz; yalnızca Chrome cihaz içi arayüzüne bağlanacak bir taslak. Kullanıcı onayı + kullanıcı etkinliği olmadan sorgu bile başlatmaz; mevcut dil çifti özelliğini doğrular; gerekiyorsa model indirmesi için ek rıza ister. Kaynak sınıflandırması, kişisel veri uyarısı ve uzunluk mevcut çekirdekte yeniden kontrol edilir. Başarısızlıkta kaynak metni korur, başarıda çeviriyi onaysız makine taslağı gösterir. Model otomatik yüklenmez; gerçek API'ye erişim yok. 12 sentetik test başarılı. Model, cihaz ve dil çifti testleri bekliyor. Regex yalnızca ek güvenlik işaretidir; gerçek sunucu yetkilendirmesinin, dinî sınıflandırmanın ve insan moderasyonunun yerini tutmaz.
+
+## Yayın kapısı
+Özel incelemede gerçek, gönüllü denemelerde yalnızca sıradan sentetik sohbet cümleleriyle kullanılabilir. Ayet/hadis, fetva ve ilmî kaynakların makine çevirisi yok. Hatalı anlam için kaynak/orijinal, raporlama, itiraz, insan moderasyonu; 181 dil için örnek veri, ana dili değerlendiricisi ve dil bazlı eksikler; kullanıcı metninin üçüncü kişiye aktarılmaması ve ayrı cihaz/erişilebilirlik testleri gerekir. Üretim yayını ve topluluk altyapısı kapalı.

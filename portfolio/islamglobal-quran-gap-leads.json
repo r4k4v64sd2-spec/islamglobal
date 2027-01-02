@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-30",
+  "scope": "Partial, archival and discovery-only records excluded from full download count; never mirror unlicensed sources.",
+  "records": [
+    {
+      "iso6393": "tir",
+      "kind": "partial_tafsir_pdf",
+      "title": "Tigrinya — Explanation of the Last Tenth of the Quran",
+      "catalogue": "https://islamhouse.com/en/books/818554/",
+      "file": "https://d1.islamhouse.com/data/ti/ih_books/single/ti_Explanation_of_the_Last_Tenth_of_the_Quran.pdf",
+      "head_status": 200,
+      "file_bytes": 16157271,
+      "scope": "last three juz commentary and jurisprudence; not full Quran translation",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "wol",
+      "kind": "historical_manuscript_reference",
+      "title": "Serigne Mouhammadou Deme — Wolof Ajami translation and commentary",
+      "catalogue": "https://eap.bl.uk/archive-file/EAP334-6-5",
+      "archive_catalogue": "https://searcharchives.bl.uk/catalog/040-002500990",
+      "scope": "1933 translation/commentary, copied 1961 by Serigne Mor Mbaye Cisse; 681 manuscript pages, 684 viewer images; full Quran coverage unverified",
+      "rights": "research-only access; link and metadata only; no redistribution",
+      "review": "pending"
+    },
+    {
+      "iso6393": "ibo",
+      "kind": "bibliographic_discovery",
+      "title": "Nso Koran — Muhammad Murtala Chukwuemeka",
+      "catalogue": "https://www.radionigeriakaduna.gov.ng/2022/07/01/muslims-get-first-igbo-translated-version-of-holy-quran/",
+      "scope": "2022 translation reported; primary publisher PDF not found",
+      "rights": "unverified; no file",
+      "review": "pending"
+    },
+    {
+      "iso6393": "wol",
+      "kind": "complete_tafsir_split_pdf",
+      "title": "Serigne Cheikhouna Lo Ngabou — Wolofal tafsir",
+      "catalogue": "https://fsilngabou.com/tafsir-coran-wolof/",
+      "publisher": "Fondation Serigne Ibrahima Lô Ngabou",
+      "scope": "Publisher describes complete Al-Fatiha to An-Nas commentary; not a pure verse-by-verse translation; excluded from full meal count",
+      "files": [
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_premiere_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 89674018
+        },
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_deuxieme_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 90375660
+        },
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_troisieme_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 92381793
+        },
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_quatrieme_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 89117502
+        },
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_cinquieme_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 30538422
+        },
+        {
+          "url": "https://fsilngabou.com/Alquran-ci-wolof/Alquraan_ci_Wolofal_sixieme_partie.pdf",
+          "head_status": 200,
+          "content_type": "application/pdf",
+          "file_bytes": 93782181
+        }
+      ],
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "ace",
+      "kind": "edition_discovery_pdf",
+      "title": "Al-Qur’an al-Karim dan terjemahan bebas bersajak dalam bahasa Aceh",
+      "catalogue": "https://islamic-invitation.com/Acehnese/books/2023-al-quran-al-karim-dan-terjemahan-bebas-bersajak-dalam-bahasa-aceh-translation-of-the-meaning-of-quran-ac-h-acehnese-language",
+      "file": "https://www.islamic-invitation.net/downloads/NOBLE-QURAN_acehnese.pdf",
+      "head_status": 200,
+      "file_bytes": 211612715,
+      "scope": "Scholarly bibliography describes complete 1988 translation, 1994 IAIN Ar-Raniry edition; redistributor file edition and authorization not verified; excluded from full-source count",
+      "bibliography": "https://jurnal.arraniry.ac.id/index.php/almuashirah/article/download/10453/10453-28246-1-PB.pdf",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "sun",
+      "kind": "official_app_only",
+      "title": "Sundanese Quran translation",
+      "catalogue": "https://kemenag.go.id/nasional/fitur-terjemah-bahasa-daerah-hadir-di-laman-utama-qur-an-kemenag-pQtaO",
+      "scope": "Official Ministry Kemenag regional translation app; no matching standalone complete PDF verified.",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "jav",
+      "kind": "official_app_dialect_only",
+      "title": "Javanese Banyumasan regional Quran translation",
+      "catalogue": "https://kemenag.go.id/en/nasional/kini-tersedia-enam-terjemahan-bahasa-daerah-di-aplikasi-qur-an-kemenag-ini-cara-unduhnya-EbLaZ",
+      "scope": "Official regional Banyumasan edition; not generic Javanese parity, no matching standalone full PDF verified.",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "min",
+      "kind": "edition_bibliographic_discovery",
+      "title": "Minangkabau Quran translation, Kemenag 2015",
+      "catalogue": "https://opac.uinssc.ac.id/perpuspusat/index.php?id=26886&keywords=&p=show_detail",
+      "scope": "University catalogue 811 pages, thesis reports complete 30 juz; publisher standalone full PDF not verified.",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "fin",
+      "kind": "bibliographic_publisher_edition",
+      "title": "Pyhä Koraani — Finnish parallel edition, Islam International Publications Ltd",
+      "catalogue": "https://www.alislam.org/library/books/quran-finnish/info",
+      "bibliography": "https://eduskunnankirjasto.finna.fi/Record/ekk.994356532406250/Details?lng=en-gb",
+      "scope": "2023/2024 Ahmadiyya publisher edition translated through English by Jaakko Hämeen-Anttila; independent doctrinal and language assessment needed; not counted as approved downloadable meal",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "est",
+      "kind": "bibliographic_publisher_edition",
+      "title": "Koraan — Haljand Udam translation",
+      "catalogue": "https://www.avita.ee/36612/koraan",
+      "scope": "Print edition publisher catalogue; free complete downloadable file not established",
+      "rights": "unverified; no file",
+      "review": "pending"
+    },
+    {
+      "iso6393": "lav",
+      "kind": "bibliographic_publisher_edition",
+      "title": "Korāns — Uldis Bērziņš",
+      "catalogue": "https://www.neputns.lv/collections/arhivs/products/korans",
+      "scope": "Latvian publisher edition, with translator introduction and specialist commentary; no free complete publisher PDF verified",
+      "rights": "unverified; no file",
+      "review": "pending"
+    },
+    {
+      "iso6393": "nor",
+      "kind": "publisher_print_and_online_portal",
+      "title": "Koranen på norsk — ICC/Koranstiftelsen",
+      "catalogue": "https://leskoranen.no/",
+      "scope": "Publisher states complete Norwegian translation with commentary, print purchase and online reading; free complete downloadable PDF not verified; separate full audio index already recorded",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    },
+    {
+      "iso6393": "tat",
+      "kind": "official_institutional_app_confirmation",
+      "title": "Кәлам Шәриф — Spiritual Administration of Muslims of Tatarstan",
+      "catalogue": "https://dumrt.ru/netcat_files/561/749/Umma_2021_02___.pdf",
+      "scope": "Institutional February 2021 bulletin describes free Tatar and Russian apps and sources produced by religious/scholarly specialists; Tatar full standalone PDF and reuse rights unverified",
+      "rights": "source_link_only; redistribution unverified",
+      "review": "pending"
+    }
+  ]
+}

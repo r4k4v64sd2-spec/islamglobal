@@ -1,0 +1,513 @@
+{
+  "vector_set_version": "ig-book-vectors-1.0.0",
+  "policy": "Her vektorde beklenen durum ve neden kodu aciktir. Kaynak yoksa PASS verilmez.",
+  "fixture_languages": 3,
+  "vectors": [
+    {
+      "id": "V01",
+      "kind": "asset",
+      "name": "Türkçe EPUB dijital okuma",
+      "asset_id": "A-TR-DIGITAL",
+      "expect_status": "PASS",
+      "expect_lifecycle": "INGESTED",
+      "contains": []
+    },
+    {
+      "id": "V02",
+      "kind": "asset",
+      "name": "İndirme: MIME+SHA+boyut+sürüm+izin",
+      "asset_id": "A-TR-DOWNLOAD",
+      "expect_status": "PASS",
+      "expect_lifecycle": "INGESTED",
+      "contains": []
+    },
+    {
+      "id": "V03",
+      "kind": "asset",
+      "name": "Baskı hazır PDF 300 ppi + gömülü font",
+      "asset_id": "A-TR-PRINT",
+      "expect_status": "PASS",
+      "expect_lifecycle": "INGESTED",
+      "contains": []
+    },
+    {
+      "id": "V04",
+      "kind": "asset",
+      "name": "Dinleme: süre+indeks+ana dil+ses hakkı",
+      "asset_id": "A-TR-LISTEN",
+      "expect_status": "PASS",
+      "expect_lifecycle": "INGESTED",
+      "contains": []
+    },
+    {
+      "id": "V05",
+      "kind": "asset",
+      "name": "HTML: lang/dir/UTF-8/alt/başlıklar",
+      "asset_id": "A-TR-HTML",
+      "expect_status": "PASS",
+      "expect_lifecycle": "INGESTED",
+      "contains": []
+    },
+    {
+      "id": "V06",
+      "kind": "asset",
+      "name": "Arapça RTL EPUB dijital",
+      "asset_id": "A-AR-DIGITAL",
+      "expect_status": "PASS",
+      "expect_lifecycle": "INGESTED",
+      "contains": []
+    },
+    {
+      "id": "V07",
+      "kind": "asset",
+      "name": "Arapça baskı PDF",
+      "asset_id": "A-AR-PRINT",
+      "expect_status": "PASS",
+      "expect_lifecycle": "INGESTED",
+      "contains": []
+    },
+    {
+      "id": "V08",
+      "kind": "asset",
+      "name": "Arapça dinleme WAV",
+      "asset_id": "A-AR-LISTEN",
+      "expect_status": "PASS",
+      "expect_lifecycle": "INGESTED",
+      "contains": []
+    },
+    {
+      "id": "V09",
+      "kind": "asset",
+      "name": "Hadis edisyonu (kategori ayrımı)",
+      "asset_id": "A-BUKHARI-DIGITAL",
+      "expect_status": "PASS",
+      "expect_lifecycle": "INGESTED",
+      "contains": []
+    },
+    {
+      "id": "V10",
+      "kind": "asset",
+      "name": "Tefsir HTML (yorum ≠ asıl metin)",
+      "asset_id": "A-TEFSIR-DIGITAL",
+      "expect_status": "PASS",
+      "expect_lifecycle": "INGESTED",
+      "contains": []
+    },
+    {
+      "id": "V11",
+      "kind": "asset",
+      "name": "150 ppi tarama baskı hazır değil",
+      "asset_id": "A-N-LOWRES",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "PRINT_RESOLUTION_BELOW_REQUIRED"
+      ]
+    },
+    {
+      "id": "V12",
+      "kind": "asset",
+      "name": "Yapay büyütme özgün çözünürlük değil",
+      "asset_id": "A-N-UPSCALE",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "UPSCALE_NOT_NATIVE_RESOLUTION"
+      ]
+    },
+    {
+      "id": "V13",
+      "kind": "asset",
+      "name": "Font gömülü değil",
+      "asset_id": "A-N-NOFONT",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "PRINT_FONTS_NOT_EMBEDDED"
+      ]
+    },
+    {
+      "id": "V14",
+      "kind": "asset",
+      "name": "Bozuk/kesik PDF",
+      "asset_id": "A-N-TRUNC",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "PDF_TRUNCATED"
+      ]
+    },
+    {
+      "id": "V15",
+      "kind": "asset",
+      "name": "Eksik sayfa (/Count uyuşmaz)",
+      "asset_id": "A-N-COUNT",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "PDF_PAGE_COUNT_MISMATCH"
+      ]
+    },
+    {
+      "id": "V16",
+      "kind": "asset",
+      "name": "ZIP traversal",
+      "asset_id": "A-N-TRAV",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "ZIP_PATH_TRAVERSAL"
+      ]
+    },
+    {
+      "id": "V17",
+      "kind": "asset",
+      "name": "ZIP bombası açmadan reddedilir",
+      "asset_id": "A-N-BOMB",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "ZIP_ENTRY_TOO_LARGE"
+      ]
+    },
+    {
+      "id": "V18",
+      "kind": "asset",
+      "name": "Yanlış dil",
+      "asset_id": "A-N-WRONGLANG",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "LANGUAGE_MISMATCH"
+      ]
+    },
+    {
+      "id": "V19",
+      "kind": "asset",
+      "name": "Bozuk EPUB arşivi",
+      "asset_id": "A-N-CORRUPT",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "EPUB_NOT_A_ZIP"
+      ]
+    },
+    {
+      "id": "V20",
+      "kind": "asset",
+      "name": "Yanlış MIME beyanı",
+      "asset_id": "A-N-MIME",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "MIME_MISMATCH"
+      ]
+    },
+    {
+      "id": "V21",
+      "kind": "asset",
+      "name": "SHA-256 uyuşmazlığı",
+      "asset_id": "A-N-SHA",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "SHA256_MISMATCH"
+      ]
+    },
+    {
+      "id": "V22",
+      "kind": "asset",
+      "name": "Boyut uyuşmazlığı",
+      "asset_id": "A-N-SIZE",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "SIZE_MISMATCH"
+      ]
+    },
+    {
+      "id": "V23",
+      "kind": "asset",
+      "name": "Dosya yolu traversal",
+      "asset_id": "A-N-PATH",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "PATH_TRAVERSAL"
+      ]
+    },
+    {
+      "id": "V24",
+      "kind": "asset",
+      "name": "Gerçek dosya yok",
+      "asset_id": "A-N-MISSING",
+      "expect_status": "BLOCKED",
+      "expect_lifecycle": "MISSING_SOURCE",
+      "contains": [
+        "FILE_MISSING"
+      ]
+    },
+    {
+      "id": "V25",
+      "kind": "asset",
+      "name": "Yalnız katalog kaydı kitap sayılmaz",
+      "asset_id": "A-N-CATALOG",
+      "expect_status": "BLOCKED",
+      "expect_lifecycle": "CATALOG_ONLY",
+      "contains": [
+        "CATALOG_ONLY_NO_FILE"
+      ]
+    },
+    {
+      "id": "V26",
+      "kind": "asset",
+      "name": "Yeniden dağıtım izni yok",
+      "asset_id": "A-N-NOLIC",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "REDISTRIBUTION_RIGHT_MISSING"
+      ]
+    },
+    {
+      "id": "V27",
+      "kind": "asset",
+      "name": "Düzmece lisans",
+      "asset_id": "A-N-FAKELIC",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "REDISTRIBUTION_EVIDENCE_MISSING",
+        "REDISTRIBUTION_HOLDER_MISSING"
+      ]
+    },
+    {
+      "id": "V28",
+      "kind": "asset",
+      "name": "Tercüme izni yok",
+      "asset_id": "A-N-NOTRANS",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "TRANSLATION_RIGHT_MISSING"
+      ]
+    },
+    {
+      "id": "V29",
+      "kind": "asset",
+      "name": "İlmî inceleme yok",
+      "asset_id": "A-N-NOSCHOLAR",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "SCHOLARLY_RIGHT_MISSING"
+      ]
+    },
+    {
+      "id": "V30",
+      "kind": "asset",
+      "name": "Ses hakkı yok",
+      "asset_id": "A-N-NOAUDIO",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "AUDIO_RIGHT_MISSING"
+      ]
+    },
+    {
+      "id": "V31",
+      "kind": "asset",
+      "name": "Ana dil dinleme kontrolü yok",
+      "asset_id": "A-N-NOREVIEW",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "AUDIO_NATIVE_REVIEW_MISSING"
+      ]
+    },
+    {
+      "id": "V32",
+      "kind": "asset",
+      "name": "Dinleme kontrolü ana dil değil",
+      "asset_id": "A-N-NONNATIVE",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "AUDIO_REVIEWER_NOT_NATIVE_SPEAKER"
+      ]
+    },
+    {
+      "id": "V33",
+      "kind": "asset",
+      "name": "Ses başka edisyona ait",
+      "asset_id": "A-N-AUDIOED",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "AUDIO_EDITION_MISMATCH"
+      ]
+    },
+    {
+      "id": "V34",
+      "kind": "asset",
+      "name": "Bölüm indeksleri hatalı",
+      "asset_id": "A-N-AUDIOIDX",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "AUDIO_CHAPTER_INDEX_INVALID"
+      ]
+    },
+    {
+      "id": "V35",
+      "kind": "asset",
+      "name": "Aynı dosya iki dilde (TR)",
+      "asset_id": "A-N-DUP-TR",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "DUPLICATE_FILE_ACROSS_LANGUAGES"
+      ]
+    },
+    {
+      "id": "V36",
+      "kind": "asset",
+      "name": "Aynı dosya iki dilde (DE)",
+      "asset_id": "A-N-DUP-DE",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "DUPLICATE_FILE_ACROSS_LANGUAGES",
+        "LANGUAGE_MISMATCH"
+      ]
+    },
+    {
+      "id": "V37",
+      "kind": "asset",
+      "name": "HTML lang/dir/charset eksik",
+      "asset_id": "A-N-HTMLMETA",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "HTML_LANG_MISSING",
+        "HTML_DIR_MISSING",
+        "HTML_CHARSET_NOT_UTF8"
+      ]
+    },
+    {
+      "id": "V38",
+      "kind": "asset",
+      "name": "Eser kaydı eksik",
+      "asset_id": "A-N-WORKMISSING",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "WORK_MISSING"
+      ]
+    },
+    {
+      "id": "V39",
+      "kind": "asset",
+      "name": "Baskı modu PDF olmayan dosya",
+      "asset_id": "A-N-PRINT-NONPDF",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "PRINT_REQUIRES_PDF"
+      ]
+    },
+    {
+      "id": "V40",
+      "kind": "asset",
+      "name": "Dinleme modu ses olmayan dosya",
+      "asset_id": "A-N-LISTEN-NOTAUDIO",
+      "expect_status": "FAIL",
+      "expect_lifecycle": "QUARANTINED",
+      "contains": [
+        "LISTEN_REQUIRES_AUDIO"
+      ]
+    },
+    {
+      "id": "V41",
+      "kind": "scenario",
+      "name": "Boş arşiv PASS vermez",
+      "scenario": "empty_archive",
+      "expect_status": "BLOCKED",
+      "contains": [
+        "EMPTY_ARCHIVE_NO_PASS"
+      ]
+    },
+    {
+      "id": "V42",
+      "kind": "scenario",
+      "name": "Kanonik 181 dil kaydı yok",
+      "scenario": "registry_missing",
+      "expect_status": "BLOCKED",
+      "contains": [
+        "LANGUAGE_REGISTRY_MISSING"
+      ]
+    },
+    {
+      "id": "V43",
+      "kind": "scenario",
+      "name": "181 hedefe karşı 3 dil kaydı",
+      "scenario": "registry_count_mismatch",
+      "expect_status": "BLOCKED",
+      "contains": [
+        "LANGUAGE_REGISTRY_COUNT_MISMATCH"
+      ]
+    },
+    {
+      "id": "V44",
+      "kind": "scenario",
+      "name": "Sahte kapsam engellenir",
+      "scenario": "fake_coverage",
+      "expect_status": "PASS",
+      "contains": [
+        "ZERO_COVERED"
+      ]
+    },
+    {
+      "id": "V45",
+      "kind": "scenario",
+      "name": "Matris: completed korunur",
+      "scenario": "matrix_preserve",
+      "expect_status": "PASS",
+      "contains": [
+        "PRESERVED",
+        "NO_REOPEN",
+        "EVIDENCE_KEPT"
+      ]
+    },
+    {
+      "id": "V46",
+      "kind": "scenario",
+      "name": "Halka yayın daima BLOCKED",
+      "scenario": "publish_blocked",
+      "expect_status": "BLOCKED",
+      "contains": [
+        "PUBLIC_RELEASE_DISABLED_BY_POLICY"
+      ]
+    },
+    {
+      "id": "V47",
+      "kind": "scenario",
+      "name": "Kanıt defteri yalnızca eklenir",
+      "scenario": "ledger_append_only",
+      "expect_status": "PASS",
+      "contains": [
+        "APPEND_ONLY"
+      ]
+    },
+    {
+      "id": "V48",
+      "kind": "scenario",
+      "name": "Karantina manifesti, yayın yok",
+      "scenario": "quarantine_manifest",
+      "expect_status": "PASS",
+      "contains": [
+        "NO_PUBLIC_RELEASE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "target_label": "synthetic-replica-of-repo-inventory",
+  "expected_language_count": 6,
+  "reference_locale": "tr",
+  "ui_manifest": "../out/adapter/adapter-ui.json",
+  "content_manifest": "../out/adapter/adapter-content.json",
+  "features_manifest": "../out/adapter/adapter-features.json",
+  "locale_file_pattern": "locales/{tag}.sample.json",
+  "max_expansion_ratio": 10.0,
+  "expansion_advisory_ratio": 3.0,
+  "iso_registry_file": null
+}

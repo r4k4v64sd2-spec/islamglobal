@@ -1,0 +1,12 @@
+{
+  "anchor_status": "NOT_ANCHORED",
+  "commitment": {
+    "file_count": 6,
+    "manifest_sha256": "7f61bfe7daffbdb0e039a43e4ab4bd2e9ef3a500a784fc1a10e7b765a1e6525b",
+    "merkle_root": "f4f0fcf9c0da4aeb6f254158555182a249b5a934dc38158b20f2dd989cb10aa1",
+    "revision": "4076e25d482df48bb3b6a6584fdd4cc9ae4b5917afa313bf5318f573ccc00fad",
+    "schema": "ISLAMGLOBAL-release-merkle-sha256-v1",
+    "scope": "work-archive-evidence"
+  },
+  "commitment_sha256": "f7f1ad320033e3e0851e45189e3ad846bbb129db3f240183b8bc99f457d67915"
+}

@@ -1,0 +1,603 @@
+{
+  "version": 1,
+  "baseline_commit": "887b7f3a74407a9f12a96f7b1b34cc096ac09ac2619de9933a0f475b400f7c57",
+  "policy": "Subareas of existing GW-010/011/040 and IG tasks; no duplicate queue entries, no claim of full content. Priority foundation curriculum, source evidence before publication.",
+  "source_basis": [
+    "https://sunnah.com/bukhari:8",
+    "https://sunnah.com/muslim:8a"
+  ],
+  "entries": [
+    {
+      "id": "TEMEL-sehadet",
+      "anchor": "sehadet",
+      "group": "islam",
+      "title": "Kelime-i şehadet",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-02",
+        "IG-03",
+        "IG-35"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/47/19",
+          "label": "Kur’ân 47:19",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/33/40",
+          "label": "Kur’ân 33:40",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/bukhari:8",
+          "label": "Sahîh-i Buhârî 8",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Arapça lafız, okunuş ve anlam",
+        "Tevhid ve risâlet",
+        "İman ve ikrar",
+        "İhlas ve samimiyet",
+        "İslam’a giriş ve öğrenme",
+        "Şirk, riya ve nifak kavramları; kişilere hüküm vermeme",
+        "İman–amel ilişkisi ve ilmî ihtilaflar"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    },
+    {
+      "id": "TEMEL-namaz",
+      "anchor": "namaz",
+      "group": "islam",
+      "title": "Namaz",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-14",
+        "IG-12",
+        "IG-13"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/4/103",
+          "label": "Kur’ân 4:103",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/bukhari:8",
+          "label": "Sahîh-i Buhârî 8",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Taharet, abdest, gusül ve teyemmüm",
+        "Beş vakit ve vakit hesabı",
+        "Kıble, niyet ve örtünme",
+        "Farzlar, vacipler ve sünnetler; mezhep farkları",
+        "Rekâtlar, kıraat, rükû, secde ve dualar",
+        "Cemaat, cuma, bayram, vitir ve nafile",
+        "Sefer, hastalık ve erişilebilir uygulamalar",
+        "Kaza ve sehiv hükümleri",
+        "Vesvese karşısında ölçülü rehberlik"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    },
+    {
+      "id": "TEMEL-zekat",
+      "anchor": "zekat",
+      "group": "islam",
+      "title": "Zekât",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-16",
+        "IG-32",
+        "IG-33"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/9/60",
+          "label": "Kur’ân 9:60",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/bukhari:8",
+          "label": "Sahîh-i Buhârî 8",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Farz oluşu ve hikmeti",
+        "Nisap ve yıl şartı; varlık türüne göre",
+        "Altın, gümüş, nakit ve ticaret malları",
+        "Tarım, hayvancılık ve diğer varlıklar",
+        "Borçlar, alacaklar ve mezhep farkları",
+        "Zekâtın verileceği sınıflar",
+        "Fitre ve sadaka ayrımı",
+        "Uzman onaylı, yöntem ve fiyat tarihi belli hesap örnekleri"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    },
+    {
+      "id": "TEMEL-oruc",
+      "anchor": "oruc",
+      "group": "islam",
+      "title": "Oruç",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-15",
+        "IG-12",
+        "IG-29"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/2/183-185",
+          "label": "Kur’ân 2:183-185",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/bukhari:8",
+          "label": "Sahîh-i Buhârî 8",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Ramazan ve orucun amacı",
+        "Niyet, imsak ve iftar",
+        "Orucun şartları",
+        "Orucu bozan durumlar ve ihtilaflar",
+        "Yolculuk, hastalık ve diğer mazeretler",
+        "Kaza, fidye ve kefaret ayrımı",
+        "Sahur, iftar, teravih ve Kadir Gecesi",
+        "Nafile oruçlar",
+        "Sağlık ve hekim değerlendirmesi"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    },
+    {
+      "id": "TEMEL-hac",
+      "anchor": "hac",
+      "group": "islam",
+      "title": "Hac",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-17",
+        "IG-12",
+        "IG-13"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/3/97",
+          "label": "Kur’ân 3:97",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/bukhari:8",
+          "label": "Sahîh-i Buhârî 8",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Farz oluşu ve istitaat",
+        "Hac ve umre ayrımı",
+        "İhram, mîkat ve telbiye",
+        "Temettu, kıran ve ifrad",
+        "Tavaf, sa‘y, Arafat, Müzdelife ve Mina",
+        "Menâsik sırası, kurban ve ihramdan çıkış",
+        "Mezheplerin hükümleri ve mazeretler",
+        "Sağlık, güvenlik ve erişilebilirlik",
+        "Güncel resmî seyahat koşulları"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    },
+    {
+      "id": "TEMEL-allaha-iman",
+      "anchor": "allaha-iman",
+      "group": "iman",
+      "title": "Allah’a iman",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-04",
+        "IG-19"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/112",
+          "label": "Kur’ân 112",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/42/11",
+          "label": "Kur’ân 42:11",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/7/180",
+          "label": "Kur’ân 7:180",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/muslim:8a",
+          "label": "Sahîh-i Müslim 8a — Cibrîl hadisi",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Mârifetullah: Allah’ı vahyin bildirdiği ölçüde tanımak",
+        "Allah’ın varlığı, birliği ve tevhid",
+        "İlâhî isimler ve sıfatlar; delil ve ihtilaf",
+        "Esmâü’l-Hüsnâ; sahih hadis ve isim listelerinin sıhhati",
+        "Yaratılış, rubûbiyet, kulluk ve ibadet",
+        "Allah’ın zatını tasavvur etmenin ve insan bilgisinin sınırları",
+        "Rahmet, adalet, hikmet ve mağfiret",
+        "Allah sevgisi, ümit ve haşyet",
+        "Dua, zikir, tövbe, şükür ve tevekkül",
+        "İhsan, ihlas, tefekkür ve ahlak",
+        "İnanç soruları ve ölçülü vesvese rehberi",
+        "365 günlük Mârifetullah öğrenme programı"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    },
+    {
+      "id": "TEMEL-meleklere-iman",
+      "anchor": "meleklere-iman",
+      "group": "iman",
+      "title": "Meleklere iman",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-03",
+        "IG-43"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/4/136",
+          "label": "Kur’ân 4:136",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/2/285",
+          "label": "Kur’ân 2:285",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/66/6",
+          "label": "Kur’ân 66:6",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/muslim:8a",
+          "label": "Sahîh-i Müslim 8a — Cibrîl hadisi",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Meleklerin varlığı ve gaybın sınırları",
+        "Kur’an ve sahih sünnette bildirilen özellikler",
+        "Cebrâil ve vahiy",
+        "Mîkâil ve İsrâfil: isim ve görevlerin ayrı delilleri",
+        "Ölüm meleği: isim nispetlerinin sıhhati",
+        "Amelleri kaydeden melekler",
+        "Arşı taşıyanlar ve diğer bildirilen görevler",
+        "Kabirle ilgili rivayetlerin sıhhati",
+        "Melek, cin ve şeytan arasındaki ayrım",
+        "Delilsiz isimler, suretler, sayılar ve görevlerden kaçınma"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    },
+    {
+      "id": "TEMEL-kitaplara-iman",
+      "anchor": "kitaplara-iman",
+      "group": "iman",
+      "title": "Kitaplara iman",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-03",
+        "IG-05",
+        "IG-06",
+        "IG-24",
+        "IG-35"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/4/136",
+          "label": "Kur’ân 4:136",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/5/44-48",
+          "label": "Kur’ân 5:44-48",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/87/18-19",
+          "label": "Kur’ân 87:18-19",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/17/55",
+          "label": "Kur’ân 17:55",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/muslim:8a",
+          "label": "Sahîh-i Müslim 8a — Cibrîl hadisi",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Vahiy, kitap ve suhuf kavramları",
+        "Kur’an-ı Kerîm’in Arapça asıl metni, kıraatleri, mushaf ve mealleri",
+        "Tevrat: Hz. Mûsâ’ya indirilen vahiy",
+        "Zebur: Hz. Dâvûd’a verilen vahiy",
+        "İncil: Hz. Îsâ’ya verilen vahiy",
+        "İbrâhim ve Mûsâ’nın suhufu",
+        "Önceki kitapların Kur’an’daki anlatımı ve ilmî yorumlar",
+        "Tarihî İbranice, Aramice, Yunanca ve diğer nüshaların bibliyografik araştırması",
+        "Vahiy ile mevcut metin geleneğini özdeşleştirmeme; asıl vahiy nüshası doğrulanmadığında açıkça belirtme",
+        "Eser, nüsha, dil, tarihleme, edisyon, yayın hakkı ve kaynak karşılaştırması"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    },
+    {
+      "id": "TEMEL-peygamberlere-iman",
+      "anchor": "peygamberlere-iman",
+      "group": "iman",
+      "title": "Peygamberlere iman",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-03",
+        "IG-21",
+        "IG-22",
+        "IG-23"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/4/163-165",
+          "label": "Kur’ân 4:163-165",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/40/78",
+          "label": "Kur’ân 40:78",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/6/83-86",
+          "label": "Kur’ân 6:83-86",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/21/85",
+          "label": "Kur’ân 21:85",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/33/40",
+          "label": "Kur’ân 33:40",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/muslim:8a",
+          "label": "Sahîh-i Müslim 8a — Cibrîl hadisi",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Nübüvvet, risâlet, vahiy ve tebliğ",
+        "Peygamberlerin ortak daveti ve özellikleri",
+        "Kur’an’da adı geçen 25 isim için ayrı araştırma dosyası",
+        "Hayat, kavim, tebliğ, imtihan, mucize, dua ve ibretler; yalnız mevcut delil ölçüsünde",
+        "Peygamberler hakkında ayet ve sahih hadis fihristi",
+        "İsrâiliyat, zayıf rivayet ve tarihî varsayımların ayrımı",
+        "Peygamberliği ihtilaflı şahıslar (Lokman, Üzeyir, Zülkarneyn; ayrıca Hızır hakkında görüşler)",
+        "Adı bildirilmeyen peygamberler; sayı, ad ve hayat ayrıntısı uydurmama",
+        "Hz. Muhammed’in ﷺ siyer, şemâil, sünnet ve risâleti"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    },
+    {
+      "id": "TEMEL-ahirete-iman",
+      "anchor": "ahirete-iman",
+      "group": "iman",
+      "title": "Ahiret gününe iman",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-03",
+        "IG-42",
+        "IG-43"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/4/136",
+          "label": "Kur’ân 4:136",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/22/7",
+          "label": "Kur’ân 22:7",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/muslim:8a",
+          "label": "Sahîh-i Müslim 8a — Cibrîl hadisi",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Ölüm ve berzah",
+        "Kabir hayatı ve ilgili rivayetler",
+        "Kıyamet ve alametler; sıhhat ayrımı",
+        "Sûra üfürülmesi, yeniden diriliş",
+        "Haşir, mahşer, hesap ve amel defteri",
+        "Mizan, sırat ve şefaat; delil ve ihtilaf",
+        "Cennet ve cehennem",
+        "Allah’ın rahmeti ve adaleti",
+        "Gayb bilgisinin sınırları, tarih veya kişilerin akıbetini uydurmama",
+        "Ahiret bilinci ve dünya hayatındaki sorumluluk"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    },
+    {
+      "id": "TEMEL-kadere-iman",
+      "anchor": "kadere-iman",
+      "group": "iman",
+      "title": "Kadere iman",
+      "parent": "GW-010",
+      "area_tasks": [
+        "IG-01",
+        "IG-02",
+        "IG-03",
+        "IG-19"
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/54/49",
+          "label": "Kur’ân 54:49",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://quran.com/76/3",
+          "label": "Kur’ân 76:3",
+          "kind": "quran_reference"
+        },
+        {
+          "url": "https://sunnah.com/muslim:8a",
+          "label": "Sahîh-i Müslim 8a — Cibrîl hadisi",
+          "kind": "sahih_hadith"
+        }
+      ],
+      "topics": [
+        "Kader ve kazanın anlamı",
+        "Allah’ın ilmi, iradesi ve yaratması",
+        "Kaderin yazılmasıyla ilgili deliller",
+        "Hayır ve şer; Allah’ın takdiri ile emri ve rızasının ayrımı",
+        "İnsan iradesi, seçim ve sorumluluk",
+        "Sebeplere sarılmak, dua ve tevekkül",
+        "İmtihan, sabır, musibet ve şükür",
+        "Kelâm ekollerinin açıklamaları ve ihtilaflar",
+        "Kaderi günahın veya tedbirsizliğin mazereti yapmama",
+        "Belirsizlik, vesvese ve suçluluk konusunda ölçülü eğitim"
+      ],
+      "status": "planned_review",
+      "expert_review": null,
+      "license_review": null,
+      "implementation_verified": null,
+      "production_verified": null
+    }
+  ],
+  "prophets": {
+    "named_traditional_list": [
+      "Âdem",
+      "İdrîs",
+      "Nûh",
+      "Hûd",
+      "Sâlih",
+      "İbrâhim",
+      "Lût",
+      "İsmâil",
+      "İshak",
+      "Ya‘kūb",
+      "Yûsuf",
+      "Eyyûb",
+      "Şuayb",
+      "Mûsâ",
+      "Hârûn",
+      "Zülkifl",
+      "Dâvûd",
+      "Süleyman",
+      "İlyas",
+      "Elyesa‘",
+      "Yûnus",
+      "Zekeriyyâ",
+      "Yahyâ",
+      "Îsâ",
+      "Muhammed ﷺ"
+    ],
+    "source": "https://kuran.diyanet.gov.tr/kuran?ayet=60&mode=tefsir&sure=2",
+    "unknown": "https://quran.com/40/78",
+    "note": "Liste kronoloji iddiası değildir. Zülkifl hakkında peygamberlik tartışması ayrı incelenir. Her hayat dosyası ayrı kaynak ve inceleme gerektirir.",
+    "individual_biographies_verified": null
+  },
+  "books": {
+    "records": [
+      {
+        "title": "Kur’an-ı Kerîm",
+        "scope": "Arapça asıl metin: sabit, lisanslı sürüm ve ehil metin incelemesi gerekir.",
+        "original_file_verified": null
+      },
+      {
+        "title": "Tevrat",
+        "scope": "Hz. Mûsâ’ya verilen vahiy; mevcut tarihî Tevrat nüshaları asıl vahyin doğrulanmış müellif nüshası olarak etiketlenmez.",
+        "original_file_verified": null
+      },
+      {
+        "title": "Zebur",
+        "scope": "Hz. Dâvûd’a verilen vahiy; tarihî Mezmurlar nüshaları ayrı karşılaştırmalı kaynak olarak incelenir.",
+        "original_file_verified": null
+      },
+      {
+        "title": "İncil",
+        "scope": "Hz. Îsâ’ya verilen vahiy; mevcut İncil metin geleneği ve tarihî Hristiyan Kitâb-ı Mukaddes nüshaları ayrı araştırılır.",
+        "original_file_verified": null
+      },
+      {
+        "title": "Suhuf",
+        "scope": "Kur’an’da anılan İbrâhim ve Mûsâ suhufu; doğrulanmış asıl nüsha mevcut diye iddia edilmez.",
+        "original_file_verified": null
+      }
+    ],
+    "historical_references": [
+      {
+        "label": "Ölü Deniz Yazmaları — tarihî metinler",
+        "url": "https://www.deadseascrolls.org.il/featured-scrolls"
+      },
+      {
+        "label": "Codex Sinaiticus — tarihî Yunanca Hristiyan Kitâb-ı Mukaddes nüshası",
+        "url": "https://www.codexsinaiticus.org/en/codex/"
+      }
+    ],
+    "rights_verified": null
+  }
+}

@@ -1,0 +1,1879 @@
+{
+  "schema": 1,
+  "source": "https://islamglobal.pages.dev/language-gaps.json",
+  "citation": "https://islamglobal.pages.dev/language-gaps",
+  "source_sha256": "083e63b6d6c75f9f17243b9963d8141f0053b2f3b4eb4553f382ae5cf0f9f552",
+  "source_dates": {
+    "download": "2026-12-30",
+    "audio": "2026-12-30"
+  },
+  "counts": {
+    "target_iso_identities": 181,
+    "download_source_or_arabic_portal": 87,
+    "download_source_not_recorded": 94,
+    "publisher_listed_complete_meal_audio": 32,
+    "full_meal_audio_index_not_recorded": 149,
+    "audio_source_or_lead_recorded": 44,
+    "audio_source_or_lead_not_recorded": 137
+  },
+  "scope": "Public project research metadata only; no complete translation, religious ruling, source license or independent scholarly approval is certified.",
+  "rows": [
+    {
+      "iso": "ace",
+      "name": "Achinese",
+      "aliases": [
+        "ace"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ady",
+      "name": "Adyghe",
+      "aliases": [
+        "ady"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "afr",
+      "name": "Afrikaans",
+      "aliases": [
+        "af"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "aka",
+      "name": "Akan",
+      "aliases": [
+        "ak"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "amh",
+      "name": "Amharic",
+      "aliases": [
+        "am",
+        "አማርኛ"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "ara",
+      "name": "Arabic",
+      "aliases": [
+        "ar",
+        "العربية"
+      ],
+      "download": "arabic_original_portal_option",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "asm",
+      "name": "Assamese",
+      "aliases": [
+        "as"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "ast",
+      "name": "Asturian",
+      "aliases": [
+        "ast"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "aze",
+      "name": "Azerbaijani",
+      "aliases": [
+        "az"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "bak",
+      "name": "Bashkir",
+      "aliases": [
+        "ba"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "bal",
+      "name": "Baluchi (Latin)",
+      "aliases": [
+        "bal-Latn"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "bel",
+      "name": "Belarusian",
+      "aliases": [
+        "be"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ben",
+      "name": "Bangla",
+      "aliases": [
+        "bn",
+        "বাংলা"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "bgc",
+      "name": "Haryanvi",
+      "aliases": [
+        "bgc"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "bho",
+      "name": "Bhojpuri",
+      "aliases": [
+        "bho"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "blo",
+      "name": "Anii",
+      "aliases": [
+        "blo"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "bos",
+      "name": "Bosnian",
+      "aliases": [
+        "bs",
+        "bs-Cyrl"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "bre",
+      "name": "Breton",
+      "aliases": [
+        "br"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "brx",
+      "name": "Bodo",
+      "aliases": [
+        "brx"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "bua",
+      "name": "Buriat",
+      "aliases": [
+        "bua"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "bul",
+      "name": "Bulgarian",
+      "aliases": [
+        "bg"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "cat",
+      "name": "Catalan",
+      "aliases": [
+        "ca"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ceb",
+      "name": "Cebuano",
+      "aliases": [
+        "ceb"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ces",
+      "name": "Czech",
+      "aliases": [
+        "cs"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "chr",
+      "name": "Cherokee",
+      "aliases": [
+        "chr"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "chv",
+      "name": "Chuvash",
+      "aliases": [
+        "cv"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ckb",
+      "name": "Central Kurdish",
+      "aliases": [
+        "ckb"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "csw",
+      "name": "Swampy Cree",
+      "aliases": [
+        "csw"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "cym",
+      "name": "Welsh",
+      "aliases": [
+        "cy"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "dan",
+      "name": "Danish",
+      "aliases": [
+        "da"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "deu",
+      "name": "German",
+      "aliases": [
+        "Deutsch",
+        "de"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "div",
+      "name": "Dhivehi",
+      "aliases": [
+        "dv"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "doi",
+      "name": "Dogri",
+      "aliases": [
+        "doi"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "dsb",
+      "name": "Lower Sorbian",
+      "aliases": [
+        "dsb"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ell",
+      "name": "Greek",
+      "aliases": [
+        "el"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "eng",
+      "name": "English",
+      "aliases": [
+        "English",
+        "en"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "est",
+      "name": "Estonian",
+      "aliases": [
+        "et"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "eus",
+      "name": "Basque",
+      "aliases": [
+        "eu"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ewe",
+      "name": "Ewe",
+      "aliases": [
+        "ee"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "fao",
+      "name": "Faroese",
+      "aliases": [
+        "fo"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "fas",
+      "name": "Persian",
+      "aliases": [
+        "fa",
+        "فارسی"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "fil",
+      "name": "Filipino",
+      "aliases": [
+        "Filipino",
+        "fil"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "fin",
+      "name": "Finnish",
+      "aliases": [
+        "fi"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "fra",
+      "name": "French",
+      "aliases": [
+        "Français",
+        "fr"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "fry",
+      "name": "Western Frisian",
+      "aliases": [
+        "fy"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ful",
+      "name": "Fula (Adlam)",
+      "aliases": [
+        "ff-Adlm"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "gaa",
+      "name": "Ga",
+      "aliases": [
+        "gaa"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "gla",
+      "name": "Scottish Gaelic",
+      "aliases": [
+        "gd"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "gle",
+      "name": "Irish",
+      "aliases": [
+        "ga"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "glg",
+      "name": "Galician",
+      "aliases": [
+        "gl"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "guj",
+      "name": "Gujarati",
+      "aliases": [
+        "gu"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "hat",
+      "name": "Haitian",
+      "aliases": [
+        "ht"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "hau",
+      "name": "Hausa",
+      "aliases": [
+        "Hausa",
+        "ha"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "heb",
+      "name": "Hebrew",
+      "aliases": [
+        "he"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "hil",
+      "name": "Hiligaynon",
+      "aliases": [
+        "hil"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "hin",
+      "name": "Hindi",
+      "aliases": [
+        "hi",
+        "hi-Latn",
+        "हिन्दी"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "hrv",
+      "name": "Croatian",
+      "aliases": [
+        "hr"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "hsb",
+      "name": "Upper Sorbian",
+      "aliases": [
+        "hsb"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "hun",
+      "name": "Hungarian",
+      "aliases": [
+        "hu"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "hye",
+      "name": "Armenian",
+      "aliases": [
+        "hy"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ibo",
+      "name": "Igbo",
+      "aliases": [
+        "ig"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "iii",
+      "name": "Sichuan Yi",
+      "aliases": [
+        "ii"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ilo",
+      "name": "Iloko",
+      "aliases": [
+        "ilo"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ind",
+      "name": "Indonesian",
+      "aliases": [
+        "Bahasa Indonesia",
+        "id"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "isl",
+      "name": "Icelandic",
+      "aliases": [
+        "is"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ita",
+      "name": "Italian",
+      "aliases": [
+        "Italiano",
+        "it"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "jav",
+      "name": "Javanese",
+      "aliases": [
+        "jv"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "jpn",
+      "name": "Japanese",
+      "aliases": [
+        "ja",
+        "日本語"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kan",
+      "name": "Kannada",
+      "aliases": [
+        "kn"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kas",
+      "name": "Kashmiri",
+      "aliases": [
+        "ks",
+        "ks-Deva"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kat",
+      "name": "Georgian",
+      "aliases": [
+        "ka"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kaz",
+      "name": "Kazakh",
+      "aliases": [
+        "kk",
+        "kk-Arab"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kbd",
+      "name": "Kabardian",
+      "aliases": [
+        "kbd"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kea",
+      "name": "Kabuverdianu",
+      "aliases": [
+        "kea"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kek",
+      "name": "Qʼeqchiʼ",
+      "aliases": [
+        "kek"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kgp",
+      "name": "Kaingang",
+      "aliases": [
+        "kgp"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "khm",
+      "name": "Khmer",
+      "aliases": [
+        "km"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kik",
+      "name": "Kikuyu",
+      "aliases": [
+        "ki"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kin",
+      "name": "Kinyarwanda",
+      "aliases": [
+        "rw"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kir",
+      "name": "Kyrgyz",
+      "aliases": [
+        "ky"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "kok",
+      "name": "Konkani",
+      "aliases": [
+        "kok",
+        "kok-Latn"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kor",
+      "name": "Korean",
+      "aliases": [
+        "ko",
+        "한국어"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "ksh",
+      "name": "Colognian",
+      "aliases": [
+        "ksh"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "kur",
+      "name": "Kurdish",
+      "aliases": [
+        "ku"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "kxv",
+      "name": "Kuvi",
+      "aliases": [
+        "kxv",
+        "kxv-Deva",
+        "kxv-Orya",
+        "kxv-Telu"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "lao",
+      "name": "Lao",
+      "aliases": [
+        "lo"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "lav",
+      "name": "Latvian",
+      "aliases": [
+        "lv"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "lij",
+      "name": "Ligurian",
+      "aliases": [
+        "lij"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "lin",
+      "name": "Lingala",
+      "aliases": [
+        "ln"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "lit",
+      "name": "Lithuanian",
+      "aliases": [
+        "lt"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "lld",
+      "name": "Ladin",
+      "aliases": [
+        "lld"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "lmo",
+      "name": "Lombard",
+      "aliases": [
+        "lmo"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ltz",
+      "name": "Luxembourgish",
+      "aliases": [
+        "lb"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mad",
+      "name": "Madurese",
+      "aliases": [
+        "mad"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mai",
+      "name": "Maithili",
+      "aliases": [
+        "mai"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mal",
+      "name": "Malayalam",
+      "aliases": [
+        "ml"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "mar",
+      "name": "Marathi",
+      "aliases": [
+        "mr"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mdh",
+      "name": "Maguindanaon",
+      "aliases": [
+        "mdh"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "min",
+      "name": "Minangkabau",
+      "aliases": [
+        "min"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mkd",
+      "name": "Macedonian",
+      "aliases": [
+        "mk"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mlt",
+      "name": "Maltese",
+      "aliases": [
+        "mt"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mni",
+      "name": "Manipuri",
+      "aliases": [
+        "mni"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mon",
+      "name": "Mongolian",
+      "aliases": [
+        "mn"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mri",
+      "name": "Māori",
+      "aliases": [
+        "mi"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mrw",
+      "name": "Maranao",
+      "aliases": [
+        "mrw"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "msa",
+      "name": "Malay",
+      "aliases": [
+        "Bahasa Melayu",
+        "ms"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "mya",
+      "name": "Burmese",
+      "aliases": [
+        "my"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "nds",
+      "name": "Low German",
+      "aliases": [
+        "nds"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "nep",
+      "name": "Nepali",
+      "aliases": [
+        "ne"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "nld",
+      "name": "Dutch",
+      "aliases": [
+        "Nederlands",
+        "nl"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "nno",
+      "name": "Norwegian Nynorsk",
+      "aliases": [
+        "nn"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "nor",
+      "name": "Norwegian",
+      "aliases": [
+        "no"
+      ],
+      "download": "not_recorded",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "nqo",
+      "name": "N’Ko",
+      "aliases": [
+        "nqo"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "nso",
+      "name": "Northern Sotho",
+      "aliases": [
+        "nso"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "nya",
+      "name": "Nyanja",
+      "aliases": [
+        "ny"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "oci",
+      "name": "Occitan",
+      "aliases": [
+        "oc"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ori",
+      "name": "Odia",
+      "aliases": [
+        "or"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "orm",
+      "name": "Oromo",
+      "aliases": [
+        "om"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "pam",
+      "name": "Pampanga",
+      "aliases": [
+        "pam"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "pan",
+      "name": "Punjabi",
+      "aliases": [
+        "pa",
+        "ਪੰਜਾਬੀ"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "pcm",
+      "name": "Nigerian Pidgin",
+      "aliases": [
+        "pcm"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "pms",
+      "name": "Piedmontese",
+      "aliases": [
+        "pms"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "pol",
+      "name": "Polish",
+      "aliases": [
+        "Polski",
+        "pl"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "por",
+      "name": "Portuguese",
+      "aliases": [
+        "Português",
+        "pt"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "prg",
+      "name": "Prussian",
+      "aliases": [
+        "prg"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "pus",
+      "name": "Pashto",
+      "aliases": [
+        "ps"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "quc",
+      "name": "Kʼicheʼ",
+      "aliases": [
+        "quc"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "que",
+      "name": "Quechua",
+      "aliases": [
+        "qu"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "raj",
+      "name": "Rajasthani",
+      "aliases": [
+        "raj"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "roh",
+      "name": "Romansh",
+      "aliases": [
+        "rm"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "ron",
+      "name": "Romanian",
+      "aliases": [
+        "ro"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "rus",
+      "name": "Russian",
+      "aliases": [
+        "ru",
+        "Русский"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "sah",
+      "name": "Yakut",
+      "aliases": [
+        "sah"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "sat",
+      "name": "Santali",
+      "aliases": [
+        "sat"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "scn",
+      "name": "Sicilian",
+      "aliases": [
+        "scn"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "shn",
+      "name": "Shan",
+      "aliases": [
+        "shn"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "sin",
+      "name": "Sinhala",
+      "aliases": [
+        "si"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "slk",
+      "name": "Slovak",
+      "aliases": [
+        "sk"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "slv",
+      "name": "Slovenian",
+      "aliases": [
+        "sl"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "snd",
+      "name": "Sindhi",
+      "aliases": [
+        "sd",
+        "sd-Deva"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "som",
+      "name": "Somali",
+      "aliases": [
+        "Soomaali",
+        "so"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "sot",
+      "name": "Southern Sotho",
+      "aliases": [
+        "st"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "spa",
+      "name": "Spanish",
+      "aliases": [
+        "Español",
+        "es"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "sqi",
+      "name": "Albanian",
+      "aliases": [
+        "sq"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "srd",
+      "name": "Sardinian",
+      "aliases": [
+        "sc"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "srp",
+      "name": "Serbian",
+      "aliases": [
+        "sr",
+        "sr-Latn"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "sun",
+      "name": "Sundanese",
+      "aliases": [
+        "su"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "suz",
+      "name": "Sunwar (Sunuwar)",
+      "aliases": [
+        "suz-Sunu"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "swa",
+      "name": "Swahili",
+      "aliases": [
+        "Kiswahili",
+        "sw"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "swe",
+      "name": "Swedish",
+      "aliases": [
+        "sv"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "syr",
+      "name": "Syriac",
+      "aliases": [
+        "syr"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "szl",
+      "name": "Silesian",
+      "aliases": [
+        "szl"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "tam",
+      "name": "Tamil",
+      "aliases": [
+        "ta",
+        "தமிழ்"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "tat",
+      "name": "Tatar",
+      "aliases": [
+        "tt"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "tel",
+      "name": "Telugu",
+      "aliases": [
+        "te",
+        "తెలుగు"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "tgk",
+      "name": "Tajik",
+      "aliases": [
+        "tg"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "tha",
+      "name": "Thai",
+      "aliases": [
+        "th",
+        "ไทย"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "tir",
+      "name": "Tigrinya",
+      "aliases": [
+        "ti"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "ton",
+      "name": "Tongan",
+      "aliases": [
+        "to"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "tsg",
+      "name": "Tausug",
+      "aliases": [
+        "tsg"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "tsn",
+      "name": "Tswana",
+      "aliases": [
+        "tn"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "tuk",
+      "name": "Turkmen",
+      "aliases": [
+        "tk"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "tur",
+      "name": "Turkish",
+      "aliases": [
+        "Türkçe",
+        "tr"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "tyv",
+      "name": "Tuvinian",
+      "aliases": [
+        "tyv"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "uig",
+      "name": "Uyghur",
+      "aliases": [
+        "ug"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "ukr",
+      "name": "Ukrainian",
+      "aliases": [
+        "uk",
+        "Українська"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "urd",
+      "name": "Urdu",
+      "aliases": [
+        "ur",
+        "اردو"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "uzb",
+      "name": "Uzbek",
+      "aliases": [
+        "O‘zbekcha",
+        "uz",
+        "uz-Cyrl"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "vec",
+      "name": "Venetian",
+      "aliases": [
+        "vec"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "vie",
+      "name": "Vietnamese",
+      "aliases": [
+        "Tiếng Việt",
+        "vi"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "vmw",
+      "name": "Makhuwa",
+      "aliases": [
+        "vmw"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "war",
+      "name": "Waray (Philippines)",
+      "aliases": [
+        "war"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "wol",
+      "name": "Wolof",
+      "aliases": [
+        "wo"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "xho",
+      "name": "Xhosa",
+      "aliases": [
+        "xh"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "xnr",
+      "name": "Kangri",
+      "aliases": [
+        "xnr"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "yor",
+      "name": "Yoruba",
+      "aliases": [
+        "yo"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "yrl",
+      "name": "Nheengatu",
+      "aliases": [
+        "yrl"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "yue",
+      "name": "Cantonese",
+      "aliases": [
+        "yue",
+        "yue-Hans"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "zha",
+      "name": "Zhuang",
+      "aliases": [
+        "za"
+      ],
+      "download": "not_recorded",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    },
+    {
+      "iso": "zho",
+      "name": "Chinese",
+      "aliases": [
+        "zh",
+        "zh-Hans",
+        "zh-Hant",
+        "简体中文",
+        "繁體中文"
+      ],
+      "download": "publisher_source_option",
+      "audio": "publisher_listed_complete_meal",
+      "audio_discovery": "source_or_lead_recorded"
+    },
+    {
+      "iso": "zul",
+      "name": "Zulu",
+      "aliases": [
+        "zu"
+      ],
+      "download": "publisher_source_option",
+      "audio": "not_recorded",
+      "audio_discovery": "not_recorded"
+    }
+  ]
+}

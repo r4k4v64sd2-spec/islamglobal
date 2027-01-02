@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "decision": "2026-12-30T13:11:52+08:00",
+  "destination": "PS",
+  "scope": "Palestinian civilian humanitarian needs in Gaza and the West Bank, including East Jerusalem",
+  "status": "planning_only",
+  "accept_donations": false,
+  "execute_payments": false,
+  "allow_personal_accounts": false,
+  "allow_political_or_armed_group_funding": false,
+  "needs_without_discrimination": true,
+  "prior_mindanao_outreach": "historical_only_no_new_local_funding",
+  "prior_ledger": "synthetic_PHP_demo_not_live",
+  "priorities": [
+    "food",
+    "water_sanitation",
+    "health",
+    "shelter",
+    "clothing",
+    "child_protection",
+    "education"
+  ],
+  "required_gates": [
+    "operator_solicitation_permit",
+    "cross_border_legal_review",
+    "recipient_identity_and_humanitarian_eligibility",
+    "sanctions_and_compliance_review",
+    "licensed_payment_provider",
+    "restricted_fund_accounting",
+    "independent_dual_human_approval",
+    "bank_reconciliation",
+    "privacy_review",
+    "owner_release_approval",
+    "documented_urgent_needs_and_delivery_plan"
+  ],
+  "institutional_research": [
+    {
+      "name": "UN OCHA",
+      "url": "https://www.ochaopt.org/sites/default/files/OPT_HNRP_2027.pdf"
+    },
+    {
+      "name": "UNICEF",
+      "url": "https://www.unicef.org/appeals/state-of-palestine"
+    },
+    {
+      "name": "OCHA oPt Humanitarian Fund",
+      "url": "https://www.ochaopt.org/page/opt-humanitarian-fund/monthly-update"
+    }
+  ],
+  "partnerships_confirmed": 0,
+  "actual_donations": 0,
+  "actual_payments": 0,
+  "recipient_model": "verified_humanitarian_charities_with_documented_urgent_needs",
+  "restricted_funds_v2": {
+    "decision_date": "2026-12-31",
+    "scope": "planning_only_global_eligible_humanitarian_recipients_palestine_priority",
+    "funds": {
+      "zakat_relief": {
+        "intention": "zakat",
+        "purposes": [
+          "food",
+          "shelter",
+          "medical"
+        ],
+        "temlik_evidence_required": true
+      },
+      "zakat_students": {
+        "intention": "zakat",
+        "purposes": [
+          "education",
+          "shelter",
+          "subsistence"
+        ],
+        "temlik_evidence_required": true
+      },
+      "sadaqa_jariya_mosque": {
+        "intention": "sadaqa_jariya",
+        "purposes": [
+          "mosque_construction",
+          "permanent_structure"
+        ],
+        "temlik_evidence_required": false
+      }
+    },
+    "separate_fund_and_receipt": true,
+    "interfund_transfer": false,
+    "general_overhead_from_restricted_funds": false,
+    "fees_financed_separately": true,
+    "public_reports": "aggregate_by_fund_and_currency_with_redacted_approved_document_evidence_only",
+    "original_invoices": "private_authorized_audit_only",
+    "automatic_payout": false,
+    "additional_release_gates": [
+      "independent_fiqh_review_of_each_fund",
+      "actual_recipient_eligibility_and_temlik_evidence_for_zakat",
+      "document_redaction_and_disclosure_review",
+      "separate_fund_receipt_and_reconciliation",
+      "public_report_integrity_and_source_code_license_review"
+    ],
+    "no_live_money": true
+  },
+  "book_fund_v3": {
+    "decision_date": "2027-01-02",
+    "status": "planning_only",
+    "scope": "worldwide_country_region_requested_language_match",
+    "fund": "sadaqa_books_worldwide",
+    "intention": "voluntary_sadaqa",
+    "purposes": [
+      "book_printing_distribution"
+    ],
+    "preserve_legacy_restrictions": true,
+    "interfund_transfer": false,
+    "accept_donations": false,
+    "accept_book_requests": false,
+    "execute_payments": false,
+    "automatic_payout": false,
+    "recipient_charge": 0,
+    "actual_book_requests": 0,
+    "actual_books_printed_or_delivered": 0,
+    "confirmed_partners": 0,
+    "request_identity": "private_minimum_fields_only_after_security_approval",
+    "matching": "requested_country_area_region_language_edition_set_and_copies_no_substitution_without_consent",
+    "requires_verified_local_charity_and_documented_need": true,
+    "required_gates": [
+      "documented_need_and_request",
+      "verified_local_charity",
+      "country_and_region_distribution_legal_review",
+      "exact_language_and_edition_match",
+      "written_print_and_distribution_rights",
+      "independent_scholarly_and_native_language_review",
+      "print_ready_evidence",
+      "itemized_cost_and_budget",
+      "no_recipient_charge",
+      "two_independent_human_approvals",
+      "provider_bank_reconciliation",
+      "delivery_proof",
+      "privacy_and_redaction_review",
+      "operator_solicitation_and_payment_permission",
+      "owner_release_approval"
+    ],
+    "public_reports": "fund_currency_aggregate_and_redacted_approved_document_only_no_request_country_language_or_recipient_identifiers"
+  },
+  "need_priority_v4": {
+    "decision_date": "2027-01-02",
+    "status": "planning_only_no_real_queue",
+    "four_restricted_funds_preserved": true,
+    "donor_intention_preserved": true,
+    "rank_within_chosen_fund_only": true,
+    "interfund_transfer": false,
+    "allow_general_overhead": false,
+    "automatic_recipient_selection": false,
+    "automatic_payout": false,
+    "priority_criteria": [
+      "documented_urgent_need",
+      "eligible_purpose_and_recipient",
+      "verified_organization_and_local_access",
+      "available_restricted_budget",
+      "safe_and_lawful_delivery",
+      "independent_two_human_review"
+    ],
+    "publication": "redacted_aggregate_no_recipient_identity_or_financial_hardship_detail",
+    "actual_decisions": 0
+  }
+}

@@ -1,0 +1,47 @@
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {matrix,evaluatePair} from './translation-quality-gate.mjs';
+const read=n=>JSON.parse(fs.readFileSync(new URL(n,import.meta.url)));
+const DATA=read('./data.json'),FIX=read('./eight-language-review-packet.json'),REAL=read('./opus-runtime-20261231.json'),BIG=read('./opus-big-runtime-20261231.json');
+const sha=s=>createHash('sha256').update(s,'utf8').digest('hex');
+const OUTPUT=[];
+const ids=DATA.languages.map(x=>x.id),cases=FIX.cases,rows=matrix(ids,cases),m='a'.repeat(64),h='b'.repeat(64);
+const out=rows.filter(x=>x.source==='eng'&&x.target==='tur').map(r=>({source:r.source,target:r.target,caseId:r.caseId,modelHash:m,sourceText:r.sourceText,sourceHash:r.sourceHash,output:'synthetic output '+r.caseId,outputHash:sha('synthetic output '+r.caseId),kind:'synthetic_chat'}));
+const rubric={meaning:true,negation_consent:true,numbers_time:true,terminology:true,tone:true,script:true};
+const rev=out.flatMap(o=>['r1','r2'].map(reviewerId=>({...o,reviewerId,rubric,verdict:'pass',conflictOfInterest:false})));
+const trust=(id,s,t)=>['r1','r2'].includes(id)&&s==='eng'&&t==='tur';
+const verify=(text,hash)=>sha(text)===hash;
+const evalx=(obs=out,reviews=rev,hash=m)=>evaluatePair('eng','tur',hash,rows,obs,reviews,trust,verify);
+let count=0;const check=v=>{if(!v)throw Error('assertion')};const reject=fn=>{let ok=false;try{fn()}catch{ok=true}check(ok)};
+const test=(n,fn)=>{fn();count++;OUTPUT.push('PASS '+n)};
+test('181 identities, 180 non-English, 4320 directional slots',()=>{check(rows.length===4320);check(new Set(rows.map(r=>[r.source,r.target,r.caseId].join(':'))).size===4320);check(rows.filter(r=>r.target==='eng').every(r=>r.sourceText===null));});
+test('Duplicate language invalid',()=>reject(()=>matrix([...ids.slice(0,-1),ids[0]],cases)));
+test('No evidence no pass',()=>check(!evalx([],[]).benchmarkPass));
+test('Actual evidence alone no pass',()=>check(!evalx(out,[]).benchmarkPass));
+test('Single reviewer no pass',()=>check(!evalx(out,rev.filter(r=>r.reviewerId==='r1')).benchmarkPass));
+test('Two qualified reviewers per case synthetic success, no production claim',()=>{const r=evalx();check(r.benchmarkPass&&r.reviewedPass===12&&!r.productionReady)});
+test('Self-claimed reviewer not trusted',()=>check(!evalx(out,rev.map(r=>({...r,reviewerId:'fake'}))).benchmarkPass));
+test('Tampered output invalidates review',()=>check(!evalx(out.map((o,i)=>i===0?{...o,output:'changed'}:o)).benchmarkPass));
+test('Tampered original rejected',()=>check(!evalx(out.map((o,i)=>i===0?{...o,sourceText:'changed'}:o)).benchmarkPass));
+test('Model version change invalidates review',()=>check(!evalx(out,rev,'c'.repeat(64)).benchmarkPass));
+test('Missing rubric or failed review blocks',()=>{check(!evalx(out,rev.map((r,i)=>i===0?{...r,rubric:{...rubric,meaning:false}}:r)).benchmarkPass);check(!evalx(out,rev.map((r,i)=>i===0?{...r,verdict:'fail'}:r)).benchmarkPass)});
+test('Conflict of interest blocks',()=>check(!evalx(out,rev.map((r,i)=>i===0?{...r,conflictOfInterest:true}:r)).benchmarkPass));
+test('Duplicate review not counted and conflicting decision blocks',()=>{check(!evalx(out,[...rev,rev[0]]).benchmarkPass);check(!evalx(out,[...rev,{...rev[0],verdict:'fail'}]).benchmarkPass)});
+test('Duplicate evidence ambiguous',()=>check(!evalx([...out,out[0]]).benchmarkPass));
+test('Religious source not eligible',()=>check(!evalx(out.map((o,i)=>i===0?{...o,kind:'religious_source'}:o)).benchmarkPass));
+test('No self translation and no unknown pair',()=>{reject(()=>evaluatePair('eng','eng',m,rows,[],[],trust,verify));reject(()=>evaluatePair('eng','xxx',m,rows,[],[],trust))});
+test('Wrong digest rejected even when reviewers copy it',()=>{const altered=out.map((o,i)=>i===0?{...o,outputHash:'d'.repeat(64)}:o);const copied=rev.map(r=>r.caseId===altered[0].caseId?{...r,outputHash:'d'.repeat(64)}:r);check(!evalx(altered,copied).benchmarkPass)});
+test('Actual 36 outputs from three model-direction runs are all pending review',()=>{
+ const entries=[...REAL.results,BIG];
+ let total=0;
+ for(const e of entries){
+   const [source,target]=e.pair.split('→');
+   const obs=e.cases.map(c=>({source,target,caseId:c.id,modelHash:e.archive_sha256,sourceText:c.source,sourceHash:c.source_sha256,output:c.output,outputHash:c.output_sha256,kind:'synthetic_chat'}));
+   const known=(text,hash)=>sha(text)===hash;
+   const status=evaluatePair(source,target,e.archive_sha256,rows,obs,[],()=>false,known);
+   check(!status.benchmarkPass&&!status.productionReady&&status.reviewedPass===0);check(status.details.every(x=>x.status==='pending_independent_review'));total+=obs.length;
+ }
+ check(total===36);
+});
+OUTPUT.push(count+' tests passed');
+console.log(OUTPUT.join('\n'));

@@ -1,0 +1,13 @@
+{
+  "app.title": "IslamGlobal",
+  "nav.home": "Startseite",
+  "nav.reader": "Donaudampfschifffahrtsgesellschaftskapit\u00e4nsm\u00fctzenabzeichen",
+  "nav.settings": "Einstellungen",
+  "action.save": "Speichern",
+  "action.cancel": "Abbrechen",
+  "msg.welcome": "Willkommen, {name}! Scho\u0308n, dass Sie da sind.",
+  "msg.items_count": "Sie haben {count} Elemente",
+  "status.loading": "Wird geladen\u2026",
+  "status.offline": "Sie sind offline. Gespeicherte Inhalte bleiben verf\u00fcgbar.",
+  "error.network": "Netzwerkfehler. Bitte erneut versuchen."
+}

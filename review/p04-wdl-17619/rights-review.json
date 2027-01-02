@@ -1,0 +1,46 @@
+{
+  "record_id": "wdl_17619_lccn_2021667384",
+  "work": "Sahih al-Bukhari, fourth-volume partial prayer-themed manuscript",
+  "original_source": "Qatar National Library; World Digital Library, Library of Congress",
+  "date": "1174–1175 CE",
+  "language": "ara",
+  "item_url": "https://www.loc.gov/item/2021667384/",
+  "manifest_url": "https://www.loc.gov/resource/gdcwdl.wdl_17619/manifest.json",
+  "rights_url": "https://www.loc.gov/collections/world-digital-library/about-this-collection/rights-and-access/",
+  "source_rights": "WDL reports no known copyright or other restrictions; reuse conditional on absence of restrictions. Original-source credit required. This is not blanket permission or independent review. Exact QNL item-specific original-source rights remain unconfirmed.",
+  "credit": "Qatar National Library, manuscript of Ṣaḥīḥ al-Bukhārī, volume IV (1174–1175); World Digital Library, Library of Congress, LCCN 2021667384, WDL 17619.",
+  "complete_work": false,
+  "provider_canvases": 30,
+  "source_extent": "20 folios, 20 x 27 cm; includes covers and spreads; 30 provider canvases not 30 manuscript folios",
+  "source_image_note": "Canvas 24 manifest pct:100 endpoint returned HTTP 500 twice; the same IIIF service full/full rendition returned 200 at exactly 6558x4574. Both URLs are recorded; no blank or invented replacement.",
+  "formats": {
+    "digital_read": {
+      "technical": "image_only_private_candidate_verified_30_canvases",
+      "rights": "provider_conditional_no_known_restrictions",
+      "release": "blocked_pending_independent_edition_review_rights_and_accessibility"
+    },
+    "download": {
+      "technical": "private_original_jpegs_and_derived_pdf_verified",
+      "rights": "provider_conditional_no_known_restrictions",
+      "release": "blocked_pending_source_specific_rights_and_independent_review"
+    },
+    "print": {
+      "technical": "private_300ppi_gate_pass_at_intended_20x27cm_single_40x27cm_spread_fitted_dimensions; physical print not tested",
+      "rights": "provider_conditional_no_known_restrictions",
+      "release": "blocked_pending_source_specific_rights_independent_review_and_physical_print"
+    },
+    "audio": {
+      "technical": "not_available",
+      "rights": "not_established",
+      "release": "blocked_no_audio_or_native_scholarly_review"
+    }
+  },
+  "translation_review": "No other language, searchable text, OCR or audio is approved. No automatic translation or publication.",
+  "scholarly_approval": false,
+  "public_release": false,
+  "catalogue_id": "catalogue-056",
+  "archive_sha256": "038f1a9cef67987b5f65d0b416a6f3bee7ea6383a95197270112368c650ad58f",
+  "archive_bytes": 186495879,
+  "archive_private": true,
+  "clinical_or_doctrinal_claim": false
+}

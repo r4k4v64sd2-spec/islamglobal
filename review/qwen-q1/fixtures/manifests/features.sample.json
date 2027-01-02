@@ -1,0 +1,19 @@
+{
+  "manifest_type": "features",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "reference_locale": "en",
+  "languages": [
+    {"iso6393": "eng", "feature_ids": ["reader", "search", "glossary", "daily_program_365", "offline_pack", "clock_notifications"], "evidence_status": "recorded"},
+    {"iso6393": "tur", "feature_ids": ["reader", "search", "glossary", "daily_program_365", "offline_pack", "clock_notifications"], "evidence_status": "recorded"},
+    {"iso6393": "ara", "feature_ids": ["reader", "search", "glossary", "daily_program_365", "clock_notifications"], "evidence_status": "recorded"},
+    {"iso6393": "deu", "feature_ids": ["reader", "search", "glossary", "daily_program_365", "offline_pack", "clock_notifications"], "evidence_status": "recorded"},
+    {"iso6393": "ful", "feature_ids": [], "fallback": "eng", "evidence_status": "recorded"},
+    {"iso6393": "swa", "feature_ids": [], "evidence_status": "recorded"},
+    {"iso6393": "zho", "feature_ids": ["reader", "search", "glossary", "daily_program_365", "offline_pack", "clock_notifications"], "evidence_status": "recorded"}
+  ],
+  "downloads": [
+    {"id": "recitation-sample", "url": "https://example.invalid/audio/sample.mp3", "declared_type": "audio/mpeg", "offline_available": true, "transcript_key": "content.transcript.sample"},
+    {"id": "lesson-pdf", "url": "http://example.invalid/docs/lesson.pdf", "declared_type": "application/pdf", "offline_available": false, "transcript_key": null}
+  ]
+}

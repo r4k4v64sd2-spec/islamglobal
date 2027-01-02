@@ -1,0 +1,29 @@
+{
+  "target_url": "http://127.0.0.1:8000",
+  "allow_remote": false,
+  "timeout_ms": 15000,
+  "note": "Yalnız kendi yerel önizlemeniz. Üretim adresi vermeyin; allow_remote varsayılan kapalıdır.",
+  "locales": [
+    {
+      "tag": "en",
+      "dir": "ltr",
+      "url": "http://127.0.0.1:8000/"
+    },
+    {
+      "tag": "ar",
+      "dir": "rtl",
+      "url": "http://127.0.0.1:8000/ar/"
+    }
+  ],
+  "selectors": {
+    "loading": "[role=status], [aria-busy=true]",
+    "offline_banner": "[data-offline-banner]",
+    "longword_target": "[data-longword-target]",
+    "live_region": "[aria-live], [role=status]"
+  },
+  "stress_strings": [
+    "Donaudampfschifffahrtsgesellschaftskapitänsmützenabzeichen",
+    "Çekoslovakyalılaştıramadıklarımızdanmışsınızcasına",
+    "epäjärjestelmällistyttämättömyydellänsäkäänköhän"
+  ]
+}

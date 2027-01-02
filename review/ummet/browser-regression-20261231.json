@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-31",
+  "head": "4c195f9e7f6a446a675d1dc2bf4dc7c29545a19214e9bb48247c4d102e6284da",
+  "run": 52884353210,
+  "job": 163720590463,
+  "artifact": 18296947442,
+  "chromium": {
+    "passed": 4,
+    "expected": 4
+  },
+  "webkit": {
+    "passed": 0,
+    "expected": 4,
+    "stop": "page.goto file URL internal error at first offline scenario with offline emulation"
+  },
+  "resolution": "Align with existing check_offline_library_browser.mjs already passing on same runner: block all HTTP(S) in both offline file modes, verify block with negative local HTTP navigation, only Chromium uses offline emulation after negative control; WebKit uses local file with blocked network. All prior content/UI assertions preserved. Actual rerun pending; no WebKit PASS claim.",
+  "local_checks": [
+    "node --check",
+    "12 core tests",
+    "12 mock device tests",
+    "7 coverage negatives",
+    "6 gap negatives",
+    "8 human review negatives"
+  ],
+  "current_status": "fixed_local_webkit_pass_exact_CI_pending",
+  "local_webkit": {
+    "version": "Playwright 1.62.1 / WPE WebKit 26.5 v2336",
+    "result": "4/4 passed",
+    "scenarios": [
+      "offline 390x844",
+      "offline 1440x900",
+      "modular 390x844",
+      "modular 1440x900"
+    ],
+    "scope": "Exact fixed harness with local package import and WebKit-only selection; all UI and network assertions retained. Browser dependencies detector warned of absent GTK4 and Graphene; headless WPE bundle actually launched and passed. Offline WebKit file navigation tested with HTTP(S) routing blocked, negative HTTP proof, not offline emulation.",
+    "screenshots": {
+      "mobile_sha256": "9278984dacfc2a59842385cb34714e66e3e9ee89b7ec9346706d56257ecd38ce",
+      "desktop_sha256": "dbbad77e393ee1362879ef5bdf81951a459c1c1458afd11931ef6585ca1110eb",
+      "modular_and_offline_equal": true
+    },
+    "chromium_retest": "NOT_RUN local browser CDN download rejected 403; previous CI four passed; exact fixed CI pending."
+  }
+}

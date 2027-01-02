@@ -1,0 +1,106 @@
+{
+  "schema": "ISLAMGLOBAL-archive-anchor-ethereum-v1",
+  "scope": "historical public archive commitment only; not current release, scholarly approval or rights",
+  "status": "confirmed",
+  "network": "Ethereum mainnet",
+  "chain_id": 1,
+  "archive_commitment_sha256": "7fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094",
+  "archive_commitment_path": "review/provenance/work-archive-4076e25/ISLAMGLOBAL-work-archive-commitment.json",
+  "tx": "0x17c808731b85dfd42f04314726f428593edd36c01e3aafeda7335e4a69760241",
+  "input": "0x08891a322e346f36d2fab2b42a1a6ec5aed3acaff30290c9840f2604b33a2d58b7868af4",
+  "merkle_root": "2e346f36d2fab2b42a1a6ec5aed3acaff30290c9840f2604b33a2d58b7868af4",
+  "merkle_hash_algorithm": "SHA256 of concatenated lowercase hex strings as UTF-8",
+  "merkle_path": [
+    {
+      "left": "a24a5aa2e5e8be612bef4e35fc1d80d424b79dbb4e1bbddacdb368a279a4a1c6",
+      "right": "935788c192a1c2e0a7b535f2099f5cb1b0122e7d6264ef4170c602ff14ed8ddb",
+      "parent": "2e346f36d2fab2b42a1a6ec5aed3acaff30290c9840f2604b33a2d58b7868af4",
+      "direction": "left"
+    },
+    {
+      "left": "0808571bb2690c5781061588702eab762c2b9322d1909f5ee8f8f19ce2356399",
+      "right": "138b26f4cf916152d7edd70f3a98602f27940a0035cfe58fe36a3418d78b34d6",
+      "parent": "a24a5aa2e5e8be612bef4e35fc1d80d424b79dbb4e1bbddacdb368a279a4a1c6",
+      "direction": "right"
+    },
+    {
+      "left": "4a8cb0717b1add425270eaca1e6109a283e5afe2d4b54c12232ebf7c5960a74e",
+      "right": "d91543adc1cd7f48f93f3a60e2f19e82e5075cc706ffa2c2198347678bebc546",
+      "parent": "138b26f4cf916152d7edd70f3a98602f27940a0035cfe58fe36a3418d78b34d6",
+      "direction": "left"
+    },
+    {
+      "left": "7767eaf29d346beb0f6a31d0bdc6b0ef609b427f5d7f027020d4458f33208a2f",
+      "right": "34f0b2119dcccaaae1b01f4695fd9973c13df47873bad1f9fec31b35aa58c082",
+      "parent": "4a8cb0717b1add425270eaca1e6109a283e5afe2d4b54c12232ebf7c5960a74e",
+      "direction": "right"
+    },
+    {
+      "left": "bc3cd7d51f23c026c5913fbf2fa22a03ea67cd126a5cd7d643e63595393ad007",
+      "right": "5c011de86017bf70870e52da8f8dec89426be31bb00341e2355d108d37f97b9a",
+      "parent": "34f0b2119dcccaaae1b01f4695fd9973c13df47873bad1f9fec31b35aa58c082",
+      "direction": "right"
+    },
+    {
+      "left": "e7f4b86f563a55956314527a7ec98992e1699f846e560441d659febf19ed98bc",
+      "right": "247cb58094a5564f608a164966aed80e92e6039a10aa10a5dee2e98069b58b59",
+      "parent": "5c011de86017bf70870e52da8f8dec89426be31bb00341e2355d108d37f97b9a",
+      "direction": "left"
+    },
+    {
+      "left": "2ad04300e9311b8fe8ad83f1c57a51daff097003a3f3684ca3a7b68fdeb2927b",
+      "right": "df288a6391104dd3179e290b8b4b4e0e2d99cfe34a46c3b4087a33bbad5397dd",
+      "parent": "e7f4b86f563a55956314527a7ec98992e1699f846e560441d659febf19ed98bc",
+      "direction": "left"
+    },
+    {
+      "left": "b7d1d3dec007560b3ff838b5d4fe6bd86011840cb677ce05e7617b960eaeb39a",
+      "right": "3d50a24560332e8bff6f952ab0f6b47c7b0405e25dca9a043a54d8d795727d1f",
+      "parent": "2ad04300e9311b8fe8ad83f1c57a51daff097003a3f3684ca3a7b68fdeb2927b",
+      "direction": "right"
+    },
+    {
+      "left": "2cd37b75f8b100d3b4b98e696c9bbae2bdf599265bde2eddf856fc8e8ba20212",
+      "right": "1754db844eb6b46c5d87b4cc978229d95b2b6c68c5c4e5477b7ebe6b47a76778",
+      "parent": "3d50a24560332e8bff6f952ab0f6b47c7b0405e25dca9a043a54d8d795727d1f",
+      "direction": "left"
+    },
+    {
+      "left": "20c33313343872b7b5401b07474c0f4634fac281a6ab458618053378a1ff147b",
+      "right": "53e39e3a7fd01cd80e41942f27dc02c5c7c6d60db4dd1e85b318c3f21c6009d6",
+      "parent": "2cd37b75f8b100d3b4b98e696c9bbae2bdf599265bde2eddf856fc8e8ba20212",
+      "direction": "right"
+    },
+    {
+      "left": "ea9ab7b20941971e22f8e9f9ed4f6e33f4692a27a6ed410490292762395e002a",
+      "right": "cbf9ce44a7e943b91413beffb80596370ee585a95a46565bd73e80521cfdf054",
+      "parent": "53e39e3a7fd01cd80e41942f27dc02c5c7c6d60db4dd1e85b318c3f21c6009d6",
+      "direction": "left"
+    },
+    {
+      "left": "e12529a2ab5adaf32b2ddae82167152c1937ea013fe3f92fa0330acb352e46df",
+      "right": "a4c7ff196ae830cc65a02574bb90df18141047247e2eb5fcffb6c62463b774f4",
+      "parent": "ea9ab7b20941971e22f8e9f9ed4f6e33f4692a27a6ed410490292762395e002a",
+      "direction": "left"
+    },
+    {
+      "left": "7fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094",
+      "right": "80102e29c1791f50df521a048549c603b41e9454a683cdd016b53490a36fe154",
+      "parent": "e12529a2ab5adaf32b2ddae82167152c1937ea013fe3f92fa0330acb352e46df",
+      "direction": "left"
+    }
+  ],
+  "block_number": 26755520,
+  "block_hash": "0xad6ad269f7165220af4db22f9b74baa7410dc2719d2b8f733f5f82befcc039fc",
+  "block_timestamp_utc": "2027-01-01T06:07:11+00:00",
+  "confirmations_observed": 2085,
+  "receipt_success": true,
+  "independent_providers": [
+    "https://ethereum-rpc.publicnode.com",
+    "https://eth.drpc.org"
+  ],
+  "provider_certificate_sha256": "b6e0416e54786b5fc4d776fba1f60d81e1875e5d44adc7e365da97180b69509f",
+  "checked_at_utc": "2027-01-01T13:07:47.374577+00:00",
+  "original_stamp_resubmitted": false,
+  "fee_paid_by_project": 0
+}

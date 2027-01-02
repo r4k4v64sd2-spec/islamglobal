@@ -1,0 +1,60 @@
+name: Android native preparation (debug review)
+on:
+  pull_request:
+    paths:
+      - 'review/devices/android-native-preparation/**'
+      - '.github/workflows/android-native-preparation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-preparation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: review/devices/android-native-preparation
+    steps:
+      - name: Checkout exact public source revision
+        working-directory: .
+        env:
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -eu
+          case "$SOURCE_SHA" in
+            (*[!0-9a-f]*|'') exit 1 ;;
+          esac
+          case "${#SOURCE_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin https://github.com/r4k4v64sd2-spec/islamglobal.git
+          git -c protocol.version=2 fetch --no-tags --depth=1 origin "$SOURCE_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+      - name: Static acceptance checks
+        run: |
+          python3 selftest.py
+          bash -n build-debug.sh
+      - name: Verify existing runner toolchain
+        run: |
+          test -n "${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}" || { echo 'Android SDK missing on runner'; exit 2; }
+          java -version
+          javac -version
+          test -f "${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}/platforms/android-35/android.jar" || { echo 'API 35 absent; no SDK installation attempted'; exit 2; }
+          test -x "${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}/build-tools/35.0.0/aapt2" || { echo 'Build-tools 35.0.0 absent; no SDK installation attempted'; exit 2; }
+      - name: Build and verify debug candidate
+        run: bash build-debug.sh
+      - name: Verify packaged permissions and digest
+        run: |
+          "${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}/build-tools/35.0.0/aapt2" dump permissions build/islamglobal-preparation-debug.apk | tee build/manifest-permissions.txt
+          if grep -E 'uses-permission' build/manifest-permissions.txt; then echo 'Unexpected packaged permission'; exit 1; fi
+          (cd build && sha256sum islamglobal-preparation-debug.apk > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: islamglobal-android-debug-preparation-review-only
+          path: review/devices/android-native-preparation/build/
+          if-no-files-found: error
+          retention-days: 3

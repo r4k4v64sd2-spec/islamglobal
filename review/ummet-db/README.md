@@ -1,0 +1,9 @@
+# Ümmet — özel veritabanı güvenlik prototipi (31 Aralık 2026)
+
+Gerçek PostgreSQL motoru, yerel bellekte PGlite 0.6.4 (PostgreSQL 19 WASM) üzerinde 19 sentetik test grubu çalıştırıldı. Supabase'a bağlanan tek proje farklı bir amaca ait; ona hiçbir değişiklik yapılmadı. Yeni ISLAMGLOBAL veritabanı kurulmadı, kullanıcı hesabı açılmadı, gerçek kişisel veri işlenmedi. Bu dosya üretim migration değil; yalnız ayrı inceleme ortamı için.
+
+Özel, Data API'ye açılmayan şema; iki NOLOGIN rolü, tüm tablolarda zorunlu RLS, doğrudan istemci ve backend tablo erişimi yok. Yalnız backend rolüne iki dar fonksiyon yürütme yetkisi. Fonksiyonlar ayrı ve kısıtlı şema sahibine ait, sabit boş search_path, güvenilir sunucu oturumundan gelmesi gereken aktör kimliği ve aktif rol kaydı, atomik satır kilidi + revision denetimi. Tekrar raporlamaya/işleme, öz şikâyete, taraflı moderasyona ve aynı moderatörün itirazı çözmesine izin verilmez. Şikâyet tek başına gizlemez. Ham sohbet metni, IP, e-posta ve ödeme bilgisi olay kaydına alınmaz.
+
+Açık üretim kapıları: gerçek Supabase PostgreSQL 17/hesap ve Auth/JWT doğrulama, backend rol bağlantısı ve güvenilir aktör eşlemesi, yetkilendirmeli oda erişimi, gerçek çok bağlantılı yarış testi, hız limiti/istismar koruma, çocuk güvenliği, veri saklama-silme/itiraz hukuku, çok dilli insan moderatörler ve güvenlik incelemesi. Ayrı DB'nin varlığı ve üretim testi kanıtlanmadan dağıtım yok. Yönetim rolleri için gerçek yetki kaydı zorunlu. Hiçbir özel anahtar veya kullanıcı verisi depoda yok.
+
+Yerel tekrarlanabilir test: `npm ci --ignore-scripts --no-audit --no-fund && node test.mjs`. Bağımlılık sürümü ve lock hash'i sabit; kaynak [PGlite](https://pglite.dev/docs/about), [Supabase RLS](https://supabase.com/docs/guides/database/postgres/row-level-security), [API güvenliği](https://supabase.com/docs/guides/api/securing-your-api). Tek bağlantılı yerel test, gerçek Supabase üretim onayı değildir.

@@ -1,0 +1,25 @@
+{
+  "index": 5,
+  "receipt": {
+    "anchor_status": "NOT_ANCHORED",
+    "commitment": {
+      "file_count": 6,
+      "manifest_sha256": "7f61bfe7daffbdb0e039a43e4ab4bd2e9ef3a500a784fc1a10e7b765a1e6525b",
+      "merkle_root": "f4f0fcf9c0da4aeb6f254158555182a249b5a934dc38158b20f2dd989cb10aa1",
+      "revision": "4076e25d482df48bb3b6a6584fdd4cc9ae4b5917afa313bf5318f573ccc00fad",
+      "schema": "ISLAMGLOBAL-release-merkle-sha256-v1",
+      "scope": "work-archive-evidence"
+    },
+    "commitment_sha256": "f7f1ad320033e3e0851e45189e3ad846bbb129db3f240183b8bc99f457d67915"
+  },
+  "row": {
+    "bytes": 1903573,
+    "path": "publisher-files/princeton-aco002839.pdf",
+    "sha256": "4d50caa81d6a8dcb0f93359a32c81ff4b8625a67689a4dfa9981a89e3c24d181"
+  },
+  "siblings": [
+    "f0f4a79f369b7cb74cbb817439b7a592d225edbabd8bbaa613488e1885f7677a",
+    "d0f7e0064690aed0f44f6aa5c12f71860b67b3952058a7ef8c7ddbf4748ad70c",
+    "86733b800b737c7342a69a745d9ef76e1b6ded2793a83bb433ce0d5bf87a2b90"
+  ]
+}

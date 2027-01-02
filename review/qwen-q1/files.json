@@ -1,0 +1,138 @@
+{
+  "package": "review/qwen-q1",
+  "version": "1.0.1-review",
+  "generated": "2027-01-01",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "review/qwen-q1/README.md",
+      "role": "Türkçe kurulum/çalıştırma/şema/sınır belgesi",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/LICENSE",
+      "role": "MIT lisans metni (tüm paket)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/files.json",
+      "role": "Dosya envanteri: yol, rol, lisans",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/q1_check.py",
+      "role": "Ana denetleyici: şema, kimlik, kapsam eşitliği, i18n statik, C4, self-test",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/q1_time.py",
+      "role": "Saat-yalnız bildirim referans politika testleri (opt-in/iptal/tekrar/UTC/DST)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/q1_adapter.py",
+      "role": "Salt-okunur depo envanter adaptörü + sentetik replika self-test",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/schemas/manifest.schema.json",
+      "role": "Girdi manifest JSON şeması (draft-07 alt kümesi)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/config.sample.json",
+      "role": "Sentetik fixture denetim yapılandırması",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/config.adapter-sample.json",
+      "role": "Adaptör çıktısı denetim yapılandırması",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/manifests/ui.sample.json",
+      "role": "Sentetik UI manifesti (kasıtlı kusurlu)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/manifests/content.sample.json",
+      "role": "Sentetik içerik manifesti (kasıtlı kusurlu)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/manifests/features.sample.json",
+      "role": "Sentetik işlev/indirme manifesti (kasıtlı kusurlu)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/locales/en.sample.json",
+      "role": "Sentetik referans locale (12 anahtar)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/locales/tr.sample.json",
+      "role": "Sentetik tam çeviri (onay beyanlı)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/locales/ar.sample.json",
+      "role": "Sentetik RTL locale (yer tutucu kusuru)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/locales/de.sample.json",
+      "role": "Sentetik locale (eksik anahtar, NFD, uzun kelime)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/expected-results.json",
+      "role": "Beklenen sonuçlar; self-test kıyaslaması",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/repo-replica/portfolio/islamglobal-language-target.json",
+      "role": "Gözlenen kamusal biçimin SENTETİK replikası",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/fixtures/repo-replica/deploy/holding-20261230/language-gaps.json",
+      "role": "Gözlenen kamusal biçimin SENTETİK replikası",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/scenarios/manual.scenarios.json",
+      "role": "13 insan/gerçek-cihaz senaryosu (daima NOT RUN)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/browser/q1-browser.mjs",
+      "role": "Opsiyonel Playwright tarayıcı kontrolleri (vekil; kurulum yapmaz)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/browser/config.sample.json",
+      "role": "Tarayıcı yapılandırma örneği (yalnız yerel hedef)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/logs/run-log.txt",
+      "role": "Gerçek koşum çıktısı kanıtı (bu ortamda koşuldu)",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/regression-review.py",
+      "role": "Independent technical review evidence",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/regression-hardening.py",
+      "role": "Independent technical review evidence",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q1/REVIEW-20270101.md",
+      "role": "Independent technical review evidence",
+      "license": "MIT"
+    }
+  ]
+}

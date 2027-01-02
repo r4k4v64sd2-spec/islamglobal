@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "checked_at_utc": "2026-12-30T10:24:50.030442+00:00",
+  "commitment_sha256": "7fff695287439e9a08525a16fc9dbd5e604050486e0071acf2e887db083a0094",
+  "original_pending_ots_sha256": "37c93e2d5524e0ebb32175f65a7bd4385497e3334e61856012e4007c9dc63a3c",
+  "upgraded_ots_sha256": "8129ecdf510b15a0d2b1e285fa341826fbe54565fafb4caa7cc7c4ce41d5566c",
+  "provider_tip_heights": {
+    "https://blockstream.info/api": 982292,
+    "https://mempool.space/api": 982292
+  },
+  "blocks": [
+    {
+      "height": 982265,
+      "hash": "00000000000000000000a69d848dab08ec738abc78e8fbe41841291af2bfc99f",
+      "merkle_root": "19b84ad991277417469e989ddd7ca5093e0b94e4678615c1c1dead588335e1b6",
+      "header_hex": "00408a22cf5fc75c4e2337c13fa04b8f48b2aa694f99e30a029801000000000000000000b6e1358358addec1c1158667e4940b3e09a57cdd9d989e4617742791d94ab8195e9a346bda38021776a0baf8",
+      "block_time_utc": "2026-12-30T05:45:02+00:00",
+      "confirmations_min_observed": 28,
+      "sources": [
+        "https://blockstream.info/api/block/00000000000000000000a69d848dab08ec738abc78e8fbe41841291af2bfc99f/header",
+        "https://mempool.space/api/block/00000000000000000000a69d848dab08ec738abc78e8fbe41841291af2bfc99f/header"
+      ],
+      "two_provider_height_hash_and_header_match": true,
+      "proof_of_work_valid": true,
+      "ots_merkle_root_match": true
+    },
+    {
+      "height": 982266,
+      "hash": "0000000000000000000128f939c60d0a7ba7b3caa448c7276aa6d5364bbffdf8",
+      "merkle_root": "32db42c272a47f451f4128a45165047fe7e41f272e8d0eaaf9e59a80d944ba22",
+      "header_hex": "000028299fc9bff21a294118e4fbe878bc8a73ec08ab8d849da60000000000000000000022ba44d9809ae5f9aa0e8d2e271fe4e77f046551a428411f457fa472c242db324b9d346bda3802178b69aa73",
+      "block_time_utc": "2026-12-30T05:57:31+00:00",
+      "confirmations_min_observed": 27,
+      "sources": [
+        "https://blockstream.info/api/block/0000000000000000000128f939c60d0a7ba7b3caa448c7276aa6d5364bbffdf8/header",
+        "https://mempool.space/api/block/0000000000000000000128f939c60d0a7ba7b3caa448c7276aa6d5364bbffdf8/header"
+      ],
+      "two_provider_height_hash_and_header_match": true,
+      "proof_of_work_valid": true,
+      "ots_merkle_root_match": true
+    },
+    {
+      "height": 982268,
+      "hash": "000000000000000000014da4c4a2dd76d95c2f36f62a0de2d0527ed20b5df673",
+      "merkle_root": "8c84392e429fed1049f9590a9e222a5b4f2223d7bd1149f88bbb082b5d13737b",
+      "header_hex": "00a0d32252d2d2a7e08a2ff47c46644c9c4cf153ab2efddb7468000000000000000000007b73135d2b08bb8bf84911bdd723224f5b2a229e0a59f94910ed9f422e39848c5e9f346bda380217824a347e",
+      "block_time_utc": "2026-12-30T06:06:22+00:00",
+      "confirmations_min_observed": 25,
+      "sources": [
+        "https://blockstream.info/api/block/000000000000000000014da4c4a2dd76d95c2f36f62a0de2d0527ed20b5df673/header",
+        "https://mempool.space/api/block/000000000000000000014da4c4a2dd76d95c2f36f62a0de2d0527ed20b5df673/header"
+      ],
+      "two_provider_height_hash_and_header_match": true,
+      "proof_of_work_valid": true,
+      "ots_merkle_root_match": true
+    }
+  ],
+  "verification": "Three OTS Merkle paths matched headers from two independent public APIs; header double SHA-256 and compact-target proof-of-work checked. Not a full-node validation or legal ownership proof. Original pending proof preserved."
+}

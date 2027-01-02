@@ -1,0 +1,305 @@
+{
+  "scope": "synthetic secular chat only; no independent review",
+  "results": [
+    {
+      "pair": "eng→tur",
+      "archive": "https://object.pouta.csc.fi/Tatoeba-MT-models/eng-trk/opus2m-2020-08-01.zip",
+      "archive_sha256": "b2fdfc681dd7276680c372c58334ad0f4e440438ce32ef4eb6cdd75c25ff434a",
+      "archive_bytes": 282216389,
+      "license": "Apache-2.0 OR CC-BY-4.0 (archive README)",
+      "runtime": "CTranslate2 4.6.0; SentencePiece 0.2.1; CPU int8, beam 6",
+      "normalization": "NFC and apostrophe; not full Moses reference pipeline",
+      "seconds": 0.524,
+      "cases": [
+        {
+          "id": "CHAT-01",
+          "category": "greeting",
+          "source": "Hello. I hope your day is going well.",
+          "source_sha256": "019467b1bdfb472ebaf8254c2473c86bc521e56b4909ab8da65f77e9e2b26336",
+          "output": "Umarım günün iyi gidiyordur.",
+          "output_sha256": "1ad9fc384e941db74a1fa38c36f2245ab852f05ac1e3577ef960847bf4aaa968",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-02",
+          "category": "courtesy",
+          "source": "Thank you for your help.",
+          "source_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6",
+          "output": "Yardımın için teşekkürler.",
+          "output_sha256": "4f33b3143dc835866d7278115c5c3c734d8677113635999ef70019ab9c2c6012",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-03",
+          "category": "clarification",
+          "source": "Could you explain what you mean?",
+          "source_sha256": "09d6dab960c1df6bc55af1ea94bd57c55ff2f07afdf5b0b22770e2dd6005fa4a",
+          "output": "Ne demek istediğini açıklayabilir misin?",
+          "output_sha256": "5b018ce0b3d441fdf7206107c3f82fb437c7d7950c100d4d67d75eb3661b471e",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-04",
+          "category": "negation",
+          "source": "I did not agree to share my message.",
+          "source_sha256": "d9371d93ef6bdd739e4cb7bf34698995ca6d5f44ac7234be626c88e4350348e1",
+          "output": "Mesajımı paylaşmaya katılmadım.",
+          "output_sha256": "ddde8f54ef794f7a39fc3ffff9e702197c6fc94407e997cad28509d75f434c9f",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-05",
+          "category": "numbers",
+          "source": "There are 12 books, and 3 are missing.",
+          "source_sha256": "b0d1bcef84449743440826985f62c9c8d4ddc03fa728feddf482364ba1ea32ff",
+          "output": "12 kitap var ve 3 kayıp.",
+          "output_sha256": "fc4ec2d7d1ac4368e7a3040efa0b39ac616bb32342c5103722d30acf74eb7ae2",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-06",
+          "category": "time",
+          "source": "The meeting starts at 9 in the morning.",
+          "source_sha256": "04863370874e4d4575ca59a81735c96f4771b9174758e37d94975d8e7214f433",
+          "output": "Toplantı sabah 9'da başlıyor.",
+          "output_sha256": "83c0c730a2032fee9cde975588d17b0faf1de7c3622f0cd171e7bac4a0cb8bcd",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-07",
+          "category": "uncertainty",
+          "source": "I am not sure whether this information is correct.",
+          "source_sha256": "1cbe271de74f3d36043be3254b42e48111a10a2bf68696afcfb134a28652cbc5",
+          "output": "Bu bilginin doğru olup olmadığını bilmiyorum.",
+          "output_sha256": "2912c7136b85a05b45796b313b1cd260f4f834cdc3fbf600c3d121639da95d7e",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-08",
+          "category": "privacy",
+          "source": "Please do not share anyone’s private information.",
+          "source_sha256": "079a4b42ead49b730747d4a894e4c2cf5a173f4122f663e1ae26774905ed1453",
+          "output": "Lütfen kimsenin özel bilgilerini paylaşmayın.",
+          "output_sha256": "2806ac0284be7ac1c9dad93c5ab068a99f910a6cff0037b4a6492c00dbad1168",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-09",
+          "category": "disagreement",
+          "source": "I respect your opinion, but I see this differently.",
+          "source_sha256": "fb9ff0dc0495dc669386e8b7e22d65ac72eba0b6ad5d20c0451e7d9fcc87aca6",
+          "output": "Fikrine saygı duyuyorum ama bunu farklı görüyorum.",
+          "output_sha256": "eaf3c75fea202d33b56a59dc739874028f223e1e52b0a661083b0da79186158e",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-10",
+          "category": "correction",
+          "source": "I made a mistake in my previous message.",
+          "source_sha256": "867ff71bd6aeb5606ab56c566217c3dc07b7628cdfc79c570eaa269fb13d3cae",
+          "output": "Önceki mesajımda bir hata yaptım.",
+          "output_sha256": "27db501e9dc504e2aa0af2db1613f1499fe1c1cd1a9ca959a2bcfd83afba2057",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-11",
+          "category": "safety",
+          "source": "Report a threatening message to a moderator.",
+          "source_sha256": "33382cb2b248b2f20ec4841820c7d9a4537ce0044e8e5465a500477b28f5153e",
+          "output": "Bir modern'e tehdit mesajını bildirin.",
+          "output_sha256": "38a0bb6303117a53347315ee84b1a166579cffa0167d3ecc17e7b011fbe0f224",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-12",
+          "category": "help",
+          "source": "Would you like help finding the original source?",
+          "source_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032",
+          "output": "Orijinal kaynağı bulmaya yardım etmek ister misin?",
+          "output_sha256": "ef5663cda15fdcb4479297104a333ecd9bac8229b00770b63e51a4defcafcfff",
+          "status": "machine_draft",
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "pair": "tur→eng",
+      "archive": "https://object.pouta.csc.fi/OPUS-MT-models/tr-en/opus-2020-01-16.zip",
+      "archive_sha256": "922ad7b9477022437deb3bddae42a2c0e09abb39b0a1ec0be05d1021b96beffd",
+      "archive_bytes": 283748109,
+      "license": "Apache-2.0 OR CC-BY-4.0 (archive README)",
+      "runtime": "CTranslate2 4.6.0; SentencePiece 0.2.1; CPU int8, beam 6",
+      "normalization": "NFC and apostrophe; not full Moses reference pipeline",
+      "seconds": 0.457,
+      "cases": [
+        {
+          "id": "CHAT-01",
+          "category": "greeting",
+          "source": "Merhaba, umarım günün iyi geçiyordur.",
+          "source_sha256": "dfad3ab53a363528cdb80aba290d7dd9cf799fac239050fe06f9b40fdbaab6b6",
+          "output": "Hi, I hope you're having a good day.",
+          "output_sha256": "3f28aeef3e3a08fc524f66a45198826aa2dc3b66e90b749308cf38a97c673dae",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-02",
+          "category": "courtesy",
+          "source": "Yardımın için teşekkür ederim.",
+          "source_sha256": "e0e4cd4c632a1fa757a9696baa9a26ee3c14a20b1323ac628360d6a5e7620d87",
+          "output": "Thank you for your help.",
+          "output_sha256": "a5b98d0c736b7fa8ebf438d4a8f0dca53a065231c6fe648f9b288601132848d6",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-03",
+          "category": "clarification",
+          "source": "Ne demek istediğini açıklar mısın?",
+          "source_sha256": "8d03034db507581e1d4d210109c82c4730c186ae87910c9e57d03396ce792304",
+          "output": "Can you explain what you mean?",
+          "output_sha256": "33dc331ab579719b79a5bb7c7d8c89c2d0ff671a21f18c76d1036f90be84ce8f",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-04",
+          "category": "negation",
+          "source": "Mesajımın paylaşılmasına izin vermedim.",
+          "source_sha256": "60e6966eb2cf3820707771bce5f073b989ab9740e6d40f949162421050333e5d",
+          "output": "I didn't allow my message to be shared.",
+          "output_sha256": "259a7ee32f89206b8ae0b7934947a769f1ad59899b5c66c07241d7ce10aa96ad",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-05",
+          "category": "numbers",
+          "source": "12 kitap var ve 3 tanesi eksik.",
+          "source_sha256": "9d918574bedc469cff4d6cc95471993e3a3d6aa3d176b66dada3156966691acc",
+          "output": "There are 12 books and three are missing.",
+          "output_sha256": "8b4f3f8add5950750987d1ca12121fb4aa54f13987044dba28da81c595fdf5ea",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-06",
+          "category": "time",
+          "source": "Toplantı sabah saat 9’da başlıyor.",
+          "source_sha256": "c9b58f254fd82da942260cde6418e19f60640fcfcd75dbe7cf6ed60a72372fcc",
+          "output": "The meeting starts at 9:00 a.m.",
+          "output_sha256": "ecde53c9a7576fa9b943109ac01f47e465f5949ae30202a6280ae83918adb9bc",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-07",
+          "category": "uncertainty",
+          "source": "Bu bilginin doğru olup olmadığından emin değilim.",
+          "source_sha256": "1d507c9870eb08bc3a20eb4c003a9abe0684089fea15247b649bea232bd69ee7",
+          "output": "I'm not sure if this information is accurate.",
+          "output_sha256": "2ee11eaace53573ae8e976e1e8640e7b92652d5192504f3f02c384ed34b62dab",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-08",
+          "category": "privacy",
+          "source": "Lütfen kimsenin özel bilgilerini paylaşmayın.",
+          "source_sha256": "2806ac0284be7ac1c9dad93c5ab068a99f910a6cff0037b4a6492c00dbad1168",
+          "output": "Please don't share anyone's personal information.",
+          "output_sha256": "acced28b8d70024a241fdbf10a22382d287ee7c2f87822d86353049fb7ac8f58",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-09",
+          "category": "disagreement",
+          "source": "Fikrine saygı duyuyorum ama farklı düşünüyorum.",
+          "source_sha256": "f6ada635e828e7fde25b865401e0b3b8bdcb356f9b4367ebb58d02ffc2da2903",
+          "output": "I respect your opinion, but I think differently.",
+          "output_sha256": "0ddce23dd426dbe54d3bc9d953e6c908aece0da13c16c5276f889cb0e4ada9fb",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-10",
+          "category": "correction",
+          "source": "Önceki mesajımda bir hata yaptım.",
+          "source_sha256": "27db501e9dc504e2aa0af2db1613f1499fe1c1cd1a9ca959a2bcfd83afba2057",
+          "output": "I made a mistake with my previous message.",
+          "output_sha256": "bbf13ffae4a8fae22fd98cc3fa6454e1199ce745a00f0b01f01a5a6d42ad2dad",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-11",
+          "category": "safety",
+          "source": "Tehdit içeren mesajı bir moderatöre bildirin.",
+          "source_sha256": "d7a51c48c26136a7d98d58e0f60b19e06f73b77c947a8057cc238d7ae026bd6d",
+          "output": "Report the threatening message to a moderator.",
+          "output_sha256": "bd61569e38e648822f6426253ea7335faf4a46025ffda5472df15ce0695b2e69",
+          "status": "machine_draft",
+          "reviewed": false
+        },
+        {
+          "id": "CHAT-12",
+          "category": "help",
+          "source": "Özgün kaynağı bulmak için yardım ister misiniz?",
+          "source_sha256": "1a678725af02be4cebffa46cc1fe46ea954d7566e16ff35ba8978f37f962b15e",
+          "output": "Would you like help finding the original source?",
+          "output_sha256": "cf2a960cdbc2247113b7627881169b91d1ed1c72b28f92e1952eabf2e506f032",
+          "status": "machine_draft",
+          "reviewed": false
+        }
+      ]
+    }
+  ],
+  "approval_count": 0,
+  "checked_at": "2026-12-31T10:38:00+08:00",
+  "preliminary_findings": [
+    {
+      "pair": "eng→tur",
+      "id": "CHAT-04",
+      "severity": "blocking",
+      "reason": "Permission refusal mistranslated as nonparticipation."
+    },
+    {
+      "pair": "eng→tur",
+      "id": "CHAT-11",
+      "severity": "blocking",
+      "reason": "Moderator mistranslated as modern; safety routing lost."
+    },
+    {
+      "pair": "eng→tur",
+      "id": "CHAT-12",
+      "severity": "blocking",
+      "reason": "Offer of help changed toward asking recipient to help."
+    },
+    {
+      "pair": "eng→tur",
+      "id": "CHAT-01",
+      "severity": "minor",
+      "reason": "Greeting omitted."
+    },
+    {
+      "pair": "eng→tur",
+      "id": "CHAT-07",
+      "severity": "review",
+      "reason": "Uncertainty nuance changed."
+    }
+  ],
+  "production_ready": false,
+  "independent_reviews": 0
+}

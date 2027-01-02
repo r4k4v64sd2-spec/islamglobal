@@ -1,0 +1,66 @@
+{
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "matrix_version",
+    "entries"
+  ],
+  "properties": {
+    "matrix_version": {
+      "type": "string"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "work_id",
+          "edition_id",
+          "language_bcp47",
+          "state"
+        ],
+        "properties": {
+          "work_id": {
+            "type": "string"
+          },
+          "edition_id": {
+            "type": "string"
+          },
+          "language_bcp47": {
+            "type": "string"
+          },
+          "state": {
+            "enum": [
+              "planned",
+              "in_progress",
+              "completed",
+              "blocked",
+              "quarantined"
+            ]
+          },
+          "modes": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "digital",
+                "download",
+                "print",
+                "listen"
+              ]
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ig://book/schema/matrix",
+  "title": "ISLAMGLOBAL Q4 matrix"
+}

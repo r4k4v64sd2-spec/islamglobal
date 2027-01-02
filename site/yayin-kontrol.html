@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://ethereum-rpc.publicnode.com https://eth.drpc.org; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Yayın doğrulama · ISLAMGLOBAL</title>
+<link rel="stylesheet" href="/yayin-kontrol.css"><script defer src="/yayin-kontrol.js"></script></head>
+<body><a class="skip" href="#kontrol">Dosya kontrolüne geç</a>
+<header><div class="bar"><b><span aria-hidden="true">۞</span> ISLAMGLOBAL</b><a href="/bilgi-bankasi.html">Bilgi bankası</a></div></header>
+<main><section class="hero" aria-labelledby="title"><div class="ornament" aria-hidden="true"><i></i><i></i><i></i></div>
+<p class="tag">ÖZEL İNCELEME &nbsp; / &nbsp; V30.6</p><h1 id="title">Elindeki dosya<br>aynı mı?</h1>
+<p>Dosyanı bu sürümün kayıtlarıyla cihazında karşılaştır. Dosya ve hesaplanan özet cihazından çıkmaz.</p></section>
+<noscript>Otomatik karşılaştırma için JavaScript gerekli. Aşağıda dosya özetlerini okuyabilirsin.</noscript>
+<section class="sheet" id="kontrol" tabindex="-1"><p class="tag">01 &nbsp; / &nbsp; ÇEVRİMDIŞI</p><h2>Dosyayı karşılaştır</h2>
+<label for="ref">Karşılaştırılacak kayıt</label><select id="ref"><option value="8ce5291193a2ff3aaf90eded56e427d3d6dee3db74023f2e10c1bff3f7dcc05a">Ders ve kaynak kataloğu</option><option value="cbfe326b8a90a2fe8ba9d841856c4276f6ca5d983a7a4fcb3fcb680b1bb23dfe">Tam ders metinleri</option></select>
+<div class="tools"><label for="disk">Cihazındaki dosya</label><input type="file" id="disk"><button id="reset" type="button">Temizle</button></div>
+<div role="status" id="verdict" aria-atomic="true">Henüz dosya seçilmedi.</div>
+<details><summary>SHA-256 özetlerini göster</summary><p>Bu sayfanın beklediği özet</p><code id="known">8ce5291193a2ff3aaf90eded56e427d3d6dee3db74023f2e10c1bff3f7dcc05a</code><p>Seçtiğin dosyanın özeti</p><code id="actual">—</code><p>Başvuru listesini farklı bir kanaldan aldığın güvenilir kayıtla da karşılaştır.</p><dl><dt>ders-katalogu.json</dt><dd><code>8ce5291193a2ff3aaf90eded56e427d3d6dee3db74023f2e10c1bff3f7dcc05a</code></dd><dt>ders-metinleri.json</dt><dd><code>cbfe326b8a90a2fe8ba9d841856c4276f6ca5d983a7a4fcb3fcb680b1bb23dfe</code></dd><dt>İnceleme dosyaları</dt><dd><a download href="/ders-katalogu.json">Katalog</a> · <a download href="/ders-metinleri.json">Metinler</a></dd></dl></details>
+<p class="note">Eşleşme, seçtiğin dosyanın bu listedeki kayda uyduğunu gösterir. İlmî doğruluk, telif izni ve kaynağın güvenilirliği ayrıca incelenir.</p>
+</section>
+<section class="sheet" aria-labelledby="tr-title"><p class="tag">02 &nbsp; / &nbsp; İSTEĞE BAĞLI</p><h2 id="tr-title">Türkiye’den bir yayın örneği</h2>
+<p>İletişim Başkanlığı kendi yayın arşivi için Ethereum üzerinde bir sözleşme kullanıyor. Bu araç, bir örnek işlem için ağ kimliği, işlem numarası, hedef adres, 25.066.149 numaralı blok, başarı ve en az 12 onay koşulunu inceler. Bir eserin içeriğini denetlemez.</p>
+<p class="note"><strong>ISLAMGLOBAL için zincir kaydı yok.</strong> Bu örnek kurum desteği, ortaklık veya ders onayı anlamına gelmez.</p>
+<details><summary>Hangi kayıt sorgulanıyor?</summary><p>Ethereum ana ağı · İletişim Başkanlığının duyurusundaki sözleşme</p><code id="contract">0x4d1529cdc58640405048061e42ea87bb42045121</code><p>Örnek işlem · Arşiv dizini güncellemesi (Set Index Cid)</p><code id="tx">0x7748759095c3b41819492f7797788b5d8d66fd89f936e6e3d9ee4d831d09a50f</code>
+<p><a href="https://www.iletisim.gov.tr/turkce/duyurular/detay/baskanligimizin-yayinlari-blokzincir-altyapisina-tasindi" rel="noreferrer noopener">Resmî duyuru ↗</a> · <a href="https://etherscan.io/address/0x4d1529cdc58640405048061e42ea87bb42045121" rel="noreferrer noopener">Sözleşme ↗</a> · <a href="https://etherscan.io/tx/0x7748759095c3b41819492f7797788b5d8d66fd89f936e6e3d9ee4d831d09a50f" rel="noreferrer noopener">İşlem ↗</a></p></details>
+<p id="net-info">Yalnız düğmeye basınca seçtiğin tek sağlayıcıya Ethereum ağı, sabit örnek işlemin makbuzu ve blok yüksekliği sorulur. Hizmet IP adresini görebilir. Dosya adı, dosya özeti ve okuma geçmişi gönderilmez. Cüzdan gerekmez.</p>
+<label for="ig-provider">Sorgu sağlayıcısı</label><select id="ig-provider"><option value="primary">PublicNode</option><option value="second">dRPC</option></select>
+<p>Sağlayıcı değiştirmek sorgu göndermez. Bir makbuz bulunamadığında sonucu diğer hizmetten ayrıca denetleyebilirsin. Bir yanıtta hata ve sonuç birlikte gelirse dosya reddedilir. İki hizmetten de geçerli yanıt alırsan blok özetleri bu sayfada karşılaştırılır. Çelişki olursa sonuç askıya alınır. Aynı yanıtı tekrar yüklemek ikinci bir doğrulama sayılmaz.</p>
+<button type="button" id="chain" aria-describedby="net-info">Örnek işlemi sorgula</button>
+<details><summary>Yanıtı çevrimdışı incele</summary><p>Bir Ethereum sağlayıcısından daha önce aldığın aşağıdaki üç sorgunun toplu JSON yanıtını seç. Dosya gönderilmez. Birisi yanıtı değiştirmiş olabilir. Bu karşılaştırma bağımsız ağ doğrulaması sağlamaz.</p><code id="receipt-code"></code><label for="receipt-file">Kayıtlı JSON yanıtı · en çok 1 MiB</label><input id="receipt-file" type="file" accept=".json,application/json"></details>
+<div id="consensus" role="status" aria-atomic="true">İki sağlayıcı henüz karşılaştırılmadı.</div><div id="result"  role="status" aria-atomic="true">Ağ sorgusu yapılmadı.</div></section>
+<footer>ISLAMGLOBAL · Ücretsiz ve reklamsız · İnceleme sürümü</footer></main></body></html>

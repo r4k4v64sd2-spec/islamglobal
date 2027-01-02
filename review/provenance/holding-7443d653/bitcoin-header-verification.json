@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "scope": "Public holding commitment, not religious text approval, no local full Bitcoin node; two independent public provider endpoints agree on by-height header and proof-of-work check. Canonical chain reliance remains on providers.",
+  "source_commitment_sha256": "50265c4c7a0a892ba222b3776e1fa60f8a9d79814ecde1c0400f65f8a649cf90",
+  "proof_sha256": "105e0e80cf1992552dd3941137c409a6ec0662ead976f60886e89d8b68fcb9d6",
+  "attestation_height": 982258,
+  "status": "BLOCK_HEADER_PROOF_VERIFIED_TWO_PROVIDERS",
+  "observed_utc": "2026-12-30T05:17:42.848424+00:00",
+  "providers": [
+    {
+      "provider": "https://blockstream.info/api",
+      "height": 982258,
+      "block_hash": "0000000000000000000047e7d6632c0c4065f6812304736e869760ab8fb02d4a",
+      "header_hex": "0060b62356a695d7062bc4bf653af92cf3a6263fec7f1f9488cd01000000000000000000f7cafed8b07b082034a3cc9e948c932d50c3d52c6c56a2f2bd0e7cb60f1f34f07588346bda3802173d327920",
+      "merkle_root": "f0341f0fb67c0ebdf2a2566c2cd5c3502d938c949ecca33420087bb0d8fecaf7",
+      "block_timestamp": 1798604917,
+      "reported_tip_height": 982264,
+      "confirmations": 7,
+      "header_pow_verified": true,
+      "ots_merkle_verified": true
+    },
+    {
+      "provider": "https://mempool.space/api",
+      "height": 982258,
+      "block_hash": "0000000000000000000047e7d6632c0c4065f6812304736e869760ab8fb02d4a",
+      "header_hex": "0060b62356a695d7062bc4bf653af92cf3a6263fec7f1f9488cd01000000000000000000f7cafed8b07b082034a3cc9e948c932d50c3d52c6c56a2f2bd0e7cb60f1f34f07588346bda3802173d327920",
+      "merkle_root": "f0341f0fb67c0ebdf2a2566c2cd5c3502d938c949ecca33420087bb0d8fecaf7",
+      "block_timestamp": 1798604917,
+      "reported_tip_height": 982264,
+      "confirmations": 7,
+      "header_pow_verified": true,
+      "ots_merkle_verified": true
+    }
+  ]
+}

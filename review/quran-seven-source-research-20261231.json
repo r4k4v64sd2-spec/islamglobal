@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "date": "2026-12-31",
+  "baseline": "e61c3f47895f38ac11b6109f878e499ceb56dc9776c5e4216f08e0318bee8ed3",
+  "scope": "Metadata only, no Qur'an text or audio stored, publication counts unchanged.",
+  "count_change": 0,
+  "rows": [
+    {
+      "iso6393": "div",
+      "status": "official_edition_plus_unofficial_maintenance_coordinates_verified",
+      "sources": [
+        "https://presidency.gov.mv/quran/",
+        "https://presidency.gov.mv/quran/sura/55.pdf",
+        "https://presidency.gov.mv/Press/Article/16926",
+        "https://tanzil.net/trans/",
+        "https://github.com/kudanai/Quran-Translation/blob/master/master_dv.divehi.txt"
+      ],
+      "facts": "Official Presidency edition and 2016 Public Service Media audiovisual launch. Third-party maintenance master has all 6236 expected coordinates; no empty Thaana rows. Source-text identity with original is not proven. Tanzil imposes noncommercial terms and catalogue redistribution restriction. No primary audiovisual manifest verified.",
+      "technical": {
+        "sourceSha": "7f17efe83404f323fb9e2683f56d06e249808bb2",
+        "expected": 6236,
+        "records": 6236,
+        "unique": 6236,
+        "missing": 0,
+        "unexpected": 0,
+        "emptyTranslations": 0,
+        "containsThaana": 6236,
+        "nonRecordLines": 11
+      },
+      "next": "Request primary official full edition and written rights; compare independently against government edition and identify audio manifest/rights.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "tat",
+      "status": "official_publisher_print_and_audio_announcement",
+      "sources": [
+        "https://dumrt.ru/netcat_files/561/749/Umma_2021_02___.pdf",
+        "https://iucat.iu.edu/iub/19601809",
+        "https://tanzil.net/trans/"
+      ],
+      "facts": "Tatarstan Muslim Religious Board official bulletin describes Huzur Tatar/Russian editions in printed, audio and app formats. Library catalog records Kălam shărif, 2020. Tanzil Tatar Yakub Ibn Nugman is a distinct translation, not to be conflated with Huzur. Official complete file and audio inventory not independently checked.",
+      "next": "Seek publisher text, exact edition, narrator, track manifest and written permissions; independent review.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "bal",
+      "status": "script_mismatch_unverified",
+      "sources": [
+        "https://alqurantranslations.com/book/al-quran-balochi-king-fahad-complex/",
+        "https://github.com/quran-ws/kfgqpc-resources/blob/main/resources/quran-translations/README.md",
+        "https://alfajrquran.org/balochi-transitions/",
+        "https://www.farhathashmi.com/quran/fahm-al-quran-balochi/"
+      ],
+      "facts": "Secondary catalog attributes a Balochi translation to King Fahd Complex, Shaikh Abdul Ghaffar Muhammad Zamirani. Arabic-script examples are not proof of Latin-script bal target. Audio tafsir/translation completeness and rights not verified; third-party mirror not primary publisher.",
+      "next": "Ask King Fahd for exact authorized edition and script; obtain Latin-script edition or independently reviewed authorized transliteration, without replacing the original.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "mri",
+      "status": "publisher_catalog_download_rights_reserved",
+      "sources": [
+        "https://natlib.govt.nz/records/38865772",
+        "https://www.alislam.org/library/books/quran-maori/info",
+        "https://ahmadiyya.org.nz/media-release/holy-quran-with-maori-translation-launched/"
+      ],
+      "facts": "National Library of New Zealand lists parallel Arabic–Māori edition ISBN 9781848800144. Publisher catalog offers 1028 pages, all rights reserved, Ahmadiyya provenance explicit. PDF link identified but inaccessible in web tool, completeness and independent Arabic-language scholarly review unverified.",
+      "next": "Verify exact edition file and rights; require independent scholarly and Māori linguistic review; survey alternative editions.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "kik",
+      "status": "publisher_catalog_download_rights_reserved",
+      "sources": [
+        "https://www.alislam.org/library/books/quran-kikuyu/info",
+        "https://amibookstore.us/products/holy-quran-with-kikuyu-translation"
+      ],
+      "facts": "Publisher catalog lists 1006 pages Arabic–Gĩkũyũ, all rights reserved and Ahmadiyya provenance explicit; exact file and completeness not independently verified.",
+      "next": "Verify rights, edition and 114 surahs, independent scholarly/language review, alternative sources.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "hat",
+      "status": "islamic_material_not_full_quran",
+      "sources": [
+        "https://risala.prh.gov.sa/storage/contents/1475/mfe_hisnulmuslim.pdf",
+        "https://islamic-invitation.com/Haitian-Creole/books"
+      ],
+      "facts": "Official Saudi hosted Haitian Creole Hisn al-Muslim is a supplication book, not complete Qur’an translation. Localized directory does not prove existence of a complete approved edition.",
+      "next": "Find primary translator/publisher of complete Haitian Creole translation.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    },
+    {
+      "iso6393": "yue",
+      "status": "language_mismatch_not_full_quran",
+      "sources": [
+        "https://www.hakikatbooks.com/en/diller/yue/",
+        "https://quranenc.com/zh"
+      ],
+      "facts": "Cantonese Islamic book catalog is not full Cantonese Quran translation. Generic Chinese Quran edition cannot establish Cantonese identity or spoken Cantonese coverage.",
+      "next": "Locate explicit Cantonese yue full edition, script and audio evidence.",
+      "rights_verified": false,
+      "independent_review": false,
+      "public_download_allowed": false
+    }
+  ]
+}

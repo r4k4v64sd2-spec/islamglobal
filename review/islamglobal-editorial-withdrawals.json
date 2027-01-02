@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "decision_date": "2026-12-30",
+  "scope": "Stable inventory IDs remain historical; no generic body or excluded source in public lesson index. No assertion of medical inaccuracy.",
+  "records": [
+    {
+      "id": "IG-28-T001",
+      "title": "Sinir sistemi",
+      "source_revision": "e5eda4c0aec285801cf12fcb6954f468ab9ba170f5c7bc7775fc9c5b0c0d40ce",
+      "old_body_sha256": "a2af059b442d07c90e94236a8597c2f12ed80bbbaed62db0044833be0f2d870a",
+      "old_source_ids": [
+        "education:nerves",
+        "education:teen"
+      ],
+      "action": "excluded_from_public_lessons",
+      "reason": "Genel sinir sistemi ve bardak kavrama alıştırması İslâmî öğrenme amacıyla doğrudan bağlantılı değil.",
+      "public_route": "/psikoloji-dersleri.html#sinir-sistemi"
+    },
+    {
+      "id": "IG-29-T001",
+      "title": "Anatomi",
+      "source_revision": "e5eda4c0aec285801cf12fcb6954f468ab9ba170f5c7bc7775fc9c5b0c0d40ce",
+      "old_body_sha256": "d813257cb1e8b9fac949023cfdaa581dd6fc54a869b3466b6cb2d3db0d5dc8f0",
+      "old_source_ids": [
+        "education:hx",
+        "education:flow"
+      ],
+      "action": "excluded_from_public_lessons",
+      "reason": "Kalp odacıkları ve kan dolaşımı alıştırması genel tıp eğitimi; dinî öğrenme için gerekli değil.",
+      "public_route": "/saglik-dersleri.html#anatomi"
+    },
+    {
+      "id": "IG-29-T002",
+      "title": "Fizyoloji",
+      "source_revision": "e5eda4c0aec285801cf12fcb6954f468ab9ba170f5c7bc7775fc9c5b0c0d40ce",
+      "old_body_sha256": "765e10872aa9bc394f52bf42e99cd4bb042527b46db87330cc9442bb3979f06e",
+      "old_source_ids": [
+        "education:lung",
+        "education:resp",
+        "education:flow"
+      ],
+      "action": "excluded_from_public_lessons",
+      "reason": "Alveol ve gaz alışverişi alıştırması genel tıp eğitimi; dinî öğrenme için gerekli değil.",
+      "public_route": "/saglik-dersleri.html#fizyoloji"
+    },
+    {
+      "id": "IG-29-T005",
+      "title": "Bağışıklık",
+      "source_revision": "e5eda4c0aec285801cf12fcb6954f468ab9ba170f5c7bc7775fc9c5b0c0d40ce",
+      "old_body_sha256": "6860bfd0a4db62cd069205c4511111d34d4333175d05dd7baa126986dcef2a12",
+      "old_source_ids": [
+        "education:immune",
+        "education:vac"
+      ],
+      "action": "excluded_from_public_lessons",
+      "reason": "Antijen ve hafıza hücresi alıştırması genel tıp eğitimi; hac sağlığı veya çağdaş fıkıh için gerektiğinde ayrı uzman kaynaklı açıklama yapılır.",
+      "public_route": "/saglik-dersleri.html#bagisiklik"
+    },
+    {
+      "id": "IG-29-T004",
+      "title": "Egzersiz",
+      "source_revision": "e5eda4c0aec285801cf12fcb6954f468ab9ba170f5c7bc7775fc9c5b0c0d40ce",
+      "old_body_sha256": "edde0e67760f2eed333fd1d56a68c2fc3e2db4615a0e167a0b5940699b0146af",
+      "old_source_ids": [
+        "education:activity",
+        "education:move"
+      ],
+      "action": "excluded_from_public_lessons",
+      "reason": "Genel haftalık egzersiz dakikası ve kondisyon planı bağımsız sağlık dersi; ibadetle bağlantılı ihtiyaçlar uzman sağlık ve ibadet konularında sınırlı kalır.",
+      "public_route": "/saglik-dersleri.html#hareket"
+    },
+    {
+      "id": "IG-29-T006",
+      "title": "Koruyucu sağlık",
+      "source_revision": "e5eda4c0aec285801cf12fcb6954f468ab9ba170f5c7bc7775fc9c5b0c0d40ce",
+      "old_body_sha256": "36ba182373741d5fd30fd5845d9de00a5cfacfb0a63ee5db7119e17b4039a8f1",
+      "old_source_ids": [
+        "education:screen",
+        "education:prevention"
+      ],
+      "action": "excluded_from_public_lessons",
+      "reason": "Genel klinik tarama broşürü değerlendirmesi bağımsız sağlık dersi; somut hac, oruç veya sağlık güvenliği ihtiyacı mevcut İslamî uygulama alanına bağlanır.",
+      "public_route": "/saglik-dersleri.html#koruyucu-saglik"
+    }
+  ]
+}

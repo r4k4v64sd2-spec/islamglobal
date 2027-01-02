@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "date": "2026-12-31",
+  "counts": {
+    "all_target": 181,
+    "prior_documented_model_candidates": 173,
+    "restricted_research_model_leads": 2,
+    "cloud_only": 1,
+    "vendor_claim_only": 1,
+    "language_or_dataset_only": 4,
+    "new_unrestricted_candidates": 0,
+    "actual_runtime_verified": 0
+  },
+  "rows": [
+    {
+      "iso6393": "bgc",
+      "language": "Haryanvi",
+      "kind": "research_model_restricted",
+      "urls": [
+        "https://huggingface.co/Anonym-050326/nirukti-translate-1.3b",
+        "https://huggingface.co/Satyam-Srivastava/hindi-to-haryanvi-translation-llama3-qlora"
+      ],
+      "details": "Nirukti author card explicitly bgc_Deva both directions with English, CC BY-NC 4.0; provenance/base and independent quality unverified. Other adapter Hindi→Haryanvi only. Research lead not an accepted production model.",
+      "unrestricted_local_candidate": false,
+      "actual_runtime_verified": false,
+      "independent_review": false
+    },
+    {
+      "iso6393": "blo",
+      "language": "Anii",
+      "kind": "vendor_claim_only",
+      "urls": [
+        "https://vambo.ai/languages/anii"
+      ],
+      "details": "Vendor advertises Anii translation; verified local weights, price, actual output, and API rights unestablished.",
+      "unrestricted_local_candidate": false,
+      "actual_runtime_verified": false,
+      "independent_review": false
+    },
+    {
+      "iso6393": "csw",
+      "language": "Swampy Cree",
+      "kind": "language_resources_only",
+      "urls": [
+        "https://software.sil.org/bjcree/language-support/",
+        "https://unicode.org/cldr/charts/48/summary/csw.html",
+        "https://asjp.clld.org/languages/EASTERN_SWAMPY_CREE"
+      ],
+      "details": "Exact Swampy Cree writing/software and wordlist resources, not general translation; do not substitute Plains Cree or generic Cree.",
+      "unrestricted_local_candidate": false,
+      "actual_runtime_verified": false,
+      "independent_review": false
+    },
+    {
+      "iso6393": "gaa",
+      "language": "Ga",
+      "kind": "documented_cloud_only",
+      "urls": [
+        "https://docs.khaya.ai/languages",
+        "https://docs.khaya.ai/translation/overview",
+        "https://huggingface.co/datasets/ghananlpcommunity/english-ga-sentence-pairs-400k"
+      ],
+      "details": "Khaya official API documents gaa↔English. Google Cloud also lists gaa. No external calls, credentials or spending. CC BY-NC corpus requires separate rights and native review. Irish ga is not Ga gaa.",
+      "unrestricted_local_candidate": false,
+      "actual_runtime_verified": false,
+      "independent_review": false
+    },
+    {
+      "iso6393": "kgp",
+      "language": "Kaingang",
+      "kind": "language_resources_only",
+      "urls": [
+        "https://glottolog.org/resource/languoid/id/kain1272",
+        "https://translatewiki.net/wiki/Category%3AKaingang"
+      ],
+      "details": "Kaingang linguistic documentation and human UI contribution community, not arbitrary translation model. Rights and orthography community decision needed.",
+      "unrestricted_local_candidate": false,
+      "actual_runtime_verified": false,
+      "independent_review": false
+    },
+    {
+      "iso6393": "kxv",
+      "language": "Kuvi",
+      "kind": "research_dataset_only",
+      "urls": [
+        "https://ufal.mff.cuni.cz/wat2026english-indicmultimodaltranslation"
+      ],
+      "details": "Kuvi visual-caption benchmark, not general conversation MT. Exact model checkpoint, directions and rights not established.",
+      "unrestricted_local_candidate": false,
+      "actual_runtime_verified": false,
+      "independent_review": false
+    },
+    {
+      "iso6393": "mdh",
+      "language": "Maguindanaon",
+      "kind": "language_resources_only",
+      "urls": [
+        "https://phabricator.wikimedia.org/T377851",
+        "https://lexibank.clld.org/languages/abvdphilippines-685",
+        "https://glottolog.org/resource/reference/id/318017"
+      ],
+      "details": "Human interface translation onboarding and documented lexicon; distinct Maguindanaon not Maranao. Two model research publications surfaced, primary checkpoint/rights not verified.",
+      "unrestricted_local_candidate": false,
+      "actual_runtime_verified": false,
+      "independent_review": false
+    },
+    {
+      "iso6393": "xnr",
+      "language": "Kangri",
+      "kind": "research_model_restricted",
+      "urls": [
+        "https://huggingface.co/Anonym-050326/nirukti-translate-1.3b",
+        "https://huggingface.co/LovnishVerma/kangri-hindi-translator"
+      ],
+      "details": "Nirukti xnr_Deva both directions English, CC BY-NC 4.0; provenance and actual runtime unverified. Separate gated one-direction LoRA uses Dogri proxy. No access request.",
+      "unrestricted_local_candidate": false,
+      "actual_runtime_verified": false,
+      "independent_review": false
+    }
+  ]
+}

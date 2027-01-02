@@ -1,0 +1,93 @@
+{
+  "review_only": true,
+  "intake_sha256": "27b3f3372ea0978f25488fef7caa90bf69f150e6a7622833650089049abfdd24",
+  "original_utf8_bytes": 214986,
+  "original": {
+    "vectors": {
+      "FAIL": 26,
+      "PASS": 40
+    },
+    "properties": {
+      "FAIL": 4,
+      "PASS": 2
+    },
+    "mcp": {
+      "PASS": 40
+    },
+    "declared": {
+      "BLOCKED": 4,
+      "NOT RUN": 2
+    }
+  },
+  "corrected_private_core": {
+    "vectors": {
+      "PASS": 66
+    },
+    "properties": {
+      "PASS": 6
+    },
+    "mcp": {
+      "PASS": 40
+    },
+    "declared": {
+      "BLOCKED": 4,
+      "NOT RUN": 2
+    }
+  },
+  "failed_original_ids": [
+    "A26",
+    "A27",
+    "A28",
+    "A29",
+    "A30",
+    "A31",
+    "A32",
+    "A33",
+    "A34",
+    "A35",
+    "A36",
+    "A37",
+    "A38",
+    "A39",
+    "A42",
+    "A43",
+    "A44",
+    "A45",
+    "A46",
+    "A47",
+    "A50",
+    "A57",
+    "A58",
+    "A59",
+    "A60",
+    "A62",
+    "P01",
+    "P02",
+    "P04",
+    "P05"
+  ],
+  "private_candidate_tests": 47,
+  "actual_source_approvals": 0,
+  "official_timetable_approval": false,
+  "fixture_members": 16,
+  "fixture_permitted_by_original": 5,
+  "fixture_rows_approved": 0,
+  "missing_deliverable_files": [
+    "package_a/prayer.py",
+    "package_a/qibla.py",
+    "package_b/server.py",
+    "package_b/tests/test_package_b.py",
+    "README.md",
+    "LICENSE"
+  ],
+  "canonical_identity_count": 181,
+  "limitations": [
+    "No actual authoritatively verified timetable",
+    "No real source edition bytes verified; generated metadata hashes only",
+    "No independent scholarly review or license evidence",
+    "No deployed MCP transport or external access",
+    "No browser/physical device verification",
+    "NO RELEASE"
+  ],
+  "finding": "Duplicate validZone declarations cause recursive call and generic INTERNAL_ERROR; private extracted core corrected. Prototype/malformed numeric input, strict pinned language identities and unverified source fixtures fail closed. Public candidate contains only independent source quarantine boundary and public language target snapshot."
+}

@@ -1,0 +1,5 @@
+# Zorunlu ucuncu parti bagimlilik YOKTUR (yalnizca Python standart kutuphanesi).
+# Calistirilan yorumlayici: CPython 3.10.9 (Linux). Minimum: CPython 3.9.
+# stdlib: argparse, hashlib, html, json, os, platform, posixpath, re, shutil, sys,
+# tempfile, unicodedata, unittest, wave, xml.etree.ElementTree, zipfile, zlib.
+# Ag cagrisi, ucretli servis, API anahtari ve telemetri kullanilmaz.

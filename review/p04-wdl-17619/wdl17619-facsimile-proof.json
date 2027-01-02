@@ -1,0 +1,317 @@
+{
+  "record": "WDL 17619 / LCCN 2021667384",
+  "original_source": "Qatar National Library, World Digital Library, Library of Congress",
+  "original_extent": "20 folios; 20 x 27 cm, as reported by LoC; 30 digital canvases, not equivalent to folio count",
+  "technical_only": true,
+  "pdf": "WDL-17619-Bukhari-1174-1175-private-facsimile.pdf",
+  "pdf_sha256": "f4532655b10b999028fcd66445219727e59509e529550dd8047bd87ee960a75a",
+  "pdf_bytes": 114474536,
+  "original_canvases": 30,
+  "min_effective_ppi_at_fit": 430.29,
+  "original_jpeg_exact": 30,
+  "text_searchable": false,
+  "audio_available": false,
+  "physical_print_verified": false,
+  "pages": [
+    {
+      "canvas": 1,
+      "page_cm": [
+        20,
+        27
+      ],
+      "effective_ppi_at_fit": 439.29,
+      "source_jpeg_sha256": "a53d7ea27eacd065270559ce6655a9cf94b714d600f5ff79c698eac6bbc93219",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 2,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.39,
+      "source_jpeg_sha256": "0459bdf6ca1a524af669279e5fc471cec1fa6430a5b2c2acd244ee56bad89dde",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 3,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.39,
+      "source_jpeg_sha256": "47984171b0fd6be6237d65bd3b4c993209e5dbd179cec646530fe8c408db5cc9",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 4,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "dcfd9ed2523b5bb943b33dfc6e704b89d3ebf2ecfbab308bcebd5291124f4b57",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 5,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "e60dcc727bb1084d3f78a7f6c2d2fa37586d013a1d27374ca0c08c025eebf928",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 6,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "a92fc5a3e1572d73f9b13ef586fcfa9db3be3642bf0c4ce8fd491f21903c3d67",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 7,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "7175a99366c07869ec481e0e84ee3b604e82819d97433e6a1626634b84a6883d",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 8,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "eb5fbbd3e05047d4516103617d8a42e1bb06c0e54c9357fafa8e9b916b2a85d7",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 9,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "bed2bfdb7120de9acf6d0c68152adf83ce2d03b3860ed3b992cb7e6c7823c63e",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 10,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "ea976a766a744f0436fa459831ee1971ac2fd19444e959ee2c1737a7c16abe53",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 11,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "e68e695842ea1b878d18225be1db98ee65228475e7ddc10668b1e64dcba07c6d",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 12,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "66bce1b26bf83deafaf7d0cb0903e2243b96a6fefdfe68ef30326c04b2be3b31",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 13,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "ff4c1bd29a4ef2d11c7e50db699b18303257197280d86dfd8a9b6ca415269bf6",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 14,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "85534c828f9008bf08c7342a3acc6c75b6bf5f2ae030ea71cdb5e00b80a31e8d",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 15,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "7a63bc0f81950200cb8cad3f0b305f0260f2fd08ed4f671982e7b1eec9534180",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 16,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "db27585e0331a23a7c82396f005126be2c87b1f03def05de2bc85cb57af9019a",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 17,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "ccc4293248a8e912a9417a0726c08736c51740ca84bf858d95d7f5a4e916767b",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 18,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "5cd86e70f5fbd12b9d82a4d0e8af99fffb948d2a463d2632e651a9ee7f5512c2",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 19,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "6f3ea753d87911460fc464ecc3deebc72b89bd75f73c651855ac146c92d8a773",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 20,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "a6b0b0b0391e56edf710d81ee1102c45a9bcc30b031849bf2428101ab915119a",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 21,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "c136e95734bf6003351c6c0e44240c83e645d574d0e00502dc54088c00fa1a53",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 22,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "34c65ccfd7532276fe6b8fe849f5499de7acaa24023c09a348de64c4d346a8cf",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 23,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "16aafad0809967e094961b817722ab95c229ae71161c14fffe4b5dfdde1351c9",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 24,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "ee233c5e07b1f093e123cc4b0ac1b75e19ba9f646b4aadd4bda39ea183456567",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 25,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "4750890bb947a2653956be8f957b11284bd0bf1ff009e0fa0e2ce4f32e75de64",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 26,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "2bcb3ad93ec09d78b408d2261858fda73ab8586154e65cf2ab64e6e1a6a9c355",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 27,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "a62cb65ab02d80e4c8847a26108adb3be582ddd45b090a6b66dcbfa6cffc8549",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 28,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "d15ac3d82e2fd41cc0f1fbc411ce1feeb98026311ac2af39f296d7bffba61ba5",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 29,
+      "page_cm": [
+        40,
+        27
+      ],
+      "effective_ppi_at_fit": 430.29,
+      "source_jpeg_sha256": "d878fd0738781f851332cb2983ff83cc2715fd1bfd316a073442a0766fa63834",
+      "embedded_jpeg_exact": true
+    },
+    {
+      "canvas": 30,
+      "page_cm": [
+        20,
+        27
+      ],
+      "effective_ppi_at_fit": 433.45,
+      "source_jpeg_sha256": "b1970671af646c999f337476c3ad0aa183a57cee124490650dca8e32ecc30e0b",
+      "embedded_jpeg_exact": true
+    }
+  ]
+}

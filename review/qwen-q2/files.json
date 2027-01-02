@@ -1,0 +1,98 @@
+{
+  "package": "review/qwen-q2",
+  "version": "1.0.1-review",
+  "license": "MIT",
+  "scope": "Q2 only; quarantine, no production",
+  "files": [
+    {
+      "path": "review/qwen-q2/db/0001_schema.sql",
+      "role": "Şema + orijinal değişmezlik tetikleyicisi",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/db/0002_rls.sql",
+      "role": "RLS politikaları · deny-by-default",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/languages/iso6393-catalog.json",
+      "role": "181 ayrı ISO 639-3 kimliği",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/LICENSE",
+      "role": "MIT lisans metni",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/README.md",
+      "role": "Kurulum, kapsam, koşum durumu",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/src/i18n.py",
+      "role": "Dil kimliği · sahte çeviri yasağı",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/src/messages.py",
+      "role": "Orijinal write-once · sürüm · tombstone",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/src/model.py",
+      "role": "Alan modeli · dataclass · I/O yok",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/src/moderation.py",
+      "role": "Çok dilli moderasyon · spam · PII · çocuk güvenliği",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/src/policy.py",
+      "role": "Yetkilendirme · RLS aynası · negatif kodlar",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/src/reports.py",
+      "role": "Şikâyet + itiraz durum makinesi",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/src/transport.py",
+      "role": "Çevrimdışı outbox · backoff · delta sync",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/tests/run_all.py",
+      "role": "Koşucu · EXECUTED / NOT RUN raporu",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/files.json",
+      "role": "Dosya envanteri",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/languages/target-diff.json",
+      "role": "Independent review evidence",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/tests/test_review.py",
+      "role": "Independent review evidence",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/tests/local-rls-review.mjs",
+      "role": "Independent review evidence",
+      "license": "MIT"
+    },
+    {
+      "path": "review/qwen-q2/tests/local-rls-results.json",
+      "role": "Independent review evidence",
+      "license": "MIT"
+    }
+  ]
+}

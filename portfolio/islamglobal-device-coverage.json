@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-30",
+  "scope": "Full release only. Platform plan; not physical-device compatibility, native builds, store approvals or production certification.",
+  "parent": "Existing 2027 accessibility and device acceptance; no new top-level work count",
+  "criteria": [
+    "all approved content in 181 languages on full screens; 181 equal reviewed notification labels on wearables",
+    "screen-reader and keyboard or remote controls",
+    "RTL and text zoom",
+    "offline user-selected access",
+    "no tracking or automatic permission",
+    "actual physical device",
+    "real install if applicable",
+    "store review if native",
+    "approved audio and local prayer-time accuracy",
+    "secure rollback"
+  ],
+  "platforms": [
+    {
+      "id": "ios",
+      "name": "iPhone iOS",
+      "delivery": "Safari web/PWA; native app separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "ipados",
+      "name": "iPadOS",
+      "delivery": "Safari and tablet PWA; native layout separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "android",
+      "name": "Android phones/tablets",
+      "delivery": "Responsive web/PWA; Android app separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "macos",
+      "name": "macOS",
+      "delivery": "Safari/Chromium web; native or Dock separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "delivery": "Browser/PWA; native package separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "delivery": "Browser and supported install; native packages separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "chromeos",
+      "name": "ChromeOS",
+      "delivery": "Browser/PWA; keyboard and touch",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "watchos",
+      "name": "Apple Watch / watchOS",
+      "delivery": "iPhone-originated reminders mirrored by watchOS; no full lesson UI",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted",
+      "watch_scope": "notification_only",
+      "reminder_delivery": "not_tested"
+    },
+    {
+      "id": "wearos",
+      "name": "Wear OS / compatible Galaxy Watch",
+      "delivery": "Paired Android notification bridging; no full lesson UI",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted",
+      "watch_scope": "notification_only",
+      "reminder_delivery": "not_tested"
+    },
+    {
+      "id": "harmonyos",
+      "name": "HarmonyOS phones/tablets",
+      "delivery": "Supported browser and separate HarmonyOS app",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "huaweiwatch",
+      "name": "HarmonyOS wearables",
+      "delivery": "Supported phone-originated notification forwarding through Huawei Health; no full lesson UI",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted",
+      "watch_scope": "notification_only",
+      "reminder_delivery": "not_tested"
+    },
+    {
+      "id": "androidtv",
+      "name": "Android TV / Google TV",
+      "delivery": "Remote-first layout; native Android TV app separate",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "tvos",
+      "name": "Apple TV / tvOS",
+      "delivery": "Native tvOS separate; no browser app assumption",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "smarttv",
+      "name": "Other Smart TV browsers / Tizen / webOS",
+      "delivery": "Remote focus and each manufacturer's supported web/app path",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "spatial",
+      "name": "Vision Pro / supported XR browsers",
+      "delivery": "Accessible 2D web; spatial experience separately",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    },
+    {
+      "id": "other",
+      "name": "Other accessible browsers, e-readers and wearables",
+      "delivery": "Capability-first web for other screens; supported paired wearables notification-only, individually verified",
+      "physical": "not_tested",
+      "native": "not_built",
+      "store": "not_submitted"
+    }
+  ],
+  "cost_policy": "Zero authorized spending. Apple and Google store programs may require paid developer registration; eligibility or fee waiver must be verified separately. Do not enroll, purchase or charge users without owner authorization.",
+  "primary_docs": [
+    "https://developer.apple.com/documentation/watchos-apps/building_a_watchos_app",
+    "https://developer.apple.com/programs/whats-included/",
+    "https://developer.android.com/training/wearables/user-interfaces",
+    "https://developer.android.com/docs/quality-guidelines/tv-app-quality",
+    "https://support.google.com/googleplay/android-developer/answer/6112435",
+    "https://developer.huawei.com/consumer/en/multidevice/wearables/get-started/"
+  ],
+  "tv_review": {
+    "path": "review/devices/tv.html",
+    "browser_viewports_planned": [
+      "1280x720",
+      "1920x1080",
+      "3840x2160"
+    ],
+    "intended_checks": [
+      "directional D-pad spatial focus",
+      "large text",
+      "no automatic media or external requests"
+    ],
+    "native_or_physical_claim": false
+  },
+  "holding_web_views": {
+    "compact": {
+      "path": "/app/compact.html",
+      "target_viewports": [
+        "160x160",
+        "192x192",
+        "240x240"
+      ],
+      "state": "web_candidate",
+      "physical": "not_tested"
+    },
+    "tv": {
+      "path": "/app/tv.html",
+      "target_viewports": [
+        "1280x720",
+        "1920x1080",
+        "3840x2160"
+      ],
+      "state": "web_candidate",
+      "physical": "not_tested"
+    },
+    "scope": "Public preparation only; no native install/store certification. D-pad, device-specific layout, same verified source counts, no autoplay."
+  },
+  "native_preparation_candidate": {
+    "android": {
+      "source": "review/devices/android-native-preparation/",
+      "workflow": ".github/workflows/android-native-preparation.yml",
+      "status": "debug_artifact_verified_physical_pending",
+      "physical": "not_tested",
+      "store": "not_submitted",
+      "scope": "Offline preparation content only, debug APK only if CI builds, no normal release",
+      "evidence": {
+        "revision": "9b112ccda59a4abfd21681e2a2251b17d9332d1a309fbf03b709ea6d31ca791b",
+        "workflow_run": 52661942145,
+        "artifact_id": 18202983242,
+        "apk_sha256": "4a1dcbb5858af941a4c734cb21ec40e883b2ff4d37032b3498ea856f0062fc8e",
+        "packaged_permissions": 0,
+        "signer": "debug only"
+      }
+    },
+    "ios_ipados": {
+      "source": "review/devices/ios-native-preparation/",
+      "workflow": ".github/workflows/ios-native-preparation.yml",
+      "status": "simulator_compile_and_two_launch_smoke_verified",
+      "physical": "not_tested",
+      "store": "not_submitted",
+      "scope": "Free standard public runner simulator only; no store or physical certification",
+      "evidence": {
+        "revision": "d39e48941f42accd92909e555db4a18218dbba83f45cb759dd0bf3314e17e778",
+        "run": 52663532876,
+        "artifact": 18203838101,
+        "inner_sha256": "82b1adfba48548f0d9cee322ad2c5e6d38e0cfc26b79b16d2774dd5523c3e8cd",
+        "platform": "IOSSIMULATOR",
+        "minos": "16.0",
+        "sdk": "18.5",
+        "signer": "ad hoc simulator only"
+      },
+      "launch_evidence": {
+        "revision": "8e986a84ad8840eb9d32f36c6f9c3d263f63c9176ba1d4c2efdfab76b3c308b4",
+        "workflow_run": 52664342537,
+        "artifact_id": 18205311174,
+        "launch_evidence_id": 18203729529,
+        "physical": "not_tested",
+        "store": "not_submitted"
+      }
+    },
+    "macos": {
+      "source": "review/devices/desktop-native-preparation/macos/",
+      "workflow": ".github/workflows/desktop-native-preparation.yml",
+      "status": "native_executable_locale_selftest_verified_physical_pending",
+      "physical": "not_tested",
+      "store": "not_submitted",
+      "scope": "Native preparation only; standard public hosted runner; no store or production certification",
+      "evidence": {
+        "revision": "38450e245362f52531ba25aa4b4736fd206d0f4b8aca1cc64b4a86ab077c116d",
+        "workflow_run": 52901591191,
+        "job_id": 163777435481,
+        "artifact_id": 18303571919,
+        "archive_sha256": "6e5905367d3b45013375a3f59da853ec749e866ccf90b44b905f1150374c1af8",
+        "inner_sha256": "7d2cddcfc872269e96b456872ce02c522a9ba61ca02860d6e899abf57db45800",
+        "runtime_test": "PASS macOS native executable localization self-test",
+        "platform": "MACOS",
+        "minos": "13.0",
+        "sdk": "15.5",
+        "physical": "not_tested",
+        "store": "not_submitted"
+      }
+    },
+    "windows": {
+      "source": "review/devices/desktop-native-preparation/windows/",
+      "workflow": ".github/workflows/desktop-native-preparation.yml",
+      "status": "native_exe_locale_selftest_verified_physical_pending",
+      "physical": "not_tested",
+      "store": "not_submitted",
+      "scope": "Native preparation only, framework-dependent unsigned Windows EXE; non-GUI locale self-test, no physical, store or production certification",
+      "evidence": {
+        "revision": "1936f715435a54dbf2c8f27734718828160dd3efecc4aa6cc6e0d0ca017361e3",
+        "workflow_run": 52669998630,
+        "job_id": 162998701825,
+        "artifact_id": 18207740514,
+        "archive_sha256": "418b861061951ee78aac0dbcb0cf16f556c17ebc51707dd5364dd62cd18cae30",
+        "inner_sha256": "18a278752e235c7f8a3d76fa6787ae0f4cf3edd5e783c8af3a8648f46d54b321",
+        "runtime_test": "PASS Windows executable localization self-test",
+        "runtime_required": ".NET 8 Desktop Runtime",
+        "signer": "unsigned review"
+      }
+    },
+    "linux": {
+      "source": "review/devices/desktop-native-preparation/linux/",
+      "workflow": ".github/workflows/linux-native-preparation.yml",
+      "status": "runner_deb_and_gtk_locale_window_selftest_verified_physical_pending",
+      "physical": "not_tested",
+      "store": "not_submitted",
+      "scope": "Native GTK3 offline preparation screen only, TR/EN/AR reuse, English fallback; Debian-family package with distribution dependencies; separate RPM/Flatpak/AppImage, physical accessibility and full release remain open.",
+      "evidence": {
+        "tested_on": "Debian 13 cloud Linux",
+        "package": "islamglobal-preparation-review_0.1.0_all.deb",
+        "package_sha256": "c2382b3fea35cb8990012b9b59ba6bbb2f3684676d6240b91ac8e023696f4c56",
+        "package_extracted": "pass",
+        "locale_self_test": "pass 3 existing languages, 8 selection cases",
+        "desktop_file_validation": "pass",
+        "physical_gui": "not_tested",
+        "virtual_gui": "pass Ubuntu hosted runner (EN, TR, AR)",
+        "installed": false,
+        "signer": "unsigned review only",
+        "runner": {
+          "revision": "38450e245362f52531ba25aa4b4736fd206d0f4b8aca1cc64b4a86ab077c116d",
+          "workflow_run": 52901591175,
+          "job_id": 163777435241,
+          "artifact_id": 18303347268,
+          "archive_sha256": "1811a12329bc0d01a0133cc8345240208d5abc5930d97b9cefcd8ab33475117c",
+          "package_sha256": "e796b082b91dd450c972e18d7e417f757705642372dad84c483dd6c5929a75b9",
+          "runtime_test": "PASS locale 3 shared languages, 8 selection cases; GTK native window, text, direction and accessibility role for EN, TR and AR",
+          "accessibility_limit": "AT-SPI bus unavailable in runner; no screen-reader acceptance",
+          "installed": false,
+          "physical": "not_tested",
+          "store": "not_submitted"
+        }
+      }
+    }
+  },
+  "watch_notifications": {
+    "user_decision": "2026-12-30 15:05 Manila: wearable notification-only, full learning interfaces remain on phone/tablet/computer/TV",
+    "review_path": "review/devices/watch-notifications.html",
+    "scope": "opt-in local calendar file with DISPLAY alarms; user imports and confirms actual mirrored delivery; no real native or background push",
+    "supported_paths": [
+      {
+        "platform": "watchOS",
+        "source": "https://support.apple.com/en-us/108369",
+        "method": "iPhone notification mirroring"
+      },
+      {
+        "platform": "Wear OS",
+        "source": "https://developer.android.com/training/wearables/notifications/bridger",
+        "method": "paired Android notification bridge"
+      },
+      {
+        "platform": "Huawei wearable",
+        "source": "https://consumer.huawei.com/en/support/content/en-us15958509/",
+        "method": "Huawei Health forwarding"
+      },
+      {
+        "platform": "Other watches/bands",
+        "method": "capability verification per device and companion app",
+        "status": "unverified"
+      }
+    ],
+    "formats": [
+      "RFC 5545 VEVENT and DISPLAY VALARM"
+    ],
+    "standard": "https://www.rfc-editor.org/rfc/rfc5545.html",
+    "labels": [
+      "tr",
+      "en"
+    ],
+    "language_target": 181,
+    "receipt": "not_tested",
+    "native_schedule": "not_built",
+    "requirement": "actual delivery, missed/duplicate handling, cancellation, timezone/DST and permissions individually verified; no assumption that imports preserve alarms",
+    "privacy": "no location, tracking, account, permission, automatic network or email; explicit verified times and user action; private label default",
+    "max_events": 150,
+    "max_days": 90
+  }
+}

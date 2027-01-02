@@ -1,0 +1,391 @@
+name: IslamGlobal flagship design checks
+on:
+  workflow_dispatch:
+  push:
+    branches: [gw-040-flagship-design-v3]
+  pull_request:
+    paths:
+      - 'site/index.html'
+      - 'site/iletisim.html'
+      - 'site/home-v4.css'
+      - 'site/dua-hands.svg'
+      - 'site/akademi.html'
+      - 'site/gelistirme.html'
+      - 'site/progress.html'
+      - 'scripts/build_public_project_status.py'
+      - 'scripts/build_global_institution_directory.py'
+      - 'scripts/check_global_scope.py'
+      - 'scripts/check_editorial_scope.py'
+      - 'scripts/build_collaborators_section.py'
+      - 'scripts/check_collaborators_section.py'
+      - 'portfolio/islamglobal-collaborators.json'
+      - 'portfolio/islamglobal-editorial-scope.json'
+      - 'review/islamglobal-editorial-withdrawals.json'
+      - 'portfolio/ISLAMGLOBAL-MISSION.md'
+      - 'site/**'
+      - 'site/dunya-kurumlari.html'
+      - 'portfolio/islamglobal-country-area-labels.json'
+      - 'review/globalwep-progress-legacy.html'
+      - 'scripts/check_progress.mjs'
+      - 'scripts/check_progress_browser.mjs'
+      - 'site/istatistik.html'
+      - 'site/kaynaklar.html'
+      - 'site/privacy.html'
+      - 'site/videolar.html'
+      - 'site/academy.css'
+      - 'site/academy.js'
+      - 'site/study.css'
+      - 'site/study.js'
+      - 'site/kuran.html'
+      - 'site/kuran-en.html'
+      - 'site/kuran-es.html'
+      - 'site/kuran-ar.html'
+      - 'site/kuran-fr.html'
+      - 'site/kuran-de.html'
+      - 'site/kuran-pt.html'
+      - 'site/kuran-ru.html'
+      - 'site/kuran-zh-Hans.html'
+      - 'site/kuran-zh-Hant.html'
+      - 'site/kuran-hi.html'
+      - 'site/kuran-bn.html'
+      - 'site/kuran-ur.html'
+      - 'site/kuran-id.html'
+      - 'site/kuran-ms.html'
+      - 'site/kuran-fil.html'
+      - 'site/kuran-ja.html'
+      - 'site/kuran-ko.html'
+      - 'site/kuran-it.html'
+      - 'site/kuran-nl.html'
+      - 'site/kuran-pl.html'
+      - 'site/kuran-fa.html'
+      - 'site/kuran-sw.html'
+      - 'site/kuran-vi.html'
+      - 'site/kuran-th.html'
+      - 'site/kuran-ta.html'
+      - 'site/kuran-te.html'
+      - 'site/kuran-pa.html'
+      - 'site/kuran-ha.html'
+      - 'site/kuran-am.html'
+      - 'site/kuran-so.html'
+      - 'site/kuran-uz.html'
+      - 'site/kuran-uk.html'
+      - 'site/read-jump.js'
+      - 'site/365-okuma.html'
+      - 'site/marifetullah.html'
+      - 'site/daily-spiritual.html'
+      - 'site/daily-spiritual-offline.html'
+      - 'site/daily-spiritual.js'
+      - 'scripts/check_daily_spiritual.mjs'
+      - 'scripts/check_daily_spiritual_browser.mjs'
+      - 'site/dinle.html'
+      - 'scripts/check_content.py'
+      - 'scripts/check_flagship_design.py'
+      - 'scripts/check_all_navigation.py'
+      - 'scripts/check_requirement_crosswalk.py'
+      - 'scripts/check_topic_locale_index.py'
+      - 'portfolio/islamglobal-topic-locale-index.json'
+      - 'portfolio/islamglobal-requirement-crosswalk.json'
+      - 'portfolio/islamglobal-2027-features.json'
+      - 'portfolio/islamglobal-expansion-30.json'
+      - 'review/globalwep-task-console.html'
+      - 'scripts/check_task_console.mjs'
+      - 'scripts/check_task_console_browser.mjs'
+      - 'scripts/audit_external_zip.py'
+      - 'scripts/test_audit_external_zip.py'
+      - 'scripts/check_browser.mjs'
+      - 'scripts/check_visual_evidence.mjs'
+      - 'site/world-languages.css'
+      - 'scripts/serve.py'
+      - 'scripts/test_serve.py'
+      - 'scripts/check_read_jump.mjs'
+      - 'scripts/check_audio_logic.mjs'
+      - 'site/locale.html'
+      - 'site/locale.js'
+      - 'site/locales/**'
+      - 'site/languages.html'
+      - 'site/world-languages.html'
+      - 'site/world-languages.js'
+      - 'site/world-language-scope.js'
+      - 'scripts/build_world_language_scope.py'
+      - 'scripts/check_world_language_scope.cjs'
+      - 'scripts/check_world_language_scope_browser.mjs'
+      - 'review/world-source-intake/**'
+      - 'review/p04-wdl-17619/**'
+      - 'portfolio/islamglobal-language-target.json'
+      - 'scripts/check_world_languages.mjs'
+      - 'portfolio/islamglobal-world-institution-audit.json'
+      - 'scripts/check_world_institution_audit.mjs'
+      - 'review/ummet/**'
+      - 'review/ummet-db/**'
+      - 'review/quranenc-intake/**'
+      - 'review/hadeethenc-intake/**'
+      - 'review/islamhouse-intake/**'
+      - 'review/qwen-book-q4-intake/**'
+      - 'review/qwen-book-q8/**'
+      - 'review/book-181-language-format-matrix.json'
+      - 'review/book-format-delivery-20270101.json'
+      - 'review/hadith-archive-aco-remaining-20270101.json'
+      - 'review/quran-additional-eight-*'
+      - 'review/check-quran-additional-eight.mjs'
+      - 'scripts/check_ummet_browser.mjs'
+      - 'review/pwa/**'
+      - 'scripts/check_pwa_review.mjs'
+      - 'scripts/generate_pwa_review_icons.py'
+      - 'scripts/check_pwa_review_browser.mjs'
+      - 'review/qibla/**'
+      - 'scripts/check_qibla*.mjs'
+      - 'review/prayer/**'
+      - 'scripts/check_prayer.mjs'
+      - 'review/prayer/authority-benchmark.json'
+      - 'review/prayer/check-authority-benchmark.mjs'
+      - 'scripts/build_language_gaps.py'
+      - 'scripts/verify_release_restore.py'
+      - 'scripts/test_release_restore.py'
+      - 'site/language-gaps.*'
+      - 'site/library.html'
+      - 'site/ansiklopedi-kaynaklari.html'
+      - 'site/alt-konu-inceleme.html'
+      - 'portfolio/islamglobal-reference-portals.json'
+      - 'portfolio/islamglobal-subtopic-gap-review.json'
+      - 'scripts/check_archive_filter.mjs'
+      - 'scripts/build_reference_portals.py'
+      - 'scripts/build_subtopic_review.py'
+      - 'site/alimler.html'
+      - 'site/originals.html'
+      - 'site/ilim-irfan.html'
+      - 'site/offline-library.html'
+      - 'portfolio/islamglobal-offline-library-audit.json'
+      - 'scripts/check_offline_library.mjs'
+      - 'review/tanzil/**'
+      - 'scripts/check_tanzil_structure.mjs'
+      - 'scripts/check_offline_library_browser.mjs'
+      - 'site/library-search.js'
+      - 'site/en.html'
+      - 'site/research.html'
+      - 'site/research-search.js'
+      - 'site/vesvese.html'
+      - 'site/discover.html'
+      - 'site/discovery.json'
+      - 'site/robots.txt'
+      - 'site/sitemap.xml'
+      - 'site/llms.txt'
+      - 'site/_headers'
+      - 'scripts/check_discovery.mjs'
+      - 'scripts/release_security.py'
+      - 'scripts/test_release_security.py'
+      - 'scripts/assemble_review_candidate.py'
+      - 'scripts/check_http_routes.mjs'
+      - '.github/workflows/flagship-design.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout exact public source revision
+        env:
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -eu
+          case "$SOURCE_SHA" in
+            (*[!0-9a-f]*|'') exit 1 ;;
+          esac
+          case "${#SOURCE_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin https://github.com/r4k4v64sd2-spec/islamglobal.git
+          git -c protocol.version=2 fetch --no-tags --depth=1 origin "$SOURCE_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+      - run: python3 -m unittest discover -s scripts -p test_audit_external_zip.py
+      - run: python3 -m unittest discover -s scripts -p test_serve.py
+      - run: python3 -m unittest discover -s scripts -p test_release_security.py
+      - run: python3 scripts/check_workflow_security.py
+      - run: python3 scripts/release_security.py --root site --headers site/_headers
+      - run: python3 scripts/check_content.py
+      - run: python3 scripts/check_flagship_design.py
+      - run: python3 scripts/check_all_navigation.py
+      - run: python3 scripts/check_requirement_crosswalk.py
+      - run: python3 scripts/check_topic_locale_index.py
+      - run: python3 scripts/build_world_language_scope.py --check
+      - run: node scripts/check_world_language_scope.cjs
+      - run: python3 review/world-source-intake/check_world_source_matrix.py
+      - run: python3 review/p04-wdl-17619/check_evidence.py
+      - run: python3 scripts/check_equal_language_coverage.py
+      - name: Verify independent book intake boundary (review only)
+        run: node review/qwen-book-q4-intake/q4-intake-gate.test.cjs site/locales
+      - name: Validate Q8 project catalogue and independent intake boundary (no real acceptance)
+        working-directory: review/qwen-book-q8
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/verify_files.py --check
+          PYTHONDONTWRITEBYTECODE=1 python3 run_tests.py --no-report
+          PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 project/check_integration.py ../..
+      - run: python3 -m unittest discover -s scripts -p test_equal_language_route_hashes.py
+      - run: python3 scripts/check_project_identity.py
+      - name: Test synthetic charitable restricted-fund ledger (no payment)
+        working-directory: review/charity-ledger
+        run: python3 -m unittest -v
+      - name: Verify isolated Ummet review and exact offline build
+        run: |
+          node review/ummet/test.mjs
+          node review/ummet/test-device-translation.mjs
+          node review/ummet/check-translation-coverage.mjs
+          node review/ummet/check-gap-routes.mjs
+          node review/ummet/check-eight-review.mjs
+          node review/ummet/test-moderation-policy.mjs
+          node review/ummet/check-opus-evidence.mjs
+          node review/ummet/check-opus-big-evidence.mjs
+          node review/ummet/test-translation-quality-gate.mjs
+          node review/quranenc-intake/test.mjs
+          python3 review/hadeethenc-intake/test.py
+          python3 review/hadeethenc-intake/check_manifest.py
+          python3 review/hadeethenc-intake/alignment/test_align.py
+          python3 review/hadeethenc-intake/alignment/check_summary.py
+          python3 review/hadeethenc-intake/batch3/check_batch.py
+          python3 review/hadeethenc-intake/batch4/check_batch.py
+          python3 review/islamhouse-intake/check_catalog.py
+          node review/islamhouse-intake/check-items.cjs
+          node review/provenance/check-chain-status.cjs
+          python3 review/provenance/check_multi_chain.py
+          python3 review/provenance/check_oic_priority.py
+          node review/check-quran-additional-eight.mjs
+          npm ci --prefix review/ummet-db --ignore-scripts --no-audit --no-fund
+          node review/ummet-db/test.mjs
+          node review/ummet-db/test-auth-boundary.mjs
+          node review/ummet-db/test-auth-db-integration.mjs
+          node review/ummet-db/test-room-scope.mjs
+          node review/ummet-db/test-rate-guard.mjs
+          node review/ummet-db/test-session-guard.mjs
+          node review/ummet-db/test-chat-boundary.mjs
+          python3 review/ummet/build_offline.py
+          git diff --exit-code -- review/ummet/offline.html
+      - name: Native independent-connection chat boundary (disposable socket cluster)
+        working-directory: review/ummet-db
+        run: bash run-native-chat.sh
+      - run: node scripts/check_task_console.mjs
+      - run: python3 scripts/build_public_project_status.py --check
+      - run: python3 scripts/build_global_institution_directory.py --check
+      - run: python3 scripts/check_global_scope.py
+      - run: python3 scripts/check_editorial_scope.py
+      - run: python3 scripts/check_collaborators_section.py
+      - run: python3 scripts/build_collaborators_section.py --check
+      - run: node scripts/check_progress.mjs
+      - run: node scripts/check_discovery.mjs
+      - run: node --check site/world-languages.js
+      - run: node scripts/check_world_languages.mjs
+      - run: node scripts/check_world_institution_audit.mjs
+      - run: python3 scripts/generate_pwa_review_icons.py
+      - run: node scripts/check_pwa_review.mjs
+      - run: python3 scripts/check_device_coverage.py
+      - run: node scripts/check_watch_reminders.mjs
+      - run: node scripts/check_qibla.mjs
+      - run: node scripts/check_prayer.mjs
+      - run: node review/prayer/check-authority-benchmark.mjs
+      - run: python3 -m unittest discover -s scripts -p test_release_restore.py
+      - run: node scripts/check_offline_library.mjs
+      - run: python3 scripts/build_language_gaps.py --check
+      - run: python3 scripts/build_public_support.py --check
+      - run: node scripts/check_holding_cache_scope.mjs
+      - run: python3 scripts/check_media_kit.py
+      - run: python3 -m unittest discover -s scripts -p test_release_provenance.py
+      - run: python3 scripts/build_reference_portals.py --check
+      - run: python3 scripts/build_subtopic_review.py --check
+      - run: python3 scripts/build_historical_archive.py
+      - run: git diff --exit-code -- site/tarihi-eserler.html
+      - run: python3 scripts/check_quran_download_center.py
+      - run: python3 scripts/check_quran_audio_directory.py
+      - run: node --check site/quran-download.js
+      - run: node scripts/check_archive_filter.mjs
+      - run: node scripts/check_tanzil_structure.mjs
+      - run: node --check review/tanzil/verify.mjs
+      - run: node --check site/daily-spiritual.js
+      - run: node scripts/check_daily_spiritual.mjs
+      - run: node --check review/qibla/qibla-ui.mjs
+      - run: node --check site/academy.js
+      - run: node scripts/check_audio_logic.mjs
+      - run: node --check site/study.js
+      - run: node --check site/library-search.js
+      - run: node --test tests/reader-journal.test.cjs
+      - run: node --check site/research-search.js
+      - run: node --check site/locale.js
+      - name: Install pinned browser and accessibility tools
+        run: |
+          npm install --no-save --ignore-scripts --package-lock=false playwright@1.59.1 axe-core@4.10.3
+          # Retry once on transient dependency repository failures. Keep signature and browser checks.
+          npx playwright install --with-deps chromium webkit || { sleep 10; npx playwright install --with-deps chromium webkit; }
+      - name: Browser regression and accessibility
+        run: |
+          python3 scripts/serve.py > /tmp/islamglobal-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/check_security_headers_browser.mjs
+          node scripts/check_visual_evidence.mjs
+          node scripts/check_home_rose_browser.mjs
+          node scripts/check_http_routes.mjs http://127.0.0.1:8000
+          node scripts/check_browser.mjs
+          node tests/reader-journal.browser.cjs
+          node scripts/check_world_language_scope_browser.mjs
+          node scripts/check_qibla_browser.mjs
+          node scripts/check_offline_library_browser.mjs
+          node scripts/check_quran_download_browser.mjs
+          node scripts/check_quran_audio_browser.mjs
+          node scripts/check_support_archive_browser.mjs
+          node scripts/check_holding_devices_browser.mjs
+          node scripts/check_daily_spiritual_browser.mjs
+          node scripts/check_ummet_browser.mjs
+          node scripts/check_task_console_browser.mjs
+          node scripts/check_progress_browser.mjs
+          node scripts/check_pwa_review_browser.mjs
+          node scripts/check_device_review_browser.mjs
+          node scripts/check_tv_review_browser.mjs
+          node scripts/check_read_jump.mjs
+      - name: Upload viewport screenshots and computed layout evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: islamglobal-visual-${{ github.event.pull_request.head.sha || github.sha }}
+          path: visual-evidence/
+          if-no-files-found: warn
+          retention-days: 3
+      - name: Package exact tested static site
+        run: |
+          set -eu
+          python3 scripts/release_security.py --root site --headers site/_headers
+          mkdir -p release
+          git rev-parse HEAD > release/revision.txt
+          tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner -czf release/islamglobal-site.tar.gz -C site .
+          tar -tzf release/islamglobal-site.tar.gz > release/files.txt
+          for file in index.html discover.html discovery.json sitemap.xml robots.txt llms.txt _headers; do
+            grep -Fx "./$file" release/files.txt
+          done
+          (cd release && sha256sum islamglobal-site.tar.gz > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - name: Upload verified release candidate (not a deployment)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: islamglobal-site-${{ github.event.pull_request.head.sha || github.sha }}
+          path: release/
+          if-no-files-found: error
+          retention-days: 3
+      - name: Create offline source-integrity commitments (not blockchain attestations)
+        run: |
+          set -eu
+          mkdir -p provenance
+          revision="$(git rev-parse HEAD)"
+          python3 scripts/release_provenance.py record site "$revision" assembled-review provenance/site-manifest.json
+          python3 scripts/release_provenance.py record deploy/holding-20261230 "$revision" holding-preparation provenance/holding-manifest.json
+          digest="$(python3 -c 'import json;print(json.load(open("provenance/holding-manifest.json"))["receipt"]["commitment_sha256"])')"
+          python3 scripts/release_provenance.py verify deploy/holding-20261230 provenance/holding-manifest.json "$digest"
+          python3 scripts/release_provenance.py prove provenance/holding-manifest.json index.html provenance/holding-index-proof.json
+          python3 scripts/release_provenance.py verify-proof provenance/holding-index-proof.json deploy/holding-20261230/index.html "$digest"
+          (cd provenance && sha256sum *.json > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: islamglobal-offline-provenance-${{ github.event.pull_request.head.sha || github.sha }}
+          path: provenance/
+          if-no-files-found: error
+          retention-days: 3

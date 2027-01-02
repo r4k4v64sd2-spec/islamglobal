@@ -1,0 +1,1458 @@
+{
+  "source": "Unicode CLDR 49 target coverage, filtered by ISO 639-3 living classification; existing zh-Hans retained",
+  "sourceUrl": "https://github.com/unicode-org/cldr/blob/release-49/common/properties/coverageLevels.txt",
+  "cldrBlob": "73ab10f51996c508a1f78fcdbe3361ca7d71ae14",
+  "isoBlob": "c39c8ce0855d7f51c1ceed06fdc5ec75c219eda2",
+  "scope": "Practical current-language localization targets, not all living languages; script variants counted separately",
+  "snapshot": "2026-12-15",
+  "rows": [
+    {
+      "tag": "ady",
+      "name": "Adyghe",
+      "level": "basic",
+      "iso6393": "ady",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "af",
+      "name": "Afrikaans",
+      "level": "modern",
+      "iso6393": "afr",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ak",
+      "name": "Akan",
+      "level": "modern",
+      "iso6393": "aka",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "am",
+      "name": "Amharic",
+      "level": "modern",
+      "iso6393": "amh",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ar",
+      "name": "Arabic",
+      "level": "modern",
+      "iso6393": "ara",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "as",
+      "name": "Assamese",
+      "level": "modern",
+      "iso6393": "asm",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ast",
+      "name": "Asturian",
+      "level": "basic",
+      "iso6393": "ast",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "az",
+      "name": "Azerbaijani",
+      "level": "modern",
+      "iso6393": "aze",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ba",
+      "name": "Bashkir",
+      "level": "basic",
+      "iso6393": "bak",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "bal-Latn",
+      "name": "Baluchi (Latin)",
+      "level": "basic",
+      "iso6393": "bal",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "be",
+      "name": "Belarusian",
+      "level": "modern",
+      "iso6393": "bel",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "bg",
+      "name": "Bulgarian",
+      "level": "modern",
+      "iso6393": "bul",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "bgc",
+      "name": "Haryanvi",
+      "level": "basic",
+      "iso6393": "bgc",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "bho",
+      "name": "Bhojpuri",
+      "level": "basic",
+      "iso6393": "bho",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "blo",
+      "name": "Anii",
+      "level": "moderate",
+      "iso6393": "blo",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "bn",
+      "name": "Bangla",
+      "level": "modern",
+      "iso6393": "ben",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "br",
+      "name": "Breton",
+      "level": "moderate",
+      "iso6393": "bre",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "brx",
+      "name": "Bodo",
+      "level": "basic",
+      "iso6393": "brx",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "bs",
+      "name": "Bosnian",
+      "level": "modern",
+      "iso6393": "bos",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "bs-Cyrl",
+      "name": "Bosnian (Cyrillic)",
+      "level": "basic",
+      "iso6393": "bos",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "bua",
+      "name": "Buriat",
+      "level": "basic",
+      "iso6393": "bua",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ca",
+      "name": "Catalan",
+      "level": "modern",
+      "iso6393": "cat",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ceb",
+      "name": "Cebuano",
+      "level": "moderate",
+      "iso6393": "ceb",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "chr",
+      "name": "Cherokee",
+      "level": "modern",
+      "iso6393": "chr",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ckb",
+      "name": "Central Kurdish",
+      "level": "basic",
+      "iso6393": "ckb",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "cs",
+      "name": "Czech",
+      "level": "modern",
+      "iso6393": "ces",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "csw",
+      "name": "Swampy Cree",
+      "level": "basic",
+      "iso6393": "csw",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "cv",
+      "name": "Chuvash",
+      "level": "modern",
+      "iso6393": "chv",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "cy",
+      "name": "Welsh",
+      "level": "modern",
+      "iso6393": "cym",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "da",
+      "name": "Danish",
+      "level": "modern",
+      "iso6393": "dan",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "de",
+      "name": "German",
+      "level": "modern",
+      "iso6393": "deu",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "doi",
+      "name": "Dogri",
+      "level": "basic",
+      "iso6393": "doi",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "dsb",
+      "name": "Lower Sorbian",
+      "level": "modern",
+      "iso6393": "dsb",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ee",
+      "name": "Ewe",
+      "level": "basic",
+      "iso6393": "ewe",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "el",
+      "name": "Greek",
+      "level": "modern",
+      "iso6393": "ell",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "en",
+      "name": "English",
+      "level": "modern",
+      "iso6393": "eng",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "es",
+      "name": "Spanish",
+      "level": "modern",
+      "iso6393": "spa",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "et",
+      "name": "Estonian",
+      "level": "modern",
+      "iso6393": "est",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "eu",
+      "name": "Basque",
+      "level": "modern",
+      "iso6393": "eus",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "fa",
+      "name": "Persian",
+      "level": "modern",
+      "iso6393": "fas",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ff-Adlm",
+      "name": "Fula (Adlam)",
+      "level": "basic",
+      "iso6393": "ful",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "fi",
+      "name": "Finnish",
+      "level": "modern",
+      "iso6393": "fin",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "fil",
+      "name": "Filipino",
+      "level": "modern",
+      "iso6393": "fil",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "fo",
+      "name": "Faroese",
+      "level": "basic",
+      "iso6393": "fao",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "fr",
+      "name": "French",
+      "level": "modern",
+      "iso6393": "fra",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "fy",
+      "name": "Western Frisian",
+      "level": "basic",
+      "iso6393": "fry",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ga",
+      "name": "Irish",
+      "level": "modern",
+      "iso6393": "gle",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "gaa",
+      "name": "Ga",
+      "level": "basic",
+      "iso6393": "gaa",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "gd",
+      "name": "Scottish Gaelic",
+      "level": "modern",
+      "iso6393": "gla",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "gl",
+      "name": "Galician",
+      "level": "modern",
+      "iso6393": "glg",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "gu",
+      "name": "Gujarati",
+      "level": "modern",
+      "iso6393": "guj",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ha",
+      "name": "Hausa",
+      "level": "modern",
+      "iso6393": "hau",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "he",
+      "name": "Hebrew",
+      "level": "modern",
+      "iso6393": "heb",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "hi",
+      "name": "Hindi",
+      "level": "modern",
+      "iso6393": "hin",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "hi-Latn",
+      "name": "Hindi [Latin]",
+      "level": "modern",
+      "iso6393": "hin",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "hr",
+      "name": "Croatian",
+      "level": "modern",
+      "iso6393": "hrv",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "hsb",
+      "name": "Upper Sorbian",
+      "level": "modern",
+      "iso6393": "hsb",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "hu",
+      "name": "Hungarian",
+      "level": "modern",
+      "iso6393": "hun",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "hy",
+      "name": "Armenian",
+      "level": "modern",
+      "iso6393": "hye",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "id",
+      "name": "Indonesian",
+      "level": "modern",
+      "iso6393": "ind",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ig",
+      "name": "Igbo",
+      "level": "modern",
+      "iso6393": "ibo",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ii",
+      "name": "Sichuan Yi",
+      "level": "basic",
+      "iso6393": "iii",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "is",
+      "name": "Icelandic",
+      "level": "modern",
+      "iso6393": "isl",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "it",
+      "name": "Italian",
+      "level": "modern",
+      "iso6393": "ita",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ja",
+      "name": "Japanese",
+      "level": "modern",
+      "iso6393": "jpn",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "jv",
+      "name": "Javanese",
+      "level": "modern",
+      "iso6393": "jav",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ka",
+      "name": "Georgian",
+      "level": "modern",
+      "iso6393": "kat",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kbd",
+      "name": "Kabardian",
+      "level": "basic",
+      "iso6393": "kbd",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kea",
+      "name": "Kabuverdianu",
+      "level": "basic",
+      "iso6393": "kea",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kek",
+      "name": "Qʼeqchiʼ",
+      "level": "basic",
+      "iso6393": "kek",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kgp",
+      "name": "Kaingang",
+      "level": "basic",
+      "iso6393": "kgp",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ki",
+      "name": "Kikuyu",
+      "level": "basic",
+      "iso6393": "kik",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kk",
+      "name": "Kazakh",
+      "level": "modern",
+      "iso6393": "kaz",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kk-Arab",
+      "name": "Kazakh (Arabic)",
+      "level": "modern",
+      "iso6393": "kaz",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "km",
+      "name": "Khmer",
+      "level": "modern",
+      "iso6393": "khm",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kn",
+      "name": "Kannada",
+      "level": "modern",
+      "iso6393": "kan",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ko",
+      "name": "Korean",
+      "level": "modern",
+      "iso6393": "kor",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kok",
+      "name": "Konkani",
+      "level": "modern",
+      "iso6393": "kok",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kok-Latn",
+      "name": "Konkani (Latin)",
+      "level": "basic",
+      "iso6393": "kok",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ks",
+      "name": "Kashmiri",
+      "level": "basic",
+      "iso6393": "kas",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ks-Deva",
+      "name": "Kashmiri (Devanagari)",
+      "level": "basic",
+      "iso6393": "kas",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ksh",
+      "name": "Colognian",
+      "level": "basic",
+      "iso6393": "ksh",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ku",
+      "name": "Kurdish",
+      "level": "basic",
+      "iso6393": "kur",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kxv",
+      "name": "Kuvi",
+      "level": "basic",
+      "iso6393": "kxv",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kxv-Deva",
+      "name": "Kuvi (Devanagari)",
+      "level": "basic",
+      "iso6393": "kxv",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kxv-Orya",
+      "name": "Kuvi (Odia)",
+      "level": "basic",
+      "iso6393": "kxv",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "kxv-Telu",
+      "name": "Kuvi (Telugu)",
+      "level": "basic",
+      "iso6393": "kxv",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ky",
+      "name": "Kyrgyz",
+      "level": "modern",
+      "iso6393": "kir",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "lb",
+      "name": "Luxembourgish",
+      "level": "basic",
+      "iso6393": "ltz",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "lij",
+      "name": "Ligurian",
+      "level": "basic",
+      "iso6393": "lij",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "lld",
+      "name": "Ladin",
+      "level": "basic",
+      "iso6393": "lld",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "lmo",
+      "name": "Lombard",
+      "level": "basic",
+      "iso6393": "lmo",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "lo",
+      "name": "Lao",
+      "level": "modern",
+      "iso6393": "lao",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "lt",
+      "name": "Lithuanian",
+      "level": "modern",
+      "iso6393": "lit",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "lv",
+      "name": "Latvian",
+      "level": "modern",
+      "iso6393": "lav",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "mai",
+      "name": "Maithili",
+      "level": "basic",
+      "iso6393": "mai",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "mi",
+      "name": "Māori",
+      "level": "moderate",
+      "iso6393": "mri",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "mk",
+      "name": "Macedonian",
+      "level": "modern",
+      "iso6393": "mkd",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ml",
+      "name": "Malayalam",
+      "level": "modern",
+      "iso6393": "mal",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "mn",
+      "name": "Mongolian",
+      "level": "modern",
+      "iso6393": "mon",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "mni",
+      "name": "Manipuri",
+      "level": "basic",
+      "iso6393": "mni",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "mr",
+      "name": "Marathi",
+      "level": "modern",
+      "iso6393": "mar",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ms",
+      "name": "Malay",
+      "level": "modern",
+      "iso6393": "msa",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "mt",
+      "name": "Maltese",
+      "level": "basic",
+      "iso6393": "mlt",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "my",
+      "name": "Burmese",
+      "level": "modern",
+      "iso6393": "mya",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "nds",
+      "name": "Low German",
+      "level": "basic",
+      "iso6393": "nds",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ne",
+      "name": "Nepali",
+      "level": "modern",
+      "iso6393": "nep",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "nl",
+      "name": "Dutch",
+      "level": "modern",
+      "iso6393": "nld",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "nn",
+      "name": "Norwegian Nynorsk",
+      "level": "modern",
+      "iso6393": "nno",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "no",
+      "name": "Norwegian",
+      "level": "modern",
+      "iso6393": "nor",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "nqo",
+      "name": "N’Ko",
+      "level": "basic",
+      "iso6393": "nqo",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "nso",
+      "name": "Northern Sotho",
+      "level": "basic",
+      "iso6393": "nso",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "oc",
+      "name": "Occitan",
+      "level": "basic",
+      "iso6393": "oci",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "om",
+      "name": "Oromo",
+      "level": "basic",
+      "iso6393": "orm",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "or",
+      "name": "Odia",
+      "level": "modern",
+      "iso6393": "ori",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "pa",
+      "name": "Punjabi",
+      "level": "modern",
+      "iso6393": "pan",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "pcm",
+      "name": "Nigerian Pidgin",
+      "level": "modern",
+      "iso6393": "pcm",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "pl",
+      "name": "Polish",
+      "level": "modern",
+      "iso6393": "pol",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "pms",
+      "name": "Piedmontese",
+      "level": "basic",
+      "iso6393": "pms",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "prg",
+      "name": "Prussian",
+      "level": "basic",
+      "iso6393": "prg",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ps",
+      "name": "Pashto",
+      "level": "modern",
+      "iso6393": "pus",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "pt",
+      "name": "Portuguese",
+      "level": "modern",
+      "iso6393": "por",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "qu",
+      "name": "Quechua",
+      "level": "modern",
+      "iso6393": "que",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "quc",
+      "name": "Kʼicheʼ",
+      "level": "basic",
+      "iso6393": "quc",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "raj",
+      "name": "Rajasthani",
+      "level": "basic",
+      "iso6393": "raj",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "rm",
+      "name": "Romansh",
+      "level": "moderate",
+      "iso6393": "roh",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ro",
+      "name": "Romanian",
+      "level": "modern",
+      "iso6393": "ron",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ru",
+      "name": "Russian",
+      "level": "modern",
+      "iso6393": "rus",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "rw",
+      "name": "Kinyarwanda",
+      "level": "basic",
+      "iso6393": "kin",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sah",
+      "name": "Yakut",
+      "level": "basic",
+      "iso6393": "sah",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sat",
+      "name": "Santali",
+      "level": "basic",
+      "iso6393": "sat",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sc",
+      "name": "Sardinian",
+      "level": "basic",
+      "iso6393": "srd",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "scn",
+      "name": "Sicilian",
+      "level": "basic",
+      "iso6393": "scn",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sd",
+      "name": "Sindhi",
+      "level": "modern",
+      "iso6393": "snd",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sd-Deva",
+      "name": "Sindhi (Devanagari)",
+      "level": "basic",
+      "iso6393": "snd",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "shn",
+      "name": "Shan",
+      "level": "moderate",
+      "iso6393": "shn",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "si",
+      "name": "Sinhala",
+      "level": "modern",
+      "iso6393": "sin",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sk",
+      "name": "Slovak",
+      "level": "modern",
+      "iso6393": "slk",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sl",
+      "name": "Slovenian",
+      "level": "modern",
+      "iso6393": "slv",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "so",
+      "name": "Somali",
+      "level": "modern",
+      "iso6393": "som",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sq",
+      "name": "Albanian",
+      "level": "modern",
+      "iso6393": "sqi",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sr",
+      "name": "Serbian",
+      "level": "modern",
+      "iso6393": "srp",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sr-Latn",
+      "name": "Serbian (Latin)",
+      "level": "modern",
+      "iso6393": "srp",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "st",
+      "name": "Southern Sotho",
+      "level": "basic",
+      "iso6393": "sot",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "su",
+      "name": "Sundanese",
+      "level": "basic",
+      "iso6393": "sun",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "suz-Sunu",
+      "name": "Sunwar (Sunuwar)",
+      "level": "basic",
+      "iso6393": "suz",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sv",
+      "name": "Swedish",
+      "level": "modern",
+      "iso6393": "swe",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "sw",
+      "name": "Swahili",
+      "level": "modern",
+      "iso6393": "swa",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "syr",
+      "name": "Syriac",
+      "level": "basic",
+      "iso6393": "syr",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "szl",
+      "name": "Silesian",
+      "level": "basic",
+      "iso6393": "szl",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ta",
+      "name": "Tamil",
+      "level": "modern",
+      "iso6393": "tam",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "te",
+      "name": "Telugu",
+      "level": "modern",
+      "iso6393": "tel",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "tg",
+      "name": "Tajik",
+      "level": "basic",
+      "iso6393": "tgk",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "th",
+      "name": "Thai",
+      "level": "modern",
+      "iso6393": "tha",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ti",
+      "name": "Tigrinya",
+      "level": "moderate",
+      "iso6393": "tir",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "tk",
+      "name": "Turkmen",
+      "level": "modern",
+      "iso6393": "tuk",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "tn",
+      "name": "Tswana",
+      "level": "basic",
+      "iso6393": "tsn",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "to",
+      "name": "Tongan",
+      "level": "basic",
+      "iso6393": "ton",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "tr",
+      "name": "Turkish",
+      "level": "modern",
+      "iso6393": "tur",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "tt",
+      "name": "Tatar",
+      "level": "moderate",
+      "iso6393": "tat",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "tyv",
+      "name": "Tuvinian",
+      "level": "basic",
+      "iso6393": "tyv",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ug",
+      "name": "Uyghur",
+      "level": "basic",
+      "iso6393": "uig",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "uk",
+      "name": "Ukrainian",
+      "level": "modern",
+      "iso6393": "ukr",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "ur",
+      "name": "Urdu",
+      "level": "modern",
+      "iso6393": "urd",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "uz",
+      "name": "Uzbek",
+      "level": "modern",
+      "iso6393": "uzb",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "uz-Cyrl",
+      "name": "Uzbek (Cyrillic)",
+      "level": "basic",
+      "iso6393": "uzb",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "vec",
+      "name": "Venetian",
+      "level": "basic",
+      "iso6393": "vec",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "vi",
+      "name": "Vietnamese",
+      "level": "modern",
+      "iso6393": "vie",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "vmw",
+      "name": "Makhuwa",
+      "level": "basic",
+      "iso6393": "vmw",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "wo",
+      "name": "Wolof",
+      "level": "moderate",
+      "iso6393": "wol",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "xh",
+      "name": "Xhosa",
+      "level": "moderate",
+      "iso6393": "xho",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "xnr",
+      "name": "Kangri",
+      "level": "basic",
+      "iso6393": "xnr",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "yo",
+      "name": "Yoruba",
+      "level": "modern",
+      "iso6393": "yor",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "yrl",
+      "name": "Nheengatu",
+      "level": "basic",
+      "iso6393": "yrl",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "yue",
+      "name": "Cantonese",
+      "level": "modern",
+      "iso6393": "yue",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "yue-Hans",
+      "name": "Cantonese (Simplified)",
+      "level": "modern",
+      "iso6393": "yue",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "za",
+      "name": "Zhuang",
+      "level": "basic",
+      "iso6393": "zha",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "zh",
+      "name": "Chinese",
+      "level": "modern",
+      "iso6393": "zho",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "zh-Hans",
+      "name": "Chinese (Simplified)",
+      "level": "existing",
+      "iso6393": "zho",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "zh-Hant",
+      "name": "Traditional Chinese",
+      "level": "modern",
+      "iso6393": "zho",
+      "existingGuide": true,
+      "translationStatus": "not_verified"
+    },
+    {
+      "tag": "zu",
+      "name": "Zulu",
+      "level": "modern",
+      "iso6393": "zul",
+      "existingGuide": false,
+      "translationStatus": "not_verified"
+    }
+  ]
+}

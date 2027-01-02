@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {engine} from './core.mjs';
+import {deviceTranslation} from './device-translation.mjs';
+const load=name=>JSON.parse(fs.readFileSync(new URL(name,import.meta.url)));
+const data=load('./data.json'),map=load('./chrome-map.json'),e=engine(data);
+let passed=0;
+const test=async(name,f)=>{await f();console.log('PASS',name);passed++;};
+const make=({status='available',output='draft output',usage=2,quota=100,fail=false}={})=>{
+  let checks=0,creates=0,translates=0,destroys=0;
+  const api={async availability(){checks++;return status;},async create(){creates++;return {inputQuota:quota,async measureInputUsage(){return usage;},async translate(){translates++;if(fail)throw new Error('simulated');return output;},destroy(){destroys++;}};}};
+  return {api,stats:()=>({checks,creates,translates,destroys})};
+};
+const m=e.create('A synthetic test message.','eng');
+const yes={consent:true,userActivated:true};
+await test('Registry exact subset, no false dialect equivalence',async()=>{assert.equal(Object.keys(map.map).length,38);assert(Object.keys(map.map).every(x=>e.languages.has(x)));assert(!('yue' in map.map));assert(!('nno' in map.map));});
+await test('Absent browser API falls back',async()=>{assert.equal((await deviceTranslation(e,map,null).translate(m,'tur',yes)).reason,'device_or_pair_unavailable');});
+await test('No consent: no API contact',async()=>{const f=make();assert.equal((await deviceTranslation(e,map,f.api).translate(m,'tur')).reason,'explicit_consent_required');assert.deepEqual(f.stats(),{checks:0,creates:0,translates:0,destroys:0});});
+await test('No user activation: no API contact',async()=>{const f=make();await deviceTranslation(e,map,f.api).translate(m,'tur',{consent:true});assert.equal(f.stats().checks,0);});
+await test('Unsupported target id: no API contact',async()=>{const f=make();assert.equal((await deviceTranslation(e,map,f.api).translate(m,'ady',yes)).reason,'language_unavailable');assert.equal(f.stats().checks,0);});
+await test('Quran/hadith and explicit scholarly classification protected',async()=>{const f=make();const b=deviceTranslation(e,map,f.api);for(const src of [e.create('Quran 2:1','eng'),e.create('Source excerpt','eng','source')])assert.equal((await b.translate(src,'tur',yes)).mode,'source_pending');assert.equal(f.stats().checks,0);});
+await test('Sensitive input and forged approval rejected',async()=>{const f=make();const b=deviceTranslation(e,map,f.api);for(const x of [{text:'test@example.invalid',source:'eng',kind:'chat'},{text:'x',source:'eng',kind:'approved'}])assert.equal((await b.translate(x,'tur',yes)).reason,'invalid_or_sensitive');assert.equal(f.stats().checks,0);});
+await test('Downloadable pair needs separate consent',async()=>{const f=make({status:'downloadable'});assert.equal((await deviceTranslation(e,map,f.api).translate(m,'tur',yes)).reason,'model_download_consent_required');assert.equal(f.stats().creates,0);});
+await test('Consented local draft preserves original and never asserts approval',async()=>{const f=make();const r=await deviceTranslation(e,map,f.api).translate(m,'tur',yes);assert.equal(r.mode,'machine_draft');assert.equal(r.original,m.text);assert.equal(r.reviewed,false);assert.deepEqual(f.stats(),{checks:1,creates:1,translates:1,destroys:1});});
+await test('Explicit model download consent is honored in simulation only',async()=>{const f=make({status:'downloadable'});assert.equal((await deviceTranslation(e,map,f.api).translate(m,'tur',{...yes,downloadConsent:true})).mode,'machine_draft');});
+await test('Quota and invalid model output preserve original',async()=>{for(const f of [make({usage:101}),make({output:' '})]){const r=await deviceTranslation(e,map,f.api).translate(m,'tur',yes);assert.equal(r.text,m.text);assert.equal(r.mode,'pending');assert.equal(f.stats().destroys,1);}});
+await test('Provider exceptions preserve source and close session',async()=>{const f=make({fail:true});assert.equal((await deviceTranslation(e,map,f.api).translate(m,'tur',yes)).text,m.text);assert.equal(f.stats().destroys,1);});
+console.log(passed+' mock checks passed; real browser model: NOT RUN');

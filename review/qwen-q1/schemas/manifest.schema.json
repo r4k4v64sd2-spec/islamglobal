@@ -1,0 +1,139 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "qwen-q1 input manifests",
+  "description": "Subset-validated by q1_check.py (stdlib). Full draft-07 tooling may also be used.",
+  "definitions": {
+    "source_file": {
+      "type": "object",
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": {"type": "string"},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      },
+      "additionalProperties": false
+    },
+    "ui_language": {
+      "type": "object",
+      "required": ["iso6393", "locales", "dir"],
+      "properties": {
+        "iso6393": {"type": "string", "pattern": "^[A-Za-z0-9]{2,8}$"},
+        "locales": {"type": "array", "items": {"type": "string"}},
+        "dir": {"type": "string", "enum": ["ltr", "rtl"]},
+        "fallback": {"type": "string"},
+        "human_approval": {"type": "boolean"},
+        "locale_file": {"type": "string"},
+        "evidence_status": {"type": "string", "enum": ["recorded", "not_recorded"]}
+      },
+      "additionalProperties": false
+    },
+    "ui_manifest": {
+      "type": "object",
+      "required": ["manifest_type", "schema_version", "reference_locale", "expected_language_count", "languages"],
+      "properties": {
+        "manifest_type": {"const": "ui"},
+        "schema_version": {"type": "string"},
+        "generated_at": {"type": "string"},
+        "reference_locale": {"type": "string"},
+        "expected_language_count": {"type": "integer", "minimum": 1},
+        "languages": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/ui_language"}},
+        "layout": {
+          "type": "object",
+          "properties": {
+            "constrained_components": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["id", "overflow_policy"],
+                "properties": {
+                  "id": {"type": "string"},
+                  "overflow_policy": {"type": "string", "enum": ["ellipsis", "wrap", "scroll", "marquee"]}
+                },
+                "additionalProperties": false
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["tag", "of"],
+            "properties": {"tag": {"type": "string"}, "of": {"type": "string"}},
+            "additionalProperties": false
+          }
+        },
+        "source_files": {"type": "array", "items": {"$ref": "#/definitions/source_file"}},
+        "adapter_notes": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "content_language": {
+      "type": "object",
+      "required": ["iso6393"],
+      "properties": {
+        "iso6393": {"type": "string"},
+        "content_ids": {"type": ["array", "null"], "items": {"type": "string"}},
+        "fallback": {"type": "string"},
+        "human_approval": {"type": "boolean"},
+        "evidence_status": {"type": "string", "enum": ["recorded", "not_recorded"]}
+      },
+      "additionalProperties": false
+    },
+    "content_manifest": {
+      "type": "object",
+      "required": ["manifest_type", "schema_version", "reference_locale", "languages"],
+      "properties": {
+        "manifest_type": {"const": "content"},
+        "schema_version": {"type": "string"},
+        "generated_at": {"type": "string"},
+        "reference_locale": {"type": "string"},
+        "languages": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/content_language"}},
+        "source_files": {"type": "array", "items": {"$ref": "#/definitions/source_file"}},
+        "adapter_notes": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "feature_language": {
+      "type": "object",
+      "required": ["iso6393"],
+      "properties": {
+        "iso6393": {"type": "string"},
+        "feature_ids": {"type": ["array", "null"], "items": {"type": "string"}},
+        "fallback": {"type": "string"},
+        "human_approval": {"type": "boolean"},
+        "evidence_status": {"type": "string", "enum": ["recorded", "not_recorded"]}
+      },
+      "additionalProperties": false
+    },
+    "download_item": {
+      "type": "object",
+      "required": ["id", "url", "declared_type"],
+      "properties": {
+        "id": {"type": "string"},
+        "url": {"type": "string"},
+        "declared_type": {"type": "string"},
+        "offline_available": {"type": "boolean"},
+        "streaming_only_reason": {"type": "string"},
+        "transcript_key": {"type": ["string", "null"]},
+        "accessible_alternative": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "features_manifest": {
+      "type": "object",
+      "required": ["manifest_type", "schema_version", "reference_locale", "languages"],
+      "properties": {
+        "manifest_type": {"const": "features"},
+        "schema_version": {"type": "string"},
+        "generated_at": {"type": "string"},
+        "reference_locale": {"type": "string"},
+        "languages": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/feature_language"}},
+        "downloads": {"type": "array", "items": {"$ref": "#/definitions/download_item"}},
+        "source_files": {"type": "array", "items": {"$ref": "#/definitions/source_file"}},
+        "adapter_notes": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    }
+  }
+}

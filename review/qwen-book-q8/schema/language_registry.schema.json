@@ -1,0 +1,64 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source",
+    "languages"
+  ],
+  "properties": {
+    "source": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 300
+    },
+    "fixture": {
+      "type": "boolean"
+    },
+    "not_a_real_language_list": {
+      "type": "boolean"
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "project_language_id",
+          "bcp47",
+          "iso639_3",
+          "script",
+          "direction"
+        ],
+        "properties": {
+          "project_language_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "bcp47": {
+            "type": "string",
+            "pattern": "^[A-Za-z]{2,3}(-[A-Za-z]{4})?(-[A-Za-z]{2}|-[0-9]{3})?$"
+          },
+          "iso639_3": {
+            "type": "string",
+            "pattern": "^[a-z]{3}$"
+          },
+          "script": {
+            "type": "string",
+            "pattern": "^[A-Z][a-z]{3}$"
+          },
+          "direction": {
+            "enum": [
+              "ltr",
+              "rtl"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ig://book/schema/language_registry",
+  "title": "ISLAMGLOBAL Q4 language_registry"
+}

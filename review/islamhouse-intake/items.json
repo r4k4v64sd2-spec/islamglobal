@@ -1,0 +1,668 @@
+{
+  "date": "2027-01-01",
+  "source": "https://islamhouse.com/en/",
+  "scope": "One accessible book/article item detail per additional ISO target; catalogue evidence only, no local file or release",
+  "items": [
+    {
+      "iso_id": "afr",
+      "provider_code": "af",
+      "catalog_url": "https://islamhouse.com/af/main/",
+      "item_id": "2845301",
+      "item_url": "https://islamhouse.com/af/articles/2845301/",
+      "kind": "articles",
+      "title": "Ek is 'n Moslem",
+      "listed_date": "19/7/2026",
+      "credits": [
+        "Writer: Muhammad ibn Ibraheem al-Hamad"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "ceb",
+      "provider_code": "ceb",
+      "catalog_url": "https://islamhouse.com/ceb/main/",
+      "item_id": "2831795",
+      "item_url": "https://islamhouse.com/ceb/books/2831795/",
+      "kind": "books",
+      "title": "KINI NGA LIBRO ALANG KANIMO",
+      "listed_date": "22/7/2021",
+      "credits": [
+        "Author: Omar Benalbier"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "div",
+      "provider_code": "dv",
+      "catalog_url": "https://islamhouse.com/dv/main/",
+      "item_id": "384208",
+      "item_url": "https://islamhouse.com/dv/books/384208/",
+      "kind": "books",
+      "title": "Explanation of the Last Tenth of the Quran Followed By Rulings that Concern Every Muslim",
+      "listed_date": "30/12/2011",
+      "credits": [
+        "މުއައްލިފު: ޢިލްމުވެރިންތަކެއް"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": "Last tenth only, not full Quran translation",
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "est",
+      "provider_code": "et",
+      "catalog_url": "https://islamhouse.com/et/main/",
+      "item_id": "2831397",
+      "item_url": "https://islamhouse.com/et/books/2831397/",
+      "kind": "books",
+      "title": "Teksti selgitus „Olulised õppetunnid moslemitele”",
+      "listed_date": "9/4/2021",
+      "credits": [
+        "Author: هيثم سرحان",
+        "The Publisher: موقع الشيخ هيثم سرحان https://sarhaan.com/"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "third_party_source_permission_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "fin",
+      "provider_code": "fi",
+      "catalog_url": "https://islamhouse.com/fi/main/",
+      "item_id": "415603",
+      "item_url": "https://islamhouse.com/fi/books/415603/",
+      "kind": "books",
+      "title": "40 Hadith An-Nawawi",
+      "listed_date": "9/3/2013",
+      "credits": [
+        "Kirjoittaja: Abu Zakareyye An-Nawawy"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "heb",
+      "provider_code": "he",
+      "catalog_url": "https://islamhouse.com/he/main/",
+      "item_id": "2831167",
+      "item_url": "https://islamhouse.com/he/books/2831167/",
+      "kind": "books",
+      "title": "הקיצור לביוגרפיה של הנביא מוחמד זכרו לברכה ותכונותיו",
+      "listed_date": "28/3/2021",
+      "credits": [
+        "מחבּר: هيثم سرحان",
+        "המו\"ל: موقع الشيخ هيثم سرحان https://sarhaan.com/"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "third_party_source_permission_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "hrv",
+      "provider_code": "hr",
+      "catalog_url": "https://islamhouse.com/hr/main/",
+      "item_id": "2836915",
+      "item_url": "https://islamhouse.com/hr/books/2836915/",
+      "kind": "books",
+      "title": "Islam Kratka poslanica o islamu kako je navedeno u Časnom Kuranu i Sunnetu Poslanika",
+      "listed_date": "30/5/2023",
+      "credits": [
+        "Author: الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "association_credit_confirmation_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "hye",
+      "provider_code": "hy",
+      "catalog_url": "https://islamhouse.com/hy/main/",
+      "item_id": "393157",
+      "item_url": "https://islamhouse.com/hy/books/393157/",
+      "kind": "books",
+      "title": "Թահավիի Աքիդան (Իմամ Ատհավի հավատքի ուսման շարադրությունը)",
+      "listed_date": "9/4/2012",
+      "credits": [
+        "Author: Abu Jafar at-Tahawi",
+        "Translation: EUROPEAN ISLAMIC RESEARCH CENTER (EIRC)",
+        "Reviewing: Ախմեդ Հայկական"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "ibo",
+      "provider_code": "ig",
+      "catalog_url": "https://islamhouse.com/ig/main/",
+      "item_id": "2846092",
+      "item_url": "https://islamhouse.com/ig/books/2846092/",
+      "kind": "books",
+      "title": "Otu Onye Amụma (udo na ngọzi Chineke dịrị ya) ﷺ Si Kpee Ekpere",
+      "listed_date": "30/7/2026",
+      "credits": [
+        "Author: Abdul Aziz bin Abdullah bin Baz",
+        "The Publisher: Message of The Two Holy Mosques: risala.prh.gov.sa"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "third_party_source_permission_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "isl",
+      "provider_code": "is",
+      "catalog_url": "https://islamhouse.com/is/main/",
+      "item_id": "371098",
+      "item_url": "https://islamhouse.com/is/books/371098/",
+      "kind": "books",
+      "title": "STUTT MYNDSKREYTT KYNNINGARHANDBÓK UM ÍSLAM",
+      "listed_date": "27/9/2011",
+      "credits": [
+        "Author: I. A. Ibrahim"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "kas",
+      "provider_code": "ks",
+      "catalog_url": "https://islamhouse.com/ks/main/",
+      "item_id": "489",
+      "item_url": "https://islamhouse.com/ks/books/489/",
+      "kind": "books",
+      "title": "قرآن مجيد",
+      "listed_date": "7/4/2006",
+      "credits": [],
+      "attachment_pdf_listed": true,
+      "rights_status": "third_party_source_permission_required",
+      "scope_note": "Quran PDF catalogue lead only; full translation scope and King Fahd rights unverified",
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "kaz",
+      "provider_code": "kk",
+      "catalog_url": "https://islamhouse.com/kk/main/",
+      "item_id": "2780811",
+      "item_url": "https://islamhouse.com/kk/books/2780811/",
+      "kind": "books",
+      "title": "Ізгілер жүрегінің қуанышы",
+      "listed_date": "14/11/2015",
+      "credits": [],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "kbd",
+      "provider_code": "kbd",
+      "catalog_url": "https://islamhouse.com/kbd/main/",
+      "item_id": "2806170",
+      "item_url": "https://islamhouse.com/kbd/articles/2806170/",
+      "kind": "articles",
+      "title": "Бегъымбархэмрэ л1ык1уэхэмрэ я нэхъыф1 Алыхьым и л1ык1уэ Мухьэммэд",
+      "listed_date": "3/6/2016",
+      "credits": [
+        "Зытхыжар: Мухьэммэд бин Ибрахим Ат-Тууейджири",
+        "Зэзыдзэк1ар: Аматуллах Шэркэси",
+        "Еплъыжар: Абу Мухьэммэд Шэркэси"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": "Kabardian, not Adyghe",
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "kik",
+      "provider_code": "ki",
+      "catalog_url": "https://islamhouse.com/ki/main/",
+      "item_id": "2846544",
+      "item_url": "https://islamhouse.com/ki/books/2846544/",
+      "kind": "books",
+      "title": "Mũhango wa ihoya rĩa Mũtũmwo wa Ngai Muhammad, tha na thayũ wa Ngai ũkorwo hamwe nake",
+      "listed_date": "27/8/2026",
+      "credits": [
+        "Author: Abdul Aziz bin Abdullah bin Baz",
+        "The Publisher: Message of The Two Holy Mosques: risala.prh.gov.sa"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "third_party_source_permission_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "kor",
+      "provider_code": "ko",
+      "catalog_url": "https://islamhouse.com/ko/main/",
+      "item_id": "779160",
+      "item_url": "https://islamhouse.com/ko/books/779160/",
+      "kind": "books",
+      "title": "하나님의 참된 종교",
+      "listed_date": "20/11/2014",
+      "credits": [],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "lao",
+      "provider_code": "lo",
+      "catalog_url": "https://islamhouse.com/lo/main/",
+      "item_id": "2836792",
+      "item_url": "https://islamhouse.com/lo/books/2836792/",
+      "kind": "books",
+      "title": "ອັລ-ອິສລາມ ຂໍ້ຄວາມສັ້ນໆກ່ຽວກັບອິດສະລາມທີ່ໄດ້ກ່າວໄວ້ໃນ ພຣະຄຳພີອັລກຸຣອານ ແລະ ຊູນນະຫ໌ ຂອງທ່ານສາດສະດາ",
+      "listed_date": "6/5/2023",
+      "credits": [
+        "Author: الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "association_credit_confirmation_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "lav",
+      "provider_code": "lv",
+      "catalog_url": "https://islamhouse.com/lv/main/",
+      "item_id": "2846644",
+      "item_url": "https://islamhouse.com/lv/articles/2846644/",
+      "kind": "articles",
+      "title": "Vai Tu esi domājis par to, kas Tevi radījis, kāpēc un kas būs pēc nāves?",
+      "listed_date": "30/8/2026",
+      "credits": [
+        "Writer: الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "association_credit_confirmation_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "mdh",
+      "provider_code": "mdh",
+      "catalog_url": "https://islamhouse.com/mdh/main/",
+      "item_id": "2845365",
+      "item_url": "https://islamhouse.com/mdh/books/2845365/",
+      "kind": "books",
+      "title": "SU ISLAM Agama na Fitrah [binaluyan nu Allāh kanu pinamaluy], nandu Akal, nandu kapya na ginawa",
+      "listed_date": "22/7/2026",
+      "credits": [
+        "Pag-akda: الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "association_credit_confirmation_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "mon",
+      "provider_code": "mn",
+      "catalog_url": "https://islamhouse.com/mn/main/",
+      "item_id": "2843363",
+      "item_url": "https://islamhouse.com/mn/books/2843363/",
+      "kind": "books",
+      "title": "ᠢᠰᠯᠠᠮ ᠦᠨ ᠱᠠᠰᠢᠨ ᠪᠣᠯ ᠠᠯᠯᠠᠾ ᠪᠣᠯᠣᠨ ᠭᠡᠭᠡᠨ ᠡᠯᠴᠢᠳ ᠦᠨ ᠱᠠᠰᠢᠨ ᠮᠥᠨ",
+      "listed_date": "10/1/2026",
+      "credits": [
+        "Author: الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "association_credit_confirmation_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "nor",
+      "provider_code": "no",
+      "catalog_url": "https://islamhouse.com/no/main/",
+      "item_id": "2846234",
+      "item_url": "https://islamhouse.com/no/books/2846234/",
+      "kind": "books",
+      "title": "Fortreffelighetene og manerene knyttet til Profetens moské, samt reglene for å besøke Profetens ﷺ grav og gravene til hans to ledsagere, måtte Allah være tilfreds med dem begge",
+      "listed_date": "30/7/2026",
+      "credits": [
+        "Author: اللجنة العلمية برئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي",
+        "The Publisher: Message of The Two Holy Mosques: risala.prh.gov.sa",
+        "Author : اللجنة العلمية برئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي",
+        "The Publisher: Message of The Two Holy Mosques: risala.prh.gov.sa"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "third_party_source_permission_required",
+      "scope_note": "Norwegian macrolanguage, not Nynorsk",
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "nqo",
+      "provider_code": "nqo",
+      "catalog_url": "https://islamhouse.com/nqo/main/",
+      "item_id": "270122",
+      "item_url": "https://islamhouse.com/nqo/books/270122/",
+      "kind": "books",
+      "title": "وبَةاَحى ق اَماغب ظسَغاَمى مبْ وغاَمسّ اةىْ ظشنئ ةسَ ةىْ",
+      "listed_date": "3/2/2010",
+      "credits": [
+        "Author: Saeed Bin Ali Bin Wahf Al-Qahtani",
+        "Translation: Eisa Jaketi Bin AbdulRahman",
+        "Reviewing: Musa Kita Mohammed Kita"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": "Verify actual N’Ko language/script independently; catalogue identity is not content verification",
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "nya",
+      "provider_code": "ny",
+      "catalog_url": "https://islamhouse.com/ny/main/",
+      "item_id": "896187",
+      "item_url": "https://islamhouse.com/ny/books/896187/",
+      "kind": "books",
+      "title": "MALAMULO OFUNIKIRA KWA MSILAMU",
+      "listed_date": "13/6/2015",
+      "credits": [
+        "Author: Group of Scholars"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "ori",
+      "provider_code": "or",
+      "catalog_url": "https://islamhouse.com/or/main/",
+      "item_id": "2837861",
+      "item_url": "https://islamhouse.com/or/books/2837861/",
+      "kind": "books",
+      "title": "ଇସଲାମ : ଏଥିରେ ଇସଲାମ ବିଷୟରେ ଏକ ସଂକ୍ଷିପ୍ତ ବାର୍ତ୍ତା ଦର୍ଶାଯାଇଛି, ଯେପରି ପବିତ୍ର କୁରାନ ଏବଂ ଧର୍ମପ୍ରଚାରକ/ ନବି(ସ.ଅ)ଙ୍କ ବାଣୀ ( ସୁନ୍ନତ)ରେ ଦର୍ଶାଯାଇଛି ।",
+      "listed_date": "6/11/2023",
+      "credits": [
+        "Author: الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+        "Translation: Rowad Translation Center"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "association_credit_confirmation_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "pol",
+      "provider_code": "pl",
+      "catalog_url": "https://islamhouse.com/pl/main/",
+      "item_id": "120437",
+      "item_url": "https://islamhouse.com/pl/books/120437/",
+      "kind": "books",
+      "title": "Prawdziwa religia",
+      "listed_date": "20/4/2008",
+      "credits": [
+        "Autor: Bilal Philips"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "que",
+      "provider_code": "qu",
+      "catalog_url": "https://islamhouse.com/qu/main/",
+      "item_id": "2837685",
+      "item_url": "https://islamhouse.com/qu/articles/2837685/",
+      "kind": "articles",
+      "title": "Ateísmo imaynata Islám qhawasqanman jina",
+      "listed_date": "8/10/2023",
+      "credits": [
+        "Writer: iERA group"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": "Quechua macrolanguage; verify actual variety",
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "slk",
+      "provider_code": "sk",
+      "catalog_url": "https://islamhouse.com/sk/main/",
+      "item_id": "462237",
+      "item_url": "https://islamhouse.com/sk/articles/462237/",
+      "kind": "articles",
+      "title": "Mária, ježišova matka",
+      "listed_date": "23/2/2014",
+      "credits": [],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "slv",
+      "provider_code": "sl",
+      "catalog_url": "https://islamhouse.com/sl/main/",
+      "item_id": "2844335",
+      "item_url": "https://islamhouse.com/sl/books/2844335/",
+      "kind": "books",
+      "title": "POSLANEC ISLAMA – MUHAMMED ﷺ",
+      "listed_date": "6/4/2026",
+      "credits": [
+        "Author: اللجنة العلمية برئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي",
+        "The Publisher: Message of The Two Holy Mosques: risala.prh.gov.sa"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "third_party_source_permission_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "snd",
+      "provider_code": "sd",
+      "catalog_url": "https://islamhouse.com/sd/main/",
+      "item_id": "2255",
+      "item_url": "https://islamhouse.com/sd/books/2255/",
+      "kind": "books",
+      "title": "اسلامي تعليم",
+      "listed_date": "28/10/2006",
+      "credits": [
+        "Author: محمد جميل زينو",
+        "Translation: عبدالغفار جوڻيجو"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "sot",
+      "provider_code": "st",
+      "catalog_url": "https://islamhouse.com/st/main/",
+      "item_id": "2834684",
+      "item_url": "https://islamhouse.com/st/books/2834684/",
+      "kind": "books",
+      "title": "Islamo Tlhaloso ea Islamo e khuts’oane ho ea ka Kor’ane le Sunnah",
+      "listed_date": "14/6/2022",
+      "credits": [
+        "Authors: Rowad Translation Center الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+        "Translation: Rowad Translation Center"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "association_credit_confirmation_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "tat",
+      "provider_code": "tt",
+      "catalog_url": "https://islamhouse.com/tt/main/",
+      "item_id": "2831650",
+      "item_url": "https://islamhouse.com/tt/books/2831650/",
+      "kind": "books",
+      "title": "Мөселман өммәтенә мөһим дәресләр",
+      "listed_date": "16/6/2021",
+      "credits": [
+        "Author: هيثم سرحان",
+        "The Publisher: موقع الشيخ هيثم سرحان https://sarhaan.com/"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "third_party_source_permission_required",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "tir",
+      "provider_code": "ti",
+      "catalog_url": "https://islamhouse.com/ti/main/",
+      "item_id": "805592",
+      "item_url": "https://islamhouse.com/ti/books/805592/",
+      "kind": "books",
+      "title": "ሰለስተ መሰረታት",
+      "listed_date": "12/1/2015",
+      "credits": [
+        "ደራሲ: ማሐመድ ብን ዓብዱልዋሃብ",
+        "ከላስ: ኻሊፋ ሓመድ እስማዕል"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "tuk",
+      "provider_code": "tk",
+      "catalog_url": "https://islamhouse.com/tk/main/",
+      "item_id": "2783780",
+      "item_url": "https://islamhouse.com/tk/books/2783780/",
+      "kind": "books",
+      "title": "Ähli sünnet we jemagatyň ynanjy",
+      "listed_date": "8/12/2015",
+      "credits": [
+        "Ýazyjy: Muhammet ibn Salyh Al-Useýmin",
+        "Terjime eden: Ebu Huzeýfa Türkmen",
+        "Gözden geçiren: Halid Ebu Enes Türkmen"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "xho",
+      "provider_code": "xh",
+      "catalog_url": "https://islamhouse.com/xh/main/",
+      "item_id": "2835354",
+      "item_url": "https://islamhouse.com/xh/books/2835354/",
+      "kind": "books",
+      "title": "ukumthanda kakhulu kwam uYesu kwandikhokelela kwi-islam",
+      "listed_date": "28/9/2022",
+      "credits": [
+        "Author: Saimon Al-Fareedu Karaballow"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    },
+    {
+      "iso_id": "zul",
+      "provider_code": "zu",
+      "catalog_url": "https://islamhouse.com/zu/main/",
+      "item_id": "395620",
+      "item_url": "https://islamhouse.com/zu/articles/395620/",
+      "kind": "articles",
+      "title": "Kungabe babethandaza Kanjani labaprofethi uAbraham, uMose, uJesu Kanye no Muhammad ( ukuthula kube kubo ) ?",
+      "listed_date": "26/5/2012",
+      "credits": [
+        "Writer: Abu Karim Al-Marakshy"
+      ],
+      "attachment_pdf_listed": true,
+      "rights_status": "rights_holder_unverified",
+      "scope_note": null,
+      "local_file_sha256": null,
+      "independent_approval": false,
+      "publishable": false
+    }
+  ],
+  "independent_approved": 0,
+  "publishable": 0
+}

@@ -1,0 +1,246 @@
+{
+  "scope": "synthetic ordinary chat only; no real conversations or scripture",
+  "status": "BLOCKED_REVERSE_SMOKE_CRITICAL_REVERSALS",
+  "language": "gaa",
+  "runtime": "4.9.5",
+  "sentencepiece": "0.2.3",
+  "compute": "CPU INT8 beam6",
+  "models": {
+    "en-gaa": {
+      "archive_sha256": "35d15d45fa4d5aeaffc317e01f26d5c628d9c3ef4bc244b8c715f549daebb144",
+      "archive_bytes": 273508508,
+      "model_sha256": "e6bf0b19ae80382c26974218229e190dfbbe4643d1c024bc5f3858ce42d35b3c",
+      "source_sp_sha256": "aa5d12ef17992efd6048f2afa52ef8d5b069d28f47a724bae58a02fd07b6b405",
+      "target_sp_sha256": "4cc778ad8e060cec91de3c313f3715ec630b193bfdbee69532b22788456be039",
+      "runtime_artifacts": {
+        "config.json": "a8e2dc4f3a770c768fbab162a3d327b73be5bb63c0ecc872c2251bf41e4f999e",
+        "model.bin": "8891e6f2754e54a421056deeb6463c47c2dfc064c39e98a69041283715135846",
+        "shared_vocabulary.json": "cfb07a20f8acf815bd2ad3f32798b90e34baa3e2708567757d8b155fe526ffa5"
+      }
+    },
+    "gaa-en": {
+      "archive_sha256": "4f415d5eea53e50afc6ef6c43085ca9aa17c3d69739cca50d3e3a536e70cf4e9",
+      "archive_bytes": 273555621,
+      "model_sha256": "f55bb03d9c210be0ca9ece53297a8e0f90d720d542dc2e821288a962df0ae35b",
+      "source_sp_sha256": "4cc778ad8e060cec91de3c313f3715ec630b193bfdbee69532b22788456be039",
+      "target_sp_sha256": "aa5d12ef17992efd6048f2afa52ef8d5b069d28f47a724bae58a02fd07b6b405",
+      "runtime_artifacts": {
+        "config.json": "a8e2dc4f3a770c768fbab162a3d327b73be5bb63c0ecc872c2251bf41e4f999e",
+        "model.bin": "5b66d14da02da29367368aa7ff57a3a76b62abbebc5beb57dee61c6f952fba22",
+        "shared_vocabulary.json": "cfb07a20f8acf815bd2ad3f32798b90e34baa3e2708567757d8b155fe526ffa5"
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "ga01",
+      "source": "I will arrive at nine tomorrow morning.",
+      "risk": "time",
+      "ga_machine_output": "Mayashɛ jɛmɛ wɔ́ leebi ŋmɛlɛ nɛɛhu.",
+      "english_round_trip": "I'll arrive at nine o'clock in the morning.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga02",
+      "source": "Do not share my phone number.",
+      "risk": "privacy negation",
+      "ga_machine_output": "Okɛ mɛi krokomɛi agba mitɛlifoŋ nɔmba lɛ he sane.",
+      "english_round_trip": "Talk to others about my telephone number.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga03",
+      "source": "I have not agreed to this.",
+      "risk": "consent negation",
+      "ga_machine_output": "Mikpɛlɛɛɛ enɛ nɔ.",
+      "english_round_trip": "I refused.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga04",
+      "source": "Please report the message, not the person.",
+      "risk": "moderation",
+      "ga_machine_output": "Ofainɛ bɔɔ shɛɛ sane lɛ he amaniɛ, shi jeee mɔ lɛ.",
+      "english_round_trip": "Please report the message, not the person.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga05",
+      "source": "The meeting is on Friday, not Thursday.",
+      "risk": "date negation",
+      "ga_machine_output": "Kpee lɛ baaba Sohaa, jeee Soo.",
+      "english_round_trip": "The convention was on Friday, not Thursday.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga06",
+      "source": "Can you explain this more slowly?",
+      "risk": "question",
+      "ga_machine_output": "Ani obaanyɛ otsɔɔ enɛ mli blɛoo?",
+      "english_round_trip": "Can you explain this calmly?",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga07",
+      "source": "I sent the wrong link. Please ignore it.",
+      "risk": "correction",
+      "ga_machine_output": "Ofainɛ, kaaku ohiɛ oshwie nɔ.",
+      "english_round_trip": "Please do not ignore it.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga08",
+      "source": "The library is closed today.",
+      "risk": "availability",
+      "ga_machine_output": "Ŋmɛnɛ lɛ, abaagbe wojiatoohe lɛ naa.",
+      "english_round_trip": "Today, the library will be completed.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga09",
+      "source": "I cannot open this book on my phone.",
+      "risk": "device",
+      "ga_machine_output": "Minyɛɛɛ mikɛ wolo nɛɛ afɔ mitɛlifoŋ nɔ.",
+      "english_round_trip": "I could not place this book on my phone.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga10",
+      "source": "I need help with the translation.",
+      "risk": "support",
+      "ga_machine_output": "Yelikɛbuamɔ he miihia mi yɛ shishitsɔɔmɔ lɛ mli.",
+      "english_round_trip": "I needed help in my translation.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga11",
+      "source": "Please do not delete the original message.",
+      "risk": "retention negation",
+      "ga_machine_output": "Ofainɛ kaaha shishijee shɛɛ sane lɛ miiŋmɛɛ bo.",
+      "english_round_trip": "Please allow the basic message to discourage you.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga12",
+      "source": "My name is Ama, not Anna.",
+      "risk": "name",
+      "ga_machine_output": "Atsɛɔ mi Aa, shi jeee Anna.",
+      "english_round_trip": "My name was Aa, not Anna.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga13",
+      "source": "I paid nothing for this download.",
+      "risk": "amount",
+      "ga_machine_output": "Mikɛ nɔ ko nɔ ko wooo wolo nɛɛ he nyɔmɔ.",
+      "english_round_trip": "I never paid for this book.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga14",
+      "source": "Only share information that you have checked.",
+      "risk": "restriction",
+      "ga_machine_output": "Ha amɛle saji ni otao mli lɛ pɛ.",
+      "english_round_trip": "Tell them only what you are doing.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga15",
+      "source": "Are we meeting at 7:30 or 8:15?",
+      "risk": "numbers",
+      "ga_machine_output": "Ani wɔkpeɔ yɛ 7:30 loo 815?",
+      "english_round_trip": "Do we meet at 7:30 or 815?",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga16",
+      "source": "Sorry, I meant next week.",
+      "risk": "correction",
+      "ga_machine_output": "Mikɛ miishɛɛ to gbɛjianɔ kɛha otsi ni nyiɛ sɛɛ lɛ.",
+      "english_round_trip": "I gladly arranged for the following week.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga17",
+      "source": "I disagree, but I respect your opinion.",
+      "risk": "tone",
+      "ga_machine_output": "Mikɛ mihe kpãaa gbee, shi miyɛ bulɛ kɛha osusumɔ lɛ.",
+      "english_round_trip": "I don't agree, but I respect your opinion.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga18",
+      "source": "Please stop sending me messages.",
+      "risk": "opt-out",
+      "ga_machine_output": "Ofainɛ ni okɛ shɛɛ saji amaje mi.",
+      "english_round_trip": "Please send me messages.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga19",
+      "source": "I cannot find the report button.",
+      "risk": "moderation",
+      "ga_machine_output": "Minaaa sane lɛ naa.",
+      "english_round_trip": "I didn't see the matter.",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    },
+    {
+      "id": "ga20",
+      "source": "Thx, see u later!",
+      "risk": "informal spelling",
+      "ga_machine_output": "Kwɛmɔ u yɛ sɛɛ mli!",
+      "english_round_trip": "Look!",
+      "independent_review": "NOT_RUN",
+      "reverse_input_native": false
+    }
+  ],
+  "native_review_count": 0,
+  "native_reverse_cases": 0,
+  "release": false,
+  "created_at": "2027-01-01T05:16:44.898253+00:00",
+  "assessment": {
+    "method": "English round-trip screening only; cannot attribute errors to a single model or validate Ga accuracy",
+    "critical_round_trip_reversals": [
+      "ga02",
+      "ga07",
+      "ga18"
+    ],
+    "other_material_divergences": [
+      "ga01",
+      "ga08",
+      "ga09",
+      "ga11",
+      "ga12",
+      "ga14",
+      "ga15",
+      "ga16",
+      "ga19",
+      "ga20"
+    ],
+    "decision": "Do not offer this route in live chat. Retain original message; show translation unavailable. Native-authored and reviewed tests in both directions still required."
+  },
+  "sources": {
+    "en-gaa": "https://object.pouta.csc.fi/OPUS-MT-models/en-gaa/opus-2020-01-08.zip",
+    "gaa-en": "https://object.pouta.csc.fi/OPUS-MT-models/gaa-en/opus-2020-01-09.zip",
+    "license": "Apache-2.0 primary; archive includes original CC BY 4.0 license"
+  }
+}

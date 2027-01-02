@@ -1,0 +1,272 @@
+[
+  {
+    "file": "page-001.jpg",
+    "page": 1,
+    "bytes": 1310746,
+    "width": 3459,
+    "height": 4574,
+    "sha256": "a53d7ea27eacd065270559ce6655a9cf94b714d600f5ff79c698eac6bbc93219",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480001/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-002.jpg",
+    "page": 2,
+    "bytes": 2178092,
+    "width": 6557,
+    "height": 4575,
+    "sha256": "0459bdf6ca1a524af669279e5fc471cec1fa6430a5b2c2acd244ee56bad89dde",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480002/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-003.jpg",
+    "page": 3,
+    "bytes": 1879677,
+    "width": 6558,
+    "height": 4575,
+    "sha256": "47984171b0fd6be6237d65bd3b4c993209e5dbd179cec646530fe8c408db5cc9",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480003/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-004.jpg",
+    "page": 4,
+    "bytes": 2025514,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "dcfd9ed2523b5bb943b33dfc6e704b89d3ebf2ecfbab308bcebd5291124f4b57",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480004/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-005.jpg",
+    "page": 5,
+    "bytes": 2662278,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "e60dcc727bb1084d3f78a7f6c2d2fa37586d013a1d27374ca0c08c025eebf928",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480005/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-006.jpg",
+    "page": 6,
+    "bytes": 3647992,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "a92fc5a3e1572d73f9b13ef586fcfa9db3be3642bf0c4ce8fd491f21903c3d67",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480006/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-007.jpg",
+    "page": 7,
+    "bytes": 3840657,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "7175a99366c07869ec481e0e84ee3b604e82819d97433e6a1626634b84a6883d",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480007/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-008.jpg",
+    "page": 8,
+    "bytes": 3665322,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "eb5fbbd3e05047d4516103617d8a42e1bb06c0e54c9357fafa8e9b916b2a85d7",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480008/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-009.jpg",
+    "page": 9,
+    "bytes": 3815707,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "bed2bfdb7120de9acf6d0c68152adf83ce2d03b3860ed3b992cb7e6c7823c63e",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480009/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-010.jpg",
+    "page": 10,
+    "bytes": 3269276,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "ea976a766a744f0436fa459831ee1971ac2fd19444e959ee2c1737a7c16abe53",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480010/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-011.jpg",
+    "page": 11,
+    "bytes": 3761267,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "e68e695842ea1b878d18225be1db98ee65228475e7ddc10668b1e64dcba07c6d",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480011/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-012.jpg",
+    "page": 12,
+    "bytes": 3619176,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "66bce1b26bf83deafaf7d0cb0903e2243b96a6fefdfe68ef30326c04b2be3b31",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480012/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-013.jpg",
+    "page": 13,
+    "bytes": 3905654,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "ff4c1bd29a4ef2d11c7e50db699b18303257197280d86dfd8a9b6ca415269bf6",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480013/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-014.jpg",
+    "page": 14,
+    "bytes": 3636405,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "85534c828f9008bf08c7342a3acc6c75b6bf5f2ae030ea71cdb5e00b80a31e8d",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480014/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-015.jpg",
+    "page": 15,
+    "bytes": 3662604,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "7a63bc0f81950200cb8cad3f0b305f0260f2fd08ed4f671982e7b1eec9534180",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480015/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-016.jpg",
+    "page": 16,
+    "bytes": 2776104,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "db27585e0331a23a7c82396f005126be2c87b1f03def05de2bc85cb57af9019a",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480016/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-017.jpg",
+    "page": 17,
+    "bytes": 3707928,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "ccc4293248a8e912a9417a0726c08736c51740ca84bf858d95d7f5a4e916767b",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480017/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-018.jpg",
+    "page": 18,
+    "bytes": 2525769,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "5cd86e70f5fbd12b9d82a4d0e8af99fffb948d2a463d2632e651a9ee7f5512c2",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480018/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-019.jpg",
+    "page": 19,
+    "bytes": 3586533,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "6f3ea753d87911460fc464ecc3deebc72b89bd75f73c651855ac146c92d8a773",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480019/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-020.jpg",
+    "page": 20,
+    "bytes": 3460988,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "a6b0b0b0391e56edf710d81ee1102c45a9bcc30b031849bf2428101ab915119a",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480020/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-021.jpg",
+    "page": 21,
+    "bytes": 3651646,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "c136e95734bf6003351c6c0e44240c83e645d574d0e00502dc54088c00fa1a53",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480021/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-022.jpg",
+    "page": 22,
+    "bytes": 3472640,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "34c65ccfd7532276fe6b8fe849f5499de7acaa24023c09a348de64c4d346a8cf",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480022/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-023.jpg",
+    "page": 23,
+    "bytes": 3553389,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "16aafad0809967e094961b817722ab95c229ae71161c14fffe4b5dfdde1351c9",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480023/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-024.jpg",
+    "page": 24,
+    "bytes": 3371175,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "ee233c5e07b1f093e123cc4b0ac1b75e19ba9f646b4aadd4bda39ea183456567",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480024/full/full/0/default.jpg"
+  },
+  {
+    "file": "page-025.jpg",
+    "page": 25,
+    "bytes": 3709323,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "4750890bb947a2653956be8f957b11284bd0bf1ff009e0fa0e2ce4f32e75de64",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480025/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-026.jpg",
+    "page": 26,
+    "bytes": 3218080,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "2bcb3ad93ec09d78b408d2261858fda73ab8586154e65cf2ab64e6e1a6a9c355",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480026/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-027.jpg",
+    "page": 27,
+    "bytes": 2448230,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "a62cb65ab02d80e4c8847a26108adb3be582ddd45b090a6b66dcbfa6cffc8549",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480027/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-028.jpg",
+    "page": 28,
+    "bytes": 1947193,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "d15ac3d82e2fd41cc0f1fbc411ce1feeb98026311ac2af39f296d7bffba61ba5",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480028/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-029.jpg",
+    "page": 29,
+    "bytes": 2034977,
+    "width": 6558,
+    "height": 4574,
+    "sha256": "d878fd0738781f851332cb2983ff83cc2715fd1bfd316a073442a0766fa63834",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480029/full/pct:100/0/default.jpg"
+  },
+  {
+    "file": "page-030.jpg",
+    "page": 30,
+    "bytes": 1215952,
+    "width": 3413,
+    "height": 4574,
+    "sha256": "b1970671af646c999f337476c3ad0aa183a57cee124490650dca8e32ecc30e0b",
+    "source": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:61:9:wdl_17619:10480030/full/pct:100/0/default.jpg"
+  }
+]

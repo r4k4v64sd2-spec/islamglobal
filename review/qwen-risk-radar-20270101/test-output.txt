@@ -1,0 +1,18 @@
+test_corrupt_columns (__main__.TestRegister.test_corrupt_columns) ... ok
+test_duplicate_id (__main__.TestRegister.test_duplicate_id) ... ok
+test_exact_generated_file (__main__.TestRegister.test_exact_generated_file) ... ok
+test_gate_all_refs (__main__.TestRegister.test_gate_all_refs) ... ok
+test_invalid_gate_link (__main__.TestRegister.test_invalid_gate_link) ... ok
+test_missing_cascade_link (__main__.TestRegister.test_missing_cascade_link) ... ok
+test_missing_source (__main__.TestRegister.test_missing_source) ... ok
+test_no_evidence_means_never_pass (__main__.TestRegister.test_no_evidence_means_never_pass) ... ok
+test_original (__main__.TestRegister.test_original) ... ok
+test_packages (__main__.TestRegister.test_packages) ... ok
+test_score_out_of_bounds (__main__.TestRegister.test_score_out_of_bounds) ... ok
+test_source_claim_closure_rejected (__main__.TestRegister.test_source_claim_closure_rejected) ... ok
+test_unknown_domain (__main__.TestRegister.test_unknown_domain) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.032s
+
+OK
