@@ -97,5 +97,46 @@
       "public_report_integrity_and_source_code_license_review"
     ],
     "no_live_money": true
+  },
+  "book_fund_v3": {
+    "decision_date": "2027-01-02",
+    "status": "planning_only",
+    "scope": "worldwide_country_region_requested_language_match",
+    "fund": "sadaqa_books_worldwide",
+    "intention": "voluntary_sadaqa",
+    "purposes": [
+      "book_printing_distribution"
+    ],
+    "preserve_legacy_restrictions": true,
+    "interfund_transfer": false,
+    "accept_donations": false,
+    "accept_book_requests": false,
+    "execute_payments": false,
+    "automatic_payout": false,
+    "recipient_charge": 0,
+    "actual_book_requests": 0,
+    "actual_books_printed_or_delivered": 0,
+    "confirmed_partners": 0,
+    "request_identity": "private_minimum_fields_only_after_security_approval",
+    "matching": "requested_country_area_region_language_edition_set_and_copies_no_substitution_without_consent",
+    "requires_verified_local_charity_and_documented_need": true,
+    "required_gates": [
+      "documented_need_and_request",
+      "verified_local_charity",
+      "country_and_region_distribution_legal_review",
+      "exact_language_and_edition_match",
+      "written_print_and_distribution_rights",
+      "independent_scholarly_and_native_language_review",
+      "print_ready_evidence",
+      "itemized_cost_and_budget",
+      "no_recipient_charge",
+      "two_independent_human_approvals",
+      "provider_bank_reconciliation",
+      "delivery_proof",
+      "privacy_and_redaction_review",
+      "operator_solicitation_and_payment_permission",
+      "owner_release_approval"
+    ],
+    "public_reports": "fund_currency_aggregate_and_redacted_approved_document_only_no_request_country_language_or_recipient_identifiers"
   }
 }

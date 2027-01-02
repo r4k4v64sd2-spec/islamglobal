@@ -15,6 +15,14 @@ for(const engine of [chromium,webkit]){
    const page=await c.newPage();page.on('pageerror',e=>errors.push(e.message));
    await page.goto('http://127.0.0.1:8000/destek.html');
    assert.equal(await page.locator('#destek .work-grid article').count(),8);
+   assert.equal(await page.locator('#bagis .developer-grid>article').count(),4);
+   assert.ok(await page.getByRole('heading',{name:'4 · Dünya çapında ücretsiz kitap basımı ve dağıtımı'}).isVisible());
+   assert.ok(await page.getByText('Henüz kitap talebi, gerçek bağış, basım ve sevkiyat kabul edilmiyor.',{exact:true}).isVisible());
+   assert.equal(await page.locator('#bagis form,#bagis input,#bagis textarea,#bagis button,[data-payment]').count(),0);
+   assert.equal(await page.locator('#bagis a[href]').count(),1);
+   assert.ok((await page.locator('#bagis a').getAttribute('href')).includes('/review/charity-ledger'));
+   assert.ok(await page.locator('#bagis [lang=en]').isVisible());
+   assert.equal(await page.locator('#bagis [lang=ar]').getAttribute('dir'),'rtl');
    assert.ok(await page.getByRole('heading',{name:'Büyük desteğe ihtiyacımız var. ✍'}).isVisible());
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    await page.getByRole('link',{name:'181 dilin açık iş tablosu'}).click();

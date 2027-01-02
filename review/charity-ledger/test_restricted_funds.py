@@ -1,6 +1,6 @@
 import unittest,json
 from copy import deepcopy
-from restricted_funds import RestrictedLedger,replay,FUNDS
+from restricted_funds import RestrictedLedger,replay,FUNDS,LEGACY_FUNDS,BOOK_FUND,BOOK_PURPOSE
 from ledger import digest
 
 def event(id,kind,**d):return {'id':'DEMO-'+id,'kind':kind,'data':d}
@@ -19,7 +19,7 @@ class FundTests(unittest.TestCase):
   self.assertEqual(before,l.public_demo_report());self.assertEqual(events,l.events)
  def test_three_funds(self):
   l=RestrictedLedger()
-  for i,k in enumerate(FUNDS):
+  for i,k in enumerate(LEGACY_FUNDS):
    id=str(i);p=proposal(k,id);l.submit(settlement(k,id));l.submit(p);l.submit(confirm(p,id));self.assertEqual(l.funds[k]['paid'],500)
   self.assertEqual(replay(l.events).public_demo_report(),l.public_demo_report());r=l.public_demo_report();self.assertEqual(r['actual_payments'],0);self.assertFalse(r['accept_donations']);self.assertEqual(len(r['public_documents']),3)
   for x in r['public_documents']:self.assertEqual(x['sha256'],digest(x['document']))
@@ -59,5 +59,6 @@ class PublicExportTests(unittest.TestCase):
    with self.assertRaises(ValueError):export(source,source)
  def test_policy_alignment(self):
   from pathlib import Path
-  p=json.loads(Path(__file__).with_name('target-policy.json').read_text());cfg=p['restricted_funds_v2'];self.assertFalse(p['accept_donations']);self.assertFalse(p['execute_payments']);self.assertFalse(cfg['automatic_payout']);self.assertFalse(cfg['interfund_transfer']);self.assertEqual(set(cfg['funds']),set(FUNDS));
-  for k,v in FUNDS.items():self.assertEqual((cfg['funds'][k]['intention'],set(cfg['funds'][k]['purposes'])),v)
+  p=json.loads(Path(__file__).with_name('target-policy.json').read_text());cfg=p['restricted_funds_v2'];self.assertFalse(p['accept_donations']);self.assertFalse(p['execute_payments']);self.assertFalse(cfg['automatic_payout']);self.assertFalse(cfg['interfund_transfer']);self.assertEqual(set(cfg['funds']),set(LEGACY_FUNDS));
+  for k,v in LEGACY_FUNDS.items():self.assertEqual((cfg['funds'][k]['intention'],set(cfg['funds'][k]['purposes'])),v)
+  books=p['book_fund_v3'];self.assertEqual(books['fund'],BOOK_FUND);self.assertEqual((books['intention'],set(books['purposes'])),FUNDS[BOOK_FUND]);self.assertFalse(books['accept_book_requests']);self.assertFalse(books['automatic_payout']);self.assertFalse(books['interfund_transfer'])
