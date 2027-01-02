@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "bcp47",
+    "iso639_3",
+    "script",
+    "direction"
+  ],
+  "properties": {
+    "bcp47": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z]{4})?(-[A-Za-z]{2}|-[0-9]{3})?$"
+    },
+    "iso639_3": {
+      "type": "string",
+      "pattern": "^[a-z]{3}$"
+    },
+    "script": {
+      "type": "string",
+      "pattern": "^[A-Z][a-z]{3}$"
+    },
+    "direction": {
+      "enum": [
+        "ltr",
+        "rtl"
+      ]
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ig://book/schema/language",
+  "title": "ISLAMGLOBAL Q4 language"
+}

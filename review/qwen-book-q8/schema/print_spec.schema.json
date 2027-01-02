@@ -1,0 +1,60 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "trim_mm",
+    "bleed_mm",
+    "binding",
+    "page_order",
+    "required_ppi"
+  ],
+  "properties": {
+    "trim_mm": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "number",
+        "minimum": 50,
+        "maximum": 500
+      }
+    },
+    "bleed_mm": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "binding": {
+      "enum": [
+        "perfect",
+        "saddle",
+        "sewn",
+        "hardcover"
+      ]
+    },
+    "page_order": {
+      "enum": [
+        "sequential",
+        "signatures"
+      ]
+    },
+    "signature_size": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 4
+    },
+    "required_ppi": {
+      "type": "integer",
+      "minimum": 150,
+      "maximum": 1200
+    },
+    "fonts_embedded_required": {
+      "type": "boolean"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ig://book/schema/print_spec",
+  "title": "ISLAMGLOBAL Q4 print_spec"
+}

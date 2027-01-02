@@ -1,0 +1,311 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "redistribution",
+    "translation",
+    "scholarly",
+    "audio"
+  ],
+  "properties": {
+    "redistribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "holder",
+        "evidence_ref",
+        "decided_at"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "granted",
+            "denied",
+            "missing",
+            "expired",
+            "disputed"
+          ]
+        },
+        "holder": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 200
+        },
+        "license_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 120
+        },
+        "evidence_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 400
+        },
+        "decided_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "expires_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "scope": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "digital",
+              "download",
+              "print",
+              "listen"
+            ]
+          }
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 600
+        }
+      }
+    },
+    "translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "holder",
+        "evidence_ref",
+        "decided_at"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "granted",
+            "denied",
+            "missing",
+            "expired",
+            "disputed"
+          ]
+        },
+        "holder": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 200
+        },
+        "license_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 120
+        },
+        "evidence_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 400
+        },
+        "decided_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "expires_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "scope": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "digital",
+              "download",
+              "print",
+              "listen"
+            ]
+          }
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 600
+        }
+      }
+    },
+    "scholarly": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "holder",
+        "evidence_ref",
+        "decided_at"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "granted",
+            "denied",
+            "missing",
+            "expired",
+            "disputed"
+          ]
+        },
+        "holder": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 200
+        },
+        "license_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 120
+        },
+        "evidence_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 400
+        },
+        "decided_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "expires_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "scope": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "digital",
+              "download",
+              "print",
+              "listen"
+            ]
+          }
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 600
+        }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "holder",
+        "evidence_ref",
+        "decided_at"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "granted",
+            "denied",
+            "missing",
+            "expired",
+            "disputed"
+          ]
+        },
+        "holder": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 200
+        },
+        "license_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 120
+        },
+        "evidence_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 400
+        },
+        "decided_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "expires_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "scope": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "digital",
+              "download",
+              "print",
+              "listen"
+            ]
+          }
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 600
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ig://book/schema/rights",
+  "title": "ISLAMGLOBAL Q4 rights"
+}
