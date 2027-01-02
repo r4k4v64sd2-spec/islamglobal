@@ -109,6 +109,7 @@ on:
       - 'scripts/build_world_language_scope.py'
       - 'scripts/check_world_language_scope.cjs'
       - 'scripts/check_world_language_scope_browser.mjs'
+      - 'review/world-source-intake/**'
       - 'portfolio/islamglobal-language-target.json'
       - 'scripts/check_world_languages.mjs'
       - 'portfolio/islamglobal-world-institution-audit.json'
@@ -211,6 +212,7 @@ jobs:
       - run: python3 scripts/check_topic_locale_index.py
       - run: python3 scripts/build_world_language_scope.py --check
       - run: node scripts/check_world_language_scope.cjs
+      - run: python3 review/world-source-intake/check_world_source_matrix.py
       - run: python3 scripts/check_equal_language_coverage.py
       - name: Verify independent book intake boundary (review only)
         run: node review/qwen-book-q4-intake/q4-intake-gate.test.cjs site/locales

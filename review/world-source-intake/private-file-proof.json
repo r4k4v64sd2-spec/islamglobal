@@ -1,0 +1,454 @@
+{
+  "schema": 1,
+  "scope": "Provider metadata and private file structure, no independent approval",
+  "date": "2027-01-02",
+  "quran_text": [
+    {
+      "iso6393": "aar",
+      "key": "afar_hamza",
+      "version": "1.0.2",
+      "title": "Afar Translation - Mahmoud Abdulqader Hamza",
+      "source": "https://quranenc.com/downloads/sqlite/afar_hamza.zip",
+      "zip": {
+        "bytes": 547083,
+        "sha256": "a430e60706f98f19fa96e52718d8591aa69ec55d04e96ddfdeacff86eeb1af82"
+      },
+      "sqlite": {
+        "bytes": 1310720,
+        "sha256": "0fb6abc970a0ea0df6fec49cceb4c92a794a63e9f8c86bf984afbcd84594dc1d"
+      },
+      "suras": 114,
+      "rows": 6236,
+      "exact_coordinates": true,
+      "nonempty_translations": true,
+      "state": "private_structure_verified",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "run",
+      "key": "ikirundi_gehiti",
+      "version": "1.0.5",
+      "title": "Kirundi Translation - Yusuf Gahiti",
+      "source": "https://quranenc.com/downloads/sqlite/ikirundi_gehiti.zip",
+      "zip": {
+        "bytes": 696663,
+        "sha256": "b003ed2d44d804c506308960db422c777c26a75ca713c9f59fe540a7866c457b"
+      },
+      "sqlite": {
+        "bytes": 1802240,
+        "sha256": "75ab1466db562e38b7bef560767692fae92aad6f79a182ca41a5480394469318"
+      },
+      "suras": 114,
+      "rows": 6236,
+      "exact_coordinates": true,
+      "nonempty_translations": true,
+      "state": "private_structure_verified",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "mos",
+      "key": "moore_rwwad",
+      "version": "1.0.2",
+      "title": "Moore Translation - Rowwad Translation Center",
+      "source": "https://quranenc.com/downloads/sqlite/moore_rwwad.zip",
+      "zip": {
+        "bytes": 436203,
+        "sha256": "699b7690163f3c4aa160b96b56fd763527729b412caa7f3f070f091930b0184b"
+      },
+      "sqlite": {
+        "bytes": 1081344,
+        "sha256": "f76b60a425b4bfbf497f1d1b1911cd85e248ba05e7d8bcfa3ec61511c6421d28"
+      },
+      "suras": 114,
+      "rows": 6236,
+      "exact_coordinates": true,
+      "nonempty_translations": true,
+      "state": "private_structure_verified",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    }
+  ],
+  "hadith_arabic_reference": {
+    "version": "v1.9.0",
+    "rows": 3582,
+    "sha256": "3a82c6015e27365865301d82d8c4a7fb37f8c6901f54de945663e978f4a16695",
+    "matches_previous_manifest": true
+  },
+  "hadith": [
+    {
+      "iso6393": "tgl",
+      "provider_code": "tl",
+      "version": "v1.51.0",
+      "source": "https://hadeethenc.com/en/browse/download/tl/csv",
+      "version_check": "https://hadeethenc.com/en/check/tl/v1.51.0",
+      "file": {
+        "bytes": 9838804,
+        "sha256": "785a11894c2ddeb56421d4a12d11b4a5e5a0eefb3e10962ed9f189edfc248517"
+      },
+      "version_evidence": {
+        "bytes": 42846,
+        "sha256": "d599a06e62647f0b8ee71ecff9c123b3ab2b1e0264542ea407a5d2eb489df784"
+      },
+      "version_current": true,
+      "rows": 1949,
+      "missing_fields": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 1,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "missing_field_ids": {
+        "explanation": [
+          "2754"
+        ]
+      },
+      "arabic_differences": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "arabic_difference_ids": {},
+      "arabic_missing_ids": [],
+      "state": "quarantined",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "prs",
+      "provider_code": "prs",
+      "version": "v1.30.0",
+      "source": "https://hadeethenc.com/en/browse/download/prs/csv",
+      "version_check": "https://hadeethenc.com/en/check/prs/v1.30.0",
+      "file": {
+        "bytes": 4530849,
+        "sha256": "cfef0295c61c59ab251f0b12b2d63897e69b5b06f1a00cb81f2bda813f99805d"
+      },
+      "version_evidence": {
+        "bytes": 42997,
+        "sha256": "df4e728bf633f2d676ada9fe3ac3f0168c3f27c4773689b962e935c6f02f5912"
+      },
+      "version_current": true,
+      "rows": 842,
+      "missing_fields": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "missing_field_ids": {},
+      "arabic_differences": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "arabic_difference_ids": {},
+      "arabic_missing_ids": [],
+      "state": "private_structure_verified",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "mos",
+      "provider_code": "mos",
+      "version": "v1.30.0",
+      "source": "https://hadeethenc.com/en/browse/download/mos/csv",
+      "version_check": "https://hadeethenc.com/en/check/mos/v1.30.0",
+      "file": {
+        "bytes": 3373026,
+        "sha256": "fdba84f662a91c3105e26ad18a01e3bf1ba9910ded72193e43ffa6524a6d7928"
+      },
+      "version_evidence": {
+        "bytes": 42997,
+        "sha256": "618ab1f120d8a8afa391b024759a5c1e8c7bc3206c63db20194fa3bba26aadfa"
+      },
+      "version_current": true,
+      "rows": 723,
+      "missing_fields": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "missing_field_ids": {},
+      "arabic_differences": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "arabic_difference_ids": {},
+      "arabic_missing_ids": [],
+      "state": "private_structure_verified",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "mlg",
+      "provider_code": "mg",
+      "version": "v1.21.0",
+      "source": "https://hadeethenc.com/en/browse/download/mg/csv",
+      "version_check": "https://hadeethenc.com/en/check/mg/v1.21.0",
+      "file": {
+        "bytes": 3009565,
+        "sha256": "643760b619b287c08a279836355f327c132740e2490c98e1be03ee69b235468e"
+      },
+      "version_evidence": {
+        "bytes": 42846,
+        "sha256": "9dd9923d54d8e715e582ccaeda937226acb4a4914d8b48af0fcc05ebf5ccaa70"
+      },
+      "version_current": true,
+      "rows": 668,
+      "missing_fields": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "missing_field_ids": {},
+      "arabic_differences": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "arabic_difference_ids": {},
+      "arabic_missing_ids": [],
+      "state": "private_structure_verified",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "bam",
+      "provider_code": "bm",
+      "version": "v1.21.0",
+      "source": "https://hadeethenc.com/en/browse/download/bm/csv",
+      "version_check": "https://hadeethenc.com/en/check/bm/v1.21.0",
+      "file": {
+        "bytes": 1251460,
+        "sha256": "5a85e2fbfa8c4181d37b8a26d1a52ab7f31553de41f9d705caa35f833d3f4567"
+      },
+      "version_evidence": {
+        "bytes": 42846,
+        "sha256": "9e68ae8a91f28ff6c5757f6b3069fd19f3ac7d4c7ecfef56523fc0973b92ddd6"
+      },
+      "version_current": true,
+      "rows": 330,
+      "missing_fields": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "missing_field_ids": {},
+      "arabic_differences": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "arabic_difference_ids": {},
+      "arabic_missing_ids": [],
+      "state": "private_structure_verified",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "run",
+      "provider_code": "rn",
+      "version": "v1.7.0",
+      "source": "https://hadeethenc.com/en/browse/download/rn/csv",
+      "version_check": "https://hadeethenc.com/en/check/rn/v1.7.0",
+      "file": {
+        "bytes": 937717,
+        "sha256": "b12d5440a028ea9ff84c7f157c6d195d8e6f05caa3a70f325a6d167dadd6056d"
+      },
+      "version_evidence": {
+        "bytes": 42695,
+        "sha256": "c31091de4243f21c4f5e8377658506a18b92dd80091fe712f73f4b81691633bb"
+      },
+      "version_current": true,
+      "rows": 185,
+      "missing_fields": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "missing_field_ids": {},
+      "arabic_differences": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "arabic_difference_ids": {},
+      "arabic_missing_ids": [],
+      "state": "private_structure_verified",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "yao",
+      "provider_code": "yao",
+      "version": "v1.11.0",
+      "source": "https://hadeethenc.com/en/browse/download/yao/csv",
+      "version_check": "https://hadeethenc.com/en/check/yao/v1.11.0",
+      "file": {
+        "bytes": 277424,
+        "sha256": "3a21970f31e3064caecda35afaead26bac3285045f2f3d1a51d83074a1be85f1"
+      },
+      "version_evidence": {
+        "bytes": 42997,
+        "sha256": "1a5b1b33f7b81e0ea474d45680151694d002ebbc76cb2aef833bb66f1966a681"
+      },
+      "version_current": true,
+      "rows": 79,
+      "missing_fields": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "missing_field_ids": {},
+      "arabic_differences": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "arabic_difference_ids": {},
+      "arabic_missing_ids": [],
+      "state": "private_structure_verified",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "kmr",
+      "provider_code": "kmr",
+      "version": "v1.12.0",
+      "source": "https://hadeethenc.com/en/browse/download/kmr/csv",
+      "version_check": "https://hadeethenc.com/en/check/kmr/v1.12.0",
+      "file": {
+        "bytes": 2464433,
+        "sha256": "00b5cee58fc56583e4744fce046bd5bcc0fbd616d26e18d463df39bad26b1268"
+      },
+      "version_evidence": {
+        "bytes": 42997,
+        "sha256": "66c1d222000026f6ca5109bb5ad9daf5e4ab9b6d2a98e4fe9b28ccf6650e7c47"
+      },
+      "version_current": true,
+      "rows": 419,
+      "missing_fields": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "missing_field_ids": {},
+      "arabic_differences": {
+        "title": 0,
+        "hadith_text": 0,
+        "explanation": 0,
+        "grade": 0,
+        "takhrij": 0
+      },
+      "arabic_difference_ids": {},
+      "arabic_missing_ids": [],
+      "state": "private_structure_verified",
+      "native_review": "pending",
+      "scholarly_review": "pending",
+      "rights": "conditional_provider_terms; independent approval pending",
+      "public_release": false
+    }
+  ],
+  "book": [
+    {
+      "iso6393": "aar",
+      "provider_code": "aa",
+      "item_id": "886880",
+      "title": "cisnul muslim kitaaba - Qafár afa - saqiid bin qali bin wahfil qhactaani",
+      "catalog_url": "https://islamhouse.com/aa/books/886880/",
+      "pdf_source": "https://d1.islamhouse.com/data/aa/ih_books/single/aa_hesn_Almoslem.pdf",
+      "pdf_head_status": 200,
+      "pdf_head_bytes": 768165,
+      "catalog_sha256": "12d48febcf04bada7a3f98e0dab1c0f3bec3904304b2aef93603cd6770c11dcf",
+      "head_sha256": "64f2ac44835cae909067df0859cb214655156567c85a817b0af55ff40897e116",
+      "state": "book_item_metadata_and_pdf_HEAD_only",
+      "local_file": false,
+      "rights": "item_specific_permission_pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "run",
+      "provider_code": "rn",
+      "item_id": "2837439",
+      "title": "IYUBAHIRIZWA  RY'ISHIRWA MU NGIRO  MU KUGENDERA  INYIGISHO, IMICO  N'IMIGENZO VY'INTUMWA N'IGARARIZA - rn - Abdul Aziz bin Abdullah bin Baz",
+      "catalog_url": "https://islamhouse.com/rn/books/2837439/",
+      "pdf_source": "https://d1.islamhouse.com/data/rn/ih_books/single/rn-2837439-wujub-al3amal-bi-sunnat-arasul-pppp.pdf",
+      "pdf_head_status": 200,
+      "pdf_head_bytes": 433368,
+      "catalog_sha256": "23a55bd6ea8c672c8b591e1fe5d9301d0676cdfd1734784d7efc2ae4b2557e9c",
+      "head_sha256": "3d3440107ffdd948f09260b753a08b818fe261006a0f0f95fddd701c3b81166a",
+      "state": "book_item_metadata_and_pdf_HEAD_only",
+      "local_file": false,
+      "rights": "item_specific_permission_pending",
+      "public_release": false
+    },
+    {
+      "iso6393": "mos",
+      "provider_code": "mos",
+      "item_id": "2837461",
+      "title": "A Mʋhammad -pʋʋsg la tɩlgr be a yĩnga- kãndagrã, a tũudmã wεεngẽ la a tʋmd-n-taarã la a zʋgdã. - Moore - Ahmad ibn Uthman Al-Mazid",
+      "catalog_url": "https://islamhouse.com/mos/books/2837461/",
+      "pdf_source": "https://d1.islamhouse.com/data/mos/ih_books/single/mos-2837461-hadii-annabi-fi-akhlaquh-wa-mu3amalath.pdf",
+      "pdf_head_status": 200,
+      "pdf_head_bytes": 1603197,
+      "catalog_sha256": "0e7250955c82bf270bd3acba72c47e2cde59ca6795bf9993e4815a50d635572e",
+      "head_sha256": "97074e8779ea32759f4dd369c18564c1ed866990e542ad903c33d52e0955afed",
+      "state": "book_item_metadata_and_pdf_HEAD_only",
+      "local_file": false,
+      "rights": "item_specific_permission_pending",
+      "public_release": false
+    }
+  ],
+  "public_release": false
+}
