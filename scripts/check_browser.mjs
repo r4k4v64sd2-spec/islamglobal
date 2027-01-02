@@ -204,6 +204,40 @@ for(const [engine,browserType,width,height,mobile] of [['chromium-desktop',chrom
   }finally{await ctx.close()}
  });
 
+
+ await check(engine+' home appearance settings respect device privacy and simplified navigation',async()=>{
+   const ctx=await browser.newContext(contextOptions),external=[],errors=[];
+   try{
+    await ctx.route('**/*',route=>{const u=new URL(route.request().url());if(u.origin===new URL(base).origin)return route.continue();external.push(u.hostname);return route.abort()});
+    const tab=await ctx.newPage();tab.on('pageerror',e=>errors.push(e.message));await go(tab,'/');
+    const settings=tab.locator('#home-access-settings'),menu=tab.locator('#home-simple-nav'),large=tab.locator('#home-access-large'),contrast=tab.locator('#home-access-contrast'),motion=tab.locator('#home-access-motion'),remember=tab.locator('#home-access-remember'),reset=tab.locator('#home-access-reset');
+    await tab.waitForFunction(()=>!document.getElementById('home-access-options').disabled);
+    await settings.locator('summary').click();
+    const prior=await tab.locator('#home-voice-text').evaluate(n=>parseFloat(getComputedStyle(n).fontSize));
+    await large.check();await contrast.check();await motion.check();
+    assert.equal(await tab.locator('body').getAttribute('data-ig-large'),'true');
+    assert.equal(await tab.locator('body').getAttribute('data-ig-contrast'),'true');
+    assert.equal(await tab.locator('body').getAttribute('data-ig-reduce-motion'),'true');
+    const sample=await tab.locator('#home-voice-text').evaluate(n=>({font:parseFloat(getComputedStyle(n).fontSize),color:getComputedStyle(n).color,transition:getComputedStyle(n).transitionDuration,scroll:document.documentElement.scrollWidth,width:innerWidth}));
+    assert(sample.font>prior,JSON.stringify(sample));assert.equal(sample.color,'rgb(0, 0, 0)');assert.equal(sample.transition,'0s');
+    assert(sample.scroll<=sample.width+1,JSON.stringify(sample));
+    assert.equal(await tab.evaluate(()=>localStorage.getItem('islamglobal.home.accessibility.v1')),null);
+    await menu.locator('summary').click();
+    const links=menu.locator('nav a');assert.equal(await links.count(),6);assert(await links.first().isVisible());
+    const targets=await links.evaluateAll(ns=>ns.map(n=>{const r=n.getBoundingClientRect();return [r.width,r.height,r.left,r.right]}));assert(targets.every(([w,h,l,r])=>w>=44&&h>=44&&l>=0&&r<=width+1),JSON.stringify(targets));
+    await links.first().focus();assert(await links.first().evaluate(n=>n===document.activeElement));
+    await remember.check();const value=await tab.evaluate(()=>JSON.parse(localStorage.getItem('islamglobal.home.accessibility.v1')));assert.deepEqual(value,{large:true,contrast:true,reduceMotion:true});
+    await go(tab,'/');await tab.waitForFunction(()=>document.body.dataset.igLarge==='true');await settings.locator('summary').click();assert(await large.isChecked());assert(await remember.isChecked());
+    await reset.click();assert(!(await large.isChecked()));assert(!(await remember.isChecked()));assert.equal(await tab.locator('body').getAttribute('data-ig-large'),'false');assert.equal(await tab.evaluate(()=>localStorage.getItem('islamglobal.home.accessibility.v1')),null);
+    assert.deepEqual(external,[]);assert.deepEqual(errors,[]);
+    const blocked=await browser.newContext(contextOptions);
+    try{const p=await blocked.newPage();await p.addInitScript(()=>Object.defineProperty(window,'localStorage',{configurable:true,get(){throw new Error('storage blocked')}}));await go(p,'/');await p.locator('#home-access-settings summary').click();assert(await p.locator('#home-access-remember').isDisabled());await p.locator('#home-access-large').check();assert.equal(await p.locator('body').getAttribute('data-ig-large'),'true');}finally{await blocked.close()}
+    const nojs=await browser.newContext({...contextOptions,javaScriptEnabled:false});
+    try{const p=await nojs.newPage();await go(p,'/');await p.locator('#home-simple-nav summary').click();assert(await p.locator('#home-simple-nav nav a').first().isVisible());assert(await p.locator('#home-access-options').isDisabled());}finally{await nojs.close()}
+    return {largeText:true,highContrast:true,reducedMotion:true,optInStorage:true,reset:true,storageBlockedFallback:true,noJSMenu:true,viewport:width,physicalAT:'not tested'};
+   }finally{await ctx.close()}
+ });
+
  await check(engine+' home primary navigation exposes all destinations without swiping',async()=>{
   const ctx=await browser.newContext(contextOptions);
   try {

@@ -90,6 +90,9 @@ voice=(site/'home-accessibility.js').read_text(encoding='utf-8')
 assert 'v.localService === true' in voice and "start.addEventListener('click'" in voice
 assert not re.search(r'\b(fetch|XMLHttpRequest|WebSocket|SpeechRecognition|getUserMedia|sendBeacon)\b',voice)
 assert 'home-voice-stop' in home and 'id="home-voice-status" role="status"' in home
+assert all('id="home-access-'+v+'"' in home for v in ('large','contrast','motion','remember','reset','options'))
+assert 'id="home-simple-nav"' in home and 'Bu cihazda hatırla' in home
+assert 'islamglobal.home.accessibility.v1' in voice and 'localStorage' in voice
 assert 'href="/world-languages"' in home
 contact=(site/'iletisim.html').read_text(encoding='utf-8')
 c=Page(contact)

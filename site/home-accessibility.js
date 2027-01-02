@@ -65,3 +65,41 @@
   window.addEventListener('pagehide',halt);
   ready();
 })();
+
+/* Appearance preferences are independent from speech; nothing is transmitted. */
+(() => {
+  'use strict';
+  const fields=document.getElementById('home-access-options');
+  const status=document.getElementById('home-access-settings-status');
+  const remember=document.getElementById('home-access-remember');
+  const reset=document.getElementById('home-access-reset');
+  const body=document.body;
+  const options={large:document.getElementById('home-access-large'),contrast:document.getElementById('home-access-contrast'),reduceMotion:document.getElementById('home-access-motion')};
+  if(!fields||!status||!remember||!reset||!body||Object.values(options).some(v=>!v))return;
+  const key='islamglobal.home.accessibility.v1';
+  let storageAvailable=true;
+  const report=(s)=>{status.textContent=s};
+  function storage(operation){try{return operation(window.localStorage)}catch{storageAvailable=false;remember.checked=false;remember.disabled=true;report('Bu cihazda kayıt kullanılamıyor; ayarlar bu ziyaret için çalışır. / Device storage unavailable; settings work for this visit.');return null}}
+  const saved=storage(s=>s.getItem(key));
+  if(saved){
+    try{
+      const value=JSON.parse(saved);
+      if(value&&typeof value==='object'&&!Array.isArray(value)&&Object.keys(value).length===3&&Object.keys(options).every(k=>Object.hasOwn(value,k)&&typeof value[k]==='boolean')){
+        remember.checked=true;for(const k of Object.keys(options))options[k].checked=value[k];
+      } else storage(s=>s.removeItem(key));
+    }catch{storage(s=>s.removeItem(key))}
+  }
+  function apply(persist=true){
+    const current={};
+    for(const [k,control] of Object.entries(options)){current[k]=control.checked;body.dataset['ig'+k[0].toUpperCase()+k.slice(1)]=String(control.checked)}
+    if(persist&&storageAvailable){
+      if(remember.checked)storage(s=>s.setItem(key,JSON.stringify(current)));
+      else storage(s=>s.removeItem(key));
+    }
+    if(storageAvailable)report(remember.checked?'Ayarlar yalnız bu cihazda saklanır. / Settings saved only on this device.':'Ayarlar yalnız bu ziyaret için geçerlidir. / Settings apply only to this visit.');
+  }
+  fields.disabled=false;
+  for(const control of [...Object.values(options),remember])control.addEventListener('change',()=>apply());
+  reset.addEventListener('click',()=>{for(const control of Object.values(options))control.checked=false;remember.checked=false;apply();if(storageAvailable)report('Varsayılan görünüm geri getirildi; kayıt silindi. / Default appearance restored; saved settings removed.')});
+  apply(false);
+})();
