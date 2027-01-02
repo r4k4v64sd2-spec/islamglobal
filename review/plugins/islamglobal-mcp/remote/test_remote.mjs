@@ -20,9 +20,15 @@ for(const row of records){
   assert.deepEqual(JSON.parse(r.content[0].text),r.structuredContent);
   n++;
 }
-for(const [query,id] of [['Türkçe','language-tur'],['181 dil','language-overview'],['iso eng','language-eng'],['Kurdish','language-kur'],['العربية','language-ara']]){
+for(const [query,id] of [['Türkçe','language-tur'],['181 dil','language-overview'],['iso eng','language-eng'],['Kurdish','language-kur'],['العربية','language-ara'],['all languages','language-overview'],['tüm diller','language-overview'],['dünya dilleri','language-overview'],['Dünyanın bütün dillerinde tamamlandı mı?','language-overview']]){
   const r=await client.callTool({name:'search',arguments:{query}});
   check(query,r.structuredContent?.results.some(x=>x.id===id));
+}
+const scope=await client.callTool({name:'fetch',arguments:{id:'language-overview'}});
+check('global access is goal, not proof of completion',scope.structuredContent?.metadata.snapshot_scope==='initial_wave_public_ledger_only'&&scope.structuredContent.metadata.ultimate_goal==='all_world_languages_no_fixed_ceiling'&&scope.structuredContent.metadata.worldwide_coverage_verified===false);
+for(const query of ['iso engdummy','diso eng','iso eng-xyz']){
+  const result=await client.callTool({name:'search',arguments:{query}});
+  check('partial ISO token rejected',!result.structuredContent?.results.some(x=>x.id==='language-eng'));
 }
 for(const query of ['','a'.repeat(161)]){
   const r=await client.callTool({name:'search',arguments:{query}});

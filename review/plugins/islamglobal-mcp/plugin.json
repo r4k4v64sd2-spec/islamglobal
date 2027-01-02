@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "islamglobal-source-status",
-  "version": "0.1.0",
-  "description": "Local review candidate. Retrieve public language-source and project preparation status, not religious rulings or full translations.",
+  "version": "0.1.1",
+  "description": "Local review candidate. Retrieve initial-wave public language-source and project preparation status; never infer a worldwide language limit, not religious rulings or full translations.",
   "author": {"name": "ISLAMGLOBAL", "url": "https://islamglobal.pages.dev/"},
   "homepage": "https://islamglobal.pages.dev/",
   "repository": "https://github.com/r4k4v64sd2-spec/islamglobal"

@@ -14,7 +14,7 @@ export function searchRecords(query){
     for(const {normalized:a,tokens:at} of d.aliases){
       if(q===a)score=Math.max(score,120+a.length);
       else if(d.metadata.kind==='language_status'&&/^[a-z]{2,3}(?:-[a-z0-9]{2,8})*$/.test(a)){
-        if(q.includes('iso '+a))score=Math.max(score,110+a.length);
+        if(new RegExp('(?<![\\p{L}\\p{N}_-])iso '+a+'(?![\\p{L}\\p{N}_-])','u').test(q))score=Math.max(score,110+a.length);
       } else if(at.length&&at.every(t=>t.length>=3&&qt.has(t)))score=Math.max(score,60+at.length*5+a.length+(d.metadata.kind==='language_status'?30:0));
       else if(a.length>=4&&q.includes(a)&&/[^\x00-\x7F]/.test(a))score=Math.max(score,30+a.length);
     }
@@ -29,7 +29,7 @@ export function fetchRecord(id){
 }
 function result(data){return {structuredContent:data,content:[{type:'text',text:JSON.stringify(data)}]};}
 function makeServer(){
-  const server=new McpServer({name:'ISLAMGLOBAL Source Status',version:'0.2.0',websiteUrl:'https://islamglobal.pages.dev'},{instructions:'Public project research status only. Not Quran translation, religious ruling, scholarly approval or permission. Cite returned canonical status URL. Search then fetch.'});
+  const server=new McpServer({name:'ISLAMGLOBAL Source Status',version:'0.2.1',websiteUrl:'https://islamglobal.pages.dev'},{instructions:'Public initial-wave source research status only; not a worldwide language count. Not Quran translation, religious ruling, scholarly approval or permission. Cite returned canonical status URL. Search then fetch.'});
   const item=z.object({id:z.string(),title:z.string(),url:z.string().url()});
   server.registerTool('search',{title:'Search public source status',description:'Search public language-source and project-preparation records. Not a religious answer service.',inputSchema:{query:z.string().min(1).max(160)},outputSchema:{results:z.array(item)},annotations:read},({query})=>result({results:searchRecords(query)}));
   server.registerTool('fetch',{title:'Fetch public source status',description:'Fetch one stable public status record by ID from search. Never fetch arbitrary URLs.',inputSchema:{id:z.string().min(1).max(64)},outputSchema:{id:z.string(),title:z.string(),text:z.string(),url:z.string().url(),metadata:z.record(z.string(),z.unknown())},annotations:read},({id})=>result(fetchRecord(id)));

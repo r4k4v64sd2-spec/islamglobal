@@ -1,8 +1,8 @@
-# ISLAMGLOBAL remote MCP review candidate (not deployed)
+# ISLAMGLOBAL remote MCP 0.2.1 review candidate (not deployed)
 Uses the official MCP SDK Web Standards transport, with no private data, sessions,
 arbitrary URL retrieval, DB, external calls, or subscriber identity. Each record is
 derived from the existing validated public snapshot. No Quran text, fatwa or approval
-is served. Missing source options do not prove global absence.
+is served. Missing source options do not prove global absence. The 181 public ISO identity records are an initial snapshot; all worldwide languages are the objective without a fixed ceiling.
 
 ## Reproduce
 Install ../requirements.txt into a Python virtual environment, then:

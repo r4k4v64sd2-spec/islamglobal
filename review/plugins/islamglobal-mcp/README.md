@@ -1,6 +1,6 @@
-# ISLAMGLOBAL Source Status 0.1.0 — review only
+# ISLAMGLOBAL Source Status 0.1.1 — review only
 
-ISLAMGLOBAL's first executable read-only MCP plugin candidate. The snapshot is limited to the public preparation site's 181 ISO language status rows and four project/status records (185 records total). The public source SHA-256 is embedded in catalog.json and verified against the source site; the records are not Quran translations, religious rulings or independent approval. There is no API key, paid service, user account, private project data, third-party text mirror, analytics or outgoing URL retrieval.
+ISLAMGLOBAL's first executable read-only MCP plugin candidate. The snapshot is limited to the public preparation site's 181 ISO identity status rows and four project/status records (185 records total), an initial public evidence snapshot, not the final worldwide language ceiling. The ultimate objective is access across all world languages without a numerical cap. The plugin does not expose unapproved expanded catalogues or infer absence outside the current public ledger.  The public source SHA-256 is embedded in catalog.json and verified against the source site; the records are not Quran translations, religious rulings or independent approval. There is no API key, paid service, user account, private project data, third-party text mirror, analytics or outgoing URL retrieval.
 
 ## Local test (Python 3.12)
 
