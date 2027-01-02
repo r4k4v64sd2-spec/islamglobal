@@ -31,8 +31,13 @@ try{
       assert.equal(await page.locator('.world-goal-details').evaluate(n=>n.open),false);
       const jump=page.locator('.world-search-jump');const bounds=await jump.boundingBox();assert(bounds&&bounds.y+bounds.height<=height,JSON.stringify(bounds));
       await jump.click();assert.equal(await page.locator('#world-query').evaluate(n=>document.activeElement===n),true);
-      const controls=await page.locator('.world-filters input,.world-filters select,.world-filters button').evaluateAll(nodes=>nodes.map(n=>({height:n.getBoundingClientRect().height,width:n.getBoundingClientRect().width})));
-      assert(controls.length===4&&controls.every(x=>x.height>=44&&x.width>=44),JSON.stringify(controls));
+      const filterGroups=page.locator('.world-filters');
+      assert.equal(await filterGroups.count(),2,'initial wave and all-language filters');
+      for(const [index,queryId] of ['world-query','all-language-query'].entries()){
+       const group=filterGroups.nth(index);assert.equal(await group.locator('#'+queryId).count(),1);
+       const controls=await group.locator('input,select,button').evaluateAll(nodes=>nodes.map(n=>({height:n.getBoundingClientRect().height,width:n.getBoundingClientRect().width})));
+       assert(controls.length===4&&controls.every(x=>x.height>=44&&x.width>=44),JSON.stringify({queryId,controls}));
+      }
       await page.locator('#world-next').focus();await page.keyboard.press('Enter');
       assert.equal(await page.locator('#world-results').evaluate(n=>document.activeElement===n),true);
       assert.match(await page.locator('#world-status').textContent(),/2 \/ 4/);
