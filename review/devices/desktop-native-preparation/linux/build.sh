@@ -52,6 +52,18 @@ if [[ "${REQUIRE_GUI_SMOKE:-0}" == 1 ]]; then
 else
   echo 'GUI smoke test NOT RUN; enable REQUIRE_GUI_SMOKE=1 under Xvfb' | tee -a build/runtime-selftest.txt
 fi
+# Independent client traverses the extracted application on a fresh accessibility bus.
+# The test helper and D-Bus/Xvfb are runner-only and never packaged.
+if [[ "${REQUIRE_ATSPI_SMOKE:-0}" == 1 ]]; then
+  command -v xvfb-run
+  command -v dbus-run-session
+  : > build/external-atspi-selftest.txt
+  for l in en tr ar; do
+    timeout 30 xvfb-run -a dbus-run-session -- /usr/bin/python3 atspi_consumer.py "$app" "$l" | tee -a build/external-atspi-selftest.txt
+  done
+else
+  echo 'External AT-SPI smoke test NOT RUN; set REQUIRE_ATSPI_SMOKE=1 with a private D-Bus/Xvfb environment' > build/external-atspi-selftest.txt
+fi
 dpkg-deb -I "$out" > build/package-control.txt
 (cd build && sha256sum ./*.deb > SHA256SUMS)
 cat build/SHA256SUMS
