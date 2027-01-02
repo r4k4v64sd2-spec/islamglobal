@@ -26,7 +26,12 @@ for(const engine of [chromium,webkit]){
    assert.equal(await page.locator('#bagis [lang=ar]').getAttribute('dir'),'rtl');
    assert.ok(await page.getByRole('heading',{name:'Büyük desteğe ihtiyacımız var. ✍'}).isVisible());
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-   await page.getByRole('link',{name:'181 dilin açık iş tablosu'}).click();
+   // The published inventory is explicitly a first wave, not a limit on world languages.
+   const gapLink=page.getByRole('link',{name:`İlk ${gapCount} dilin araştırma tablosu`,exact:true});
+   assert.equal(await gapLink.count(),1);
+   assert.equal(await gapLink.getAttribute('href'),'/language-gaps.html');
+   assert.ok(await page.getByText(/Bu ilk araştırma dalgasıdır; tüm dünya dilleri hedef kapsamındadır\./).isVisible());
+   await gapLink.click();
    assert.equal(await page.locator('tbody tr').count(),gapCount);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    assert.equal(await page.locator('a[download]').count(),2);
