@@ -59,6 +59,10 @@ jobs:
         if: always()
         with:
           name: islamglobal-ios-ipados-simulator-launch-evidence
-          path: review/devices/ios-native-preparation/build/*-launch.txt
+          path: |
+            review/devices/ios-native-preparation/build/*-launch.txt
+            review/devices/ios-native-preparation/build/*-accessibility-settings.txt
+            review/devices/ios-native-preparation/build/*-normal.png
+            review/devices/ios-native-preparation/build/*-max-accessibility.png
           if-no-files-found: warn
           retention-days: 3
