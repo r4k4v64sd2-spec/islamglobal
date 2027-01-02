@@ -115,3 +115,80 @@ body.ig-v4[data-ig-contrast="true"] :focus-visible{outline:3px solid #000!import
 body.ig-v4[data-ig-reduce-motion="true"],body.ig-v4[data-ig-reduce-motion="true"] *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(prefers-reduced-motion:reduce){body.ig-v4,body.ig-v4 *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(forced-colors:active){body.ig-v4 :is(.ig-access-settings,.ig-simple-nav,.ig-access-help) *{forced-color-adjust:auto}}
+
+/* Diamond home: static layered depth, never simulated camera or parallax.
+   Scoped to TR/EN/localized landing pages; source and navigation unchanged. */
+@media screen and (forced-colors:none) {
+  :is(.ig-v4,.ig-home-en,.ig-localized) {
+    --ig-depth-edge:#afc9b8;
+    --ig-depth-pink:#f8e8ee;
+    --ig-depth-forest:#103c2c;
+    --ig-depth-shadow:0 2px 0 #123d2e08,0 9px 20px -12px #123d2e38,0 24px 56px -38px #123d2e5c;
+  }
+  .ig-v4:not([data-ig-contrast="true"]) .v4-welcome {
+    background:
+      repeating-radial-gradient(ellipse at 104% -36%,transparent 0 41px,#bc879c12 42px 43px,transparent 44px 59px),
+      radial-gradient(ellipse at 100% 5%,#f8e4ec 0%,transparent 48%),
+      radial-gradient(ellipse at 0% 90%,#dbeee2 0%,transparent 53%),
+      linear-gradient(135deg,#fffefd,#f2f8f2);
+    box-shadow:inset 0 1px #fff;
+  }
+  .ig-v4:not([data-ig-contrast="true"]) .v4-reading {
+    isolation:isolate;
+    background:
+      repeating-radial-gradient(ellipse at 115% -35%,transparent 0 24px,#e6b5c418 25px 26px,transparent 27px 38px),
+      radial-gradient(ellipse at 92% 0,#236549 0%,transparent 55%),
+      linear-gradient(145deg,#174b36,#103c2c);
+    box-shadow:inset 0 1px 0 #ffffff55,inset 0 0 0 5px #ffffff0a,0 3px 0 #123d2e38,0 24px 50px -24px #103c2c85;
+    border-color:#7da78e;
+  }
+  .ig-v4:not([data-ig-contrast="true"]) .v4-reading h2 {color:#fff}
+  .ig-v4:not([data-ig-contrast="true"]) .v4-reading > :not(.v4-ornament) {position:relative;z-index:1}
+  .ig-v4:not([data-ig-contrast="true"]) .v4-reading .v4-ornament {z-index:0;user-select:none}
+  .ig-v4:not([data-ig-contrast="true"]) .v4-reading .v4-primary {color:#103c2c;background:#f9e5ee;border-color:#eab6ca}
+  .ig-v4:not([data-ig-contrast="true"]) .v4-reading .v4-secondary {border-color:#b1d0bf;color:#fff}
+  .ig-v4:not([data-ig-contrast="true"]) .v4-reading a:focus-visible {outline:3px solid #fff;outline-offset:4px}
+  .ig-v4:not([data-ig-contrast="true"]) :is(.v4-card,.ig-home-shahada,.ig-home-access,.v4-learning-return,.v4-principles) {
+    background:linear-gradient(145deg,var(--home-paper),var(--home-matte));
+    box-shadow:inset 0 1px #ffffffa0,var(--ig-depth-shadow);
+    border-color:var(--ig-depth-edge);
+  }
+  .ig-v4:not([data-ig-contrast="true"]) .v4-card:nth-child(3n+2) {
+    background:radial-gradient(ellipse at 100% 0,var(--ig-depth-pink),transparent 62%),var(--home-paper);
+  }
+  .ig-v4:not([data-ig-contrast="true"]) .v4-card:is(:hover,:focus-visible) {
+    border-color:var(--home-rose-ink);
+    box-shadow:inset 0 0 0 1px var(--home-rose-ink),var(--ig-depth-shadow);
+  }
+  .ig-v4:not([data-ig-contrast="true"]) .ig-study {
+    background:linear-gradient(135deg,#103c2c,#19523d);
+    box-shadow:var(--ig-depth-shadow);
+  }
+  .ig-v4:not([data-ig-contrast="true"]) .ig-study nav a:is([href$="ahiret-dersleri.html"],[href$="guncel-fikih-dersleri.html"]) {
+    background:linear-gradient(150deg,#fffefd,#f6dfeb);border-color:#d7a0b5;
+  }
+  .ig-v4:not([data-ig-contrast="true"]) .ig-study > div a,
+  .ig-v4:not([data-ig-contrast="true"]) .ig-study nav a:not([href$="ahiret-dersleri.html"],[href$="guncel-fikih-dersleri.html"])::before,
+  .ig-v4:not([data-ig-contrast="true"]) .ig-study nav a:not([href$="ahiret-dersleri.html"],[href$="guncel-fikih-dersleri.html"])::after{color:#f9e5ee}
+  .ig-v4:not([data-ig-contrast="true"]) .ig-study a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  :is(.ig-home-en,.ig-localized) .hero {
+    background:repeating-radial-gradient(ellipse at 110% -25%,transparent 0 33px,#bc879c10 34px 35px,transparent 36px 52px),radial-gradient(ellipse at 96% 0,#f5dfe8,transparent 48%),linear-gradient(150deg,#fffefd,#e9f4ec);
+    box-shadow:inset 0 1px #fff,var(--ig-depth-shadow);
+  }
+  :is(.ig-home-en,.ig-localized) :is(article,.card){box-shadow:var(--ig-depth-shadow)}
+  .dark .ig-v4:not([data-ig-contrast="true"]) {--ig-depth-edge:#577961;--ig-depth-pink:#583545;--home-matte:#10281e;--ig-depth-shadow:0 2px 0 #0002,0 16px 30px -18px #0008}
+  .dark .ig-v4:not([data-ig-contrast="true"]) .v4-welcome {background:repeating-radial-gradient(ellipse at 110% -36%,transparent 0 41px,#f8cddd14 42px 43px,transparent 44px 59px),radial-gradient(ellipse at 100% 0,#52313e,transparent 55%),linear-gradient(145deg,#142c20,#193b2c)}
+  .dark .ig-v4:not([data-ig-contrast="true"]) :is(.v4-card,.ig-home-shahada,.ig-home-access,.v4-learning-return,.v4-principles){box-shadow:inset 0 1px #ffffff15,var(--ig-depth-shadow)}
+}
+.ig-v4 :is(.v4-message,.v4-card>div,.v4-reading,.v4-primary,.v4-secondary,.ig-directory,.ig-entry>div,.v4-principles>div){min-inline-size:0;overflow-wrap:anywhere}
+.ig-v4 :is(.v4-primary,.v4-secondary,.v4-outline){white-space:normal}
+.ig-v4 :is(.v4-primary,.v4-secondary) svg{flex:none}
+.ig-v4 .v4-card .v4-arrow{flex:none}
+.ig-v4 .v4-navigation a{scroll-margin-inline:1rem}
+@media(max-width:360px){
+  .ig-v4 .v4-card{gap:.65rem;padding:.85rem}
+  .ig-v4 .v4-card .v4-icon{width:40px;height:40px}
+}
+@media(prefers-reduced-motion:reduce){
+  :is(.ig-v4,.ig-home-en,.ig-localized) *, :is(.ig-v4,.ig-home-en,.ig-localized) *::before, :is(.ig-v4,.ig-home-en,.ig-localized) *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
