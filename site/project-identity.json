@@ -12,5 +12,7 @@
   "copyrightScope": "Only original work and material with verified applicable rights; no exclusive claim over religious knowledge, factual information or third-party works.",
   "officialRepository": "https://github.com/r4k4v64sd2-spec/islamglobal",
   "referencePolicy": "Source research and planned coverage are not independently reviewed religious content or completed translations.",
-  "plannedDistinctLanguages": 181
+  "plannedDistinctLanguages": 181,
+  "plannedDistinctLanguagesRole": "initial_research_wave_not_limit",
+  "ultimateLanguageScope": "all_world_languages"
 }

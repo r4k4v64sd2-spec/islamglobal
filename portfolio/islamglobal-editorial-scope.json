@@ -3321,7 +3321,7 @@
       "purpose": "public_preparation",
       "reason": "ISLAMGLOBAL hazırlık, eşit kapsam, cihaz ve güvenli yayın bilgilendirmesi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "16044ec9e5391c335c674c5ceda7e1f80459359e681670043327f2f7ab0f5dd5"
+      "sha256": "8bae64676854e4057fa1bec33a2a24ab9f82b4ae0eb15462581240fd1512ca7a"
     },
     {
       "path": "deploy/holding-20261230/app/device-nav.js",
@@ -3342,7 +3342,7 @@
       "purpose": "public_preparation",
       "reason": "ISLAMGLOBAL hazırlık, eşit kapsam, cihaz ve güvenli yayın bilgilendirmesi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "fa96698ba4ecf3fad1a4f6f6d5c872b5b3b3379d8ace91ee217057c7a99bedbd"
+      "sha256": "f232b954c9ea54632528b340394147b84315302ec25e8cf5c49ce5ea73bf3202"
     },
     {
       "path": "deploy/holding-20261230/app/icon-192.png",
@@ -3363,7 +3363,7 @@
       "purpose": "public_preparation",
       "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; dört kısıtlı amaç, kitap fonu, seçilen fon içinde ihtiyaç önceliği ve onay kapıları.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "6bfe84a0d7f258804d6ddd58579f85a79c7dfcb2b87facc28a5003bc15ad55dd"
+      "sha256": "058e495c9d367f2a82adbc48c3925b5c1cba64fa603d41f6cd85e32da5d23733"
     },
     {
       "path": "deploy/holding-20261230/app/install.js",
@@ -3377,7 +3377,7 @@
       "purpose": "public_preparation",
       "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; dört kısıtlı amaç, kitap fonu, seçilen fon içinde ihtiyaç önceliği ve onay kapıları.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "ea333c0f92cb5f7c0a7137630da348869c53e18dd803b35d2190bb6521f85377"
+      "sha256": "9b840b033206ab4d19e9aada0d74042d6a4110fe6df57f409f2a49cc1c3be235"
     },
     {
       "path": "deploy/holding-20261230/app/manifest.webmanifest",
@@ -3391,21 +3391,21 @@
       "purpose": "public_preparation",
       "reason": "ISLAMGLOBAL hazırlık uygulamasında dört kısıtlı fon ve ihtiyaç önceliği açıklamasını içeren çevrimdışı sürümün güvenli önbellek yenilemesi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "b963f8a5742ec7c4923c08a3de497e618eb8cb8f3ca8f1fdbec8bfb3d4de719d"
+      "sha256": "52fe3e62fe15bdead91fab508bee2365dc35736faefa91027a0c95403096a984"
     },
     {
       "path": "deploy/holding-20261230/app/tv.html",
       "purpose": "public_preparation",
       "reason": "ISLAMGLOBAL hazırlık, eşit kapsam, cihaz ve güvenli yayın bilgilendirmesi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "0775cc5c2309faf2a21d8255f09ab39a744f6a77b1fdbab4e59e427795dcd619"
+      "sha256": "918345c4dcfea43e3a441f8a3fdaafead70f265cc3ccf86178e76b7b8ea19abb"
     },
     {
       "path": "deploy/holding-20261230/holding.css",
       "purpose": "public_preparation",
       "reason": "ISLAMGLOBAL hazırlık, eşit kapsam, cihaz ve güvenli yayın bilgilendirmesi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "359221797786fcde170a3c1c8165d6cd3f54a83bea84ecd50692662a733ee8a9"
+      "sha256": "234b1490466e89011fa77c893c42377c89c7d6138c32144ed51d1604f9ce0faa"
     },
     {
       "path": "deploy/holding-20261230/ig-holding.svg",
@@ -3419,7 +3419,7 @@
       "purpose": "public_preparation",
       "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; dört kısıtlı amaç, kitap fonu, seçilen fon içinde ihtiyaç önceliği ve onay kapıları.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "c21fb090e0f4218e5b5e9e5446ce52106acf6f81154bf97bf3f26d1a4dc05440"
+      "sha256": "32df089de69258a8b55fcb73d9ba935ee0a9b6926fe62234b5687a1a8f0e629a"
     },
     {
       "path": "deploy/holding-20261230/language-gaps.css",
@@ -3461,14 +3461,14 @@
       "purpose": "public_preparation",
       "reason": "ISLAMGLOBAL hazırlık, eşit kapsam, cihaz ve güvenli yayın bilgilendirmesi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "43c2f8c29ab2ab6435d5915767e5a2dd4b5a7000d9691f8d720d9672c8f85d5d"
+      "sha256": "402948f048582145e88daa2ddd2efee974b71cd870d41c828aa735d64a62a5c7"
     },
     {
       "path": "deploy/holding-20261230/project-identity.json",
       "purpose": "public_preparation",
       "reason": "ISLAMGLOBAL hazırlık, eşit kapsam, cihaz ve güvenli yayın bilgilendirmesi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "a0a2dd5fd8f4d798423c9c6e18ab63f9119bb04ae56fc0a312b870438535ef07"
+      "sha256": "ed6402eb5fbc041b6e5ddcf8cdeb64641305c4649877c016e9788443be11bc65"
     },
     {
       "path": "deploy/holding-20261230/robots.txt",
@@ -3930,7 +3930,7 @@
       "purpose": "reference_and_governance",
       "reason": "İslâmî kaynak ve şeffaf geliştirme bilgisi; dört ayrı fon, ihtiyacı seçilen fon içinde değerlendirme ve hak/mahremiyet koşulları (onay ve gerçek tahsilat yok).",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "9902fd8ca755edc8b61908dab23158b14848a15f3051e79e72bb327730471928"
+      "sha256": "09117efe3361df6206a32ff43144f8f12e21cf1d4bcbdd3e5f3c7897486993dd"
     },
     {
       "path": "site/dinle-am.html",
@@ -4868,7 +4868,7 @@
       "purpose": "reference_and_governance",
       "reason": "İslâmî kaynak keşfi, izin/inceleme, kapsam belgesi ve şeffaf ISLAMGLOBAL geliştirme bilgisi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "4ae40458590a31ea1801b815def55f5af15d2459379350dfb4dfca24410e43cc"
+      "sha256": "0fb65f1f62f74b278f5bb80039a42ec589abda2313939b7914a2a165e6571725"
     },
     {
       "path": "site/mezhepler-dersleri.html",
@@ -4952,7 +4952,7 @@
       "purpose": "reference_and_governance",
       "reason": "İslâmî kaynak keşfi, izin/inceleme, kapsam belgesi ve şeffaf ISLAMGLOBAL geliştirme bilgisi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "a0a2dd5fd8f4d798423c9c6e18ab63f9119bb04ae56fc0a312b870438535ef07"
+      "sha256": "ed6402eb5fbc041b6e5ddcf8cdeb64641305c4649877c016e9788443be11bc65"
     },
     {
       "path": "site/protection.html",
@@ -5099,7 +5099,7 @@
       "purpose": "presentation_assets",
       "reason": "ISLAMGLOBAL erişilebilir arayüz, güvenlik veya okuma/arama ve ibadet işlevi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "359221797786fcde170a3c1c8165d6cd3f54a83bea84ecd50692662a733ee8a9"
+      "sha256": "234b1490466e89011fa77c893c42377c89c7d6138c32144ed51d1604f9ce0faa"
     },
     {
       "path": "site/taharet-namaz.html",

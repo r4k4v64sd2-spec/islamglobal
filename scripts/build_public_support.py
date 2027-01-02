@@ -15,11 +15,11 @@ def update_counts(s):
       (r'<strong>\d+ / 181</strong><span>İndirme için yayıncı kaynak seçeneği',f'<strong>{dl} / 181</strong><span>İndirme için yayıncı kaynak seçeneği'),
       (r'<strong>\d+</strong><span>İndirme kaynağı araştırılan dil',f'<strong>{missing}</strong><span>İndirme kaynağı araştırılan dil'),
       (r'<strong>\d+ / 181</strong><span>Yayıncı listesinde tam sesli meal kaynağı',f'<strong>{al} / 181</strong><span>Yayıncı listesinde tam sesli meal kaynağı'),
-      (r'Eksik \d+ dilde tam meâl kaynakları',f'Eksik {missing} dilde tam meâl kaynakları'),
+      (r'İlk dalgada eksik \d+ dilde tam meâl kaynakları',f'İlk dalgada eksik {missing} dilde tam meâl kaynakları'),
       (r'\d+ dilde tam sesli meâl kaynağı henüz bu ölçütte doğrulanmadı',f'{n-al} dilde tam sesli meâl kaynağı henüz bu ölçütte doğrulanmadı')]:
         s,count=re.subn(pattern,repl,s)
         if count!=1:raise ValueError('Support text changed: '+pattern)
-    links='<p class="language-gap-links"><a class="btn secondary" href="/language-gaps.html">181 dilin açık iş tablosu</a> <a class="btn secondary" href="/language-gaps.csv" download>CSV indir</a> <a class="btn secondary" href="/language-gaps.json" download>JSON indir</a></p>'
+    links='<p class="language-gap-links"><a class="btn secondary" href="/language-gaps.html">İlk 181 dilin araştırma tablosu</a> <a class="btn secondary" href="/language-gaps.csv" download>CSV indir</a> <a class="btn secondary" href="/language-gaps.json" download>JSON indir</a></p>'
     if links not in s:
         s,count=re.subn(r'(<p class="asof">.*?</p>)',lambda m:m.group(1)+links,s,count=1,flags=re.S)
         if count!=1:raise ValueError('Support evidence anchor missing')
@@ -78,6 +78,7 @@ def app_outputs(s,css):
     if b'compact.html' not in readme:
         readme+=('\nKüçük ekran için compact.html, TV için tv.html dosyalarını açabilirsiniz. Çevrimdışı pakette komut dosyası yoktur; yerel tarayıcı gezinmesi kullanılır. Native uygulama değildir.\n').encode()
     if b'language-gaps.html' not in readme:readme+=b'\n181 ISO language gap ledger: language-gaps.html / CSV / JSON. Source and review status only.\n'
+    readme=readme.replace(b'181 ISO language gap ledger:', b'Initial 181 ISO language research ledger (all world languages are in scope):')
     if b'media-kit.html' not in readme:readme+=b'\nVoluntary outreach: media-kit.html (TR/EN/AR/ES; full release in preparation).\n'
     archive=io.BytesIO()
     with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
