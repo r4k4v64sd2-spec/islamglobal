@@ -3928,7 +3928,7 @@
     {
       "path": "site/destek.html",
       "purpose": "reference_and_governance",
-      "reason": "İslâmî kaynak ve şeffaf geliştirme bilgisi; dört ayrı fon, ihtiyacı seçilen fon içinde değerlendirme ve hak/mahremiyet koşulları (onay ve gerçek tahsilat yok).",
+      "reason": "İslâmî kaynak ve şeffaf geliştirme bilgisi; dört ayrı fon, ihtiyacı seçilen fon içinde değerlendirme ve hak/mahremiyet koşulları (onay ve gerçek tahsilat yok). Kişisel beğeni kaldırıldı; yalnız isteğe bağlı, kayıtsız hayır duası metni.",
       "review": "scope_recorded_not_content_approval",
       "sha256": "09117efe3361df6206a32ff43144f8f12e21cf1d4bcbdd3e5f3c7897486993dd"
     },
@@ -4343,7 +4343,7 @@
       "purpose": "presentation_assets",
       "reason": "ISLAMGLOBAL erişilebilir arayüz, güvenlik veya okuma/arama ve ibadet işlevi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "5cf31abbdf553b3773dd8ea0e14bff3cfd501126716d107314e98d461c9f6a4f"
+      "sha256": "fb005c2a243348cc1f0b42a6f15df3ea9436664dfdc6290de35d7eacb03e07a0"
     },
     {
       "path": "site/ig-book.svg",
@@ -4364,7 +4364,7 @@
       "purpose": "support_or_tools",
       "reason": "İslâmî kaynak ve şeffaf geliştirme bilgisi; dört ayrı fon, ihtiyacı seçilen fon içinde değerlendirme ve hak/mahremiyet koşulları (onay ve gerçek tahsilat yok).",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "4238d56b3b3689c8e319d88b4d8bfcad7912d090e98ccb38218dc76313d2d0e9"
+      "sha256": "73f9baca940103e4dea02325d8586efb04236ecd9d975acd6dd9573edc2b7b75"
     },
     {
       "path": "site/ilim-irfan.html",
@@ -4938,7 +4938,7 @@
       "purpose": "reference_and_governance",
       "reason": "İslâmî kaynak keşfi, izin/inceleme, kapsam belgesi ve şeffaf ISLAMGLOBAL geliştirme bilgisi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "9ca45d2c30b21d1b50fb71f5d13de9af12f30b40824efe1548bbe9bdd610144a"
+      "sha256": "1560290371aed76ebe47987c37e536835c9979d90e40d6693d86b443f64c7694"
     },
     {
       "path": "site/progress.html",
