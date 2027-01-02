@@ -249,8 +249,12 @@ jobs:
           node review/ummet-db/test-room-scope.mjs
           node review/ummet-db/test-rate-guard.mjs
           node review/ummet-db/test-session-guard.mjs
+          node review/ummet-db/test-chat-boundary.mjs
           python3 review/ummet/build_offline.py
           git diff --exit-code -- review/ummet/offline.html
+      - name: Native independent-connection chat boundary (disposable socket cluster)
+        working-directory: review/ummet-db
+        run: bash run-native-chat.sh
       - run: node scripts/check_task_console.mjs
       - run: python3 scripts/build_public_project_status.py --check
       - run: python3 scripts/build_global_institution_directory.py --check
