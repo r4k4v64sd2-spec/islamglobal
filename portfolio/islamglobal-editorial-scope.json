@@ -3361,9 +3361,9 @@
     {
       "path": "deploy/holding-20261230/app/index.html",
       "purpose": "public_preparation",
-      "reason": "ISLAMGLOBAL hazırlık, eşit kapsam, cihaz ve güvenli yayın bilgilendirmesi.",
+      "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; ayrı gönüllü kitap fonu, talep, dağıtım ve onay kapıları (gerçek tahsilat/teslimat yok).",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "3c99c9e648fa6239e477cd9cf5ac083af9204da1aa15703fd574f554a759cc11"
+      "sha256": "1062dcd3d57520813a1a8319a754457cce0ae57748f11413db5341bdf70cdbc4"
     },
     {
       "path": "deploy/holding-20261230/app/install.js",
@@ -3375,9 +3375,9 @@
     {
       "path": "deploy/holding-20261230/app/islamglobal-hazirlik.zip",
       "purpose": "public_preparation",
-      "reason": "ISLAMGLOBAL hazırlık, eşit kapsam, cihaz ve güvenli yayın bilgilendirmesi.",
+      "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; ayrı gönüllü kitap fonu, talep, dağıtım ve onay kapıları (gerçek tahsilat/teslimat yok).",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "6136231ef9329d03d3fc84b4fe851c8b1088b6535fdae8488876fad4049d1667"
+      "sha256": "1ba25566793ccc56b9db26518ad305c43bedf8003ad9df7c81f1772b079a45c2"
     },
     {
       "path": "deploy/holding-20261230/app/manifest.webmanifest",
@@ -3389,9 +3389,9 @@
     {
       "path": "deploy/holding-20261230/app/sw.js",
       "purpose": "public_preparation",
-      "reason": "ISLAMGLOBAL hazırlık, eşit kapsam, cihaz ve güvenli yayın bilgilendirmesi.",
+      "reason": "ISLAMGLOBAL hazırlık uygulamasında ayrı kitap fonu açıklamasını içeren çevrimdışı sürümün güvenli önbellek yenilemesi.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "1b6b6d37336cc1385640465ae85f73f1081d4547e563cf8be4b963584dd07fe1"
+      "sha256": "2eea2902c7b1627112e041818ac2aa9c21fbe3977e457b790b446bfca0cfd7ed"
     },
     {
       "path": "deploy/holding-20261230/app/tv.html",
@@ -3417,9 +3417,9 @@
     {
       "path": "deploy/holding-20261230/index.html",
       "purpose": "public_preparation",
-      "reason": "ISLAMGLOBAL hazırlık, eşit kapsam, cihaz ve güvenli yayın bilgilendirmesi.",
+      "reason": "ISLAMGLOBAL hazırlığı ve güvenli yayın bilgilendirmesi; ayrı gönüllü kitap fonu, talep, dağıtım ve onay kapıları (gerçek tahsilat/teslimat yok).",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "a0c5310485a9566bdbc26613008f32fcf2d33055e3918146344fec72bd62414a"
+      "sha256": "773027ff42f2519df0384d00a5272125cb323b566c7fb295fde284045168a22e"
     },
     {
       "path": "deploy/holding-20261230/language-gaps.css",
@@ -3928,9 +3928,9 @@
     {
       "path": "site/destek.html",
       "purpose": "reference_and_governance",
-      "reason": "İslâmî kaynak keşfi, izin/inceleme, kapsam belgesi ve şeffaf ISLAMGLOBAL geliştirme bilgisi.",
+      "reason": "İslâmî kaynak ve şeffaf geliştirme bilgisi; onay bekleyen ayrı gönüllü kitap basım/dağıtım fonunun kapsamı ve mahremiyet koşulları.",
       "review": "scope_recorded_not_content_approval",
-      "sha256": "437d73ac83f9271361616ad87b25ee8e3f804bbc088e1ef1d73e8dc1e1cc5ec5"
+      "sha256": "3245e6bc17ef478bd6fef62f6610f9387e30dddd174550227380eb3a6077ee7b"
     },
     {
       "path": "site/dinle-am.html",
